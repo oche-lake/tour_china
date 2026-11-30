@@ -1,5 +1,462 @@
-body{
-    font-family: "Shadows Into Light", cursive;
-    font-weight: 400;
-    font-style: normal;
+body {
+    margin: 0;
+    background-color: #F7F3EB;
+    color: #474747;
+    font-family: "Noto Sans SC", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 28px 10px;
+    background-color: #761E1D;
+}
+
+.site-header .head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #FFFDF8;
+    text-decoration: none;
+}
+
+.brand-logo {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.logo-name {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    border-left: 2px solid #E8C574;
+    padding-left: 12px;
+}
+
+.main-nav {
+    width: 90%;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 0;
+    color: #FFFDF8;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    color: #E8C574;
+}
+
+.main-nav a[aria-current="page"] {
+    color: #E8C574;
+    border-bottom-color: #E8C574;
+}
+
+.site-header .corner {
+    position: absolute;
+    width: clamp(2rem, 4vw, 3.5rem);
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+#t1 {
+    top: 8px;
+    left: 8px;
+}
+
+#t2 {
+    top: 8px;
+    right: 8px;
+    transform: rotate(90deg);
+}
+
+.slideshow {
+    position: relative;
+    overflow: hidden;
+}
+
+.slide-track {
+    position: relative;
+    height: 28rem;
+    background-color: #1c1411;
+}
+
+.slide-track .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 4s ease;
+}
+
+.slide-track .slide.is-active {
+    opacity: 1;
+}
+
+.slide-dots {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.slide-dot {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border: 2px solid #E8C574;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+.slide-dot:hover, .slide-dot:focus {
+    background-color: #E8C574;
+}
+
+.slide-dot.is-active {
+    background-color: #E8C574;
+}
+
+
+.slideshow-content {
+    position: absolute;
+    top: 50%;
+    left: 24px;
+    transform: translateY(-50%);
+    max-width: min(38rem, calc(100% - 48px));
+    padding: 20px;
+    border-radius: 6px;
+    background-color: rgb(0 0 0 / 60%);
+}
+
+.slideshow-content h1 {
+    margin: 0 0 16px;
+    color: #FFFDF8;
+    font-family: "Noto Serif SC", serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.slideshow-content p {
+    margin: 0 0 24px;
+    color: #FFFDF8;
+    font-size: 16px;
+}
+
+.page-profiles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 20px;
+}
+
+.page-profile a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.page-profile img {
+    flex: 0 0 38%;
+    width: 38%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.profile-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-text h2 {
+    margin: 0 0 4px;
+    color: #761E1D;
+    font-family: "Noto Serif SC", serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.profile-text p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.page-profile a:hover h2,
+.page-profile a:focus h2 {
+    text-decoration: underline;
+    text-decoration-color: #E8C574;
+    text-underline-offset: 4px;
+}
+
+.explore-button {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid #E8C574;
+    border-radius: 8px;
+    background-color: #E8C574;
+    color: #333333;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.explore-button:hover,
+.explore-button:focus-visible {
+    background-color: #761E1D;
+    color: #E8C574;
+}
+
+.site-footer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px 28px;
+    background-color: #761E1D;
+    color: #FFFDF8;
+}
+
+.site-footer .footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #FFFDF8;
+    text-decoration: none;
+}
+
+.site-footer .logo-name {
+    font-family: "Noto Serif SC", serif;
+}
+
+.footer-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: #FFFDF8;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus {
+    color: #E8C574;
+}
+
+.site-footer .footer-corner {
+    position: absolute;
+    width: clamp(2rem, 4vw, 3.5rem);
+    height: auto;
+    pointer-events: none;
+}
+
+#b1 {
+    bottom: 8px;
+    left: 8px;
+    transform: rotate(270deg);
+}
+
+#b2 {
+    bottom: 8px;
+    right: 8px;
+    transform: rotate(180deg);
+}
+
+
+/*travel page static section*/
+.static {
+    position: relative;
+    height: 28rem;
+    overflow: hidden;
+    background-color: #1c1411;
+}
+
+.static-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.static-content {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 24px;
+    transform: translateY(-50%);
+    max-width: min(38rem, calc(100% - 48px));
+    padding: 20px;
+    border-radius: 6px;
+    background-color: rgb(0 0 0 / 60%);
+}
+
+.static-content h1 {
+    margin: 0 0 16px;
+    color: #FFFDF8;
+    font-family: "Noto Serif SC", serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.static-content p {
+    margin: 0;
+    color: #FFFDF8;
+    font-size: 16px;
+}
+
+@media (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 20px 48px;
+    }
+
+    .site-header .head {
+        gap: 16px;
+    }
+
+    .brand-logo {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logo-name {
+        font-size: 28px;
+        padding-left: 16px;
+    }
+
+    .main-nav {
+        width: auto;
+    }
+
+    .main-nav ul {
+        gap: 32px;
+    }
+
+    .site-header .corner {
+        width: clamp(3rem, 5vw, 5rem);
+        height: auto;
+    }
+
+    .site-header {
+        padding-left: 6rem;
+        padding-right: 6rem;
+    }
+
+    .slide-track {
+        height: 34rem;
+    }
+
+    .slide-track .slide {
+        object-fit: contain;
+    }
+
+    .slideshow-content {
+        left: 6rem;
+    }
+
+    .slideshow-content h1 {
+        font-size: 48px;
+    }
+
+    .slideshow-content p {
+        font-size: 18px;
+    }
+
+    .page-profiles {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        padding: 40px 6rem;
+    }
+
+    .page-profile a {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .page-profile img {
+        flex: none;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+    }
+
+    .profile-text h2 {
+        font-size: 32px;
+    }
+
+    .profile-text p {
+        font-size: 18px;
+    }
+
+
+    .site-footer {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 24px 6rem;
+    }
+
+    .site-footer .footer-brand {
+        gap: 16px;
+    }
+
+    .site-footer .footer-corner {
+        width: clamp(3rem, 5vw, 5rem);
+    }
 }

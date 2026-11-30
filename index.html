@@ -3,14 +3,102 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"/>
     <link rel="stylesheet" href="css/styles.css" />
-    <title>Ocean Assignment 4</title>
+    <title>China Connected</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@200..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
+        rel="stylesheet"/>
 </head>
-<body>
 
+<body>
+    <header class="site-header">
+        <img class="corner" id="t1" src="img/corner.png" alt="ornament" />
+        <a class="head" href="index.html">
+            <img class="brand-logo" src="img/logo.png" alt="logo" />
+            <span class="logo-name">China Connected</span>
+        </a>       
+        <img class="corner" id="t2" src="img/corner.png" alt="ornament" />
+
+        <nav class="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="html/travel.html">Travel</a></li>
+                <li><a href="html/food.html">Food</a></li>
+                <li><a href="html/history.html">History</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="slideshow" id="home-slideshow">
+            <div class="slide-track">
+                <img class="slide" src="img/forbidden_city.jpeg" alt="The Forbidden City" />
+                <img class="slide" src="img/lake.jpg" alt="Lake View" />
+                <img class="slide" src="img/hotpot.png" alt="Hotpot dish" />
+                <img class="slide" src="img/great_wall.jpg" alt="The Great Wall" />
+                <img class="slide" src="img/tea.avif" alt="Tea set" />
+            </div>
+        
+            <header class="slideshow-content">
+                <h1>A little closer to China.</h1>
+                <p>Explore the places, flavors, and stories that connect generations.</p>
+                <a class="explore-button" href="html/travel.html">Explore China</a>
+            </header>
+        </div>
+
+        <div class="page-profiles">
+            <article class="page-profile">
+                <a href="html/travel.html">
+                    <img src="img/great_wall.jpg" alt="The Great Wall of China" loading="lazy" />
+                    <div class="profile-text">
+                        <h2>Travel</h2>
+                        <p>Discover China's cities, landscapes, and cultural experiences.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="page-profile">
+                <a href="html/food.html">
+                    <img src="img/hotpot.png" alt="A hotpot dish" loading="lazy" />
+                    <div class="profile-text">
+                        <h2>Food</h2>
+                        <p>Explore familiar flavors and the regional stories behind them.
+                        </p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="page-profile">
+                <a href="html/history.html">
+                    <img src="img/history.jpeg" alt="A history header image" loading="lazy" />
+                    <div class="profile-text">
+                        <h2>History</h2>
+                        <p>Meet the people, traditions, and events that shaped China.</p>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </main>
+
+
+    <footer class="site-footer">
+        <img class="footer-corner" id="b1" src="img/corner.png" alt="ornament"/>
+
+        <div class="footer-brand">
+            <img class="brand-logo" src="img/logo.png" alt="" />
+            <span class="logo-name">China Connected</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+            <ul>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+
+        <img class="footer-corner" id="b2" src="img/corner.png" alt="ornament"/>
+    </footer>
+    <script src="js/slideshow.js"></script>
 </body>
 </html>
