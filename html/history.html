@@ -1,96 +1,93 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"/>
     <link rel="stylesheet" href="../css/styles.css" />
-    <title>China Connected</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
-        rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
+    <title>History | Roots &amp; Routes</title>
 </head>
 
-<body>
+<body class="history">
     <header class="site-header">
-        <img class="corner" id="t1" src="../img/corner.png" alt="ornament" />
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="logo" />
-            <span class="logo-name">China Connected</span>
-        </a>       
-        <img class="corner" id="t2" src="../img/corner.png" alt="ornament" />
+            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
+        </a>
 
         <nav class="main-nav" aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
+                <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
                 <li><a href="history.html" aria-current="page">History</a></li>
+                <li><a href="apps.html">Apps</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-        <div class="static">
-            <img class="static-image" src="../img/history.jpeg" alt="A history header image" />
-
-            <div class="static-content">
-                <h1>Learn the History of China</h1>
-                <p>Explore China's rich history, from ancient dynasties to modern times.</p>
+        <header class="hero">
+            <img src="../img/desktop/forbidden-city.jpg" alt="">
+            <div class="intro">
+                <h1>History <span lang="zh">历史</span></h1>
+                <p>Explore the dynasties and events that shaped China.</p>
             </div>
-        </div>
-
-        <div class="page-profiles">
-            <article class="page-profile">
-                <a href="https://pcticket.chnmuseum.cn/">
-                    <img src="../img/museums.jpeg" alt="The National Museum of China" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>National Museums</h2>
-                        <p>Discover China's rich history through the national museum and its exhibitions.</p>
+        </header>
+        <section class="wrap" id="timeline">
+            <h2 class="sr">Timeline</h2>
+            <div class="cards">
+                <article>
+                    <div>
+                        <h3>Ancient China <span lang="zh">古代中国</span></h3>
+                        <strong>Before 221 BCE</strong>
+                        <p>Early states formed along major rivers. Bronze vessels offer clues to ritual life in the Shang and Zhou periods.</p>
                     </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="https://zhonghua.5000yan.com/lishi/">
-                    <img src="../img/5000.jpeg" alt="A historical image" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>5000 Years of History</h2>
-                        <p>Explore China's rich history spanning over 5000 years.</p>
+                    <span class="picture"></span>
+                </article>
+                <article>
+                    <div>
+                        <h3>Imperial China <span lang="zh">帝制中国</span></h3>
+                        <strong>221 BCE – 1912</strong>
+                        <p>Qin unification began centuries of dynastic rule. Trade, poetry and new technologies connected distant regions.</p>
                     </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="https://shaolinchinese.com/blog/chinese-culture/">
-                    <img src="../img/culture.jpg" alt="A history header image" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Culture</h2>
-                        <p>Meet the people, traditions, and events that shaped China.</p>
+                    <span class="picture"></span>
+                </article>
+                <article>
+                    <div>
+                        <h3>Modern China <span lang="zh">近现代中国</span></h3>
+                        <strong>1912 – present</strong>
+                        <p>From the founding of the Republic to the growth of cities like Shanghai, change reshaped everyday life.</p>
                     </div>
-                </a>
-            </article>
-        </div>
+                    <span class="picture"></span>
+                </article>
+            </div>
+            <details class="more">
+                <summary>Timeline highlights</summary>
+                <div><ol><li>221 BCE · Qin unification</li><li>618 · The Tang dynasty begins</li><li>1368 · The Ming dynasty begins</li><li>1912 · The Republic of China is founded</li><li>1949 · The People’s Republic of China is founded</li><li>1978 · Economic reforms begin</li></ol></div>
+            </details>
+        </section>
+        <section class="closing story">
+            <img src="../img/desktop/album.jpg" alt="" />
+            <div>
+                <h2>Culture across generations</h2>
+                <p>A museum might tell the story of a dynasty through a bronze vessel. A family can tell its own history through an everyday object. Ask who brought a favorite bowl, book or photograph into your home and where it came from.</p>
+            </div>
+        </section>
     </main>
-
-
-    <footer class="site-footer">
-        <img class="footer-corner" id="b1" src="../img/corner.png" alt="ornament"/>
-
-        <div class="footer-brand">
+    <footer>
+        <a class="head" href="../index.html" aria-label="Roots and Routes home">
             <img class="brand-logo" src="../img/logo.png" alt="" />
-            <span class="logo-name">China Connected</span>
+            <span class="logo-name">Roots &amp; Routes</span>
+        </a>
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="about.html#sources">Sources</a>
+            <a href="about.html#credits">Credits</a>
         </div>
-
-        <nav class="footer-nav" aria-label="Footer">
-            <ul>
-                <li>About</li>
-                <li>Contact</li>
-            </ul>
-        </nav>
-
-        <img class="footer-corner" id="b2" src="../img/corner.png" alt="ornament"/>
+        <small>© 2026 Roots &amp; Routes</small>
     </footer>
 </body>
 </html>

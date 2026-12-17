@@ -1,96 +1,108 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"/>
     <link rel="stylesheet" href="../css/styles.css" />
-    <title>China Connected</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
-        rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
+    <title>Food | Roots &amp; Routes</title>
 </head>
 
-<body>
+<body class="food">
     <header class="site-header">
-        <img class="corner" id="t1" src="../img/corner.png" alt="ornament" />
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="logo" />
-            <span class="logo-name">China Connected</span>
-        </a>       
-        <img class="corner" id="t2" src="../img/corner.png" alt="ornament" />
+            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
+        </a>
 
         <nav class="main-nav" aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
+                <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html" aria-current="page">Food</a></li>
                 <li><a href="history.html">History</a></li>
+                <li><a href="apps.html">Apps</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-        <div class="static">
-            <img class="static-image" src="../img/hotpot.png" alt="A hotpot dish" />
-
-            <div class="static-content">
-                <h1>Discover Chinese Cuisine</h1>
-                <p>Explore the rich flavors and culinary traditions of China.</p>
+        <header class="hero">
+            <img src="../img/desktop/hotpot.jpg" alt="">
+            <div class="intro">
+                <h1>Food <span lang="zh">美食</span></h1>
+                <p>Taste your way through China’s regional cuisines.</p>
             </div>
-        </div>
-
-        <div class="page-profiles">
-            <article class="page-profile">
-                <a href="http://www.lucaidiyi.com/">
-                    <img src="../img/fish.jpeg" alt="A fish dish from Shandong cuisine" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Shandong Cuisine</h2>
-                        <p>Discover the flavors and culinary traditions of Shandong cuisine.</p>
-                    </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="http://zgcpcyppw.com/">
-                    <img src="../img/tofu.webp" alt="A spicy tofu dish" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Sichuan cuisine</h2>
-                        <p>Explore familiar flavors and the regional stories behind Sichuan cuisine.</p>
-                    </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="http://www.gdprxh.com/">
-                    <img src="../img/cantonese.jpeg" alt="A traditional Cantonese meal" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Cantonese cuisine</h2>
-                        <p>Discover the flavors and culinary traditions of Cantonese cuisine.</p>
-                    </div>
-                </a>
-            </article>
-        </div>
+        </header>
+        <section class="wrap" id="dishes">
+            <h2 class="section-title">Popular dishes</h2>
+            <div class="cards">
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b lang="zh">小笼包</b><span>Soup dumplings</span></span>
+                        </summary>
+                        <p>A Jiangnan specialty. The rich broth inside comes from chilled stock that melts as the dumplings steam.</p>
+                    </details>
+                </article>
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b lang="zh">北京烤鸭</b><span>Peking duck</span></span>
+                        </summary>
+                        <p>Wrap slices of crisp-skinned duck in a thin pancake with cucumber, scallion and sweet bean sauce.</p>
+                    </details>
+                </article>
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b lang="zh">麻婆豆腐</b><span>Mapo tofu</span></span>
+                        </summary>
+                        <p>In this Sichuan dish, silky tofu meets fermented chili bean paste and the tingling bite of Sichuan pepper.</p>
+                    </details>
+                </article>
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b lang="zh">兰州牛肉面</b><span>Lanzhou beef noodles</span></span>
+                        </summary>
+                        <p>Hand-pulled noodles sit in clear beef broth with white radish, fresh herbs and a swirl of red chili oil.</p>
+                    </details>
+                </article>
+            </div>
+            <details class="more illustrated">
+                <summary>
+                    <img src="../img/desktop/recipe.jpg" alt="" />
+                    Family recipe guide
+                </summary>
+                <div><p>Choose a dish you remember from childhood. Ask who first made it, what it was called in your family’s dialect and what changed after moving. Cook it together and record the ingredients as you go.</p></div>
+            </details>
+        </section>
+        <section class="closing story" id="tea">
+            <img src="../img/desktop/tea.jpg" alt="" />
+            <div>
+                <h2>Every dish has a story</h2>
+                <p>At a Cantonese dim sum table, tea often arrives before the first basket of dumplings. The name for this gathering, <em>yum cha</em> (<span lang="zh">饮茶</span>), means “drink tea.”</p>
+            </div>
+        </section>
     </main>
-
-
-    <footer class="site-footer">
-        <img class="footer-corner" id="b1" src="../img/corner.png" alt="ornament"/>
-
-        <div class="footer-brand">
+    <footer>
+        <a class="head" href="../index.html" aria-label="Roots and Routes home">
             <img class="brand-logo" src="../img/logo.png" alt="" />
-            <span class="logo-name">China Connected</span>
+            <span class="logo-name">Roots &amp; Routes</span>
+        </a>
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="about.html#sources">Sources</a>
+            <a href="about.html#credits">Credits</a>
         </div>
-
-        <nav class="footer-nav" aria-label="Footer">
-            <ul>
-                <li>About</li>
-                <li>Contact</li>
-            </ul>
-        </nav>
-
-        <img class="footer-corner" id="b2" src="../img/corner.png" alt="ornament"/>
+        <small>© 2026 Roots &amp; Routes</small>
     </footer>
 </body>
 </html>

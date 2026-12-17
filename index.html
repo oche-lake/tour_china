@@ -5,103 +5,123 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
     <link rel="stylesheet" href="css/styles.css" />
-    <title>China Connected</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
-        rel="stylesheet" />
+    <link rel="stylesheet" href="css/desktop.css" media="(min-width: 851px)" />
+    <title>Home | Roots &amp; Routes</title>
 </head>
 
-<body>
+<body class="home">
     <header class="site-header">
-        <img class="corner" id="t1" src="img/corner.png" alt="ornament" />
         <a class="head" href="index.html">
-            <img class="brand-logo" src="img/logo.png" alt="logo" />
-            <span class="logo-name">China Connected</span>
+            <img class="brand-logo" src="img/logo.png" alt="" />
+            <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
         </a>
-        <img class="corner" id="t2" src="img/corner.png" alt="ornament" />
 
         <nav class="main-nav" aria-label="Main">
             <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="html/culture.html">Culture</a></li>
                 <li><a href="html/travel.html">Travel</a></li>
                 <li><a href="html/food.html">Food</a></li>
                 <li><a href="html/history.html">History</a></li>
+                <li><a href="html/apps.html">Apps</a></li>
+                <li><a href="html/gallery.html">Gallery</a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-        <div class="slideshow" id="home-slideshow">
+        <div class="hero" id="home-slideshow">
             <div class="slide-track">
-                <img class="slide" src="img/forbidden_city.jpeg" alt="The Forbidden City" />
-                <img class="slide" src="img/lake.jpg" alt="Lake View" />
-                <img class="slide" src="img/hotpot.png" alt="Hotpot dish" />
-                <img class="slide" src="img/great_wall.jpg" alt="The Great Wall" />
-                <img class="slide" src="img/tea.avif" alt="Tea set" />
+                <figure>
+                    <img class="slide is-active" src="img/desktop/great-wall.jpg" alt="The Great Wall" />
+                    <figcaption>Great Wall · Jinshanling</figcaption>
+                </figure>
+                <figure>
+                    <img class="slide" src="img/desktop/lake.jpg" alt="Lake View" />
+                    <figcaption>West Lake · Hangzhou</figcaption>
+                </figure>
+                <figure>
+                    <img class="slide" src="img/desktop/hotpot.jpg" alt="Hotpot dish" />
+                    <figcaption>Sichuan hot pot</figcaption>
+                </figure>
+                <figure>
+                    <img class="slide" src="img/desktop/forbidden-city.jpg" alt="The Forbidden City" />
+                    <figcaption>Forbidden City · Beijing</figcaption>
+                </figure>
+                <figure>
+                    <img class="slide" src="img/desktop/tea.jpg" alt="Tea set" />
+                    <figcaption>Gongfu tea</figcaption>
+                </figure>
             </div>
 
-            <header class="slideshow-content">
-                <h1>A little closer to China.</h1>
-                <p>Explore the places, flavors, and stories that connect generations.</p>
-                <a class="explore-button" href="html/travel.html">Explore China</a>
+            <header class="intro">
+                <h1>Discover<br><span>China</span></h1>
+                <p>Trace a family tradition, find your next favorite dish, or plan your first trip to China.</p>
+                <a class="button" href="#explore">Start exploring →</a>
             </header>
         </div>
 
-        <div class="page-profiles">
-            <article class="page-profile">
-                <a href="html/travel.html">
-                    <img src="img/great_wall.jpg" alt="The Great Wall of China" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Travel</h2>
-                        <p>Discover China's cities, landscapes, and cultural experiences.</p>
-                    </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="html/food.html">
-                    <img src="img/hotpot.png" alt="A hotpot dish" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Food</h2>
-                        <p>Explore familiar flavors and the regional stories behind them.
-                        </p>
-                    </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="html/history.html">
-                    <img src="img/history.jpeg" alt="A history header image" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>History</h2>
-                        <p>Meet the people, traditions, and events that shaped China.</p>
-                    </div>
-                </a>
-            </article>
-        </div>
+        <section class="wrap" id="explore">
+            <h2 class="section-title">Where to begin</h2>
+            <p class="welcome">You might know a dish by taste before you know its name, or a hometown through family stories before you see it on a map. Roots &amp; Routes is for American-born Chinese readers and anyone curious about China. Explore traditions in English, find the Chinese names for places and dishes, and plan a trip that feels personal.</p>
+            <div class="cards">
+                <article>
+                    <a href="html/culture.html">
+                        <img class="picture" src="img/desktop/tea.jpg" alt="" />
+                        <div><h3>Culture <span lang="zh">文化</span></h3><p>Explore family celebrations, tea and traditional crafts.</p></div>
+                    </a>
+                </article>
+                <article>
+                    <a href="html/travel.html">
+                        <img class="picture" src="img/desktop/guilin.jpg" alt="" />
+                        <div><h3>Travel <span lang="zh">旅行</span></h3><p>Choose a city and find local trip ideas.</p></div>
+                    </a>
+                </article>
+                <article>
+                    <a href="html/food.html">
+                        <img class="picture" src="img/desktop/dumplings.jpg" alt="" />
+                        <div><h3>Food <span lang="zh">美食</span></h3><p>Get to know the dishes on the table.</p></div>
+                    </a>
+                </article>
+                <article>
+                    <a href="html/history.html">
+                        <img class="picture" src="img/desktop/warrior.jpg" alt="" />
+                        <div><h3>History <span lang="zh">历史</span></h3><p>Follow China’s story across three eras.</p></div>
+                    </a>
+                </article>
+                <article>
+                    <a href="html/apps.html">
+                        <img class="picture" src="img/desktop/shanghai.jpg" alt="" />
+                        <div><h3>Apps <span lang="zh">应用</span></h3><p>Find your way, buy train tickets and order a ride.</p></div>
+                    </a>
+                </article>
+                <article>
+                    <a href="html/gallery.html">
+                        <img class="picture" src="img/desktop/palace.jpg" alt="" />
+                        <div><h3>Gallery <span lang="zh">图集</span></h3><p>See the details behind places and traditions.</p></div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <section class="closing story">
+            <img src="img/desktop/canal.jpg" alt="" />
+            <div>
+                <h2>Start with a family story</h2>
+                <p>What place comes up most often in your family’s stories? Ask someone to write its name in Chinese, then find it on a map together. A single street or village can be the first stop on a trip of your own.</p>
+            </div>
+        </section>
     </main>
-
-
-    <footer class="site-footer">
-        <img class="footer-corner" id="b1" src="img/corner.png" alt="ornament" />
-
-        <div class="footer-brand">
+    <footer>
+        <a class="head" href="index.html" aria-label="Roots and Routes home">
             <img class="brand-logo" src="img/logo.png" alt="" />
-            <span class="logo-name">China Connected</span>
+            <span class="logo-name">Roots &amp; Routes</span>
+        </a>
+        <div class="footer-links">
+            <a href="html/about.html">About</a>
+            <a href="html/about.html#sources">Sources</a>
+            <a href="html/about.html#credits">Credits</a>
         </div>
-
-        <nav class="footer-nav" aria-label="Footer">
-            <ul>
-                <li>About</li>
-                <li>Contact</li>
-            </ul>
-        </nav>
-
-        <img class="footer-corner" id="b2" src="img/corner.png" alt="ornament" />
+        <small>© 2026 Roots &amp; Routes</small>
     </footer>
     <script src="js/slideshow.js"></script>
 </body>
-
 </html>

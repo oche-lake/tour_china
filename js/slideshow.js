@@ -1,46 +1,52 @@
 const slideshow = document.querySelector("#home-slideshow");
 const slides = slideshow.querySelectorAll(".slide");
-const INTERVAL = 4000;
-
-// Build one dot per slide
-const dotsWrap = document.createElement("div");
-dotsWrap.className = "slide-dots";
-slideshow.appendChild(dotsWrap);
-
-const dots = [...slides].map((_, i) => {
-    const dot = document.createElement("button");
-    dot.type = "button";
-    dot.className = "slide-dot";
-    dot.setAttribute("aria-label", `Show slide ${i + 1}`);
-    dot.addEventListener("click", () => {
-        show(i);
-        restart();
-    });
-    dotsWrap.appendChild(dot);
-    return dot;
-});
+const controls = document.createElement("div");
+controls.className = "slide-dots";
+slideshow.append(controls);
 
 let current = 0;
 let timer;
+let paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function show(i) {
-    current = i;
-    slides.forEach((s, n) => s.classList.toggle("is-active", n === i));
-    dots.forEach((d, n) => d.classList.toggle("is-active", n === i));
+const dots = Array.from(slides, (slide, index) => {
+    const dot = document.createElement("button");
+    dot.className = "slide-dot";
+    dot.setAttribute("aria-label", "Show " + slide.alt);
+    dot.addEventListener("click", () => {
+        show(index);
+        schedule();
+    });
+    controls.append(dot);
+    return dot;
+});
+
+const toggle = document.createElement("button");
+controls.append(toggle);
+toggle.addEventListener("click", () => {
+    paused = !paused;
+    schedule();
+});
+
+function show(index) {
+    current = index;
+    slides.forEach((slide, i) => {
+        const active = i === index;
+        slide.classList.toggle("is-active", active);
+        slide.setAttribute("aria-hidden", String(!active));
+        dots[i].classList.toggle("is-active", active);
+        dots[i].setAttribute("aria-pressed", String(active));
+    });
 }
 
-function start() {
-    timer = setInterval(() => show((current + 1) % slides.length), INTERVAL);
-}
-
-function restart() {
+function schedule() {
     clearInterval(timer);
-    start();
+    toggle.textContent = paused ? "▶" : "❚❚";
+    toggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+    if (!paused && !document.hidden) {
+        timer = setInterval(() => show((current + 1) % slides.length), 6000);
+    }
 }
 
+document.addEventListener("visibilitychange", schedule);
 show(0);
-start();
-
-// Pause while the mouse is over the slideshow
-slideshow.addEventListener("mouseenter", () => clearInterval(timer));
-slideshow.addEventListener("mouseleave", restart);
+schedule();

@@ -1,96 +1,199 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"/>
     <link rel="stylesheet" href="../css/styles.css" />
-    <title>China Connected</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
-        rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
+    <link rel="stylesheet" href="../css/map.css" />
+    <title>Travel | Roots &amp; Routes</title>
 </head>
 
-<body>
+<body class="travel">
     <header class="site-header">
-        <img class="corner" id="t1" src="../img/corner.png" alt="ornament" />
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="logo" />
-            <span class="logo-name">China Connected</span>
-        </a>       
-        <img class="corner" id="t2" src="../img/corner.png" alt="ornament" />
+            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
+        </a>
 
         <nav class="main-nav" aria-label="Main">
             <ul>
                 <li><a href="../index.html">Home</a></li>
+                <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html" aria-current="page">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
                 <li><a href="history.html">History</a></li>
+                <li><a href="apps.html">Apps</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-        <div class="static">
-            <img class="static-image" src="../img/great_wall.jpg" alt="The Great Wall" />
-
-            <div class="static-content">
-                <h1>Find your Next Adventure</h1>
-                <p>Discover new attractions through China's diverse landscapes and rich culture.</p>
+        <header class="hero">
+            <img src="../img/desktop/lake.jpg" alt="">
+            <div class="intro">
+                <h1>Travel <span lang="zh">旅行</span></h1>
+                <p>Explore China’s cities, natural wonders and cultural landmarks.</p>
+                <a class="button" href="#map" id="map-link" hidden>Explore the map ↓</a>
             </div>
-        </div>
-
-        <div class="page-profiles">
-            <article class="page-profile">
-                <a href="https://www.cathaypacific.com/cx/zh_TW/inspiration/travel/places-in-china-every-traveller-should-visit.html">
-                    <img src="../img/city.jpg" alt="A cityscape in China" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Cities</h2>
-                        <p>Discover China's vibrant cities and cultural experiences.</p>
+        </header>
+        <section class="wrap" id="destinations">
+            <h2 class="sr">Destinations</h2>
+            <div class="cards">
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b>Beijing <span lang="zh">北京</span></b><span>Imperial landmarks and hutong lanes.</span></span>
+                        </summary>
+                        <p>Walk north through the Forbidden City, then climb Jingshan Hill for a view of the palace roofs.
+                            <a class="text-link" href="#map" data-map-city="Beijing" hidden>Show Beijing on the map →</a>
+                        </p>
+                    </details>
+                </article>
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b>Guilin <span lang="zh">桂林</span></b><span>River journeys among limestone peaks.</span></span>
+                        </summary>
+                        <p>Follow the Li River toward Yangshuo. Leave time to cycle past rice fields along the Yulong River.
+                            <a class="text-link" href="#map" data-map-city="Guilin" hidden>Show Guilin on the map →</a>
+                        </p>
+                    </details>
+                </article>
+                <article>
+                    <details>
+                        <summary>
+                            <span class="picture"></span>
+                            <span class="caption"><b>Shanghai <span lang="zh">上海</span></b><span>Historic streets and a modern skyline.</span></span>
+                        </summary>
+                        <p>Walk along the Bund at dusk to see the lights come on across the Huangpu River in Pudong.
+                            <a class="text-link" href="#map" data-map-city="Shanghai" hidden>Show Shanghai on the map →</a>
+                        </p>
+                    </details>
+                </article>
+            </div>
+            <details class="more illustrated">
+                <summary>
+                    <img src="../img/historical_site.jpg" alt="" />
+                    More destinations
+                </summary>
+                <div>
+                    <h3>Chengdu <span lang="zh">成都</span></h3>
+                    <p>Visit the panda base in the morning, then spend the afternoon over jasmine tea in People’s Park.
+                        <a class="text-link" href="#map" data-map-city="Chengdu" hidden>Show Chengdu on the map →</a>
+                    </p>
+                    <h3>Xi’an <span lang="zh">西安</span></h3>
+                    <p>Explore the old city walls and try wide noodles with chili oil.
+                        <a class="text-link" href="#map" data-map-city="Xi’an" hidden>Show Xi’an on the map →</a>
+                    </p>
+                </div>
+            </details>
+        </section>
+        <section class="planner" id="map" aria-labelledby="map-heading" hidden>
+            <h2 id="map-heading" class="section-title">Explore the map</h2>
+            <p class="lead">Choose a province or region to see its city and district boundaries. Select a pin for a travel guide. Drag to move around and pinch or scroll to zoom.</p>
+            <div class="map-layout">
+                <div class="map-toolbar">
+                    <button type="button" id="toggle-regions" aria-controls="region-panel" aria-expanded="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M6 9h1m-1 3h1m-1 3h1"/></svg>
+                        Provinces
+                    </button>
+                    <span id="region-name" aria-live="polite">All regions</span>
+                    <button type="button" id="reset-map" aria-label="Reset map to all regions">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+                        Reset
+                    </button>
+                </div>
+                <div class="map-body">
+                    <div id="region-panel" role="region" aria-label="Provinces and regions" hidden>
+                        <input type="search" id="region-search" placeholder="Find a region or city" aria-label="Find a province, region or featured city" autocomplete="off" />
+                        <div id="region-list"></div>
+                        <p id="no-regions" role="status" hidden>No matches. Try another name.</p>
                     </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="https://www.cathaypacific.com/cx/zh_HK/inspiration/travel/visit-spectacular-natural-wonders-china.html">
-                    <img src="../img/nature.jpg" alt="A natural landscape in China" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Nature</h2>
-                        <p>Explore China's breathtaking natural landscapes.</p>
+                    <div class="map-frame">
+                        <div class="map-surface" tabindex="0" role="group" aria-label="Interactive travel map" aria-describedby="map-keys">
+                            <span id="map-keys" class="sr">Use arrow keys to pan, plus and minus to zoom, and Home to reset. Use the Provinces button to choose any region.</span>
+                            <svg class="geography" aria-hidden="true" width="100%" height="100%">
+                                <defs>
+                                    <clipPath id="region-mask"><path clip-rule="evenodd" /></clipPath>
+                                </defs>
+                                <g id="map-world">
+                                    <image href="../img/city-map.svg" x="-120000" y="-80000" width="460000" height="340000"/>
+                                    <g id="boundaries"></g>
+                                    <path id="local-borders" clip-path="url(#region-mask)" pointer-events="none" />
+                                </g>
+                            </svg>
+                            <div id="region-labels" aria-hidden="true"></div>
+                            <div class="city-map" role="group" aria-label="City pins"></div>
+                        </div>
+                        <div class="map-zoom">
+                            <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+                            <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+                        </div>
+                        <span id="zoom-level" aria-hidden="true"></span>
                     </div>
-                </a>
-            </article>
-
-            <article class="page-profile">
-                <a href="https://www.cathaypacific.com/cx/zh_TW/inspiration/travel/11-must-visit-magnificent-unesco-world-heritage-sites-china.html">
-                    <img src="../img/historical_site.jpg" alt="A ancient town image" loading="lazy" />
-                    <div class="profile-text">
-                        <h2>Historical Sites</h2>
-                        <p>Explore China's magnificent historical landmarks and building structures.</p>
+                </div>
+                <div class="city-links" role="group" aria-label="City guides"></div>
+                <div class="city-guide">
+                    <div aria-live="polite">
+                        <h3 id="city"></h3>
+                        <p id="outing"></p>
+                        <p class="note">Find on Amap · <a id="landmark"></a></p>
                     </div>
-                </a>
-            </article>
-        </div>
+                    <div class="local-ideas">
+                        <label for="interest">Find local ideas</label>
+                        <select id="interest" aria-describedby="meaning">
+                            <option value="walk">A day out</option>
+                            <option value="eat">Local food</option>
+                            <option value="budget">Budget tips</option>
+                        </select>
+                        <p class="note" id="meaning" aria-live="polite"></p>
+                        <div class="query">
+                            <span id="keywords" lang="zh"></span>
+                            <button type="button" id="copy" aria-live="polite">Copy</button>
+                        </div>
+                        <div class="search-links">
+                            <a id="rednote">Search RedNote ↗</a>
+                            <a id="douyin">Search Douyin ↗</a>
+                        </div>
+                        <p class="note">You may need to sign in. If a link opens the app homepage, paste the phrase into search.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="note">Map data from <a href="about.html#credits">Natural Earth</a>. Boundaries and pins are approximate. For ratings, check the exact branch on <a href="apps.html#reviews">Dianping</a>. Confirm opening hours with the venue.</p>
+        </section>
+        <section class="closing">
+            <h2>Before you go</h2>
+            <div class="tips">
+                <div>
+                    <h3>Plan your route</h3>
+                    <p>Group nearby stops together and leave time between them. A walk from a temple to a market can be as memorable as either destination. <a class="text-link" href="apps.html#directions">Try the map and transit guide →</a></p>
+                </div>
+                <div>
+                    <h3>Learn a few phrases</h3>
+                    <p>Greet someone with <span lang="zh">你好</span>. To ask for directions, try <span lang="zh">请问，怎么走？</span>, meaning “Excuse me, how do I get there?”</p>
+                </div>
+            </div>
+        </section>
     </main>
-
-
-    <footer class="site-footer">
-        <img class="footer-corner" id="b1" src="../img/corner.png" alt="ornament"/>
-
-        <div class="footer-brand">
+    <footer>
+        <a class="head" href="../index.html" aria-label="Roots and Routes home">
             <img class="brand-logo" src="../img/logo.png" alt="" />
-            <span class="logo-name">China Connected</span>
+            <span class="logo-name">Roots &amp; Routes</span>
+        </a>
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="about.html#sources">Sources</a>
+            <a href="about.html#credits">Credits</a>
         </div>
-
-        <nav class="footer-nav" aria-label="Footer">
-            <ul>
-                <li>About</li>
-                <li>Contact</li>
-            </ul>
-        </nav>
-
-        <img class="footer-corner" id="b2" src="../img/corner.png" alt="ornament"/>
+        <small>© 2026 Roots &amp; Routes</small>
     </footer>
+    <script src="../js/cities.js"></script>
+    <script src="../js/regions.js"></script>
+    <script src="../js/subdivisions.js"></script>
+    <script src="../js/map.js"></script>
 </body>
 </html>
