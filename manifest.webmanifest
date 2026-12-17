@@ -1,0 +1,16 @@
+{
+  "name": "Roots & Routes · Discover China",
+  "short_name": "Roots & Routes",
+  "description": "Explore China through city guides, local traditions and a Mandarin phrasebook.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7e7",
+  "theme_color": "#761e1d",
+  "icons": [
+    { "src": "img/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "img/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

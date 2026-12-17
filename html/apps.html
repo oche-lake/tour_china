@@ -7,12 +7,27 @@
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <title>Apps | Roots &amp; Routes</title>
+    <meta name="description" content="Prepare for China with a departure checklist, mobile service and app guides, plus Mandarin audio for getting around, ordering food and asking for help." />
+    <meta name="theme-color" content="#761e1d" />
+    <link rel="canonical" href="https://oche-lake.github.io/tour_china/html/apps.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Roots &amp; Routes" />
+    <meta property="og:title" content="Apps | Roots &amp; Routes" />
+    <meta property="og:description" content="Prepare for China with a departure checklist, mobile service and app guides, plus Mandarin audio for getting around, ordering food and asking for help." />
+    <meta property="og:url" content="https://oche-lake.github.io/tour_china/html/apps.html" />
+    <meta property="og:image" content="https://oche-lake.github.io/tour_china/img/desktop/lake.jpg" />
+    <meta property="og:image:alt" content="West Lake in Hangzhou" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png" />
+    <link rel="apple-touch-icon" href="../img/icon-180.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <script src="../js/offline.js" defer></script>
 </head>
 
 <body class="apps">
     <header class="site-header">
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
         </a>
 
@@ -30,7 +45,7 @@
     </header>
     <main>
         <header class="hero">
-            <img src="../img/desktop/lake.jpg" alt="" />
+            <img src="../img/desktop/lake.webp" alt="" />
             <div class="intro">
                 <h1>Apps <span lang="zh">应用</span></h1>
                 <p>Get connected in China and find the apps for payments, rides, trains, local food and shopping.</p>
@@ -39,6 +54,19 @@
         <section class="guide">
             <h2 class="section-title">Before you leave</h2>
             <p class="lead">Install and sign in while you can still receive verification texts on your U.S. number. Save a screenshot of your hotel’s Chinese name and address for arrival.</p>
+            <div class="preflight" id="checklist">
+                <h3>Departure checklist</h3>
+                <p><progress value="0" max="6" aria-label="Departure progress"></progress> <span id="progress" role="status"></span></p>
+                <label><input type="checkbox" value="service"> Check roaming or choose a SIM and test verification texts.</label>
+                <label><input type="checkbox" value="accounts"> Install the official apps and sign in.</label>
+                <label><input type="checkbox" value="pay"> Set up a payment app and a backup way to pay.</label>
+                <label><input type="checkbox" value="hotel"> Save the hotel’s Chinese address and phone number.</label>
+                <label><input type="checkbox" value="travel"> Save train bookings and plan the first ride from the airport.</label>
+                <label><input type="checkbox" value="offline"> Save the guide and play a phrase in airplane mode.</label>
+                <p class="note" id="check-storage"></p>
+                <button type="button" class="action offline-save" hidden>Save offline</button>
+                <a href="#phrases" class="text-link">Mandarin phrasebook ↓</a>
+            </div>
             <div class="app-group setup">
                 <details id="carriers">
                     <summary>
@@ -109,7 +137,7 @@
                 <h3>Pay &amp; connect</h3>
                 <details>
                     <summary>
-                        <img src="../img/apps/wechat.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/wechat.jpg" width="56" height="56" alt="" />
                         <b>WeChat <span lang="zh">微信</span></b>
                         <span>Message friends and pay in stores</span>
                     </summary>
@@ -132,7 +160,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/alipay.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/alipay.jpg" width="56" height="56" alt="" />
                         <b>Alipay <span lang="zh">支付宝</span></b>
                         <span>Set up a second way to pay</span>
                     </summary>
@@ -158,7 +186,7 @@
                 <h3>Get around</h3>
                 <details>
                     <summary>
-                        <img src="../img/apps/amap.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/amap.jpg" width="56" height="56" alt="" />
                         <b>AMap Global <span lang="zh">高德地图</span></b>
                         <span>Plan a route to the right entrance</span>
                     </summary>
@@ -181,7 +209,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/didi.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/didi.jpg" width="56" height="56" alt="" />
                         <b>DiDi China <span lang="zh">滴滴出行</span></b>
                         <span>Call a car</span>
                     </summary>
@@ -204,7 +232,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/railway.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/railway.jpg" width="56" height="56" alt="" />
                         <b>Railway 12306 <span lang="zh">铁路12306</span></b>
                         <span>Book a train between cities</span>
                     </summary>
@@ -227,7 +255,7 @@
                 </details>
                 <details id="meituan">
                     <summary>
-                        <img src="../img/apps/meituan.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/meituan.jpg" width="56" height="56" alt="" />
                         <b>Meituan <span lang="zh">美团</span></b>
                         <span>Order food or rent a yellow bike</span>
                     </summary>
@@ -261,7 +289,7 @@
                 <h3>Find local favorites</h3>
                 <details>
                     <summary>
-                        <img src="../img/apps/rednote.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/rednote.jpg" width="56" height="56" alt="" />
                         <b>RedNote <span lang="zh">小红书</span></b>
                         <span>Find an itinerary you can follow</span>
                     </summary>
@@ -283,7 +311,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/douyin.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/douyin.jpg" width="56" height="56" alt="" />
                         <b>Douyin <span lang="zh">抖音</span></b>
                         <span>Preview the walk before you go</span>
                     </summary>
@@ -306,7 +334,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/dianping.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/dianping.jpg" width="56" height="56" alt="" />
                         <b>Dianping <span lang="zh">大众点评</span></b>
                         <span>Check a restaurant and its reviews</span>
                     </summary>
@@ -333,7 +361,7 @@
                 <p>Staying at a hotel? Ask the front desk whether it accepts packages and how to write the address. Check the expected arrival date against your checkout date. Store availability varies by region.</p>
                 <details>
                     <summary>
-                        <img src="../img/apps/tmall.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/tmall.jpg" width="56" height="56" alt="" />
                         <b>Tmall <span lang="zh">天猫</span></b>
                         <span>Shop for gifts from a favorite brand</span>
                     </summary>
@@ -355,7 +383,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/pinduoduo.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/pinduoduo.jpg" width="56" height="56" alt="" />
                         <b>Pinduoduo <span lang="zh">拼多多</span></b>
                         <span>Compare group and individual prices</span>
                     </summary>
@@ -373,7 +401,7 @@
                 </details>
                 <details>
                     <summary>
-                        <img src="../img/apps/taobao.jpg" width="56" height="56" alt="" />
+                        <img loading="lazy" src="../img/apps/taobao.jpg" width="56" height="56" alt="" />
                         <b>Taobao <span lang="zh">淘宝</span></b>
                         <span>Find everyday items and souvenirs</span>
                     </summary>
@@ -395,6 +423,70 @@
                 </details>
             </section>
         </section>
+        <section class="guide" id="phrases">
+            <h2 class="section-title">Mandarin phrasebook</h2>
+            <p class="lead">Play a phrase or show the Chinese text. Choose “Save offline” while connected to keep all 12 audio clips on this device.</p>
+            <div class="phrase-list">
+                <details>
+                    <summary>Getting around</summary>
+                    <div class="phrase">
+                        <p><b lang="zh">请带我去这个地址。</b>Please take me to this address.</p>
+                        <audio controls preload="none" src="../audio/address.wav" aria-label="Listen in Mandarin · Please take me to this address."></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">最近的地铁站在哪里？</b>Where is the nearest subway station?</p>
+                        <audio controls preload="none" src="../audio/station.wav" aria-label="Listen in Mandarin · Where is the nearest subway station?"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">到那里多少钱？</b>How much does it cost to get there?</p>
+                        <audio controls preload="none" src="../audio/fare.wav" aria-label="Listen in Mandarin · How much does it cost to get there?"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">请在这里停车。</b>Please stop here.</p>
+                        <audio controls preload="none" src="../audio/stop.wav" aria-label="Listen in Mandarin · Please stop here."></audio>
+                    </div>
+                </details>
+                <details>
+                    <summary>At the table</summary>
+                    <div class="phrase">
+                        <p><b lang="zh">请给我看一下菜单。</b>May I see the menu?</p>
+                        <audio controls preload="none" src="../audio/menu.wav" aria-label="Listen in Mandarin · May I see the menu?"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">请不要放辣椒。</b>Please leave out the chili peppers.</p>
+                        <audio controls preload="none" src="../audio/chili.wav" aria-label="Listen in Mandarin · Please leave out the chili peppers."></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">我对花生过敏。</b>I’m allergic to peanuts.</p>
+                        <audio controls preload="none" src="../audio/peanut.wav" aria-label="Listen in Mandarin · I’m allergic to peanuts."></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">请结账。</b>The bill, please.</p>
+                        <audio controls preload="none" src="../audio/bill.wav" aria-label="Listen in Mandarin · The bill, please."></audio>
+                    </div>
+                </details>
+                <details>
+                    <summary>In an emergency</summary>
+                    <div class="phrase">
+                        <p><b lang="zh">请帮帮我！</b>Please help me!</p>
+                        <audio controls preload="none" src="../audio/help.wav" aria-label="Listen in Mandarin · Please help me!"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">请帮我叫救护车！</b>Please call an ambulance for me!</p>
+                        <audio controls preload="none" src="../audio/ambulance.wav" aria-label="Listen in Mandarin · Please call an ambulance for me!"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">请帮我报警！</b>Please call the police for me!</p>
+                        <audio controls preload="none" src="../audio/police.wav" aria-label="Listen in Mandarin · Please call the police for me!"></audio>
+                    </div>
+                    <div class="phrase">
+                        <p><b lang="zh">我迷路了。</b>I’m lost.</p>
+                        <audio controls preload="none" src="../audio/lost.wav" aria-label="Listen in Mandarin · I’m lost."></audio>
+                    </div>
+                </details>
+            </div>
+            <button type="button" class="action offline-save" hidden>Save offline</button>
+        </section>
         <section class="closing">
             <h2>Try it before your flight</h2>
             <p class="reading">Imagine arriving at Shanghai Hongqiao Railway Station. Look up <span lang="zh">上海虹桥站</span> in Amap and plan a route to <span lang="zh">外滩</span> (the Bund). Which station would you exit at? What would you enter in DiDi if it started raining?</p>
@@ -403,15 +495,17 @@
     </main>
     <footer>
         <a class="head" href="../index.html" aria-label="Roots and Routes home">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img loading="lazy" class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes</span>
         </a>
         <div class="footer-links">
             <a href="about.html">About</a>
             <a href="about.html#sources">Sources</a>
             <a href="about.html#credits">Credits</a>
+            <button type="button" class="offline-save" hidden>Save offline</button>
         </div>
         <small>© 2026 Roots &amp; Routes</small>
     </footer>
+    <script src="../js/apps.js"></script>
 </body>
 </html>

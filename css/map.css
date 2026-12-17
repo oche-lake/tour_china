@@ -17,7 +17,7 @@
     min-height: 44px;
 }
 .map-layout button:where(:not(#copy)):hover { background-color: #f7e6c4; }
-.map-toolbar, .city-links {
+.map-toolbar {
     display: flex;
     align-items: center;
     padding: .65rem 1rem;
@@ -188,15 +188,6 @@
 .map-zoom button:disabled { opacity: .46; cursor: default; }
 #zoom-level { bottom: .85rem; font-size: .8rem; padding: .25rem .5rem; pointer-events: none; }
 
-/* City shortcuts stay available even when a pin is outside the viewport. */
-.city-links {
-    justify-content: center;
-    flex-wrap: wrap;
-    border-block: 1px solid #dcc09a;
-    background: var(--paper);
-}
-.city-links button { padding: .5rem .95rem; border-radius: .5rem; }
-.city-links [aria-pressed="true"] { color: white; background-color: var(--red); }
 .city-guide {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -216,8 +207,6 @@
     }
     .city-guide { grid-template-columns: 1fr; }
     .map-body { height: clamp(21rem, 82vw, 30rem); }
-    .city-links { gap: .25rem; padding: .45rem; }
-    .city-links button { padding: .4rem .65rem; }
 }
 @media (max-width: 620px) {
     .map-toolbar { padding: .5rem .7rem; flex-wrap: wrap; gap: .45rem; }
@@ -229,7 +218,129 @@
     .map-zoom { display: flex; inset: auto auto .5rem .5rem; }
     .map-zoom button + button { border: none; border-left: 1px solid #bc874a80; }
     .city-map span, #region-labels span { font-size: .7rem; }
-    .city-links button { font-size: .85rem; flex-basis: 31%; padding-inline: .2rem; }
     .city-guide { padding: 1rem; }
 }
 [data-map-city] { display: block; width: fit-content; }
+
+.map-load { text-align: center; }
+.map-load p:empty { display: none; }
+#route-line { fill: none; stroke: var(--red); stroke-width: 3; stroke-dasharray: 7 4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.route-number {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 1.8rem;
+    height: 1.8rem;
+    background: var(--red);
+    color: white;
+    font-weight: 700;
+    pointer-events: none;
+}
+#route-key { padding: 1rem; }
+.travel .hero .button + .button { color: white; border-color: #fff9; background: #381a1196; }
+.travel .hero .button + .button:hover { background: var(--red); }
+#guide-view, .day-plan, .stop {
+    border-radius: 1rem;
+    background: #fffcf4;
+    border: 1px solid #bc874a80;
+    min-width: 0;
+}
+.guide-actions, #itinerary li > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .65rem;
+}
+.guide-actions {
+    padding: 1rem clamp(1rem, 3vw, 2.5rem);
+    background: #faeac8;
+    border-radius: 1rem 1rem 0 0;
+    border-bottom: 1px solid #bc874a80;
+}
+.guide-actions label { font-weight: 600; }
+.guide-actions select { background: white; color: var(--ink); }
+.guide-actions .text-link { margin: 0 0 0 auto; padding-block: .5rem; }
+#facts { margin: 1.2rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.1rem; }
+#facts dt { font-weight: 600; color: var(--red); }
+#facts dd { margin: 0; }
+.stops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stops:empty { margin: 0; }
+.stop { display: flex; flex-direction: column; padding: clamp(1.1rem, 2vw, 1.75rem); }
+.stop b { margin-top: .3rem; color: #87501c; font-size: 1.15rem; }
+.stop p { margin-bottom: 1.3rem; }
+.stop address { margin-top: auto; font-style: normal; border-top: 1px solid #bc874a55; padding-top: .85rem; }
+.references { display: flex; flex-wrap: wrap; gap: .9rem; padding-block: .4rem 1rem; font-size: .9rem; }
+.references a { margin: 0; }
+.stop .save { margin-top: .5rem; }
+.day-plan { padding: 0 clamp(1rem, 3vw, 2.5rem) 1.5rem; }
+.day-plan .guide-actions { margin: 0 calc(-1 * clamp(1rem, 3vw, 2.5rem)) 1rem; }
+#trip-empty a { margin: 0; }
+#itinerary { margin: 0; padding-left: 1.4rem; }
+#itinerary li { border-bottom: 1px solid #bc874a55; padding-bottom: 1rem; }
+#itinerary li > div { margin-top: .75rem; }
+#itinerary li::marker { font-weight: 700; color: var(--red); }
+#driver {
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    padding: max(1rem, env(safe-area-inset-top)) 6vw max(1rem, env(safe-area-inset-bottom));
+    background: #fffcf4;
+    color: #231a15;
+}
+#driver[open] { display: flex; flex-direction: column; }
+body:has(#driver[open]) { overflow: hidden; }
+#driver form { align-self: end; }
+#driver div { margin: auto 0; padding-block: 1.5rem; font-size: clamp(1.3rem, 3vw, 2rem); }
+#driver h2 { margin-block: .4em; font: bold clamp(2.6rem, 8vw, 6rem)/1.25 system-ui, sans-serif; }
+#driver-address { font-weight: 600; font-size: clamp(2rem, 6vw, 4.25rem); line-height: 1.4; }
+#driver-reading { margin-top: 1.5rem; color: #794218; }
+.static-guide { border-bottom: 1px solid var(--rule); padding-bottom: .6rem; }
+@media (max-width: 850px) {
+    .stops { grid-template-columns: 1fr; }
+    .travel .hero .button { padding-inline: .85rem; }
+}
+@media (max-width: 520px) {
+    #facts { grid-template-columns: auto; gap: .15rem; }
+    #facts dd + dt { margin-top: .45rem; }
+    .guide-actions select { flex: 1; min-width: 0; }
+    .guide-actions .action { flex-shrink: 0; }
+    #choose-city { flex-basis: 60%; }
+    .travel .hero .button { font-size: .9rem; }
+}
+#map:has(#map-content[hidden]) { border: none; padding: 0; }
+#map-heading { text-align: center; font-weight: 500; }
+#driver :is(h2, p) { text-wrap: balance; }
+#driver { border: none; }
+.map-guide-link { border-top: 1px solid #bc874a80; text-align: center; }
+#read-guide { margin: 0; padding: .8rem; }
+#remove-day { margin-top: 1rem; }
+.route-number span {
+    position: absolute;
+    font: 600 .83rem/1.25 system-ui, sans-serif;
+    white-space: nowrap;
+    padding: .32rem .52rem;
+    border-radius: .4rem;
+    background: #fffaf0;
+    color: var(--ink);
+    box-shadow: 0 2px 6px #573d1926;
+}
+.routing #boundaries path.selected { fill: #f8dfaa; }
+.routing::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(#81442233 .8px, transparent 1px) 0 0 / 18px 18px;
+}
+
+.small-pins .city-map button::before { transform: translateY(6px) rotate(-45deg) scale(.7); }
+.city-map button:focus-visible { z-index: 1; }
+@media (max-width: 490px) {
+    .travel .hero .button { padding-inline: .7rem; margin-right: .16rem; }
+}

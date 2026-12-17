@@ -1,51 +1,39 @@
-const cities = [
-    {
-        name: 'Beijing', region: 'Beijing', zh: '北京', lon: 116.41, lat: 39.90,
-        outing: 'Explore the Temple of Heaven, then look for a nearby noodle shop. Compare the names of the gates when you plan your walk.',
-        landmark: 'Temple of Heaven', address: '天坛公园',
-        walk: ['北京 天坛 半日游', 'Half a day at the Temple of Heaven'],
-        eat: ['北京 炸酱面 本地人推荐', 'Beijing noodle shops locals recommend for fried bean sauce noodles'],
-        budget: ['北京 免费景点 攻略', 'Free attractions in Beijing']
-    },
-    {
-        name: 'Xi’an', region: 'Shaanxi', zh: '西安', lon: 108.94, lat: 34.34,
-        outing: 'Start near the South Gate of the city wall and walk toward the Bell Tower. Look for a bowl of wide noodles with hot chili oil.',
-        landmark: 'South Gate', address: '西安城墙永宁门',
-        walk: ['西安 城墙 钟楼 步行路线', 'A walk from the city wall to the Bell Tower'],
-        eat: ['西安 油泼面 老店', 'Longstanding shops serving noodles with sizzling chili oil'],
-        budget: ['西安 穷游 交通攻略', 'Getting around Xi’an on a budget']
-    },
-    {
-        name: 'Shanghai', region: 'Shanghai', zh: '上海', lon: 121.47, lat: 31.23,
-        outing: 'Walk along the Bund just before sunset. Compare the old waterfront buildings with the towers across the river in Pudong.',
-        landmark: 'The Bund', address: '外滩',
-        walk: ['上海 外滩 夜景 散步路线', 'An evening walk along the Bund'],
-        eat: ['上海 生煎 本地人推荐', 'Where locals eat pan-fried buns'],
-        budget: ['上海 免费博物馆 预约', 'Booking free museum visits in Shanghai']
-    },
-    {
-        name: 'Chengdu', region: 'Sichuan', zh: '成都', lon: 104.07, lat: 30.57,
-        outing: 'Spend an afternoon at a teahouse in People’s Park. Look at nearby restaurants before choosing a dinner spot for hot pot.',
-        landmark: 'People’s Park', address: '人民公园',
-        walk: ['成都 人民公园 喝茶 攻略', 'Tea at People’s Park'],
-        eat: ['成都 社区火锅 推荐', 'Neighborhood hot pot restaurants in Chengdu'],
-        budget: ['成都 平价小吃 路线', 'An affordable snack tour in Chengdu']
-    },
-    {
-        name: 'Guilin', region: 'Guangxi', zh: '桂林', lon: 110.29, lat: 25.27,
-        outing: 'Start with rice noodles in Guilin. Compare a river trip toward Yangshuo with a day exploring the paths beside the Yulong River.',
-        landmark: 'Li River', address: '漓江',
-        walk: ['桂林 阳朔 漓江 一日游', 'A day trip from Guilin to Yangshuo on the Li River'],
-        eat: ['桂林 米粉 老店', 'Longstanding Guilin rice noodle shops'],
-        budget: ['桂林 阳朔 公共交通 省钱', 'Saving money on public transit from Guilin to Yangshuo']
-    }
-];
+// The build embeds data/cities.json so file previews and offline visits use the same guides.
+const cities = JSON.parse(document.getElementById('city-data').textContent);
+const get = id => document.getElementById(id);
+const cityPicker = get('choose-city');
+const interest = get('interest');
+const keywords = get('keywords');
+const copyButton = get('copy');
+let selected;
 
-const interest = document.querySelector('#interest');
-const keywords = document.querySelector('#keywords');
-const copyButton = document.querySelector('#copy');
-let selected = cities[0];
+function showDriver(place) {
+    get('driver-name').textContent = place.zh;
+    get('driver-address').textContent = place.address;
+    get('driver-reading').textContent = place.pinyin;
+    get('driver-english').textContent = place.name + ' · ' + place.addressEn;
+    get('driver').showModal();
+}
 
+function amapLink(city, place) {
+    const query = new URLSearchParams({ keyword: place.zh, city: city.zh, view: 'map', src: 'RootsAndRoutes' });
+    return 'https://uri.amap.com/search?' + query;
+}
+
+function stopCard(city, place) {
+    const card = get('stop-card').content.firstElementChild.cloneNode(true);
+    card.querySelector('h3').textContent = place.name;
+    card.querySelector('b').textContent = place.zh;
+    card.querySelector('p').textContent = place.tip;
+    card.querySelector('address').textContent = place.address;
+    card.querySelector('.amap').href = amapLink(city, place);
+    card.querySelector('.source').href = place.source;
+    card.querySelector('.driver').onclick = () => showDriver(place);
+    const save = card.querySelector('.save');
+    save.dataset.place = place.id;
+    save.onclick = () => trip.save(place.id);
+    return card;
+}
 function updateSearch() {
     const [phrase, meaning] = selected[interest.value];
     document.querySelector('#meaning').textContent = meaning;
@@ -66,14 +54,26 @@ function showGuide(region, city) {
     };
     document.querySelector('#city').textContent = selected.name + ' · ' + selected.zh;
     document.querySelector('#outing').textContent = selected.outing;
-    const place = document.querySelector('#landmark');
-    const params = new URLSearchParams({ keyword: selected.address || selected.zh, view: 'map', src: 'RootsAndRoutes' });
-    if (city) params.set('city', city.zh);
-    place.textContent = (selected.landmark || selected.name) + ' · ' + params.get('keyword') + ' ↗';
-    place.href = 'https://uri.amap.com/search?' + params;
+    // Regions without a city guide still offer local searches.
+    cityPicker.value = city?.id || '';
+    get('locate-city').disabled = !city;
+    get('facts').hidden = get('estimate-note').hidden = !city;
+    if (city) {
+        get('cost').textContent = '¥' + city.costCny.join('–');
+        get('season').textContent = city.season;
+        get('transit').textContent = city.transit;
+    }
+    get('stops').replaceChildren(...(city?.places || []).map(place => stopCard(city, place)));
+    trip.updateButtons();
     updateSearch();
 }
 
+cityPicker.add(new Option('Choose a city', ''));
+cityPicker.options[0].disabled = true;
+for (const city of [...cities].sort((a, b) => a.name.localeCompare(b.name))) {
+    cityPicker.add(new Option(city.name + ' · ' + city.zh, city.id));
+}
+get('guide-view').hidden = false;
 interest.addEventListener('change', updateSearch);
 copyButton.addEventListener('click', async () => {
     const phrase = keywords.textContent;

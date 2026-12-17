@@ -8,12 +8,27 @@
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <link rel="stylesheet" href="../css/map.css" />
     <title>Travel | Roots &amp; Routes</title>
+    <meta name="description" content="Explore 15 cities and 45 stops across China. Use the interactive map, save a day plan and show a driver the Chinese address for each stop." />
+    <meta name="theme-color" content="#761e1d" />
+    <link rel="canonical" href="https://oche-lake.github.io/tour_china/html/travel.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Roots &amp; Routes" />
+    <meta property="og:title" content="Travel | Roots &amp; Routes" />
+    <meta property="og:description" content="Explore 15 cities and 45 stops across China. Use the interactive map, save a day plan and show a driver the Chinese address for each stop." />
+    <meta property="og:url" content="https://oche-lake.github.io/tour_china/html/travel.html" />
+    <meta property="og:image" content="https://oche-lake.github.io/tour_china/img/desktop/lake.jpg" />
+    <meta property="og:image:alt" content="West Lake in Hangzhou" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png" />
+    <link rel="apple-touch-icon" href="../img/icon-180.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <script src="../js/offline.js" defer></script>
 </head>
 
 <body class="travel">
     <header class="site-header">
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
         </a>
 
@@ -31,11 +46,13 @@
     </header>
     <main>
         <header class="hero">
-            <img src="../img/desktop/lake.jpg" alt="">
+            <img src="../img/desktop/lake.webp" alt="">
             <div class="intro">
                 <h1>Travel <span lang="zh">旅行</span></h1>
-                <p>Explore China’s cities, natural wonders and cultural landmarks.</p>
-                <a class="button" href="#map" id="map-link" hidden>Explore the map ↓</a>
+                <p>Explore 15 cities, save your stops and take Chinese addresses with you.</p>
+                <a class="button" href="#guides">City guides ↓</a>
+                <a class="button" href="#map" id="map-link" hidden>Map ↓</a>
+                <a class="button" href="#trip" id="trip-link" hidden>My trip</a>
             </div>
         </header>
         <section class="wrap" id="destinations">
@@ -77,7 +94,7 @@
             </div>
             <details class="more illustrated">
                 <summary>
-                    <img src="../img/historical_site.jpg" alt="" />
+                    <img loading="lazy" src="../img/historical_site.webp" alt="" />
                     More destinations
                 </summary>
                 <div>
@@ -92,56 +109,223 @@
                 </div>
             </details>
         </section>
-        <section class="planner" id="map" aria-labelledby="map-heading" hidden>
-            <h2 id="map-heading" class="section-title">Explore the map</h2>
-            <p class="lead">Choose a province or region to see its city and district boundaries. Select a pin for a travel guide. Drag to move around and pinch or scroll to zoom.</p>
-            <div class="map-layout">
-                <div class="map-toolbar">
-                    <button type="button" id="toggle-regions" aria-controls="region-panel" aria-expanded="false">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M6 9h1m-1 3h1m-1 3h1"/></svg>
-                        Provinces
-                    </button>
-                    <span id="region-name" aria-live="polite">All regions</span>
-                    <button type="button" id="reset-map" aria-label="Reset map to all regions">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
-                        Reset
-                    </button>
+        <section class="planner" id="map" aria-labelledby="map-heading">
+            <div id="map-content" hidden>
+                <h2 id="map-heading" class="section-title">Explore the map</h2>
+                <p class="lead">Choose a region for local boundaries or a pin for a guide. Drag to move and pinch or scroll to zoom.</p>
+                <div class="map-load">
+                    <button type="button" class="action" id="open-map">Open interactive map</button>
+                    <p role="status" id="map-message"></p>
                 </div>
-                <div class="map-body">
-                    <div id="region-panel" role="region" aria-label="Provinces and regions" hidden>
-                        <input type="search" id="region-search" placeholder="Find a region or city" aria-label="Find a province, region or featured city" autocomplete="off" />
-                        <div id="region-list"></div>
-                        <p id="no-regions" role="status" hidden>No matches. Try another name.</p>
+                <div class="map-layout" hidden>
+                    <div class="map-toolbar">
+                        <button type="button" id="toggle-regions" aria-controls="region-panel" aria-expanded="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M6 9h1m-1 3h1m-1 3h1"/></svg>
+                            Provinces
+                        </button>
+                        <span id="region-name" aria-live="polite">All regions</span>
+                        <button type="button" id="reset-map" aria-label="Reset map to all regions">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+                            Reset
+                        </button>
                     </div>
-                    <div class="map-frame">
-                        <div class="map-surface" tabindex="0" role="group" aria-label="Interactive travel map" aria-describedby="map-keys">
-                            <span id="map-keys" class="sr">Use arrow keys to pan, plus and minus to zoom, and Home to reset. Use the Provinces button to choose any region.</span>
-                            <svg class="geography" aria-hidden="true" width="100%" height="100%">
-                                <defs>
-                                    <clipPath id="region-mask"><path clip-rule="evenodd" /></clipPath>
-                                </defs>
-                                <g id="map-world">
-                                    <image href="../img/city-map.svg" x="-120000" y="-80000" width="460000" height="340000"/>
-                                    <g id="boundaries"></g>
-                                    <path id="local-borders" clip-path="url(#region-mask)" pointer-events="none" />
-                                </g>
-                            </svg>
-                            <div id="region-labels" aria-hidden="true"></div>
-                            <div class="city-map" role="group" aria-label="City pins"></div>
+                    <div class="map-body">
+                        <div id="region-panel" role="region" aria-label="Provinces and regions" hidden>
+                            <input type="search" id="region-search" placeholder="Find a region or city" aria-label="Find a province, region or featured city" autocomplete="off" />
+                            <div id="region-list"></div>
+                            <p id="no-regions" role="status" hidden>No matches. Try another name.</p>
                         </div>
-                        <div class="map-zoom">
-                            <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-                            <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+                        <div class="map-frame">
+                            <div class="map-surface" tabindex="0" role="group" aria-label="Interactive travel map" aria-describedby="map-keys">
+                                <span id="map-keys" class="sr">Use arrow keys to pan, plus and minus to zoom, and Home to reset. Use the Provinces button to choose any region.</span>
+                                <svg class="geography" aria-hidden="true" width="100%" height="100%">
+                                    <defs>
+                                        <clipPath id="region-mask"><path clip-rule="evenodd" /></clipPath>
+                                    </defs>
+                                    <g id="map-world">
+                                        <image data-src="../img/city-map.svg" x="-120000" y="-80000" width="460000" height="340000"/>
+                                        <g id="boundaries"></g>
+                                        <path id="local-borders" clip-path="url(#region-mask)" pointer-events="none" />
+                                    </g>
+                                </svg>
+                                <div id="region-labels" aria-hidden="true"></div>
+                                <div class="city-map" role="group" aria-label="City pins"></div>
+                            </div>
+                            <div class="map-zoom">
+                                <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+                                <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+                            </div>
+                            <span id="zoom-level" aria-hidden="true"></span>
                         </div>
-                        <span id="zoom-level" aria-hidden="true"></span>
+                    </div>
+                    <div class="map-guide-link"><a class="text-link" id="read-guide" href="#guides">Browse city guides ↓</a></div>
+                    <div id="route-key" hidden>
+                        <strong></strong>
+                        <p class="note">Lines show stop order. Open a stop in Amap for street directions.</p>
+                        <a class="text-link" href="#trip">Edit day →</a>
                     </div>
                 </div>
-                <div class="city-links" role="group" aria-label="City guides"></div>
+                <p class="note">Map data from <a href="about.html#credits">Natural Earth</a>. Boundaries and pins are approximate. For ratings, check the exact branch on <a href="apps.html#reviews">Dianping</a>. Confirm opening hours with the venue.</p>
+            </div>
+        </section>
+        <section class="planner" id="guides" aria-labelledby="guide-heading">
+            <h2 id="guide-heading" class="section-title">City guides</h2>
+            <noscript>
+                <!-- static-guides:start -->
+                <details class="static-guide">
+                    <summary>Beijing · <span lang="zh">北京</span></summary>
+                    <p>Explore the Temple of Heaven, then look for a nearby noodle shop. Compare the names of the gates when you plan your walk.</p>
+                    <p>April–May or September–October · ¥120–280 per person per day for food, local transport and entry fees.</p>
+                    <p>Start at Tiantandongmen station for the park’s east gate. Use a bus or taxi between the temple and Jingshan.</p>
+                    <p><strong>Temple of Heaven · <span lang="zh">天坛公园</span></strong><br>Follow the covered walkway to the Hall of Prayer for Good Harvests. Look up at the painted beams under the round roof.<br><span lang="zh">北京市东城区天坛路甲1号</span> <a class="text-link" href="https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1">Address source ↗</a></p>
+                    <p><strong>Jingshan Park · <span lang="zh">景山公园</span></strong><br>Climb to the central pavilion and trace the north–south axis through the palace courtyards below.<br><span lang="zh">北京市西城区景山西街44号</span> <a class="text-link" href="https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1">Address source ↗</a></p>
+                    <p><strong>Beihai Park · <span lang="zh">北海公园</span></strong><br>Cross the bridge to Jade Flower Island. Walk the shore for a view back toward the White Dagoba.<br><span lang="zh">北京市西城区文津街1号</span> <a class="text-link" href="https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Xi’an · <span lang="zh">西安</span></summary>
+                    <p>Start near the South Gate of the city wall and walk toward the Bell Tower. Look for a bowl of wide noodles with hot chili oil.</p>
+                    <p>April–May or September–October · ¥90–220 per person per day for food, local transport and entry fees.</p>
+                    <p>Ride to Yongningmen and walk north toward the Bell Tower. Use the underpass at the roundabout.</p>
+                    <p><strong>South Gate · <span lang="zh">西安城墙永宁门</span></strong><br>Walk a short stretch of the wall and compare the streets inside the gate with those outside.<br><span lang="zh">西安市碑林区南大街2号</span> <a class="text-link" href="https://you.ctrip.com/sight/xian7/1475031.html">Address source ↗</a></p>
+                    <p><strong>Bell Tower · <span lang="zh">西安钟楼</span></strong><br>Find a view across the roundabout as the tower lights come on. Try a toasted flatbread stuffed with meat nearby.<br><span lang="zh">西安市东西南北四条大街交汇处</span> <a class="text-link" href="https://you.ctrip.com/sight/xian7/52702.html">Address source ↗</a></p>
+                    <p><strong>Forest of Steles Museum · <span lang="zh">西安碑林博物馆</span></strong><br>Pick one character you recognize and compare its brush strokes across different stone inscriptions.<br><span lang="zh">西安市碑林区三学街15号</span> <a class="text-link" href="https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Shanghai · <span lang="zh">上海</span></summary>
+                    <p>Walk along the Bund just before sunset. Compare the old waterfront buildings with the towers across the river in Pudong.</p>
+                    <p>April–May or October–November · ¥150–340 per person per day for food, local transport and entry fees.</p>
+                    <p>Walk east from East Nanjing Road station to the river. Take the metro to People’s Square for the museum.</p>
+                    <p><strong>The Bund · <span lang="zh">外滩</span></strong><br>Reach the promenade before sunset. Watch the skyline change across the river and turn around to see the old bank buildings.<br><span lang="zh">上海市黄浦区中山东一路</span> <a class="text-link" href="https://www.meet-in-shanghai.net/cn/attraction/bund-305667/">Address source ↗</a></p>
+                    <p><strong>Yu Garden · <span lang="zh">豫园</span></strong><br>Look through the patterned garden windows, then share a basket of soup dumplings in the surrounding lanes.<br><span lang="zh">上海市黄浦区安仁街218号</span> <a class="text-link" href="https://www.yugarden.com.cn/page/ArticleView/message.html">Address source ↗</a></p>
+                    <p><strong>Shanghai Museum · People’s Square · <span lang="zh">上海博物馆人民广场馆</span></strong><br>Check which exhibitions are at the square before booking. Leave time to walk through the plaza outside.<br><span lang="zh">上海市黄浦区人民大道201号</span> <a class="text-link" href="https://www.shanghaimuseum.cn/mu/frontend/pg/infomation/about">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Chengdu · <span lang="zh">成都</span></summary>
+                    <p>Spend an afternoon at a teahouse in People’s Park. Look at nearby restaurants before choosing a dinner spot for hot pot.</p>
+                    <p>March–May or September–November · ¥100–240 per person per day for food, local transport and entry fees.</p>
+                    <p>Use People’s Park station for tea. The cottage and Wuhou Shrine are west and southwest of the center, so allow time for a bus ride.</p>
+                    <p><strong>People’s Park · <span lang="zh">成都市人民公园</span></strong><br>Order jasmine tea in a covered cup at a lakeside teahouse. Notice how the fragrance changes with each refill.<br><span lang="zh">成都市青羊区少城路12号</span> <a class="text-link" href="https://mainlandportal.com/zh/chengdu/venues/people-s-park-b2a37b">Address source ↗</a></p>
+                    <p><strong>Wuhou Shrine · <span lang="zh">成都武侯祠博物馆</span></strong><br>Follow the red walls through the bamboo. Walk over to Jinli afterward to look for sweet rice dumplings.<br><span lang="zh">成都市武侯区武侯祠大街231号</span> <a class="text-link" href="https://daolan.wuhouci.net.cn/intro.html">Address source ↗</a></p>
+                    <p><strong>Du Fu Thatched Cottage · <span lang="zh">杜甫草堂博物馆</span></strong><br>Bring a translation of one of Du Fu’s poems. Read it beside the stream and compare the setting with his words.<br><span lang="zh">成都市青羊区青华路37号</span> <a class="text-link" href="https://www.cddfct.cn/">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Guilin · <span lang="zh">桂林</span></summary>
+                    <p>Spend the morning by Elephant Trunk Hill on the Li River. Walk north for rice noodles in the old lanes, then cross the river for Seven Star Park.</p>
+                    <p>April–May or September–October · ¥90–230 per person per day for food, local transport and entry fees.</p>
+                    <p>Stay on the west bank for the hill and lanes. Cross Liberation Bridge on foot or by bus for Seven Star Park.</p>
+                    <p><strong>Elephant Trunk Hill · <span lang="zh">象鼻山景区</span></strong><br>Look for the gap between the elephant’s trunk and the riverbank. Move along the bank to see its reflection form a circle.<br><span lang="zh">桂林市象山区滨江路1号</span> <a class="text-link" href="https://travelchinakit.com/zh/places/elephant-trunk-hill">Address source ↗</a></p>
+                    <p><strong>East and West Alleys · <span lang="zh">东西巷</span></strong><br>Start with a bowl of Guilin rice noodles. Mix the seasoning through the noodles before adding broth.<br><span lang="zh">桂林市秀峰区正阳路与解放东路交叉口</span> <a class="text-link" href="https://www.amap.com/place/B0FFJO1PRH">Address source ↗</a></p>
+                    <p><strong>Seven Star Park · <span lang="zh">七星公园</span></strong><br>Cross Flower Bridge and see if you can pick out the camel shape in the limestone at Camel Hill.<br><span lang="zh">桂林市七星区七星路1号</span> <a class="text-link" href="https://zouzou.app/zh/cities/guilin/seven-star-park">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Hangzhou · <span lang="zh">杭州</span></summary>
+                    <p>Walk the north shore of West Lake from Broken Bridge to Gushan. Save the quieter hours of the morning for the causeway.</p>
+                    <p>March–April or October · ¥110–260 per person per day for food, local transport and entry fees.</p>
+                    <p>Take the metro to Fengqi Road and walk west to the lake. Follow the causeway on foot to Gushan.</p>
+                    <p><strong>Broken Bridge · <span lang="zh">断桥残雪</span></strong><br>Start at the east end of Bai Causeway. Look back toward Baoshu Pagoda from the middle of the bridge.<br><span lang="zh">杭州市西湖区北山街白堤东端</span> <a class="text-link" href="https://you.ctrip.com/sight/hangzhou14/2031.html">Address source ↗</a></p>
+                    <p><strong>Yue Fei Temple · <span lang="zh">岳王庙</span></strong><br>Visit the memorial halls devoted to the Song general Yue Fei and compare the inscriptions in the courtyard.<br><span lang="zh">杭州市西湖区北山路80号</span> <a class="text-link" href="https://you.ctrip.com/sight/hangzhou14/140707.html">Address source ↗</a></p>
+                    <p><strong>Zhejiang Provincial Museum · Gushan · <span lang="zh">浙江省博物馆孤山馆区</span></strong><br>Check the Gushan exhibition list, then walk along the lake and order a cup of local Longjing green tea.<br><span lang="zh">杭州市西湖区孤山路25号</span> <a class="text-link" href="https://www.amap.com/place/B023B06XVX">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Suzhou · <span lang="zh">苏州</span></summary>
+                    <p>Spend a morning comparing the rock gardens and framed views of two classical gardens with the modern museum courtyard.</p>
+                    <p>April–May or September–November · ¥120–260 per person per day for food, local transport and entry fees.</p>
+                    <p>Plan all three stops on foot. For the museum, use the main site on Dongbei Street when choosing your ride.</p>
+                    <p><strong>Humble Administrator’s Garden · <span lang="zh">拙政园</span></strong><br>Follow the pond’s edge. Notice how a pavilion disappears behind a wall and then reappears through a framed opening.<br><span lang="zh">苏州市姑苏区东北街178号</span> <a class="text-link" href="https://visitsz.wglj.suzhou.com.cn/scenic-spot-detail.aspx?id=58">Address source ↗</a></p>
+                    <p><strong>Suzhou Museum · Main building · <span lang="zh">苏州博物馆本馆</span></strong><br>Look at the jagged stones against the courtyard wall. Compare their silhouette with a landscape painting.<br><span lang="zh">苏州市姑苏区东北街204号</span> <a class="text-link" href="https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/8dee494a6a564f64bfaef77cc1f84f17.shtml">Address source ↗</a></p>
+                    <p><strong>Lion Grove Garden · <span lang="zh">狮子林</span></strong><br>Trace a winding path through the rock garden. Look for lion shapes from the pavilions across the pond.<br><span lang="zh">苏州市姑苏区园林路23号</span> <a class="text-link" href="https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Guangzhou · <span lang="zh">广州</span></summary>
+                    <p>Start with morning tea and shrimp dumplings in Liwan. Walk under the arcades before heading to the river for the skyline.</p>
+                    <p>October–December · ¥110–260 per person per day for food, local transport and entry fees.</p>
+                    <p>Take the metro to Chen Clan Academy for the old city. Allow a separate ride east to Zhujiang New Town.</p>
+                    <p><strong>Chen Clan Academy · <span lang="zh">陈家祠</span></strong><br>Look for tiny figures on the roof ridges. Compare the ceramic scenes with the carved wooden panels inside.<br><span lang="zh">广州市荔湾区中山七路恩龙里34号</span> <a class="text-link" href="https://gz.bendibao.com/jingdian/chenjiaci/">Address source ↗</a></p>
+                    <p><strong>Guangdong Museum · <span lang="zh">广东省博物馆</span></strong><br>Look for objects linked to maritime trade. Walk south across the plaza for a view of Canton Tower.<br><span lang="zh">广州市天河区珠江东路2号</span> <a class="text-link" href="https://www.gdmuseum.org.cn/col666/">Address source ↗</a></p>
+                    <p><strong>Yongqing Fang · <span lang="zh">永庆坊</span></strong><br>Walk beneath the arcades on Enning Road and look for a dessert shop serving double-skin milk pudding.<br><span lang="zh">广州市荔湾区恩宁路99号</span> <a class="text-link" href="https://www.amap.com/place/B0FFHK3TWH">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Chongqing · <span lang="zh">重庆</span></summary>
+                    <p>Visit the museum in daylight and finish beside the river as the lights come on at Hongya Cave.</p>
+                    <p>March–April or October–November · ¥100–240 per person per day for food, local transport and entry fees.</p>
+                    <p>Check the level as well as the street. At Hongya Cave, the river road and the upper street are several floors apart.</p>
+                    <p><strong>Hongya Cave · <span lang="zh">洪崖洞</span></strong><br>See the stacked riverside buildings from the lower promenade at dusk. Look for sour and spicy sweet potato noodles.<br><span lang="zh">重庆市渝中区嘉陵江滨江路88号</span> <a class="text-link" href="https://whlyw.cq.gov.cn/zjwl/yzq/jqjd_1/202203/t20220304_10463056.html">Address source ↗</a></p>
+                    <p><strong>Three Gorges Museum · <span lang="zh">重庆中国三峡博物馆</span></strong><br>Look for old photographs of riverside towns and compare the waterline with contemporary views.<br><span lang="zh">重庆市渝中区人民路236号</span> <a class="text-link" href="https://whlyw.cq.gov.cn/hdjl_221/xzzq/202601/t20260115_15320860.html">Address source ↗</a></p>
+                    <p><strong>Huguang Guild Hall · <span lang="zh">湖广会馆</span></strong><br>Study the carved stages and courtyards where merchants and migrants gathered far from home.<br><span lang="zh">重庆市渝中区长滨路芭蕉园1号</span> <a class="text-link" href="https://dfz.cq.gov.cn/zqlswh/fjms_417821/202311/t20231102_12510896.html">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Xiamen · <span lang="zh">厦门</span></summary>
+                    <p>Walk the botanical garden in the cool of the morning, then visit South Putuo Temple and the harbor lanes at Shapowei.</p>
+                    <p>March–April or October–November · ¥120–280 per person per day for food, local transport and entry fees.</p>
+                    <p>Use the west gate for the botanical garden. A short bus or taxi ride south brings you to the temple and waterfront.</p>
+                    <p><strong>South Putuo Temple · <span lang="zh">南普陀寺</span></strong><br>Pause by the lotus ponds before entering the halls. Look for a box of the temple’s vegetarian pastries.<br><span lang="zh">厦门市思明区思明南路515号</span> <a class="text-link" href="https://you.ctrip.com/sight/xiamen21/2344.html">Address source ↗</a></p>
+                    <p><strong>Botanical Garden · West Gate · <span lang="zh">厦门园林植物园西门</span></strong><br>Choose a short route to the rainforest or the succulent garden. The paths climb quickly beyond the lake.<br><span lang="zh">厦门市思明区虎园路25号</span> <a class="text-link" href="https://www.xiamenbg.cn/Dp/time">Address source ↗</a></p>
+                    <p><strong>Shapowei Art Zone · <span lang="zh">沙坡尾艺术西区</span></strong><br>Explore the studios near the old fishing harbor. Try a bowl of satay noodles with your choice of toppings.<br><span lang="zh">厦门市思明区沙坡尾60号</span> <a class="text-link" href="https://www.xiamenbg.cn/Dp/Detail?actionName=shopping&amp;noticeId=1644">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Wuhan · <span lang="zh">武汉</span></summary>
+                    <p>Try a local noodle breakfast before climbing to Yellow Crane Tower. Spend the afternoon with the bronze bells at the museum.</p>
+                    <p>March–April or October–November · ¥90–220 per person per day for food, local transport and entry fees.</p>
+                    <p>Group the tower and museum on the Wuchang side. Allow time to cross the Yangtze to Hanyang for the terrace.</p>
+                    <p><strong>Yellow Crane Tower · <span lang="zh">黄鹤楼公园</span></strong><br>Look out over the Yangtze and spot the double-deck bridge. Start the morning with hot dry noodles dressed in sesame paste.<br><span lang="zh">武汉市武昌区蛇山西坡特1号</span> <a class="text-link" href="https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml">Address source ↗</a></p>
+                    <p><strong>Hubei Provincial Museum · <span lang="zh">湖北省博物馆</span></strong><br>Find the bronze bells from the tomb of Marquis Yi. Compare their shapes and imagine the space needed to play them.<br><span lang="zh">武汉市武昌区东湖路160号</span> <a class="text-link" href="https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200805_2740545.shtml">Address source ↗</a></p>
+                    <p><strong>Ancient Lute Terrace · <span lang="zh">古琴台</span></strong><br>Read the story of musician Boya and his listener Ziqi, then take a quiet walk along Moon Lake.<br><span lang="zh">武汉市汉阳区琴台大道10号</span> <a class="text-link" href="https://hbwh.wenming.cn/zt2025/wcnrxwhdcs/whys/202509/t20250924_9034602.html">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Kunming · <span lang="zh">昆明</span></summary>
+                    <p>Pair a lakeside walk with a visit to the old military academy. Look for a bowl of rice noodles near the park.</p>
+                    <p>March–May or November–February · ¥80–200 per person per day for food, local transport and entry fees.</p>
+                    <p>Walk between Green Lake and the old academy. Set aside a separate half day to reach the provincial museum in Guandu.</p>
+                    <p><strong>Green Lake Park · <span lang="zh">翠湖公园</span></strong><br>Walk the causeways between the ponds. In winter, listen for black-headed gulls above the water.<br><span lang="zh">昆明市五华区翠湖南路67号</span> <a class="text-link" href="https://ditu.amap.com/place/B0367065BF">Address source ↗</a></p>
+                    <p><strong>Yunnan Provincial Museum · <span lang="zh">云南省博物馆</span></strong><br>Find the bronze vessels from the ancient Dian culture and look closely for animals and people on the lids.<br><span lang="zh">昆明市官渡区广福路6393号</span> <a class="text-link" href="https://m.km.bendibao.com/tour/75999.shtm?src=amap">Address source ↗</a></p>
+                    <p><strong>Yunnan Military Academy · <span lang="zh">云南陆军讲武堂旧址</span></strong><br>Walk around the yellow courtyard building and look at the archival photographs of early 20th-century Kunming.<br><span lang="zh">昆明市五华区翠湖西路22号</span> <a class="text-link" href="https://www.yunnanmilitaryacademymuseum.com/">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Qingdao · <span lang="zh">青岛</span></summary>
+                    <p>Start at Zhanqiao Pier, follow the old seafront and head inland to see the historic brewery.</p>
+                    <p>May–June or September · ¥110–260 per person per day for food, local transport and entry fees.</p>
+                    <p>Start near Qingdao Railway Station for the pier. Follow the coast east, then head inland to Dengzhou Road.</p>
+                    <p><strong>Tsingtao Beer Museum · <span lang="zh">青岛啤酒博物馆</span></strong><br>Compare vintage labels and bottling equipment in the old brewery buildings. Look for the pier pavilion on the label.<br><span lang="zh">青岛市市北区登州路56号</span> <a class="text-link" href="https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518467.shtml">Address source ↗</a></p>
+                    <p><strong>Zhanqiao Pier · <span lang="zh">栈桥</span></strong><br>Walk toward the octagonal pavilion when the pier is open. Turn back for a view of the old waterfront.<br><span lang="zh">青岛市市南区太平路12号</span> <a class="text-link" href="https://www.inqingdao.com/zh/explore/attractions/zhanqiao-pier">Address source ↗</a></p>
+                    <p><strong>Lu Xun Park · <span lang="zh">鲁迅公园</span></strong><br>Follow the coastal path between pine trees and red rocks. Try clam dumplings at a nearby restaurant.<br><span lang="zh">青岛市市南区琴屿路1号</span> <a class="text-link" href="https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520363.shtml">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Harbin · <span lang="zh">哈尔滨</span></summary>
+                    <p>Walk from Saint Sophia Cathedral to Central Street. Pick up fresh bread on the way to the Songhua River.</p>
+                    <p>January for ice sculptures or June for long walks · ¥120–300 per person per day for food, local transport and entry fees.</p>
+                    <p>Follow Central Street toward the river on foot. In winter plan short outdoor sections with warm breaks in between.</p>
+                    <p><strong>Saint Sophia Cathedral · <span lang="zh">圣索菲亚教堂</span></strong><br>Step back into the square to see the green domes against the brickwork. Look for a bakery selling round rye bread.<br><span lang="zh">哈尔滨市道里区透笼街88号</span> <a class="text-link" href="https://visitharbin.ru/zh/places/saint-sophia-cathedral">Address source ↗</a></p>
+                    <p><strong>Flood Control Monument · <span lang="zh">防洪纪念塔</span></strong><br>Stand beside the monument at the river end of Central Street, then follow the bank of the Songhua west.<br><span lang="zh">哈尔滨市道里区友谊路259-7号</span> <a class="text-link" href="https://www.amap.com/place/B01C30I9EP">Address source ↗</a></p>
+                    <p><strong>Zhaolin Park · <span lang="zh">兆麟公园</span></strong><br>Walk the paths around the pond. In winter, check the park’s ice lantern schedule before planning an evening visit.<br><span lang="zh">哈尔滨市道里区森林街41号</span> <a class="text-link" href="https://www.amap.com/place/B01C302ABE">Address source ↗</a></p>
+                </details>
+                <details class="static-guide">
+                    <summary>Lanzhou · <span lang="zh">兰州</span></summary>
+                    <p>Start your day with hand-pulled beef noodles. Follow the Yellow River from the iron bridge toward the waterwheels.</p>
+                    <p>May–June or September · ¥80–190 per person per day for food, local transport and entry fees.</p>
+                    <p>Start near Xizhanshizi station for the museum. Take a bus east to the south bank, then follow the river path.</p>
+                    <p><strong>Gansu Provincial Museum · <span lang="zh">甘肃省博物馆</span></strong><br>Compare painted pottery patterns and look for the bronze galloping horse in the Silk Road collection.<br><span lang="zh">兰州市七里河区西津西路3号</span> <a class="text-link" href="https://ditu.amap.com/place/B03A30AKRC">Address source ↗</a></p>
+                    <p><strong>Zhongshan Bridge · <span lang="zh">中山桥</span></strong><br>Order beef noodles for breakfast and choose your noodle width. Walk to the bridge to watch the Yellow River below.<br><span lang="zh">兰州市城关区南滨河路与中山路交叉口</span> <a class="text-link" href="https://www.amap.com/place/B03A30WY2W">Address source ↗</a></p>
+                    <p><strong>Waterwheel Garden · <span lang="zh">兰州水车博览园</span></strong><br>Trace the path of a bucket around a large wooden wheel to see how river water can reach a raised channel.<br><span lang="zh">兰州市城关区南滨河东路524号</span> <a class="text-link" href="https://www.amap.com/place/B03A30AQJT">Address source ↗</a></p>
+                </details>
+                <!-- static-guides:end -->
+            </noscript>
+            <div id="guide-view" hidden>
+                <div class="guide-actions">
+                    <label for="choose-city">Explore</label>
+                    <select id="choose-city"></select>
+                    <button class="action" id="locate-city" type="button">Show on map</button>
+                    <a class="text-link" href="#trip" id="saved-count">My trip</a>
+                </div>
                 <div class="city-guide">
                     <div aria-live="polite">
                         <h3 id="city"></h3>
                         <p id="outing"></p>
-                        <p class="note">Find on Amap · <a id="landmark"></a></p>
+                        <dl id="facts">
+                            <dt>Best time</dt><dd id="season"></dd>
+                            <dt>Daily estimate</dt><dd id="cost"></dd>
+                            <dt>Getting around</dt><dd id="transit"></dd>
+                        </dl>
+                        <p class="note" id="estimate-note">Per person for meals, local transport and entry fees. Excludes hotels and travel between cities.</p>
                     </div>
                     <div class="local-ideas">
                         <label for="interest">Find local ideas</label>
@@ -163,8 +347,51 @@
                     </div>
                 </div>
             </div>
-            <p class="note">Map data from <a href="about.html#credits">Natural Earth</a>. Boundaries and pins are approximate. For ratings, check the exact branch on <a href="apps.html#reviews">Dianping</a>. Confirm opening hours with the venue.</p>
+            <div id="stops" class="stops"></div>
+            <p class="note">Check opening times, reservations and the right gate before setting out. <a href="apps.html#phrases">Listen to Mandarin phrases →</a></p>
         </section>
+        <section class="planner" id="trip" aria-labelledby="trip-heading" hidden>
+            <h2 class="section-title" id="trip-heading">My trip</h2>
+            <div class="day-plan">
+                <div class="guide-actions">
+                    <label for="current-day">Planning</label>
+                    <select id="current-day"></select>
+                    <button type="button" class="action" id="new-day">Add day</button>
+                    <button type="button" class="action primary" id="show-route">Map this day</button>
+                </div>
+                <p id="trip-empty">Choose a day, then <a href="#guides" class="text-link">save a stop from the city guides</a>.</p>
+                <ol id="itinerary"></ol>
+                <a class="text-link" id="add-stops" href="#guides">Find more stops ↑</a>
+                <button type="button" class="action" id="remove-day" hidden>Remove empty day</button>
+                <p id="trip-status" role="status"></p>
+                <p class="note" id="trip-storage">Saved in this browser. Clearing site data removes your trip.</p>
+                <button class="action offline-save" type="button" hidden>Save offline</button>
+            </div>
+        </section>
+        <dialog id="driver" aria-label="Address to show a driver">
+            <form method="dialog"><button class="action" autofocus>Close ×</button></form>
+            <div>
+                <p lang="zh">师傅，请带我去</p>
+                <h2 lang="zh" id="driver-name"></h2>
+                <p lang="zh" id="driver-address"></p>
+                <p id="driver-reading" lang="zh-Latn"></p>
+                <p id="driver-english"></p>
+            </div>
+        </dialog>
+        <template id="stop-card">
+            <div class="stop">
+                <h3></h3>
+                <b lang="zh"></b>
+                <p></p>
+                <address lang="zh"></address>
+                <div class="references">
+                    <a class="text-link amap">Amap ↗</a>
+                    <a class="text-link source">Address source ↗</a>
+                </div>
+                <button type="button" class="action driver">Show driver</button>
+                <button type="button" class="action primary save"></button>
+            </div>
+        </template>
         <section class="closing">
             <h2>Before you go</h2>
             <div class="tips">
@@ -174,26 +401,29 @@
                 </div>
                 <div>
                     <h3>Learn a few phrases</h3>
-                    <p>Greet someone with <span lang="zh">你好</span>. To ask for directions, try <span lang="zh">请问，怎么走？</span>, meaning “Excuse me, how do I get there?”</p>
+                    <p>Greet someone with <span lang="zh">你好</span>. To ask for directions, try <span lang="zh">请问，怎么走？</span>, meaning “Excuse me, how do I get there?” <a class="text-link" href="apps.html#phrases">Hear more phrases →</a></p>
                 </div>
             </div>
         </section>
     </main>
     <footer>
         <a class="head" href="../index.html" aria-label="Roots and Routes home">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img loading="lazy" class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes</span>
         </a>
         <div class="footer-links">
             <a href="about.html">About</a>
             <a href="about.html#sources">Sources</a>
             <a href="about.html#credits">Credits</a>
+            <button type="button" class="offline-save" hidden>Save offline</button>
         </div>
         <small>© 2026 Roots &amp; Routes</small>
     </footer>
+    <!-- city-data:start -->
+    <script type="application/json" id="city-data">[{"name":"Beijing","region":"Beijing","zh":"北京","lon":116.41,"lat":39.9,"outing":"Explore the Temple of Heaven, then look for a nearby noodle shop. Compare the names of the gates when you plan your walk.","walk":["北京 天坛 半日游","Half a day at the Temple of Heaven"],"eat":["北京 炸酱面 本地人推荐","Beijing noodle shops locals recommend for fried bean sauce noodles"],"budget":["北京 免费景点 攻略","Free attractions in Beijing"],"id":"beijing","costCny":[120,280],"season":"April–May or September–October","transit":"Start at Tiantandongmen station for the park’s east gate. Use a bus or taxi between the temple and Jingshan.","places":[{"id":"heaven","name":"Temple of Heaven","zh":"天坛公园","address":"北京市东城区天坛路甲1号","addressEn":"1A Tiantan Road, Dongcheng, Beijing","pinyin":"běi jīng shì dōng chéng qū tiān tán lù jiǎ 1 hào","lon":116.4129,"lat":39.8822,"tip":"Follow the covered walkway to the Hall of Prayer for Good Harvests. Look up at the painted beams under the round roof.","source":"https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"},{"id":"jingshan","name":"Jingshan Park","zh":"景山公园","address":"北京市西城区景山西街44号","addressEn":"44 Jingshan West Street, Xicheng, Beijing","pinyin":"běi jīng shì xī chéng qū jǐng shān xī jiē 44 hào","lon":116.3907,"lat":39.925,"tip":"Climb to the central pavilion and trace the north–south axis through the palace courtyards below.","source":"https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"},{"id":"beihai","name":"Beihai Park","zh":"北海公园","address":"北京市西城区文津街1号","addressEn":"1 Wenjin Street, Xicheng, Beijing","pinyin":"běi jīng shì xī chéng qū wén jīn jiē 1 hào","lon":116.3839,"lat":39.9257,"tip":"Cross the bridge to Jade Flower Island. Walk the shore for a view back toward the White Dagoba.","source":"https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"}]},{"name":"Xi’an","region":"Shaanxi","zh":"西安","lon":108.94,"lat":34.26,"outing":"Start near the South Gate of the city wall and walk toward the Bell Tower. Look for a bowl of wide noodles with hot chili oil.","walk":["西安 城墙 钟楼 步行路线","A walk from the city wall to the Bell Tower"],"eat":["西安 油泼面 老店","Longstanding shops serving noodles with sizzling chili oil"],"budget":["西安 穷游 交通攻略","Getting around Xi’an on a budget"],"id":"xian","costCny":[90,220],"season":"April–May or September–October","transit":"Ride to Yongningmen and walk north toward the Bell Tower. Use the underpass at the roundabout.","places":[{"id":"south-gate","name":"South Gate","zh":"西安城墙永宁门","address":"西安市碑林区南大街2号","addressEn":"2 South Street, Beilin, Xi’an","pinyin":"xī ān shì bēi lín qū nán dà jiē 2 hào","lon":108.9422,"lat":34.2528,"tip":"Walk a short stretch of the wall and compare the streets inside the gate with those outside.","source":"https://you.ctrip.com/sight/xian7/1475031.html"},{"id":"bell","name":"Bell Tower","zh":"西安钟楼","address":"西安市东西南北四条大街交汇处","addressEn":"Junction of East, West, South and North Streets, Xi’an","pinyin":"xī ān shì dōng xī nán běi sì tiáo dà jiē jiāo huì chù","lon":108.9423,"lat":34.261,"tip":"Find a view across the roundabout as the tower lights come on. Try a toasted flatbread stuffed with meat nearby.","source":"https://you.ctrip.com/sight/xian7/52702.html"},{"id":"steles","name":"Forest of Steles Museum","zh":"西安碑林博物馆","address":"西安市碑林区三学街15号","addressEn":"15 Sanxue Street, Beilin, Xi’an","pinyin":"xī ān shì bēi lín qū sān xué jiē 15 hào","lon":108.9475,"lat":34.254,"tip":"Pick one character you recognize and compare its brush strokes across different stone inscriptions.","source":"https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"}]},{"name":"Shanghai","region":"Shanghai","zh":"上海","lon":121.47,"lat":31.23,"outing":"Walk along the Bund just before sunset. Compare the old waterfront buildings with the towers across the river in Pudong.","walk":["上海 外滩 夜景 散步路线","An evening walk along the Bund"],"eat":["上海 生煎 本地人推荐","Where locals eat pan-fried buns"],"budget":["上海 免费博物馆 预约","Booking free museum visits in Shanghai"],"id":"shanghai","costCny":[150,340],"season":"April–May or October–November","transit":"Walk east from East Nanjing Road station to the river. Take the metro to People’s Square for the museum.","places":[{"id":"bund","name":"The Bund","zh":"外滩","address":"上海市黄浦区中山东一路","addressEn":"Zhongshan East 1st Road, Huangpu, Shanghai","pinyin":"shàng hǎi shì huáng pǔ qū zhōng shān dōng yī lù","lon":121.4902,"lat":31.2381,"tip":"Reach the promenade before sunset. Watch the skyline change across the river and turn around to see the old bank buildings.","source":"https://www.meet-in-shanghai.net/cn/attraction/bund-305667/"},{"id":"yu","name":"Yu Garden","zh":"豫园","address":"上海市黄浦区安仁街218号","addressEn":"218 Anren Street, Huangpu, Shanghai","pinyin":"shàng hǎi shì huáng pǔ qū ān rén jiē 218 hào","lon":121.487,"lat":31.2272,"tip":"Look through the patterned garden windows, then share a basket of soup dumplings in the surrounding lanes.","source":"https://www.yugarden.com.cn/page/ArticleView/message.html"},{"id":"sh-museum","name":"Shanghai Museum · People’s Square","zh":"上海博物馆人民广场馆","address":"上海市黄浦区人民大道201号","addressEn":"201 Renmin Avenue, Huangpu, Shanghai","pinyin":"shàng hǎi shì huáng pǔ qū rén mín dà dào 201 hào","lon":121.4705,"lat":31.2283,"tip":"Check which exhibitions are at the square before booking. Leave time to walk through the plaza outside.","source":"https://www.shanghaimuseum.cn/mu/frontend/pg/infomation/about"}]},{"name":"Chengdu","region":"Sichuan","zh":"成都","lon":104.07,"lat":30.57,"outing":"Spend an afternoon at a teahouse in People’s Park. Look at nearby restaurants before choosing a dinner spot for hot pot.","walk":["成都 人民公园 喝茶 攻略","Tea at People’s Park"],"eat":["成都 社区火锅 推荐","Neighborhood hot pot restaurants in Chengdu"],"budget":["成都 平价小吃 路线","An affordable snack tour in Chengdu"],"id":"chengdu","costCny":[100,240],"season":"March–May or September–November","transit":"Use People’s Park station for tea. The cottage and Wuhou Shrine are west and southwest of the center, so allow time for a bus ride.","places":[{"id":"people","name":"People’s Park","zh":"成都市人民公园","address":"成都市青羊区少城路12号","addressEn":"12 Shaocheng Road, Qingyang, Chengdu","pinyin":"chéng dū shì qīng yáng qū shǎo chéng lù 12 hào","lon":104.057,"lat":30.6581,"tip":"Order jasmine tea in a covered cup at a lakeside teahouse. Notice how the fragrance changes with each refill.","source":"https://mainlandportal.com/zh/chengdu/venues/people-s-park-b2a37b"},{"id":"wuhou","name":"Wuhou Shrine","zh":"成都武侯祠博物馆","address":"成都市武侯区武侯祠大街231号","addressEn":"231 Wuhouci Street, Wuhou, Chengdu","pinyin":"chéng dū shì wǔ hóu qū wǔ hóu cí dà jiē 231 hào","lon":104.043,"lat":30.646,"tip":"Follow the red walls through the bamboo. Walk over to Jinli afterward to look for sweet rice dumplings.","source":"https://daolan.wuhouci.net.cn/intro.html"},{"id":"dufu","name":"Du Fu Thatched Cottage","zh":"杜甫草堂博物馆","address":"成都市青羊区青华路37号","addressEn":"37 Qinghua Road, Qingyang, Chengdu","pinyin":"chéng dū shì qīng yáng qū qīng huá lù 37 hào","lon":104.0239,"lat":30.6606,"tip":"Bring a translation of one of Du Fu’s poems. Read it beside the stream and compare the setting with his words.","source":"https://www.cddfct.cn/"}]},{"name":"Guilin","region":"Guangxi","zh":"桂林","lon":110.29,"lat":25.27,"outing":"Spend the morning by Elephant Trunk Hill on the Li River. Walk north for rice noodles in the old lanes, then cross the river for Seven Star Park.","walk":["桂林 阳朔 漓江 一日游","A day trip from Guilin to Yangshuo on the Li River"],"eat":["桂林 米粉 老店","Longstanding Guilin rice noodle shops"],"budget":["桂林 阳朔 公共交通 省钱","Saving money on public transit from Guilin to Yangshuo"],"id":"guilin","costCny":[90,230],"season":"April–May or September–October","transit":"Stay on the west bank for the hill and lanes. Cross Liberation Bridge on foot or by bus for Seven Star Park.","places":[{"id":"elephant","name":"Elephant Trunk Hill","zh":"象鼻山景区","address":"桂林市象山区滨江路1号","addressEn":"1 Binjiang Road, Xiangshan, Guilin","pinyin":"guì lín shì xiàng shān qū bīn jiāng lù 1 hào","lon":110.2929,"lat":25.267,"tip":"Look for the gap between the elephant’s trunk and the riverbank. Move along the bank to see its reflection form a circle.","source":"https://travelchinakit.com/zh/places/elephant-trunk-hill"},{"id":"lanes","name":"East and West Alleys","zh":"东西巷","address":"桂林市秀峰区正阳路与解放东路交叉口","addressEn":"Zhengyang Road at Jiefang East Road, Xiufeng, Guilin","pinyin":"guì lín shì xiù fēng qū zhèng yáng lù yǔ jiě fàng dōng lù jiāo chā kǒu","lon":110.2934,"lat":25.2809,"tip":"Start with a bowl of Guilin rice noodles. Mix the seasoning through the noodles before adding broth.","source":"https://www.amap.com/place/B0FFJO1PRH"},{"id":"seven","name":"Seven Star Park","zh":"七星公园","address":"桂林市七星区七星路1号","addressEn":"1 Qixing Road, Qixing, Guilin","pinyin":"guì lín shì qī xīng qū qī xīng lù 1 hào","lon":110.3109,"lat":25.2747,"tip":"Cross Flower Bridge and see if you can pick out the camel shape in the limestone at Camel Hill.","source":"https://zouzou.app/zh/cities/guilin/seven-star-park"}]},{"name":"Hangzhou","region":"Zhejiang","zh":"杭州","lon":120.15,"lat":30.26,"outing":"Walk the north shore of West Lake from Broken Bridge to Gushan. Save the quieter hours of the morning for the causeway.","walk":["杭州 西湖 白堤 徒步","A lakeside walk on Bai Causeway"],"eat":["杭州 龙井虾仁 杭帮菜","Tea-scented shrimp in Hangzhou"],"budget":["杭州 西湖 免费景点","Free stops around West Lake"],"id":"hangzhou","costCny":[110,260],"season":"March–April or October","transit":"Take the metro to Fengqi Road and walk west to the lake. Follow the causeway on foot to Gushan.","places":[{"id":"broken","name":"Broken Bridge","zh":"断桥残雪","address":"杭州市西湖区北山街白堤东端","addressEn":"East end of Bai Causeway, Beishan Street, Xihu, Hangzhou","pinyin":"háng zhōu shì xī hú qū běi shān jiē bái dī dōng duān","lon":120.1476,"lat":30.261,"tip":"Start at the east end of Bai Causeway. Look back toward Baoshu Pagoda from the middle of the bridge.","source":"https://you.ctrip.com/sight/hangzhou14/2031.html"},{"id":"yue","name":"Yue Fei Temple","zh":"岳王庙","address":"杭州市西湖区北山路80号","addressEn":"80 Beishan Road, Xihu, Hangzhou","pinyin":"háng zhōu shì xī hú qū běi shān lù 80 hào","lon":120.125,"lat":30.253,"tip":"Visit the memorial halls devoted to the Song general Yue Fei and compare the inscriptions in the courtyard.","source":"https://you.ctrip.com/sight/hangzhou14/140707.html"},{"id":"gushan","name":"Zhejiang Provincial Museum · Gushan","zh":"浙江省博物馆孤山馆区","address":"杭州市西湖区孤山路25号","addressEn":"25 Gushan Road, Xihu, Hangzhou","pinyin":"háng zhōu shì xī hú qū gū shān lù 25 hào","lon":120.1354,"lat":30.253,"tip":"Check the Gushan exhibition list, then walk along the lake and order a cup of local Longjing green tea.","source":"https://www.amap.com/place/B023B06XVX"}]},{"name":"Suzhou","region":"Jiangsu","zh":"苏州","lon":120.62,"lat":31.32,"outing":"Spend a morning comparing the rock gardens and framed views of two classical gardens with the modern museum courtyard.","walk":["苏州 苏州园林 步行路线","A walking route between gardens"],"eat":["苏州 苏式汤面 老店","Traditional Suzhou noodle houses"],"budget":["苏州 园林 门票 优惠","Garden admission discounts"],"id":"suzhou","costCny":[120,260],"season":"April–May or September–November","transit":"Plan all three stops on foot. For the museum, use the main site on Dongbei Street when choosing your ride.","places":[{"id":"humble","name":"Humble Administrator’s Garden","zh":"拙政园","address":"苏州市姑苏区东北街178号","addressEn":"178 Dongbei Street, Gusu, Suzhou","pinyin":"sū zhōu shì gū sū qū dōng běi jiē 178 hào","lon":120.6247,"lat":31.3242,"tip":"Follow the pond’s edge. Notice how a pavilion disappears behind a wall and then reappears through a framed opening.","source":"https://visitsz.wglj.suzhou.com.cn/scenic-spot-detail.aspx?id=58"},{"id":"su-museum","name":"Suzhou Museum · Main building","zh":"苏州博物馆本馆","address":"苏州市姑苏区东北街204号","addressEn":"204 Dongbei Street, Gusu, Suzhou","pinyin":"sū zhōu shì gū sū qū dōng běi jiē 204 hào","lon":120.6225,"lat":31.3229,"tip":"Look at the jagged stones against the courtyard wall. Compare their silhouette with a landscape painting.","source":"https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/8dee494a6a564f64bfaef77cc1f84f17.shtml"},{"id":"lion","name":"Lion Grove Garden","zh":"狮子林","address":"苏州市姑苏区园林路23号","addressEn":"23 Yuanlin Road, Gusu, Suzhou","pinyin":"sū zhōu shì gū sū qū yuán lín lù 23 hào","lon":120.6258,"lat":31.3215,"tip":"Trace a winding path through the rock garden. Look for lion shapes from the pavilions across the pond.","source":"https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml"}]},{"name":"Guangzhou","region":"Guangdong","zh":"广州","lon":113.26,"lat":23.13,"outing":"Start with morning tea and shrimp dumplings in Liwan. Walk under the arcades before heading to the river for the skyline.","walk":["广州 荔湾 骑楼 徒步","Covered sidewalks in Liwan"],"eat":["广州 早茶 虾饺 推荐","Where to order shrimp dumplings at morning tea"],"budget":["广州 珠江 免费夜景","Free evening views of the Pearl River"],"id":"guangzhou","costCny":[110,260],"season":"October–December","transit":"Take the metro to Chen Clan Academy for the old city. Allow a separate ride east to Zhujiang New Town.","places":[{"id":"chen","name":"Chen Clan Academy","zh":"陈家祠","address":"广州市荔湾区中山七路恩龙里34号","addressEn":"34 Enlong Lane, Zhongshan 7th Road, Liwan, Guangzhou","pinyin":"guǎng zhōu shì lì wān qū zhōng shān qī lù ēn lóng lǐ 34 hào","lon":113.2397,"lat":23.1257,"tip":"Look for tiny figures on the roof ridges. Compare the ceramic scenes with the carved wooden panels inside.","source":"https://gz.bendibao.com/jingdian/chenjiaci/"},{"id":"gd-museum","name":"Guangdong Museum","zh":"广东省博物馆","address":"广州市天河区珠江东路2号","addressEn":"2 Zhujiang East Road, Tianhe, Guangzhou","pinyin":"guǎng zhōu shì tiān hé qū zhū jiāng dōng lù 2 hào","lon":113.321,"lat":23.115,"tip":"Look for objects linked to maritime trade. Walk south across the plaza for a view of Canton Tower.","source":"https://www.gdmuseum.org.cn/col666/"},{"id":"yongqing","name":"Yongqing Fang","zh":"永庆坊","address":"广州市荔湾区恩宁路99号","addressEn":"99 Enning Road, Liwan, Guangzhou","pinyin":"guǎng zhōu shì lì wān qū ēn níng lù 99 hào","lon":113.2361,"lat":23.112,"tip":"Walk beneath the arcades on Enning Road and look for a dessert shop serving double-skin milk pudding.","source":"https://www.amap.com/place/B0FFHK3TWH"}]},{"name":"Chongqing","region":"Chongqing","zh":"重庆","lon":106.55,"lat":29.56,"outing":"Visit the museum in daylight and finish beside the river as the lights come on at Hongya Cave.","walk":["重庆 洪崖洞 夜景 机位","Where to photograph Hongya Cave at night"],"eat":["重庆 重庆小面 早餐","Spicy noodles for breakfast"],"budget":["重庆 两江 公交 路线","Local buses along the two rivers"],"id":"chongqing","costCny":[100,240],"season":"March–April or October–November","transit":"Check the level as well as the street. At Hongya Cave, the river road and the upper street are several floors apart.","places":[{"id":"hongya","name":"Hongya Cave","zh":"洪崖洞","address":"重庆市渝中区嘉陵江滨江路88号","addressEn":"88 Jialingjiang Binjiang Road, Yuzhong, Chongqing","pinyin":"chóng qìng shì yú zhōng qū jiā líng jiāng bīn jiāng lù 88 hào","lon":106.5787,"lat":29.5649,"tip":"See the stacked riverside buildings from the lower promenade at dusk. Look for sour and spicy sweet potato noodles.","source":"https://whlyw.cq.gov.cn/zjwl/yzq/jqjd_1/202203/t20220304_10463056.html"},{"id":"three","name":"Three Gorges Museum","zh":"重庆中国三峡博物馆","address":"重庆市渝中区人民路236号","addressEn":"236 Renmin Road, Yuzhong, Chongqing","pinyin":"chóng qìng shì yú zhōng qū rén mín lù 236 hào","lon":106.5477,"lat":29.5641,"tip":"Look for old photographs of riverside towns and compare the waterline with contemporary views.","source":"https://whlyw.cq.gov.cn/hdjl_221/xzzq/202601/t20260115_15320860.html"},{"id":"huguang","name":"Huguang Guild Hall","zh":"湖广会馆","address":"重庆市渝中区长滨路芭蕉园1号","addressEn":"1 Bajiaoyuan, Changbin Road, Yuzhong, Chongqing","pinyin":"chóng qìng shì yú zhōng qū cháng bīn lù bā jiāo yuán 1 hào","lon":106.5841,"lat":29.5558,"tip":"Study the carved stages and courtyards where merchants and migrants gathered far from home.","source":"https://dfz.cq.gov.cn/zqlswh/fjms_417821/202311/t20231102_12510896.html"}]},{"name":"Xiamen","region":"Fujian","zh":"厦门","lon":118.09,"lat":24.45,"outing":"Walk the botanical garden in the cool of the morning, then visit South Putuo Temple and the harbor lanes at Shapowei.","walk":["厦门 沙坡尾 老街 散步","A stroll through Shapowei"],"eat":["厦门 沙茶面 老店","Longstanding satay noodle shops"],"budget":["厦门 环岛路 公交","Public buses along the coast"],"id":"xiamen","costCny":[120,280],"season":"March–April or October–November","transit":"Use the west gate for the botanical garden. A short bus or taxi ride south brings you to the temple and waterfront.","places":[{"id":"nanputuo","name":"South Putuo Temple","zh":"南普陀寺","address":"厦门市思明区思明南路515号","addressEn":"515 Siming South Road, Siming, Xiamen","pinyin":"xià mén shì sī míng qū sī míng nán lù 515 hào","lon":118.0965,"lat":24.445,"tip":"Pause by the lotus ponds before entering the halls. Look for a box of the temple’s vegetarian pastries.","source":"https://you.ctrip.com/sight/xiamen21/2344.html"},{"id":"botanic","name":"Botanical Garden · West Gate","zh":"厦门园林植物园西门","address":"厦门市思明区虎园路25号","addressEn":"25 Huyuan Road, Siming, Xiamen","pinyin":"xià mén shì sī míng qū hǔ yuán lù 25 hào","lon":118.092,"lat":24.4537,"tip":"Choose a short route to the rainforest or the succulent garden. The paths climb quickly beyond the lake.","source":"https://www.xiamenbg.cn/Dp/time"},{"id":"shapowei","name":"Shapowei Art Zone","zh":"沙坡尾艺术西区","address":"厦门市思明区沙坡尾60号","addressEn":"60 Shapowei, Siming, Xiamen","pinyin":"xià mén shì sī míng qū shā pō wěi 60 hào","lon":118.0836,"lat":24.4409,"tip":"Explore the studios near the old fishing harbor. Try a bowl of satay noodles with your choice of toppings.","source":"https://www.xiamenbg.cn/Dp/Detail?actionName=shopping&noticeId=1644"}]},{"name":"Wuhan","region":"Hubei","zh":"武汉","lon":114.31,"lat":30.58,"outing":"Try a local noodle breakfast before climbing to Yellow Crane Tower. Spend the afternoon with the bronze bells at the museum.","walk":["武汉 黄鹤楼 长江大桥 徒步","A walk from the tower toward the bridge"],"eat":["武汉 过早 热干面","Hot dry noodles for breakfast"],"budget":["武汉 免费博物馆 预约","Booking free museum visits"],"id":"wuhan","costCny":[90,220],"season":"March–April or October–November","transit":"Group the tower and museum on the Wuchang side. Allow time to cross the Yangtze to Hanyang for the terrace.","places":[{"id":"crane","name":"Yellow Crane Tower","zh":"黄鹤楼公园","address":"武汉市武昌区蛇山西坡特1号","addressEn":"Special No. 1, West Slope of Snake Hill, Wuchang, Wuhan","pinyin":"wǔ hàn shì wǔ chāng qū shé shān xī pō tè 1 hào","lon":114.298,"lat":30.5445,"tip":"Look out over the Yangtze and spot the double-deck bridge. Start the morning with hot dry noodles dressed in sesame paste.","source":"https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml"},{"id":"hb-museum","name":"Hubei Provincial Museum","zh":"湖北省博物馆","address":"武汉市武昌区东湖路160号","addressEn":"160 Donghu Road, Wuchang, Wuhan","pinyin":"wǔ hàn shì wǔ chāng qū dōng hú lù 160 hào","lon":114.3593,"lat":30.5617,"tip":"Find the bronze bells from the tomb of Marquis Yi. Compare their shapes and imagine the space needed to play them.","source":"https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200805_2740545.shtml"},{"id":"lute","name":"Ancient Lute Terrace","zh":"古琴台","address":"武汉市汉阳区琴台大道10号","addressEn":"10 Qintai Avenue, Hanyang, Wuhan","pinyin":"wǔ hàn shì hàn yáng qū qín tái dà dào 10 hào","lon":114.2621,"lat":30.5518,"tip":"Read the story of musician Boya and his listener Ziqi, then take a quiet walk along Moon Lake.","source":"https://hbwh.wenming.cn/zt2025/wcnrxwhdcs/whys/202509/t20250924_9034602.html"}]},{"name":"Kunming","region":"Yunnan","zh":"昆明","lon":102.7,"lat":25.05,"outing":"Pair a lakeside walk with a visit to the old military academy. Look for a bowl of rice noodles near the park.","walk":["昆明 翠湖 散步 路线","A walk around Green Lake"],"eat":["昆明 过桥米线 本地人推荐","Local picks for crossing-the-bridge rice noodles"],"budget":["昆明 市区 免费公园","Free parks in the city"],"id":"kunming","costCny":[80,200],"season":"March–May or November–February","transit":"Walk between Green Lake and the old academy. Set aside a separate half day to reach the provincial museum in Guandu.","places":[{"id":"green","name":"Green Lake Park","zh":"翠湖公园","address":"昆明市五华区翠湖南路67号","addressEn":"67 Cuihu South Road, Wuhua, Kunming","pinyin":"kūn míng shì wǔ huá qū cuì hú nán lù 67 hào","lon":102.7004,"lat":25.0499,"tip":"Walk the causeways between the ponds. In winter, listen for black-headed gulls above the water.","source":"https://ditu.amap.com/place/B0367065BF"},{"id":"yn-museum","name":"Yunnan Provincial Museum","zh":"云南省博物馆","address":"昆明市官渡区广福路6393号","addressEn":"6393 Guangfu Road, Guandu, Kunming","pinyin":"kūn míng shì guān dù qū guǎng fú lù 6393 hào","lon":102.756,"lat":24.95,"tip":"Find the bronze vessels from the ancient Dian culture and look closely for animals and people on the lids.","source":"https://m.km.bendibao.com/tour/75999.shtm?src=amap"},{"id":"academy","name":"Yunnan Military Academy","zh":"云南陆军讲武堂旧址","address":"昆明市五华区翠湖西路22号","addressEn":"22 Cuihu West Road, Wuhua, Kunming","pinyin":"kūn míng shì wǔ huá qū cuì hú xī lù 22 hào","lon":102.6961,"lat":25.0499,"tip":"Walk around the yellow courtyard building and look at the archival photographs of early 20th-century Kunming.","source":"https://www.yunnanmilitaryacademymuseum.com/"}]},{"name":"Qingdao","region":"Shandong","zh":"青岛","lon":120.33,"lat":36.07,"outing":"Start at Zhanqiao Pier, follow the old seafront and head inland to see the historic brewery.","walk":["青岛 栈桥 海滨 步行","A waterfront walk from Zhanqiao"],"eat":["青岛 海鲜水饺 推荐","Seafood dumpling shops"],"budget":["青岛 海边 公交 路线","Local buses to the shore"],"id":"qingdao","costCny":[110,260],"season":"May–June or September","transit":"Start near Qingdao Railway Station for the pier. Follow the coast east, then head inland to Dengzhou Road.","places":[{"id":"beer","name":"Tsingtao Beer Museum","zh":"青岛啤酒博物馆","address":"青岛市市北区登州路56号","addressEn":"56 Dengzhou Road, Shibei, Qingdao","pinyin":"qīng dǎo shì shì běi qū dēng zhōu lù 56 hào","lon":120.3421,"lat":36.0774,"tip":"Compare vintage labels and bottling equipment in the old brewery buildings. Look for the pier pavilion on the label.","source":"https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518467.shtml"},{"id":"pier","name":"Zhanqiao Pier","zh":"栈桥","address":"青岛市市南区太平路12号","addressEn":"12 Taiping Road, Shinan, Qingdao","pinyin":"qīng dǎo shì shì nán qū tài píng lù 12 hào","lon":120.3128,"lat":36.0612,"tip":"Walk toward the octagonal pavilion when the pier is open. Turn back for a view of the old waterfront.","source":"https://www.inqingdao.com/zh/explore/attractions/zhanqiao-pier"},{"id":"luxun","name":"Lu Xun Park","zh":"鲁迅公园","address":"青岛市市南区琴屿路1号","addressEn":"1 Qinyu Road, Shinan, Qingdao","pinyin":"qīng dǎo shì shì nán qū qín yǔ lù 1 hào","lon":120.3243,"lat":36.0525,"tip":"Follow the coastal path between pine trees and red rocks. Try clam dumplings at a nearby restaurant.","source":"https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520363.shtml"}]},{"name":"Harbin","region":"Heilongjiang","zh":"哈尔滨","lon":126.62,"lat":45.77,"outing":"Walk from Saint Sophia Cathedral to Central Street. Pick up fresh bread on the way to the Songhua River.","walk":["哈尔滨 中央大街 建筑 漫步","Architecture along Central Street"],"eat":["哈尔滨 大列巴 面包店","Bakeries with Harbin rye bread"],"budget":["哈尔滨 冰灯 平价 攻略","Seeing ice lanterns on a budget"],"id":"harbin","costCny":[120,300],"season":"January for ice sculptures or June for long walks","transit":"Follow Central Street toward the river on foot. In winter plan short outdoor sections with warm breaks in between.","places":[{"id":"sophia","name":"Saint Sophia Cathedral","zh":"圣索菲亚教堂","address":"哈尔滨市道里区透笼街88号","addressEn":"88 Toulong Street, Daoli, Harbin","pinyin":"hā ěr bīn shì dào lǐ qū tòu lóng jiē 88 hào","lon":126.626,"lat":45.768,"tip":"Step back into the square to see the green domes against the brickwork. Look for a bakery selling round rye bread.","source":"https://visitharbin.ru/zh/places/saint-sophia-cathedral"},{"id":"flood","name":"Flood Control Monument","zh":"防洪纪念塔","address":"哈尔滨市道里区友谊路259-7号","addressEn":"259-7 Youyi Road, Daoli, Harbin","pinyin":"hā ěr bīn shì dào lǐ qū yǒu yì lù 259-7 hào","lon":126.6157,"lat":45.7797,"tip":"Stand beside the monument at the river end of Central Street, then follow the bank of the Songhua west.","source":"https://www.amap.com/place/B01C30I9EP"},{"id":"zhaolin","name":"Zhaolin Park","zh":"兆麟公园","address":"哈尔滨市道里区森林街41号","addressEn":"41 Senlin Street, Daoli, Harbin","pinyin":"hā ěr bīn shì dào lǐ qū sēn lín jiē 41 hào","lon":126.6246,"lat":45.7756,"tip":"Walk the paths around the pond. In winter, check the park’s ice lantern schedule before planning an evening visit.","source":"https://www.amap.com/place/B01C302ABE"}]},{"name":"Lanzhou","region":"Gansu","zh":"兰州","lon":103.82,"lat":36.06,"outing":"Start your day with hand-pulled beef noodles. Follow the Yellow River from the iron bridge toward the waterwheels.","walk":["兰州 黄河 中山桥 散步","A river walk from Zhongshan Bridge"],"eat":["兰州 牛肉面 本地早餐","Beef noodle shops for breakfast"],"budget":["兰州 黄河风情线 公交","Bus routes along the Yellow River"],"id":"lanzhou","costCny":[80,190],"season":"May–June or September","transit":"Start near Xizhanshizi station for the museum. Take a bus east to the south bank, then follow the river path.","places":[{"id":"gs-museum","name":"Gansu Provincial Museum","zh":"甘肃省博物馆","address":"兰州市七里河区西津西路3号","addressEn":"3 Xijin West Road, Qilihe, Lanzhou","pinyin":"lán zhōu shì qī lǐ hé qū xī jīn xī lù 3 hào","lon":103.7742,"lat":36.0707,"tip":"Compare painted pottery patterns and look for the bronze galloping horse in the Silk Road collection.","source":"https://ditu.amap.com/place/B03A30AKRC"},{"id":"zhongshan","name":"Zhongshan Bridge","zh":"中山桥","address":"兰州市城关区南滨河路与中山路交叉口","addressEn":"Nanbinhe Road at Zhongshan Road, Chengguan, Lanzhou","pinyin":"lán zhōu shì chéng guān qū nán bīn hé lù yǔ zhōng shān lù jiāo chā kǒu","lon":103.8145,"lat":36.0665,"tip":"Order beef noodles for breakfast and choose your noodle width. Walk to the bridge to watch the Yellow River below.","source":"https://www.amap.com/place/B03A30WY2W"},{"id":"wheel","name":"Waterwheel Garden","zh":"兰州水车博览园","address":"兰州市城关区南滨河东路524号","addressEn":"524 Nanbinhe East Road, Chengguan, Lanzhou","pinyin":"lán zhōu shì chéng guān qū nán bīn hé dōng lù 524 hào","lon":103.8396,"lat":36.0654,"tip":"Trace the path of a bucket around a large wooden wheel to see how river water can reach a raised channel.","source":"https://www.amap.com/place/B03A30AQJT"}]}]</script>
+    <!-- city-data:end -->
     <script src="../js/cities.js"></script>
-    <script src="../js/regions.js"></script>
-    <script src="../js/subdivisions.js"></script>
+    <script src="../js/trip.js"></script>
     <script src="../js/map.js"></script>
 </body>
 </html>

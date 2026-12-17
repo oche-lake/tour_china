@@ -2,9 +2,23 @@
 
 Start with one outing that a visitor can follow using only English and a few Chinese names. A good first test is afternoon tea at People’s Park in Chengdu. A reader can learn about [tea traditions](../html/culture.html#tea), use the [city map](../html/travel.html#map) to find the park, and follow the [app guide](../html/apps.html#reviews) to compare nearby restaurants.
 
+## Edit the city directory
+
+The source of truth is [data/cities.json](../data/cities.json). Run `python3 scripts/build.py` after changing it. The generated copy in Travel supports file previews and contains a readable fallback for visitors with JavaScript disabled.
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Stable, unique lowercase slug for each city and stop. Trip storage refers to place IDs. A link like `travel.html?city=xian#map` uses the city ID. |
+| `region`, `name`, `zh`, `lon`, `lat` | Exact region name from the map, display names and approximate geographic coordinates in decimal degrees. |
+| `costCny`, `season`, `transit`, `outing` | Estimated daily minimum and maximum in yuan, suggested season, local travel advice and an original overview. Exclude hotels and intercity fares. |
+| `walk`, `eat`, `budget` | Each pair contains a Chinese search phrase and its English meaning. |
+| `places` | Stops with IDs, names, coordinates, `address`, `addressEn`, address `pinyin`, a practical `tip` and a `source` URL. Verify pronunciation and the exact branch or entrance. |
+
+The map displays stop order using straight lines between approximate coordinates. Amap receives names and cities for search. The site does not send saved itineraries to a server.
+
 ## Free · Use the current site
 
-The map uses [local region outlines](../js/regions.js), a [coastal backdrop](../img/city-map.svg) and the five destinations in [cities.js](../js/cities.js). [Map controls](../js/map.js) work offline. Each pin opens a city guide with three Chinese searches and English explanations. Selecting a region without a featured city gives travelers broader searches for that area. The landmark link opens an [Amap search](https://lbs.amap.com/api/uri-api/guide/search/search). External links need a connection. No API key or paid data feed is required.
+The map uses [local region outlines](../js/regions.js), a [coastal backdrop](../img/city-map.svg) and 15 city guides in [cities.json](../data/cities.json). [Map controls](../js/map.js) work offline. Each pin opens a city guide with three Chinese searches and English explanations. Selecting a region without a featured city gives travelers broader searches for that area. Each place opens an [Amap search](https://lbs.amap.com/api/uri-api/guide/search/search). External links need a connection. No API key or paid data feed is required.
 
 The map uses simplified Natural Earth 1:10m [administrative subdivisions](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/) and [outlines](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/). The index includes 31 mainland divisions, Hong Kong, Macau and Taiwan. Treat these as travel destinations. The artwork uses an Albers equal-area projection with standard parallels at 25° and 47° N. Enter city coordinates in longitude and latitude and match the English region name in the index to position a pin.
 

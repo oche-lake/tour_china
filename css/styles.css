@@ -110,7 +110,7 @@ h1 { font-size: clamp(2.5rem, 5vw, 4.6rem); max-width: 16ch; text-wrap: balance;
     position: absolute;
     width: clamp(1.45rem, 3vw, 2.75rem);
     aspect-ratio: 1;
-    background: url("../img/corner.png") center / contain no-repeat;
+    background: url("../img/corner.webp") center / contain no-repeat;
     pointer-events: none;
 }
 .site-header::before { top: 5px; left: 5px; }
@@ -205,16 +205,16 @@ article p { margin-top: .4rem; }
 .home article:nth-child(2) .picture { object-position: center 70%; }
 
 /* Reuse the small photographs across related chapters. */
-.travel article:nth-child(1) .picture { background-image: url("../img/desktop/beijing.jpg"); }
-.travel article:nth-child(2) .picture { background-image: url("../img/desktop/guilin.jpg"); }
-.travel article:nth-child(3) .picture { background-image: url("../img/desktop/shanghai.jpg"); }
-.food article:nth-child(1) .picture { background-image: url("../img/desktop/dumplings.jpg"); }
-.food article:nth-child(2) .picture { background-image: url("../img/desktop/duck.jpg"); }
-.food article:nth-child(3) .picture { background-image: url("../img/desktop/tofu.jpg"); }
-.food article:nth-child(4) .picture { background-image: url("../img/desktop/noodles.jpg"); }
-.history article:nth-child(1) .picture { background-image: url("../img/desktop/bronze.jpg"); }
-.history article:nth-child(2) .picture { background-image: url("../img/desktop/palace.jpg"); }
-.history article:nth-child(3) .picture { background-image: url("../img/desktop/shanghai.jpg"); }
+.travel article:nth-child(1) .picture { background-image: url("../img/desktop/beijing.webp"); }
+.travel article:nth-child(2) .picture { background-image: url("../img/desktop/guilin.webp"); }
+.travel article:nth-child(3) .picture { background-image: url("../img/desktop/shanghai.webp"); }
+.food article:nth-child(1) .picture { background-image: url("../img/desktop/dumplings.webp"); }
+.food article:nth-child(2) .picture { background-image: url("../img/desktop/duck.webp"); }
+.food article:nth-child(3) .picture { background-image: url("../img/desktop/tofu.webp"); }
+.food article:nth-child(4) .picture { background-image: url("../img/desktop/noodles.webp"); }
+.history article:nth-child(1) .picture { background-image: url("../img/desktop/bronze.webp"); }
+.history article:nth-child(2) .picture { background-image: url("../img/desktop/palace.webp"); }
+.history article:nth-child(3) .picture { background-image: url("../img/desktop/shanghai.webp"); }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 summary:focus-visible, article a:focus-visible { outline-offset: -4px; }
@@ -619,4 +619,61 @@ footer small::before {
     .search-links a { flex: 1; padding-inline: .45rem; text-align: center; }
     .features > h2::before, .features > h2::after { display: none; }
     .gallery-grid h3 span { display: block; margin-top: .25rem; }
+}
+
+/* Shared travel tools */
+.action, .planner select {
+    font: 600 .96rem/1.35 system-ui, sans-serif;
+    color: var(--red);
+    padding: .65rem .9rem;
+    min-height: 44px;
+    border-radius: .55rem;
+    border: 1px solid var(--rule);
+    cursor: pointer;
+    background: #fffaf0;
+    max-width: 100%;
+}
+.action.primary { background: var(--red); color: white; border-color: var(--red); }
+.action:enabled:hover { background: var(--gold); color: var(--ink); }
+.action:disabled { opacity: .65; cursor: default; }
+.offline-save.action { margin: 1rem .7rem 0 0; }
+.footer-links { flex-wrap: wrap; justify-content: center; align-items: center; row-gap: 0; }
+footer .offline-save {
+    padding: .65rem 0;
+    font: inherit;
+    color: #ffe3a3;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+footer .offline-save:enabled:hover { text-decoration: underline; }
+.preflight, .phrase-list details {
+    border: 1px solid #bc874a80;
+    border-radius: 1rem;
+    padding: clamp(1rem, 3vw, 1.65rem);
+    background: #fffcf4;
+}
+.preflight progress { accent-color: var(--red); vertical-align: middle; width: 44%; margin-right: .6rem; }
+.preflight label {
+    display: flex;
+    gap: .75rem;
+    padding-block: .7rem;
+    cursor: pointer;
+    border-bottom: 1px solid #bc874a40;
+}
+.preflight input { flex: none; accent-color: var(--red); width: 1.25rem; height: 1.25rem; margin: .15rem 0; }
+.preflight label:has(:checked) { color: #495539; }
+.phrase-list details { margin-block: .8rem; padding-block: 0; }
+.phrase-list summary, .static-guide summary {
+    display: block;
+    padding-block: 1rem;
+    color: var(--red);
+    font: bold 1.25rem Georgia, serif;
+}
+.phrase { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid #bc874a40; padding-block: 1rem; }
+.phrase p { margin: 0; }
+.phrase b { color: var(--red); display: block; font-size: 1.35rem; }
+.phrase audio { max-width: 100%; }
+@media (max-width: 720px) {
+    .phrase { align-items: start; flex-direction: column; gap: .6rem; }
 }

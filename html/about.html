@@ -7,12 +7,27 @@
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <title>About | Roots &amp; Routes</title>
+    <meta name="description" content="Meet Roots &amp; Routes, a guide to Chinese heritage and travel. Find the sources and credits behind the maps, app recommendations and illustrations." />
+    <meta name="theme-color" content="#761e1d" />
+    <link rel="canonical" href="https://oche-lake.github.io/tour_china/html/about.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Roots &amp; Routes" />
+    <meta property="og:title" content="About | Roots &amp; Routes" />
+    <meta property="og:description" content="Meet Roots &amp; Routes, a guide to Chinese heritage and travel. Find the sources and credits behind the maps, app recommendations and illustrations." />
+    <meta property="og:url" content="https://oche-lake.github.io/tour_china/html/about.html" />
+    <meta property="og:image" content="https://oche-lake.github.io/tour_china/img/desktop/forbidden-city.jpg" />
+    <meta property="og:image:alt" content="The Forbidden City in Beijing" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png" />
+    <link rel="apple-touch-icon" href="../img/icon-180.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <script src="../js/offline.js" defer></script>
 </head>
 
 <body class="about">
     <header class="site-header">
         <a class="head" href="../index.html">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
         </a>
 
@@ -30,7 +45,7 @@
     </header>
     <main>
         <header class="hero">
-            <img src="../img/desktop/forbidden-city.jpg" alt="" />
+            <img src="../img/desktop/forbidden-city.webp" alt="" />
             <div class="intro">
                 <h1>About <span lang="zh">关于</span></h1>
                 <p>A cultural guide for curious readers, families and first-time visitors.</p>
@@ -67,7 +82,10 @@
                 <li><a href="https://ich.unesco.org/en/RL/chinese-traditional-architectural-craftsmanship-for-timber-framed-structures-00223">UNESCO · Timber architecture</a></li>
                 <li><a href="https://whc.unesco.org/en/list/441/">UNESCO · Mausoleum of the First Qin Emperor</a></li>
             </ul>
+            <h3>City guides</h3>
+            <p>Each stop in our <a href="travel.html#guides">city guides</a> links to its address listing. Daily budgets and seasonal suggestions are planning estimates. Check the entrance, opening days and reservation rules before you leave.</p>
             <h2 id="credits">Credits</h2>
+            <p>The Mandarin recordings in our <a href="apps.html#phrases">phrasebook</a> use the synthetic Chinese voice from <a href="https://github.com/myshell-ai/MeloTTS">MeloTTS</a>, generated locally with <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a>.</p>
             <p>The icons in the <a href="apps.html#downloads">app guide</a> come from each publisher’s Apple App Store listing. The guide links to the store pages used to check seller and developer names. Icons and names belong to their respective owners.</p>
             <p>Roots &amp; Routes is an independent cultural discovery project. The panoramic scenes, gallery images, dishes and family album are illustrations made with OpenAI ImageGen. The album depicts an imagined family. The city guide also uses the project’s original town image.</p>
             <p>The travel map uses simplified public-domain <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/">province boundaries</a> and <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/">regional outlines</a> from Natural Earth. The map is for exploring places. Boundaries follow the source’s conventions and city pins mark approximate centers. Use a navigation app for directions.</p>
@@ -76,13 +94,14 @@
     </main>
     <footer>
         <a class="head" href="../index.html" aria-label="Roots and Routes home">
-            <img class="brand-logo" src="../img/logo.png" alt="" />
+            <img loading="lazy" class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes</span>
         </a>
         <div class="footer-links">
             <a href="about.html">About</a>
             <a href="about.html#sources">Sources</a>
             <a href="about.html#credits">Credits</a>
+            <button type="button" class="offline-save" hidden>Save offline</button>
         </div>
         <small>© 2026 Roots &amp; Routes</small>
     </footer>

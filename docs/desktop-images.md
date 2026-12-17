@@ -4,7 +4,7 @@ The mobile and desktop layouts use the same illustrations, framed to fit each sc
 
 [Mobile preview](mobile-preview.jpg) · [Desktop preview](desktop-preview.jpg)
 
-The following prompts produced the JPEGs in [img/desktop](../img/desktop/). The image sheets were exported as individual tiles in reading order. The cloud, pin and speech bubble are separate hand-coded SVGs.
+The site serves WebP versions and uses the original JPEGs for social previews. The following prompts produced the JPEGs in [img/desktop](../img/desktop/). The image sheets were exported as individual tiles in reading order. The cloud, pin and speech bubble are separate hand-coded SVGs.
 
 ## Great Wall cover
 

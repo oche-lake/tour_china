@@ -1,6 +1,5 @@
 // The SVG and pins share map coordinates. Keep controls and labels in screen pixels.
-(() => {
-    const get = id => document.getElementById(id);
+function createMap({regions, subdivisions}) {
     const surface = document.querySelector('.map-surface');
     const panel = get('region-panel');
     const toggle = get('toggle-regions');
@@ -9,7 +8,7 @@
     const phone = matchMedia('(max-width: 560px)');
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const boundaries = get('boundaries');
-    const maxZoom = 400; // Small areas such as Macau need a much closer view.
+    const maxZoom = () => route ? 10000 : 400; // Small areas such as Macau need a much closer view.
     const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
     const normalize = text => text.toLowerCase().replace(/[’'\s-]/g, '');
 
@@ -35,12 +34,15 @@
         return el;
     }
 
-    get('map').hidden = false;
-    get('map-link').hidden = false;
+    const backdrop = surface.querySelector('image');
+    backdrop.setAttribute('href', backdrop.dataset.src);
+    document.querySelector('.map-layout').hidden = false;
+    document.querySelector('.map-load').hidden = true;
 
     const areas = regions.map(region => {
         const { name, zh, d } = region;
-        const city = cities.find(item => item.region === name);
+        const guides = cities.filter(item => item.region === name);
+        const city = guides[0];
         const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
         path.setAttribute('d', d);
         path.setAttribute('data-region', name);
@@ -57,33 +59,28 @@
         translation.lang = 'zh';
         translation.textContent = zh;
         row.append(translation);
-        const terms = [name, zh, city?.name, city?.zh].filter(Boolean).map(normalize);
+        const terms = [name, zh, ...guides.flatMap(guide => [guide.name, guide.zh])].map(normalize);
         if (name === 'Macau') terms.push('macao');
-        const area = { ...region, path, row, label, city, terms, box: path.getBBox() };
+        const area = { ...region, path, row, label, city, guides, terms, box: path.getBBox() };
         path.addEventListener('click', () => selectArea(area));
         return area;
     });
 
     const destinations = cities.map(city => {
-        const area = areas.find(item => item.city === city);
-        const cardLink = document.querySelector('[data-map-city="' + city.name + '"]');
-        if (cardLink) {
-            cardLink.hidden = false;
-            cardLink.addEventListener('click', () => selectArea(area));
-        }
-        const pin = button(document.querySelector('.city-map'), '', () => selectArea(area));
+        const area = areas.find(item => item.name === city.region);
+        const pin = button(document.querySelector('.city-map'), '', () => selectArea(area, city));
         const label = document.createElement('span');
         label.textContent = city.name;
         pin.append(label);
         pin.setAttribute('aria-label', city.name + ' city guide');
-        const link = button(document.querySelector('.city-links'), city.name, () => selectArea(area));
-        return { ...projectCity(city), pin, label, link, city };
+        return { ...projectCity(city), pin, label, city };
     });
     const extent = boundaries.getBBox();
     const overview = { x: extent.x + extent.width / 2, y: extent.y + extent.height / 2, zoom: 1 };
     let view = overview;
     let active = null;
     let localNames = [];
+    let route = null;
     let autoFit = true;
     let width, height, baseScale, animation;
 
@@ -91,7 +88,7 @@
         if (!area) return overview;
         const b = area.box;
         const scale = Math.min((width - 68) / b.width, (height - 76) / b.height);
-        return { x: b.x + b.width / 2, y: b.y + b.height / 2, zoom: clamp(scale / baseScale, 1, maxZoom) };
+        return { x: b.x + b.width / 2, y: b.y + b.height / 2, zoom: clamp(scale / baseScale, 1, maxZoom()) };
     }
 
     function position(element, x, y) {
@@ -110,16 +107,48 @@
             return x > 3 && x + w < width - 3 && y > 3 && y + h < height - 3 &&
                 !taken.some(r => x < r.right && x + w > r.x && y < r.bottom && y + h > r.y);
         }
+        // Stop numbers stay readable even when the day spans several cities.
+        if (route) {
+            for (const point of route.points) {
+                const x = toX(point), y = toY(point);
+                point.marker.hidden = x < 0 || y < 0 || x > width || y > height;
+                if (point.marker.hidden) continue;
+                const offset = [0, -31, 31, -62, 62, -93, 93].find(d => fits(x-15, y+d-15, 30, 30)) || 0;
+                point.screen = { x, y: y + offset };
+                position(point.marker, x, y + offset);
+                taken.push({ x:x-15, y:y+offset-15, right:x+15, bottom:y+offset+15 });
+            }
+            for (const point of route.points) {
+                if (point.marker.hidden) continue;
+                const {x, y} = point.screen;
+                const w = point.labelWidth;
+                const centered = clamp(x - w / 2, 6, width - w - 6);
+                const slots = [[centered, y + 18], [centered, y - 46], [x + 19, y - 14], [x - 19 - w, y - 14]];
+                const slot = slots.find(([a, b]) => fits(a, b, w, 28));
+                point.label.hidden = !slot;
+                if (!slot) continue;
+                const [a, b] = slot;
+                position(point.label, a - x + 12, b - y + 12);
+                taken.push({ x:a, y:b, right:a+w, bottom:b+28 });
+            }
+        }
+        const radius = phone.matches && view.zoom < 2 ? 8 : 11;
+        surface.classList.toggle('small-pins', radius === 8);
         for (const item of destinations) {
             const x = toX(item), y = toY(item);
-            item.pin.hidden = x < 0 || x > width || y < 0 || y > height;
+            item.pin.hidden = !!route || x < 0 || x > width || y < 0 || y > height;
             if (item.pin.hidden) continue;
-            position(item.pin, x, y);
-            taken.push({ x: x - 12, y: y - 28, right: x + 12, bottom: y });
+            // Stagger tightly grouped pins only enough to keep their hit targets separate.
+            const offsets = [[0,0], [-14,0], [14,0], [0,14], [0,-14], [17,11], [-17,-11],
+                [0,24], [0,-24], [24,0], [-24,0], [21,-18], [-21,18]];
+            const [dx,dy] = offsets.find(([a,b]) => fits(x+a-radius,y+b-radius*2,radius*2,radius*2)) || offsets[0];
+            item.screen = {x: x+dx, y: y+dy};
+            position(item.pin, x+dx, y+dy);
+            taken.push({ x:x+dx-radius, y:y+dy-radius*2, right:x+dx+radius, bottom:y+dy });
         }
         for (const item of destinations) {
             if (item.pin.hidden) continue;
-            const x = toX(item), y = toY(item), w = item.labelWidth;
+            const {x, y} = item.screen, w = item.labelWidth;
             const sides = [[x + 14, y - 24], [x - w - 14, y - 24]];
             if (item.city.name === 'Chengdu' || item.city.name === 'Xi’an') sides.reverse();
             const choices = [...sides, [x - w - 14, y - 34], [x - w / 2, y + 2], [x - w / 2, y - 52]];
@@ -163,8 +192,8 @@
         };
         const dx = width / 2 - view.x * scale, dy = height / 2 - view.y * scale;
         get('map-world').setAttribute('transform', 'translate(' + dx + ' ' + dy + ') scale(' + scale + ')');
-        get('zoom-level').textContent = Number(view.zoom.toFixed(1)) + '×';
-        get('zoom-in').disabled = view.zoom >= maxZoom;
+        get('zoom-level').textContent = route && view.zoom > 50 ? 'Stop order' : Number(view.zoom.toFixed(1)) + '×';
+        get('zoom-in').disabled = view.zoom >= maxZoom();
         get('zoom-out').disabled = view.zoom <= 1;
         drawLabels(scale);
     }
@@ -180,7 +209,7 @@
             item.label.hidden = false;
         }
         for (const item of items) item.labelWidth = item.label.offsetWidth + 3;
-        render(autoFit ? fit(active) : view);
+        render(autoFit ? fit(route || active) : view);
     }
 
     function flyTo(target) {
@@ -232,7 +261,7 @@
         localNames = [];
         if (!detail) return;
         for (const [x, y, name] of detail.places) {
-            if (name === area.city?.name) continue;
+            if (area.guides.some(guide => guide.name === name)) continue;
             const label = document.createElement('span');
             label.className = 'local-name';
             label.textContent = name;
@@ -242,7 +271,7 @@
         for (const place of localNames) place.labelWidth = place.label.offsetWidth + 5;
     }
 
-    function focusRegion(area) {
+    function focusRegion(area, city = area ? area.city : cities[0]) {
         active = area;
         setDivisions(area);
         for (const item of areas) {
@@ -250,21 +279,76 @@
             item.row.setAttribute('aria-pressed', String(item === area));
         }
         if (area && !panel.hidden) revealRow(area);
+        get('read-guide').textContent = area ? 'Explore ' + (city || area).name + ' ↓' : 'Browse city guides ↓';
         get('region-name').textContent = area ? area.name + ' · ' + area.zh : 'All regions';
-        const city = area ? area.city : cities[0];
         for (const item of destinations) {
             item.pin.setAttribute('aria-pressed', String(item.city === city));
-            item.link.setAttribute('aria-pressed', String(item.city === city));
         }
-        showGuide(area, city);
+        if (selected !== city) showGuide(area, city);
     }
-    function selectArea(area) {
+    function clearRoute() {
+        if (!route) return;
+        route.line.remove();
+        surface.classList.remove('routing');
+        get('read-guide').parentElement.hidden = false;
+        for (const point of route.points) point.marker.remove();
+        route = null;
+        get('route-key').hidden = true;
+    }
+    function showRoute({day, stops}) {
+        if (!stops.length) return;
+        clearRoute();
+        if (compact.matches) setPanel(false);
+        const city = stops[0].city;
+        const singleCity = stops.every(place => place.city === city);
+        focusRegion(singleCity ? areas.find(area => area.name === city.region) : null, city);
+        const points = stops.map((place, index) => {
+            const marker = document.createElement('span');
+            marker.className = 'route-number';
+            marker.textContent = index + 1;
+            marker.title = place.name;
+            marker.setAttribute('aria-hidden', 'true');
+            const label = document.createElement('span');
+            label.textContent = place.name;
+            marker.append(label);
+            surface.append(marker);
+            return { ...projectCity(place), marker, label, labelWidth: label.offsetWidth };
+        });
+        const line = document.createElementNS(boundaries.namespaceURI, 'polyline');
+        line.id = 'route-line';
+        line.setAttribute('points', points.map(p => p.x + ',' + p.y).join(' '));
+        get('map-world').append(line);
+        const box = line.getBBox();
+        // Pad a single point or closely spaced stops to keep some city context.
+        const padding = Math.max(points.length === 1 ? 90 : 6, Math.max(box.width, box.height) * .2);
+        box.x -= padding;
+        box.y -= padding;
+        box.width += 2 * padding;
+        box.height += 2 * padding;
+        route = { points, line, box };
+        surface.classList.add('routing');
+        get('read-guide').parentElement.hidden = true;
+        get('region-name').textContent = 'Day ' + day + (singleCity ? ' · ' + city.name : ' · Trip overview');
+        get('route-key').hidden = false;
+        get('route-key').querySelector('strong').textContent = 'Day ' + day + ' · ' +
+            stops.map((place, index) => (index + 1) + '. ' + place.name).join(' → ');
+        flyTo(fit(route));
+    }
+    document.addEventListener('tripchange', () => {
+        if (route) selectArea(active);
+    });
+    function selectArea(area, city) {
+        clearRoute();
+        if (area && !city && search.value) {
+            const query = normalize(search.value);
+            city = area.guides.find(guide => [guide.name, guide.zh].some(name => normalize(name).includes(query)));
+        }
         if (compact.matches) setPanel(false);
         if (!area || search.value) {
             search.value = '';
             filter();
         }
-        focusRegion(area);
+        focusRegion(area, city);
         flyTo(fit(area));
     }
     toggle.addEventListener('click', () => setPanel(panel.hidden));
@@ -286,17 +370,17 @@
     function move(factor, anchorX = width / 2, anchorY = height / 2, dx = 0, dy = 0) {
         cancelAnimationFrame(animation);
         autoFit = false;
-        const zoom = clamp(view.zoom * factor, 1, maxZoom);
+        const zoom = clamp(view.zoom * factor, 1, maxZoom());
         const scale = baseScale * zoom;
         const change = 1 / (baseScale * view.zoom) - 1 / scale;
         // Wheel and pinch gestures can zoom directly into a province without a click.
-        if (zoom === 1 && active) {
+        if (!route && zoom === 1 && active) {
             focusRegion(null);
-        } else if (zoom >= 1.5 && factor > 1) {
-            const point = new DOMPoint(
-                view.x + (anchorX - width / 2) / (baseScale * view.zoom),
-                view.y + (anchorY - height / 2) / (baseScale * view.zoom)
-            );
+        } else if (!route && zoom >= 1.5 && factor > 1) {
+            // Older SVG implementations require an SVGPoint for isPointInFill.
+            const point = boundaries.ownerSVGElement.createSVGPoint();
+            point.x = view.x + (anchorX - width / 2) / (baseScale * view.zoom);
+            point.y = view.y + (anchorY - height / 2) / (baseScale * view.zoom);
             const area = areas.find(item => item.path.isPointInFill(point));
             if (area && area !== active && zoom >= fit(area).zoom * .4) focusRegion(area);
         }
@@ -363,6 +447,70 @@
 
     setPanel(!compact.matches);
     resize();
-    selectArea(null);
     new ResizeObserver(resize).observe(surface);
+    return { showRoute, locate: city => selectArea(areas.find(area => area.name === city?.region) || null, city) };
+}
+
+// Keep the geometry off the critical path. File previews can use the original scripts.
+async function loadGeometry() {
+    if (location.protocol !== 'file:' && 'DecompressionStream' in window) {
+        const response = await fetch('../data/map.json.gz');
+        if (!response.ok) throw new Error('Map request failed');
+        // Some hosts supply Content-Encoding and the browser decodes before fetch resolves.
+        const bytes = new Uint8Array(await response.arrayBuffer());
+        if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(bytes));
+        const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+        return new Response(stream).json();
+    }
+    await Promise.all(['regions', 'subdivisions'].map(name => new Promise((resolve, reject) => {
+        if ((name === 'regions' && typeof regions !== 'undefined') ||
+            (name === 'subdivisions' && typeof subdivisions !== 'undefined')) return resolve();
+        const script = document.createElement('script');
+        script.src = '../js/' + name + '.js';
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.append(script);
+    })));
+    return { regions, subdivisions };
+}
+
+(() => {
+    let map, loading;
+    const requested = new URLSearchParams(location.search).get('city');
+    const initial = cities.find(city => city.id === requested);
+    showGuide(null, initial || cities[0]);
+    get('map-content').hidden = get('map-link').hidden = false;
+
+    async function openMap(city, plan = false) {
+        get('map').scrollIntoView();
+        get('open-map').disabled = true;
+        get('map-message').textContent = 'Loading map…';
+        try {
+            if (!loading) loading = loadGeometry().then(createMap);
+            map = await loading;
+        } catch (error) {
+            console.warn(error);
+            loading = null;
+            get('map-message').textContent = 'Couldn’t load the map. Try again with a connection or use the city guides below.';
+            get('open-map').disabled = false;
+            return;
+        }
+        if (plan) map.showRoute(trip.route());
+        else map.locate(city);
+        get('map').scrollIntoView();
+    }
+
+    cityPicker.onchange = () => {
+        const city = cities.find(item => item.id === cityPicker.value);
+        if (map) map.locate(city);
+        else showGuide(null, city);
+    };
+    get('map-link').onclick = get('open-map').onclick = () => openMap();
+    get('show-route').onclick = () => openMap(null, true);
+    get('locate-city').onclick = () => openMap(selected);
+    document.querySelectorAll('[data-map-city]').forEach(link => {
+        link.hidden = false;
+        link.onclick = () => openMap(cities.find(city => city.name === link.dataset.mapCity));
+    });
+    if (location.hash === '#map') openMap(initial);
 })();
