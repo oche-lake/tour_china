@@ -12,7 +12,9 @@ On screens at least 1100px wide, the map and guide appear side by side above the
 
 ## Explore a period
 
-[History](html/history.html) covers about 5,000 years in 12 chapters, 94 selectable entries and 300 events. Open [Three Kingdoms](html/history.html#era-three-kingdoms) to compare Wei, Shu Han and Wu, or use the bilingual search to find a period or ruler. The maps show broad areas of rule across time. They are original schematics, and the accompanying text explains which campaigns led to lasting changes.
+[Ancient History](html/history.html) follows 20 periods from the origins of civilization to the Qing before 1840. The timeline includes 60 ruler entries, 98 events and 20 maps. Six periods also have estimates of peak area with notes on how the estimates differ.
+
+Choose **EN**, **中文** or **EN+中** to read in English, Chinese or both. Search in either language for a dynasty, ruler, region or event. Try [Three Kingdoms](html/history.html#era-three-kingdoms) to compare Wei, Shu Han and Wu, or search for Zheng He or 郑和. With JavaScript disabled, the complete English timeline and map links remain available. [Modern History](modern-history.html) continues from 1840 in a separate reader.
 
 [Desktop preview](docs/history-desktop.jpg) · [Mobile preview](docs/history-mobile.jpg) · [History data notes](docs/history-data.md)
 
@@ -27,7 +29,7 @@ On screens at least 1100px wide, the map and guide appear side by side above the
 
 ## Take the guide offline
 
-On HTTPS or localhost, choose **Save offline** in the footer, checklist or trip planner. Wait for **Saved offline ✓** before disconnecting. The download is about 5.9 MB and includes all eight pages, the map, illustrations, app icons, fonts and audio. The browser can install the site from its menu or add it to the Home Screen. External searches, app stores and linked sources still need a connection.
+On HTTPS or localhost, choose **Save offline** in the footer, checklist or trip planner. Wait for **Saved offline ✓** before disconnecting. The offline copy includes all nine pages, both languages of Ancient History, the maps, illustrations, app icons, fonts and audio. The browser can install the site from its menu or add it to the Home Screen. External searches, app stores and linked sources still need a connection.
 
 Trips and checklist progress stay in the current browser’s local storage. Offline files live in Cache Storage. Clearing site data removes both. There is no account, analytics service, API key or server database.
 
@@ -46,7 +48,8 @@ Visit [localhost](http://127.0.0.1:8000/). Opening `index.html` directly also su
 ## Edit and publish
 
 - [data/cities.json](data/cities.json) contains the array of city guides and attractions. Keep IDs stable so saved trips survive updates. See the [travel editing notes](docs/travel-data.md).
-- [data/history.json](data/history.json) contains the chronology, historical map data and sources. Periods link to travel guides by city ID. See the [history editing notes](docs/history-data.md).
+- [data/history.json](data/history.json) contains the ordered `dynasties` array with `territory`, `emperors` and `core_events`. Each source field displayed in the timeline has a parallel `_en` field. Match the original `dynasty` and `period` strings exactly to [data/history-maps.json](data/history-maps.json) for map labels and optional `area_km2` estimates.
+- [data/glossary.json](data/glossary.json) lists standard English names and pinyin for 60 Chinese terms. See the [history editing notes](docs/history-data.md) for the complete schema and translation checks. [data/modern_history.json](data/modern_history.json) supplies the separate modern reader.
 
 After editing site files, run the standard-library Python build and checks from the project root.
 
@@ -55,9 +58,9 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-The build generates the linked periods and maps in `html/history.html`, refreshes the embedded data and no-JavaScript sections in `html/travel.html`, compresses the two local map datasets into `data/map.json.gz` and versions the service worker’s file list in `offline-assets.js`. Keep the generated files with the website when publishing. The wide layout loads the boundaries as the map comes into view. Smaller screens load them on demand. Saving offline also downloads them. Older browsers and file previews use the original scripts.
+The build uses Node.js to run `js/history.js` and generate the bilingual timeline in `html/history.html`. It refreshes the local data and no-JavaScript sections in `modern-history.html` and `html/travel.html`, compresses the two travel map datasets into `data/map.json.gz` and versions the service worker’s file list in `offline-assets.js`. Keep the generated files with the website when publishing.
 
-Serve the repository root as a static site. Page links, the manifest and service worker use relative paths. Canonical and social preview URLs assume [the project’s GitHub Pages address](https://oche-lake.github.io/tour_china/). Change those URLs in the eight HTML files if hosting elsewhere.
+Serve the repository root as a static site. Page links, the manifest and service worker use relative paths. Canonical and social preview URLs assume [the project’s GitHub Pages address](https://oche-lake.github.io/tour_china/). Change those URLs in the nine HTML files if hosting elsewhere.
 
 To check a release, open Travel in a fresh browser profile, select a region by name, plan two days and reload. Save offline, turn off networking and reopen a city link such as `html/travel.html?city=chengdu#map`. Confirm the route, driver card, checklist and audio still work.
 

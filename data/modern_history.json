@@ -1,742 +1,1213 @@
 {
   "title": "中国近现代史（1840—今）",
+  "title_en": "Modern Chinese History (1840–Present)",
   "scope": "从1840年鸦片战争到1949年新中国成立，并延伸到中华人民共和国时期的“两弹一星”等科技成就；以中国主流教材叙事为主线，覆盖重要战争、起义、条约、领导人、关键事件、重要人物与科学家，并贯穿家国情怀。",
+  "scope_en": "Drawing on mainstream Chinese textbooks, this account traces China’s history from the Opium War in 1840 to the founding of New China in 1949. It also covers scientific and technological achievements of the People’s Republic of China, including “Two Bombs, One Satellite.” It explores major wars, uprisings, treaties and key events, and introduces leaders, other prominent figures and scientists. Devotion to family and country is a recurring theme.",
   "reference_date": "2026-12-17",
+  "reference_date_en": "December 17, 2026",
   "alive_rule": "人物是否在世由 death 字段判断：death 为 null 表示截至 reference_date 仍健在（以最新公开资料为准）；不要另设冗余的 alive 字段。",
+  "alive_rule_en": "The death field determines whether a person is living. A null value means the person was still alive as of reference_date, according to the latest public information. Do not add a redundant alive field.",
   "timeline_note": "periods 按主题分期而非严格时序排列；“土地革命与长征”（1927—1937）与“抗日战争”（1931—1945）在1931—1937年间时间重叠，二者均带 overlaps:true，建议时间轴以重叠区间而非顺序展示。",
+  "timeline_note_en": "The periods are organized by theme and can overlap in time. “Agrarian Revolution and the Long March” (1927–1937) and “War of Resistance Against Japanese Aggression” (1931–1945) overlap from 1931 to 1937. Both carry the flag overlaps:true. The timeline should show their dates as overlapping intervals.",
   "territory_note": "台湾、香港、澳门及南海诸岛自古以来都是中国领土不可分割的一部分；本数据中《马关条约》割台、台湾人民反割台斗争、1945年台湾光复等均为真实历史记录。",
+  "territory_note_en": "Taiwan, Hong Kong, Macao and the islands of the South China Sea have been inseparable parts of Chinese territory since ancient times. The cession of Taiwan under the Treaty of Shimonoseki, the resistance of the people of Taiwan to the cession and the recovery of Taiwan in 1945 are all historical events recorded in this dataset.",
   "periods": [
     {
       "period": "列强入侵与民族危机",
+      "period_en": "Foreign Invasions and National Crisis",
       "period_years": "1840—1901",
+      "period_years_en": "1840–1901",
+      "summary": "列强通过战争迫使清政府签订一系列不平等条约。",
+      "summary_en": "Foreign powers waged wars that forced the Qing government to sign a series of unequal treaties.",
       "overview": "从鸦片战争到八国联军侵华，列强发动五次大规模侵华战争，逼迫清政府签订一系列不平等条约，中国一步步沦为半殖民地半封建社会。",
+      "overview_en": "From the Opium War to the invasion by the Eight-Nation Alliance, foreign powers launched five major wars against China and forced the Qing government to sign a series of unequal treaties. China gradually became a semicolonial, semifeudal society.",
       "wars": [
         {
           "name": "第一次鸦片战争",
+          "name_en": "First Opium War",
           "years": "1840—1842",
+          "years_en": "1840–1842",
           "parties": "英国 vs 清王朝",
+          "parties_en": "Britain vs. the Qing dynasty",
           "result": "清政府战败，签订《南京条约》",
-          "description": "英国为打开中国市场、扭转贸易逆差，以虎门销烟为借口发动侵略战争，用炮火轰开中国大门，标志中国近代史开端。"
+          "result_en": "The Qing government was defeated and signed the Treaty of Nanjing.",
+          "description": "英国为打开中国市场、扭转贸易逆差，以虎门销烟为借口发动侵略战争，用炮火轰开中国大门，标志中国近代史开端。",
+          "description_en": "Britain sought to open the Chinese market and reverse its trade deficit. Using the destruction of opium at Humen as a pretext, it launched a war of aggression and forced China’s doors open with cannon fire. This marked the beginning of modern Chinese history."
         },
         {
           "name": "第二次鸦片战争",
+          "name_en": "Second Opium War",
           "years": "1856—1860",
+          "years_en": "1856–1860",
           "parties": "英法联军 vs 清王朝（美、俄为帮凶）",
+          "parties_en": "British and French forces vs. the Qing dynasty, with the United States and Russia aiding the invaders",
           "result": "签订《天津条约》《北京条约》，火烧圆明园",
-          "description": "列强为进一步打开中国市场、扩大侵略权益而发动的侵略战争，英法联军劫掠并焚毁圆明园，沙俄趁机割占东北、西北150多万平方公里领土。"
+          "result_en": "The Treaties of Tianjin and the Convention of Beijing were signed. The Old Summer Palace was burned.",
+          "description": "列强为进一步打开中国市场、扩大侵略权益而发动的侵略战争，英法联军劫掠并焚毁圆明园，沙俄趁机割占东北、西北150多万平方公里领土。",
+          "description_en": "Foreign powers launched the war to open more of China’s market and expand the privileges they had gained by force. British and French troops looted and burned the Old Summer Palace. Tsarist Russia took the opportunity to seize more than 1.5 million km² of territory in the northeast and northwest."
         },
         {
           "name": "中法战争",
+          "name_en": "Sino-French War",
           "years": "1883—1885",
+          "years_en": "1883–1885",
           "parties": "法国 vs 清王朝",
+          "parties_en": "France vs. the Qing dynasty",
           "result": "清军取得镇南关大捷，却“乘胜即收”签订《中法新约》",
-          "description": "法国侵略越南进而入侵中国西南边疆，老将冯子材取得镇南关大捷，但清政府在胜利形势下与法国议和，“中国不败而败，法国不胜而胜”。"
+          "result_en": "Qing forces won a major victory at Zhennan Pass, but the government “stopped at victory” and signed the new Sino-French treaty.",
+          "description": "法国侵略越南进而入侵中国西南边疆，老将冯子材取得镇南关大捷，但清政府在胜利形势下与法国议和，“中国不败而败，法国不胜而胜”。",
+          "description_en": "France invaded Vietnam and then China’s southwestern frontier. The veteran general Feng Zicai won a major victory at Zhennan Pass, but the Qing government negotiated peace with France while in a position of strength. “China lost without being defeated, and France won without a victory.”"
         },
         {
           "name": "甲午中日战争",
+          "name_en": "First Sino-Japanese War",
           "years": "1894—1895",
+          "years_en": "1894–1895",
           "parties": "日本 vs 清王朝",
+          "parties_en": "Japan vs. the Qing dynasty",
           "result": "清政府战败，签订《马关条约》，北洋舰队全军覆没",
-          "description": "日本明治维新后蓄意侵华，黄海海战中邓世昌率致远舰壮烈殉国，威海卫战役后北洋舰队全军覆没，标志洋务运动破产，大大加深了中国的半殖民地化程度。"
+          "result_en": "The Qing government was defeated and signed the Treaty of Shimonoseki. The entire Beiyang Fleet was lost.",
+          "description": "日本明治维新后蓄意侵华，黄海海战中邓世昌率致远舰壮烈殉国，威海卫战役后北洋舰队全军覆没，标志洋务运动破产，大大加深了中国的半殖民地化程度。",
+          "description_en": "After the Meiji Restoration, Japan deliberately set out to invade China. Deng Shichang died for his country commanding the Zhiyuan in the Battle of the Yellow Sea. The Beiyang Fleet was destroyed after the Battle of Weihaiwei. This marked the failure of the Self-Strengthening Movement and greatly deepened China’s semicolonial status."
         },
         {
           "name": "八国联军侵华战争",
+          "name_en": "Invasion by the Eight-Nation Alliance",
           "years": "1900—1901",
+          "years_en": "1900–1901",
           "parties": "英、美、俄、日、法、德、意、奥八国 vs 清王朝",
+          "parties_en": "Britain, the United States, Russia, Japan, France, Germany, Italy and Austria vs. the Qing dynasty",
           "result": "八国联军攻陷北京，签订《辛丑条约》",
-          "description": "列强以镇压义和团为名联合侵华，攻占北京，迫使清政府签订《辛丑条约》，中国完全沦为半殖民地半封建社会。"
+          "result_en": "The alliance captured Beijing and the Boxer Protocol was signed.",
+          "description": "列强以镇压义和团为名联合侵华，攻占北京，迫使清政府签订《辛丑条约》，中国完全沦为半殖民地半封建社会。",
+          "description_en": "Under the pretext of suppressing the Boxers, the powers jointly invaded China, captured Beijing and forced the Qing government to sign the Boxer Protocol. China became a fully semicolonial, semifeudal society."
         }
       ],
       "treaties": [
         {
           "name": "《南京条约》",
+          "name_en": "Treaty of Nanjing",
           "date": "1842年8月",
+          "date_en": "August 1842",
           "content": [
             "割让香港岛",
             "赔款2100万银元",
             "开放广州、厦门、福州、宁波、上海五口通商",
             "协定关税"
           ],
-          "impact": "中国近代第一个不平等条约，中国开始沦为半殖民地半封建社会"
+          "content_en": [
+            "Cede Hong Kong Island",
+            "Pay an indemnity of 21 million silver dollars",
+            "Open Guangzhou, Xiamen, Fuzhou, Ningbo and Shanghai to trade",
+            "Set tariffs by mutual agreement"
+          ],
+          "impact": "中国近代第一个不平等条约，中国开始沦为半殖民地半封建社会",
+          "impact_en": "The first unequal treaty in modern Chinese history. China began its transition to a semicolonial, semifeudal society."
         },
         {
           "name": "《天津条约》",
+          "name_en": "Treaties of Tianjin",
           "date": "1858年",
+          "date_en": "1858",
           "content": [
             "增开十处通商口岸",
             "外国公使进驻北京",
             "外国军舰可在长江口岸自由航行"
           ],
-          "impact": "进一步破坏中国主权"
+          "content_en": [
+            "Open ten additional treaty ports",
+            "Allow foreign ministers to reside in Beijing",
+            "Allow foreign warships to navigate freely at ports on the Yangtze River"
+          ],
+          "impact": "进一步破坏中国主权",
+          "impact_en": "China’s sovereignty was further undermined."
         },
         {
           "name": "《北京条约》",
+          "name_en": "Convention of Beijing",
           "date": "1860年",
+          "date_en": "1860",
           "content": [
             "增开天津为商埠",
             "割九龙司地方一区给英国",
             "大幅增加赔款"
           ],
-          "impact": "中国半殖民地化程度进一步加深"
+          "content_en": [
+            "Open Tianjin to trade",
+            "Cede part of the Kowloon district to Britain",
+            "Substantially increase the indemnities"
+          ],
+          "impact": "中国半殖民地化程度进一步加深",
+          "impact_en": "China’s semicolonial status deepened further."
         },
         {
           "name": "《瑷珲条约》《北京条约》（中俄）",
+          "name_en": "Treaty of Aigun and Convention of Beijing (China and Russia)",
           "date": "1858—1860年",
+          "date_en": "1858–1860",
           "content": [
             "沙俄割占中国东北、西北共150多万平方公里领土"
           ],
-          "impact": "沙俄成为近代侵占中国领土最多的国家"
+          "content_en": [
+            "Tsarist Russia seized more than 1.5 million km² of Chinese territory in the northeast and northwest."
+          ],
+          "impact": "沙俄成为近代侵占中国领土最多的国家",
+          "impact_en": "Tsarist Russia seized more Chinese territory than any other country in modern times."
         },
         {
           "name": "《马关条约》",
+          "name_en": "Treaty of Shimonoseki",
           "date": "1895年4月",
+          "date_en": "April 1895",
           "content": [
             "割辽东半岛、台湾全岛及澎湖列岛",
             "赔款2亿两白银",
             "增开沙市、重庆、苏州、杭州",
             "允许日本在通商口岸开设工厂"
           ],
-          "impact": "大大加深了中国的半殖民地化程度，引发列强瓜分中国狂潮"
+          "content_en": [
+            "Cede the Liaodong Peninsula, the entire island of Taiwan and the Penghu Islands",
+            "Pay an indemnity of 200 million taels of silver",
+            "Open Shashi, Chongqing, Suzhou and Hangzhou to trade",
+            "Allow Japan to establish factories at treaty ports"
+          ],
+          "impact": "大大加深了中国的半殖民地化程度，引发列强瓜分中国狂潮",
+          "impact_en": "The treaty greatly deepened China’s semicolonial status and set off a scramble among the powers to partition China."
         },
         {
           "name": "《辛丑条约》",
+          "name_en": "Boxer Protocol",
           "date": "1901年9月",
+          "date_en": "September 1901",
           "content": [
             "赔款4.5亿两白银，本息合计9.8亿两",
             "划定北京东交民巷为使馆界",
             "拆毁大沽炮台",
             "严禁中国人民参加反帝活动"
           ],
-          "impact": "中国完全沦为半殖民地半封建社会，清政府成为“洋人的朝廷”"
+          "content_en": [
+            "Pay 450 million taels of silver in indemnities, totaling 980 million taels with interest",
+            "Designate Dongjiaomin Lane in Beijing as the Legation Quarter",
+            "Demolish the Dagu Forts",
+            "Strictly prohibit Chinese people from participating in anti-imperialist activities"
+          ],
+          "impact": "中国完全沦为半殖民地半封建社会，清政府成为“洋人的朝廷”",
+          "impact_en": "China became a fully semicolonial, semifeudal society, and the Qing government became “the foreigners’ court.”"
         }
       ],
       "uprisings": [
         {
           "name": "台湾人民反割台斗争",
+          "name_en": "Resistance in Taiwan to the cession of the island",
           "years": "1895年",
+          "years_en": "1895",
           "leader": "刘永福、徐骧等",
+          "leader_en": "Liu Yongfu, Xu Xiang and others",
           "result": "失败",
-          "description": "台湾自古以来就是中国领土不可分割的一部分。《马关条约》割台后，台湾人民奋起反抗，“愿人人战死而失台，决不愿拱手而让台”，以血肉之躯保卫祖国疆土。"
+          "result_en": "Defeated",
+          "description": "台湾自古以来就是中国领土不可分割的一部分。《马关条约》割台后，台湾人民奋起反抗，“愿人人战死而失台，决不愿拱手而让台”，以血肉之躯保卫祖国疆土。",
+          "description_en": "Taiwan has been an inseparable part of Chinese territory since ancient times. After the Treaty of Shimonoseki ceded Taiwan, its people rose in resistance. “We would rather lose Taiwan after every one of us dies in battle than hand it over without a fight.” They defended their homeland with their lives."
         }
       ],
       "leaders": [
         {
           "name": "林则徐",
+          "name_en": "Lin Zexu",
           "role": "禁烟钦差大臣",
+          "role_en": "Imperial commissioner for the suppression of opium",
           "years": "1785—1850",
-          "note": "虎门销烟，近代中国睁眼看世界的第一人"
+          "years_en": "1785–1850",
+          "note": "虎门销烟，近代中国睁眼看世界的第一人",
+          "note_en": "He destroyed opium at Humen and was the first person in modern China to open his eyes to the world."
         },
         {
           "name": "关天培",
+          "name_en": "Guan Tianpei",
           "role": "广东水师提督",
+          "role_en": "Commander of the Guangdong navy",
           "years": "1781—1841",
-          "note": "虎门之战壮烈殉国"
+          "years_en": "1781–1841",
+          "note": "虎门之战壮烈殉国",
+          "note_en": "He died heroically for his country at the Battle of Humen."
         },
         {
           "name": "陈化成",
+          "name_en": "Chen Huacheng",
           "role": "江南提督",
+          "role_en": "Military commander of Jiangnan",
           "years": "1776—1842",
-          "note": "吴淞之战壮烈殉国"
+          "years_en": "1776–1842",
+          "note": "吴淞之战壮烈殉国",
+          "note_en": "He died heroically for his country at the Battle of Wusong."
         },
         {
           "name": "邓世昌",
+          "name_en": "Deng Shichang",
           "role": "致远舰管带",
+          "role_en": "Captain of the Zhiyuan",
           "years": "1849—1894",
-          "note": "黄海海战中与舰同沉，以身殉国"
+          "years_en": "1849–1894",
+          "note": "黄海海战中与舰同沉，以身殉国",
+          "note_en": "He went down with his ship in the Battle of the Yellow Sea, giving his life for his country."
         },
         {
           "name": "冯子材",
+          "name_en": "Feng Zicai",
           "role": "清军老将",
+          "role_en": "Veteran Qing general",
           "years": "1818—1903",
-          "note": "镇南关大捷，扭转中法战局"
+          "years_en": "1818–1903",
+          "note": "镇南关大捷，扭转中法战局",
+          "note_en": "His victory at Zhennan Pass turned the tide of the Sino-French War."
         }
       ],
       "key_events": [
         {
           "event": "虎门销烟",
+          "event_en": "Destruction of opium at Humen",
           "date": "1839年6月",
-          "description": "林则徐在虎门海滩销毁鸦片2万多箱，显示中国人民反抗外来侵略的坚强意志，成为鸦片战争的导火线"
+          "date_en": "June 1839",
+          "description": "林则徐在虎门海滩销毁鸦片2万多箱，显示中国人民反抗外来侵略的坚强意志，成为鸦片战争的导火线",
+          "description_en": "Lin Zexu destroyed more than 20,000 chests of opium on the beach at Humen. This demonstrated the Chinese people’s determination to resist foreign aggression and became the immediate cause of the Opium War."
         },
         {
           "event": "《海国图志》与“师夷长技以制夷”",
+          "event_en": "Illustrated Treatise on the Maritime Kingdoms and “Learn the foreigners’ superior techniques to control the foreigners”",
           "date": "1843年",
-          "description": "魏源编写《海国图志》，提出学习外国先进技术以抵御侵略，是近代最早向西方学习的呼声"
+          "date_en": "1843",
+          "description": "魏源编写《海国图志》，提出学习外国先进技术以抵御侵略，是近代最早向西方学习的呼声",
+          "description_en": "Wei Yuan compiled the Illustrated Treatise on the Maritime Kingdoms and proposed learning advanced foreign technologies to resist aggression. This was modern China’s earliest call to learn from the West."
         },
         {
           "event": "火烧圆明园",
+          "event_en": "Burning of the Old Summer Palace",
           "date": "1860年10月",
-          "description": "英法联军劫掠并焚毁“万园之园”圆明园，是列强破坏人类文明的暴行，深刻教训是“落后就要挨打”"
+          "date_en": "October 1860",
+          "description": "英法联军劫掠并焚毁“万园之园”圆明园，是列强破坏人类文明的暴行，深刻教训是“落后就要挨打”",
+          "description_en": "British and French troops looted and burned the Old Summer Palace, the “garden of gardens.” This act of destruction against human civilization carried a painful lesson. “Those who fall behind will be beaten.”"
         },
         {
           "event": "瓜分中国的狂潮",
+          "event_en": "The scramble to partition China",
           "date": "19世纪末",
-          "description": "甲午战后列强强租港湾、划分势力范围，民族危机空前加深，激起救亡图存的强烈要求"
+          "date_en": "Late 19th century",
+          "description": "甲午战后列强强租港湾、划分势力范围，民族危机空前加深，激起救亡图存的强烈要求",
+          "description_en": "After the First Sino-Japanese War, foreign powers forced China to lease ports and bays and carved out spheres of influence. The national crisis reached unprecedented depths, prompting urgent calls to save the country from extinction."
         }
       ]
     },
     {
       "period": "抗争与探索：旧民主主义革命",
+      "period_en": "Resistance and Exploration in the Old Democratic Revolution",
       "period_years": "1851—1911",
+      "period_years_en": "1851–1911",
+      "summary": "各方探索救国道路，辛亥革命最终推翻了帝制。",
+      "summary_en": "As different groups sought ways to save the country, the Revolution of 1911 brought imperial rule to an end.",
       "overview": "从农民阶级、地主阶级洋务派到资产阶级维新派、革命派，各阶级轮番探索救亡之路，一路失败一路奋起，最终由辛亥革命推翻两千多年君主专制。",
+      "overview_en": "Peasants, advocates of self-strengthening from the landowning class, bourgeois reformers and revolutionaries took turns seeking a way to save the country. Each setback brought renewed efforts. The Revolution of 1911 ultimately overthrew more than two millennia of autocratic monarchy.",
       "wars": [
         {
           "name": "护国战争",
+          "name_en": "National Protection War",
           "years": "1915—1916",
+          "years_en": "1915–1916",
           "parties": "护国军 vs 袁世凯北洋军",
+          "parties_en": "National Protection Army vs. Yuan Shikai’s Beiyang Army",
           "result": "袁世凯复辟帝制失败",
-          "description": "袁世凯称帝遭全国反对，蔡锷、李烈钧等组织护国军讨袁，袁世凯被迫取消帝制，忧惧而死。"
+          "result_en": "Yuan Shikai’s attempt to restore the monarchy failed.",
+          "description": "袁世凯称帝遭全国反对，蔡锷、李烈钧等组织护国军讨袁，袁世凯被迫取消帝制，忧惧而死。",
+          "description_en": "Yuan Shikai’s proclamation of himself as emperor met nationwide opposition. Cai E, Li Liejun and others organized the National Protection Army against him. Forced to abolish the monarchy, he died of anxiety and fear."
         }
       ],
       "treaties": [],
       "uprisings": [
         {
           "name": "太平天国运动",
+          "name_en": "Taiping Rebellion",
           "years": "1851—1864",
+          "years_en": "1851–1864",
           "leader": "洪秀全",
+          "leader_en": "Hong Xiuquan",
           "result": "天京陷落，失败",
-          "description": "中国历史上规模最大的农民起义，沉重打击清王朝和外国侵略势力，但农民阶级的局限性决定其不能领导革命胜利。"
+          "result_en": "Defeated with the fall of Tianjing",
+          "description": "中国历史上规模最大的农民起义，沉重打击清王朝和外国侵略势力，但农民阶级的局限性决定其不能领导革命胜利。",
+          "description_en": "The largest peasant uprising in Chinese history dealt a heavy blow to the Qing dynasty and foreign invaders. The limitations of the peasant class, however, prevented it from leading the revolution to victory."
         },
         {
           "name": "捻军起义",
+          "name_en": "Nian Rebellion",
           "years": "1850s—1860s",
+          "years_en": "1850s–1860s",
           "leader": "张乐行等",
+          "leader_en": "Zhang Lexing and others",
           "result": "失败",
-          "description": "北方最重要的农民武装，长期转战河南、安徽、山东等地，后与太平军余部结合。"
+          "result_en": "Defeated",
+          "description": "北方最重要的农民武装，长期转战河南、安徽、山东等地，后与太平军余部结合。",
+          "description_en": "The most important armed peasant force in the north fought for years across Henan, Anhui, Shandong and other regions. It later joined forces with the remnants of the Taiping army."
         },
         {
           "name": "上海小刀会起义",
+          "name_en": "Shanghai Small Swords Society Uprising",
           "years": "1853—1855",
+          "years_en": "1853–1855",
           "leader": "刘丽川",
+          "leader_en": "Liu Lichuan",
           "result": "失败",
-          "description": "响应太平天国，坚守上海县城一年半，被中外反动势力联合镇压。"
+          "result_en": "Defeated",
+          "description": "响应太平天国，坚守上海县城一年半，被中外反动势力联合镇压。",
+          "description_en": "Responding to the Taiping Rebellion, the insurgents held the county seat of Shanghai for a year and a half before Chinese and foreign reactionary forces jointly suppressed them."
         },
         {
           "name": "义和团运动",
+          "name_en": "Boxer Movement",
           "years": "1899—1901",
+          "years_en": "1899–1901",
           "leader": "各地首领",
+          "leader_en": "Local leaders",
           "result": "被中外反动势力联合绞杀",
-          "description": "农民阶级反帝爱国运动，口号“扶清灭洋”，沉重打击帝国主义，粉碎了列强瓜分中国的企图。"
+          "result_en": "Crushed by Chinese and foreign reactionary forces",
+          "description": "农民阶级反帝爱国运动，口号“扶清灭洋”，沉重打击帝国主义，粉碎了列强瓜分中国的企图。",
+          "description_en": "This patriotic, anti-imperialist peasant movement rallied under the slogan “Support the Qing, destroy the foreigners.” It dealt a heavy blow to imperialism and thwarted the powers’ plans to partition China."
         },
         {
           "name": "萍浏醴起义",
+          "name_en": "Pingxiang–Liuyang–Liling Uprising",
           "years": "1906年",
+          "years_en": "1906",
           "leader": "同盟会领导",
+          "leader_en": "Led by the Tongmenghui",
           "result": "失败",
-          "description": "同盟会成立后领导的第一次较大规模武装起义。"
+          "result_en": "Defeated",
+          "description": "同盟会成立后领导的第一次较大规模武装起义。",
+          "description_en": "This was the first sizable armed uprising led by the Tongmenghui after its founding."
         },
         {
           "name": "黄花岗起义",
+          "name_en": "Huanghuagang Uprising",
           "years": "1911年4月",
+          "years_en": "April 1911",
           "leader": "黄兴",
+          "leader_en": "Huang Xing",
           "result": "失败，七十二烈士",
-          "description": "革命党人在广州的武装起义，七十二烈士壮烈牺牲，沉重打击了清王朝统治。"
+          "result_en": "Defeated, with 72 martyrs",
+          "description": "革命党人在广州的武装起义，七十二烈士壮烈牺牲，沉重打击了清王朝统治。",
+          "description_en": "Revolutionaries launched an armed uprising in Guangzhou. The 72 martyrs gave their lives, and the uprising dealt a heavy blow to Qing rule."
         },
         {
           "name": "武昌起义",
+          "name_en": "Wuchang Uprising",
           "years": "1911年10月10日",
+          "years_en": "October 10, 1911",
           "leader": "革命党人",
+          "leader_en": "Revolutionaries",
           "result": "成功，辛亥革命爆发",
-          "description": "打响了辛亥革命的第一枪，此后各省纷纷响应独立，清朝统治土崩瓦解。"
+          "result_en": "Succeeded and set off the Revolution of 1911",
+          "description": "打响了辛亥革命的第一枪，此后各省纷纷响应独立，清朝统治土崩瓦解。",
+          "description_en": "The uprising fired the first shot of the Revolution of 1911. One province after another responded by declaring independence, and Qing rule collapsed."
         }
       ],
       "leaders": [
         {
           "name": "洪秀全",
+          "name_en": "Hong Xiuquan",
           "role": "太平天国天王",
+          "role_en": "Heavenly King of the Taiping Heavenly Kingdom",
           "years": "1814—1864",
-          "note": "创立拜上帝会，领导金田起义，1853年定都天京"
+          "years_en": "1814–1864",
+          "note": "创立拜上帝会，领导金田起义，1853年定都天京",
+          "note_en": "He founded the God Worshipping Society, led the Jintian Uprising and made Tianjing his capital in 1853."
         },
         {
           "name": "曾国藩",
+          "name_en": "Zeng Guofan",
           "role": "湘军统帅、洋务派",
+          "role_en": "Commander of the Xiang Army and advocate of self-strengthening",
           "years": "1811—1872",
-          "note": "创办安庆内军械所，镇压太平天国"
+          "years_en": "1811–1872",
+          "note": "创办安庆内军械所，镇压太平天国",
+          "note_en": "He founded the Anqing Arsenal and suppressed the Taiping Rebellion."
         },
         {
           "name": "李鸿章",
+          "name_en": "Li Hongzhang",
           "role": "洋务派核心",
+          "role_en": "Central figure in the Self-Strengthening Movement",
           "years": "1823—1901",
-          "note": "创办江南制造总局、轮船招商局，组建北洋海军"
+          "years_en": "1823–1901",
+          "note": "创办江南制造总局、轮船招商局，组建北洋海军",
+          "note_en": "He founded the Jiangnan Arsenal and the China Merchants Steam Navigation Company and organized the Beiyang Navy."
         },
         {
           "name": "左宗棠",
+          "name_en": "Zuo Zongtang",
           "role": "洋务派、民族英雄",
+          "role_en": "Advocate of self-strengthening and national hero",
           "years": "1812—1885",
-          "note": "创办福州船政局，率军收复新疆"
+          "years_en": "1812–1885",
+          "note": "创办福州船政局，率军收复新疆",
+          "note_en": "He founded the Fuzhou Navy Yard and led the campaign to recover Xinjiang."
         },
         {
           "name": "张之洞",
+          "name_en": "Zhang Zhidong",
           "role": "洋务派",
+          "role_en": "Advocate of self-strengthening",
           "years": "1837—1909",
-          "note": "创办汉阳铁厂、湖北织布局"
+          "years_en": "1837–1909",
+          "note": "创办汉阳铁厂、湖北织布局",
+          "note_en": "He founded the Hanyang Iron Works and the Hubei Textile Mill."
         },
         {
           "name": "康有为",
+          "name_en": "Kang Youwei",
           "role": "维新派领袖",
+          "role_en": "Leader of the reformers",
           "years": "1858—1927",
-          "note": "发起公车上书，推动百日维新"
+          "years_en": "1858–1927",
+          "note": "发起公车上书，推动百日维新",
+          "note_en": "He initiated the Petition of the Examination Candidates and promoted the Hundred Days’ Reform."
         },
         {
           "name": "梁启超",
+          "name_en": "Liang Qichao",
           "role": "维新派宣传家",
+          "role_en": "Public advocate of reform",
           "years": "1873—1929",
-          "note": "康有为的学生，维新宣传的健将"
+          "years_en": "1873–1929",
+          "note": "康有为的学生，维新宣传的健将",
+          "note_en": "A student of Kang Youwei, he was a leading voice for reform."
         },
         {
           "name": "谭嗣同",
+          "name_en": "Tan Sitong",
           "role": "戊戌六君子之首",
+          "role_en": "Foremost of the Six Gentlemen of 1898",
           "years": "1865—1898",
-          "note": "甘为变法流血，“我自横刀向天笑，去留肝胆两昆仑”"
+          "years_en": "1865–1898",
+          "note": "甘为变法流血，“我自横刀向天笑，去留肝胆两昆仑”",
+          "note_en": "He willingly shed his blood for reform. “I hold my blade across me and laugh toward heaven. Those who leave and those who stay, two Kunluns in courage and loyalty.”"
         },
         {
           "name": "孙中山",
+          "name_en": "Sun Yat-sen",
           "role": "民主革命先行者",
+          "role_en": "Pioneer of the democratic revolution",
           "years": "1866—1925",
-          "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命"
+          "years_en": "1866–1925",
+          "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命",
+          "note_en": "He founded the Revive China Society and the Tongmenghui, proposed the Three Principles of the People and led the Revolution of 1911."
         }
       ],
       "key_events": [
         {
           "event": "金田起义",
+          "event_en": "Jintian Uprising",
           "date": "1851年1月",
-          "description": "洪秀全在广西金田村起义，建号太平天国，揭开太平天国运动序幕"
+          "date_en": "January 1851",
+          "description": "洪秀全在广西金田村起义，建号太平天国，揭开太平天国运动序幕",
+          "description_en": "Hong Xiuquan rose in rebellion in Jintian village, Guangxi, and proclaimed the Taiping Heavenly Kingdom. The Taiping Rebellion began."
         },
         {
           "event": "天京事变",
+          "event_en": "Tianjing Incident",
           "date": "1856年",
-          "description": "太平天国领导集团内讧，杨秀清被杀、石达开出走，太平天国由盛转衰"
+          "date_en": "1856",
+          "description": "太平天国领导集团内讧，杨秀清被杀、石达开出走，太平天国由盛转衰",
+          "description_en": "Infighting broke out among the Taiping leaders. Yang Xiuqing was killed and Shi Dakai left. The Taiping Heavenly Kingdom went from strength to decline."
         },
         {
           "event": "洋务运动",
+          "event_en": "Self-Strengthening Movement",
           "date": "19世纪60—90年代",
-          "description": "以“自强”“求富”为口号创办军事、民用工业，是中国近代化的开端，但甲午战败宣告其破产"
+          "date_en": "1860s–1890s",
+          "description": "以“自强”“求富”为口号创办军事、民用工业，是中国近代化的开端，但甲午战败宣告其破产",
+          "description_en": "Under the slogans of “self-strengthening” and “seeking wealth,” the movement established military and civilian industries. It marked the beginning of China’s modernization, but defeat in the First Sino-Japanese War signaled its failure."
         },
         {
           "event": "公车上书",
+          "event_en": "Petition of the Examination Candidates",
           "date": "1895年",
-          "description": "康有为、梁启超联合举人上书反对议和、请求变法，揭开维新变法运动序幕"
+          "date_en": "1895",
+          "description": "康有为、梁启超联合举人上书反对议和、请求变法，揭开维新变法运动序幕",
+          "description_en": "Kang Youwei and Liang Qichao joined provincial examination graduates in petitioning against peace negotiations and calling for reform. This opened the reform movement."
         },
         {
           "event": "戊戌变法（百日维新）",
+          "event_en": "Reform of 1898 (Hundred Days’ Reform)",
           "date": "1898年6—9月",
-          "description": "光绪帝颁布变法诏令，历时103天被慈禧太后发动政变扼杀，戊戌六君子遇害"
+          "date_en": "June–September 1898",
+          "description": "光绪帝颁布变法诏令，历时103天被慈禧太后发动政变扼杀，戊戌六君子遇害",
+          "description_en": "The Guangxu Emperor issued reform edicts. After 103 days, a coup led by Empress Dowager Cixi ended the reforms. The Six Gentlemen of 1898 were killed."
         },
         {
           "event": "中国同盟会成立",
+          "event_en": "Founding of the Tongmenghui",
           "date": "1905年8月",
-          "description": "孙中山在日本东京创立中国第一个全国性资产阶级革命政党，提出三民主义"
+          "date_en": "August 1905",
+          "description": "孙中山在日本东京创立中国第一个全国性资产阶级革命政党，提出三民主义",
+          "description_en": "In Tokyo, Japan, Sun Yat-sen founded China’s first nationwide bourgeois revolutionary party and proposed the Three Principles of the People."
         },
         {
           "event": "武昌起义与中华民国成立",
+          "event_en": "The Wuchang Uprising and the founding of the Republic of China",
           "date": "1911—1912年",
-          "description": "辛亥革命推翻清王朝，1912年1月1日中华民国成立，孙中山就任临时大总统，清帝2月12日退位"
+          "date_en": "1911–1912",
+          "description": "辛亥革命推翻清王朝，1912年1月1日中华民国成立，孙中山就任临时大总统，清帝2月12日退位",
+          "description_en": "The Revolution of 1911 overthrew the Qing dynasty. The Republic of China was established on January 1, 1912, with Sun Yat-sen as provisional president. The Qing emperor abdicated on February 12."
         }
       ]
     },
     {
       "period": "新民主主义革命的兴起",
+      "period_en": "Rise of the New Democratic Revolution",
       "period_years": "1915—1927",
+      "period_years_en": "1915–1927",
+      "summary": "五四运动后，中国共产党成立，国共合作开展北伐。",
+      "summary_en": "After the May Fourth Movement, the Communist Party of China formed and worked with the Kuomintang on the Northern Expedition.",
       "overview": "新文化运动开启思想启蒙，五四运动标志新民主主义革命开端，中国共产党诞生，国共合作掀起国民革命与北伐高潮，最终因国民党右派背叛而失败。",
+      "overview_en": "The New Culture Movement ushered in an intellectual awakening. The May Fourth Movement marked the beginning of the New Democratic Revolution, and the Communist Party of China was born. Cooperation between the Kuomintang and the Communists brought the National Revolution and the Northern Expedition to their height. Betrayal by the Kuomintang’s right wing ultimately led to defeat.",
       "wars": [
         {
           "name": "北伐战争",
+          "name_en": "Northern Expedition",
           "years": "1926—1928",
+          "years_en": "1926–1928",
           "parties": "国民革命军 vs 北洋军阀",
+          "parties_en": "National Revolutionary Army vs. the Beiyang warlords",
           "result": "基本消灭吴佩孚、孙传芳势力，后因国民党背叛而中断",
-          "description": "国共合作进行的大革命，叶挺独立团赢得“铁军”称号，革命势力从珠江流域发展到长江流域。"
+          "result_en": "The forces of Wu Peifu and Sun Chuanfang were largely eliminated. The expedition was later interrupted by the Kuomintang’s betrayal.",
+          "description": "国共合作进行的大革命，叶挺独立团赢得“铁军”称号，革命势力从珠江流域发展到长江流域。",
+          "description_en": "The Kuomintang and the Communists cooperated in the Great Revolution. Ye Ting’s Independent Regiment earned the name “Iron Army,” and revolutionary forces spread from the Pearl River basin to the Yangtze River basin."
         }
       ],
       "treaties": [],
       "uprisings": [
         {
           "name": "五四运动",
+          "name_en": "May Fourth Movement",
           "years": "1919年5月4日",
+          "years_en": "May 4, 1919",
           "leader": "青年学生、工人阶级",
+          "leader_en": "Young students and the working class",
           "result": "取得初步胜利",
-          "description": "巴黎和会外交失败引发，口号“外争主权，内惩国贼”，标志新民主主义革命的开端。"
+          "result_en": "Initial victory",
+          "description": "巴黎和会外交失败引发，口号“外争主权，内惩国贼”，标志新民主主义革命的开端。",
+          "description_en": "China’s diplomatic setback at the Paris Peace Conference sparked the movement. Its slogan was “Defend sovereignty abroad, punish traitors at home.” It marked the beginning of the New Democratic Revolution."
         }
       ],
       "leaders": [
         {
           "name": "陈独秀",
+          "name_en": "Chen Duxiu",
           "role": "新文化运动主将、中共创始人",
+          "role_en": "Leading figure in the New Culture Movement and co-founder of the Communist Party of China",
           "years": "1879—1942",
-          "note": "创办《新青年》，中共一大当选为中央局书记"
+          "years_en": "1879–1942",
+          "note": "创办《新青年》，中共一大当选为中央局书记",
+          "note_en": "He founded New Youth and was elected secretary of the Central Bureau at the Party’s First National Congress."
         },
         {
           "name": "李大钊",
+          "name_en": "Li Dazhao",
           "role": "马克思主义先驱、中共创始人",
+          "role_en": "Pioneer of Marxism and co-founder of the Communist Party of China",
           "years": "1889—1927",
-          "note": "最早在中国传播马克思主义，1927年英勇就义"
+          "years_en": "1889–1927",
+          "note": "最早在中国传播马克思主义，1927年英勇就义",
+          "note_en": "He was the first to spread Marxism in China and died heroically in 1927."
         },
         {
           "name": "鲁迅",
+          "name_en": "Lu Xun",
           "role": "文学家、思想家",
+          "role_en": "Writer and thinker",
           "years": "1881—1936",
-          "note": "以笔为武器批判封建礼教，新文化运动的主将"
+          "years_en": "1881–1936",
+          "note": "以笔为武器批判封建礼教，新文化运动的主将",
+          "note_en": "He used his pen as a weapon against feudal ethics and was a leading figure in the New Culture Movement."
         },
         {
           "name": "毛泽东",
+          "name_en": "Mao Zedong",
           "role": "中共一大代表",
+          "role_en": "Delegate to the First National Congress of the Communist Party of China",
           "years": "1893—1976",
-          "note": "出席中共一大，此后逐步成为党的核心领导人"
+          "years_en": "1893–1976",
+          "note": "出席中共一大，此后逐步成为党的核心领导人",
+          "note_en": "He attended the First National Congress and gradually became the Party’s central leader."
         },
         {
           "name": "周恩来",
+          "name_en": "Zhou Enlai",
           "role": "黄埔军校政治部主任",
+          "role_en": "Director of the Political Department at Whampoa Military Academy",
           "years": "1898—1976",
-          "note": "国民革命时期任黄埔军校政治部主任，南昌起义领导人"
+          "years_en": "1898–1976",
+          "note": "国民革命时期任黄埔军校政治部主任，南昌起义领导人",
+          "note_en": "He directed the academy’s Political Department during the National Revolution and was a leader of the Nanchang Uprising."
         }
       ],
       "key_events": [
         {
           "event": "新文化运动兴起",
+          "event_en": "Rise of the New Culture Movement",
           "date": "1915年",
-          "description": "陈独秀创办《青年杂志》，高举“民主”“科学”旗帜，是一次伟大的思想解放运动"
+          "date_en": "1915",
+          "description": "陈独秀创办《青年杂志》，高举“民主”“科学”旗帜，是一次伟大的思想解放运动",
+          "description_en": "Chen Duxiu founded Youth Magazine and championed “democracy” and “science.” This was a great movement for intellectual emancipation."
         },
         {
           "event": "鲁迅发表《狂人日记》",
+          "event_en": "Lu Xun publishes A Madman’s Diary",
           "date": "1918年",
-          "description": "中国现代文学史上第一篇白话小说，发表于《新青年》，以“吃人”的隐喻深刻揭露封建礼教“吃人”的本质，真实反映旧中国社会黑暗，是新文化运动思想启蒙的重要成果。"
+          "date_en": "1918",
+          "description": "中国现代文学史上第一篇白话小说，发表于《新青年》，以“吃人”的隐喻深刻揭露封建礼教“吃人”的本质，真实反映旧中国社会黑暗，是新文化运动思想启蒙的重要成果。",
+          "description_en": "Published in New Youth, this was the first vernacular short story in modern Chinese literary history. Through the metaphor of cannibalism, it exposed the way feudal ethics “devoured people” and portrayed the darkness of society in old China. It was a major achievement of the intellectual awakening of the New Culture Movement."
         },
         {
           "event": "五四运动",
+          "event_en": "May Fourth Movement",
           "date": "1919年5月4日",
-          "description": "中国新民主主义革命的开端，工人阶级登上政治舞台，促进了马克思主义传播"
+          "date_en": "May 4, 1919",
+          "description": "中国新民主主义革命的开端，工人阶级登上政治舞台，促进了马克思主义传播",
+          "description_en": "China’s New Democratic Revolution began, the working class entered the political arena and the spread of Marxism accelerated."
         },
         {
           "event": "中共一大",
+          "event_en": "First National Congress of the Communist Party of China",
           "date": "1921年7月",
-          "description": "中国共产党在上海（后转嘉兴南湖）诞生，是中国历史上开天辟地的大事"
+          "date_en": "July 1921",
+          "description": "中国共产党在上海（后转嘉兴南湖）诞生，是中国历史上开天辟地的大事",
+          "description_en": "The Communist Party of China was born at a congress in Shanghai that later moved to South Lake in Jiaxing. This was a momentous event in Chinese history."
         },
         {
           "event": "中共二大",
+          "event_en": "Second National Congress of the Communist Party of China",
           "date": "1922年",
-          "description": "第一次提出彻底的反帝反封建的民主革命纲领"
+          "date_en": "1922",
+          "description": "第一次提出彻底的反帝反封建的民主革命纲领",
+          "description_en": "For the first time, the Party proposed a program of democratic revolution that thoroughly opposed imperialism and feudalism."
         },
         {
           "event": "国民党一大",
+          "event_en": "First National Congress of the Kuomintang",
           "date": "1924年1月",
-          "description": "重新解释三民主义，确立联俄、联共、扶助农工三大政策，第一次国共合作形成"
+          "date_en": "January 1924",
+          "description": "重新解释三民主义，确立联俄、联共、扶助农工三大政策，第一次国共合作形成",
+          "description_en": "The congress reinterpreted the Three Principles of the People and adopted three policies of alliance with Russia, cooperation with the Communists and support for peasants and workers. The first Kuomintang–Communist alliance took shape."
         },
         {
           "event": "黄埔军校建立",
+          "event_en": "Founding of Whampoa Military Academy",
           "date": "1924年5月",
-          "description": "孙中山创办，蒋介石任校长，周恩来任政治部主任"
+          "date_en": "May 1924",
+          "description": "孙中山创办，蒋介石任校长，周恩来任政治部主任",
+          "description_en": "Sun Yat-sen founded the academy. Chiang Kai-shek served as commandant and Zhou Enlai as director of the Political Department."
         },
         {
           "event": "四一二反革命政变",
+          "event_en": "April 12 Counterrevolutionary Coup",
           "date": "1927年4月12日",
-          "description": "蒋介石在上海发动政变，大肆屠杀共产党人和革命群众，国民革命失败"
+          "date_en": "April 12, 1927",
+          "description": "蒋介石在上海发动政变，大肆屠杀共产党人和革命群众，国民革命失败",
+          "description_en": "Chiang Kai-shek launched a coup in Shanghai and massacred Communists and revolutionary supporters on a large scale. The National Revolution ended in defeat."
         }
       ]
     },
     {
       "period": "土地革命与长征",
+      "period_en": "Agrarian Revolution and the Long March",
       "period_years": "1927—1937",
+      "period_years_en": "1927–1937",
+      "summary": "红军长征途中，遵义会议成为重要转折点。",
+      "summary_en": "The Zunyi Conference marked a turning point during the Red Army’s Long March.",
       "overlaps": true,
       "overview": "中国共产党独立领导武装斗争，开辟“农村包围城市”道路，历经反“围剿”与长征的生死考验，遵义会议实现伟大转折。",
+      "overview_en": "The Communist Party of China independently led the armed struggle and pioneered the strategy of “encircling the cities from the countryside.” It faced a struggle for survival in the counter-encirclement campaigns and the Long March. The Zunyi Conference marked a major turning point.",
       "wars": [
         {
           "name": "土地革命战争（反“围剿”）",
+          "name_en": "Agrarian Revolutionary War (counter-encirclement campaigns)",
           "years": "1927—1936",
+          "years_en": "1927–1936",
           "parties": "红军 vs 国民党军队",
+          "parties_en": "Red Army vs. Kuomintang forces",
           "result": "前四次反“围剿”胜利，第五次失败后被迫长征",
-          "description": "红军在根据地粉碎国民党多次“围剿”，后因“左”倾错误指挥第五次反“围剿”失败，被迫战略转移。"
+          "result_en": "The first four counter-encirclement campaigns succeeded. Defeat in the fifth forced the Red Army to begin the Long March.",
+          "description": "红军在根据地粉碎国民党多次“围剿”，后因“左”倾错误指挥第五次反“围剿”失败，被迫战略转移。",
+          "description_en": "The Red Army defeated several Kuomintang encirclement campaigns in its base areas. Errors in command arising from a “leftist” line led to defeat in the fifth counter-encirclement campaign and forced a strategic withdrawal."
         }
       ],
       "treaties": [],
       "uprisings": [
         {
           "name": "南昌起义",
+          "name_en": "Nanchang Uprising",
           "years": "1927年8月1日",
+          "years_en": "August 1, 1927",
           "leader": "周恩来、贺龙、叶挺、朱德、刘伯承",
+          "leader_en": "Zhou Enlai, He Long, Ye Ting, Zhu De and Liu Bocheng",
           "result": "打响武装反抗国民党反动派第一枪",
-          "description": "中国共产党独立领导武装斗争、创建人民军队的开始，8月1日定为建军节。"
+          "result_en": "The first shot of armed resistance against Kuomintang reactionaries",
+          "description": "中国共产党独立领导武装斗争、创建人民军队的开始，8月1日定为建军节。",
+          "description_en": "This marked the start of the Communist Party of China’s independent leadership of armed struggle and its creation of a people’s army. August 1 was designated Army Day."
         },
         {
           "name": "秋收起义",
+          "name_en": "Autumn Harvest Uprising",
           "years": "1927年9月",
+          "years_en": "September 1927",
           "leader": "毛泽东",
+          "leader_en": "Mao Zedong",
           "result": "转向农村，创建井冈山根据地",
-          "description": "进攻长沙受挫后转向敌人力量薄弱的农村，三湾改编确立党对军队的绝对领导。"
+          "result_en": "A shift to the countryside and the founding of the Jinggangshan base",
+          "description": "进攻长沙受挫后转向敌人力量薄弱的农村，三湾改编确立党对军队的绝对领导。",
+          "description_en": "After a setback in the attack on Changsha, the forces moved into the countryside, where the enemy was weaker. The Sanwan Reorganization established the Party’s absolute leadership over the army."
         },
         {
           "name": "广州起义",
+          "name_en": "Guangzhou Uprising",
           "years": "1927年12月",
+          "years_en": "December 1927",
           "leader": "张太雷、叶挺、叶剑英",
+          "leader_en": "Zhang Tailei, Ye Ting and Ye Jianying",
           "result": "失败",
-          "description": "与南昌起义、秋收起义合称“三大起义”，标志中共创建人民军队、武装夺取政权的开始。"
+          "result_en": "Defeated",
+          "description": "与南昌起义、秋收起义合称“三大起义”，标志中共创建人民军队、武装夺取政权的开始。",
+          "description_en": "Together with the Nanchang and Autumn Harvest uprisings, this was one of the “Three Great Uprisings.” They marked the start of the Communist Party’s efforts to build a people’s army and seize power by force of arms."
         }
       ],
       "leaders": [
         {
           "name": "毛泽东",
+          "name_en": "Mao Zedong",
           "role": "红四军党代表、中央革命根据地创建者",
+          "role_en": "Party representative of the Fourth Red Army and founder of the Central Revolutionary Base",
           "years": "1893—1976",
-          "note": "开辟“农村包围城市”道路，遵义会议后确立领导地位"
+          "years_en": "1893–1976",
+          "note": "开辟“农村包围城市”道路，遵义会议后确立领导地位",
+          "note_en": "He pioneered the strategy of “encircling the cities from the countryside.” His leadership was established after the Zunyi Conference."
         },
         {
           "name": "周恩来",
+          "name_en": "Zhou Enlai",
           "role": "南昌起义领导人",
+          "role_en": "Leader of the Nanchang Uprising",
           "years": "1898—1976",
-          "note": "领导南昌起义，遵义会议上支持毛泽东"
+          "years_en": "1898–1976",
+          "note": "领导南昌起义，遵义会议上支持毛泽东",
+          "note_en": "He led the Nanchang Uprising and supported Mao Zedong at the Zunyi Conference."
         },
         {
           "name": "朱德",
+          "name_en": "Zhu De",
           "role": "红军总司令",
+          "role_en": "Commander-in-chief of the Red Army",
           "years": "1886—1976",
-          "note": "井冈山会师，被誉为“红军之父”"
+          "years_en": "1886–1976",
+          "note": "井冈山会师，被誉为“红军之父”",
+          "note_en": "He joined forces at Jinggangshan and was hailed as the “Father of the Red Army.”"
         },
         {
           "name": "彭德怀",
+          "name_en": "Peng Dehuai",
           "role": "红军高级将领",
+          "role_en": "Senior Red Army commander",
           "years": "1898—1974",
-          "note": "率红三军团参加反“围剿”和长征"
+          "years_en": "1898–1974",
+          "note": "率红三军团参加反“围剿”和长征",
+          "note_en": "He led the Third Red Army Corps in the counter-encirclement campaigns and the Long March."
         }
       ],
       "key_events": [
         {
           "event": "八七会议",
+          "event_en": "August 7 Meeting",
           "date": "1927年8月7日",
-          "description": "纠正陈独秀右倾错误，毛泽东提出“政权是由枪杆子中取得的”"
+          "date_en": "August 7, 1927",
+          "description": "纠正陈独秀右倾错误，毛泽东提出“政权是由枪杆子中取得的”",
+          "description_en": "The meeting corrected Chen Duxiu’s rightist errors. Mao Zedong declared that “political power is won through the barrel of a gun.”"
         },
         {
           "event": "井冈山革命根据地建立",
+          "event_en": "Founding of the Jinggangshan Revolutionary Base",
           "date": "1927年10月",
-          "description": "中国第一个农村革命根据地，开辟了农村包围城市、武装夺取政权的道路"
+          "date_en": "October 1927",
+          "description": "中国第一个农村革命根据地，开辟了农村包围城市、武装夺取政权的道路",
+          "description_en": "China’s first rural revolutionary base opened the way to encircling the cities from the countryside and seizing power by force of arms."
         },
         {
           "event": "井冈山会师",
+          "event_en": "Joining forces at Jinggangshan",
           "date": "1928年4月",
-          "description": "朱德、陈毅与毛泽东会师，合编为中国工农红军第四军"
+          "date_en": "April 1928",
+          "description": "朱德、陈毅与毛泽东会师，合编为中国工农红军第四军",
+          "description_en": "Zhu De and Chen Yi joined forces with Mao Zedong. Their units merged to form the Fourth Army of the Chinese Workers’ and Peasants’ Red Army."
         },
         {
           "event": "中华苏维埃共和国成立",
+          "event_en": "Founding of the Chinese Soviet Republic",
           "date": "1931年",
-          "description": "在江西瑞金成立临时中央政府，毛泽东任主席"
+          "date_en": "1931",
+          "description": "在江西瑞金成立临时中央政府，毛泽东任主席",
+          "description_en": "A provisional central government was established in Ruijin, Jiangxi, with Mao Zedong as chairman."
         },
         {
           "event": "红军长征",
+          "event_en": "The Red Army’s Long March",
           "date": "1934年10月—1936年10月",
-          "description": "中央红军从瑞金出发，历经湘江战役、四渡赤水、巧渡金沙江、强渡大渡河、爬雪山过草地，三大主力会宁会师"
+          "date_en": "October 1934–October 1936",
+          "description": "中央红军从瑞金出发，历经湘江战役、四渡赤水、巧渡金沙江、强渡大渡河、爬雪山过草地，三大主力会宁会师",
+          "description_en": "The Central Red Army set out from Ruijin, fought the Battle of the Xiang River, crossed the Chishui River four times, outmaneuvered the enemy to cross the Jinsha River and forced a crossing of the Dadu River. After crossing snow-covered mountains and grasslands, the three main forces met at Huining."
         },
         {
           "event": "遵义会议",
+          "event_en": "Zunyi Conference",
           "date": "1935年1月",
-          "description": "确立毛泽东在中共中央和红军的领导地位，是党的历史上生死攸关的转折点"
+          "date_en": "January 1935",
+          "description": "确立毛泽东在中共中央和红军的领导地位，是党的历史上生死攸关的转折点",
+          "description_en": "The conference established Mao Zedong’s leadership in the Party Central Committee and the Red Army. It was a turning point on which the Party’s survival depended."
         }
       ]
     },
     {
       "period": "抗日战争",
+      "period_en": "War of Resistance Against Japanese Aggression",
       "period_years": "1931—1945",
+      "period_years_en": "1931–1945",
+      "summary": "九一八事变后开始局部抗战，七七事变后全国抗战。",
+      "summary_en": "Local resistance to Japanese aggression began after the September 18 Incident in 1931 and became nationwide after the July 7 Incident in 1937.",
       "overlaps": true,
       "overview": "从九一八事变局部抗战到七七事变全民族抗战，国共合作建立抗日民族统一战线，正面战场与敌后战场相互配合，取得近代以来反侵略战争的第一次完全胜利。",
+      "overview_en": "Resistance spread from local fighting after the September 18 Incident to nationwide resistance after the July 7 Incident. The Kuomintang and the Communists formed a national united front against Japan. Cooperation between the conventional front and forces behind enemy lines brought China its first complete victory against foreign aggression in modern times.",
       "wars": [
         {
           "name": "抗日战争",
+          "name_en": "War of Resistance Against Japanese Aggression",
           "years": "1931—1945",
+          "years_en": "1931–1945",
           "parties": "中国（国共合作、全民族） vs 日本侵略者",
+          "parties_en": "China (the Kuomintang and the Communists in cooperation with the whole nation) vs. Japanese invaders",
           "result": "1945年8月15日日本无条件投降，中国抗战胜利",
-          "description": "近代以来中国反抗外敌入侵第一次取得完全胜利的民族解放战争，是中华民族由衰败走向振兴的转折点。"
+          "result_en": "Japan surrendered unconditionally on August 15, 1945. China won the war.",
+          "description": "近代以来中国反抗外敌入侵第一次取得完全胜利的民族解放战争，是中华民族由衰败走向振兴的转折点。",
+          "description_en": "In this war of national liberation, China achieved its first complete victory against foreign invasion in modern times. It marked a turning point from national decline toward renewal."
         }
       ],
       "treaties": [],
       "uprisings": [
         {
           "name": "东北抗日联军斗争",
+          "name_en": "Struggle of the Northeast Anti-Japanese United Army",
           "years": "1931年后",
+          "years_en": "After 1931",
           "leader": "杨靖宇、赵尚志、赵一曼等",
+          "leader_en": "Yang Jingyu, Zhao Shangzhi, Zhao Yiman and others",
           "result": "在白山黑水间坚持艰苦抗战",
-          "description": "东北人民和东北抗联在极其艰苦的条件下坚持抗战，杨靖宇、赵一曼等英勇殉国。"
+          "result_en": "Resistance continued under severe hardship in the mountains and river valleys of the northeast.",
+          "description": "东北人民和东北抗联在极其艰苦的条件下坚持抗战，杨靖宇、赵一曼等英勇殉国。",
+          "description_en": "The people of the northeast and the Northeast Anti-Japanese United Army kept fighting under extremely difficult conditions. Yang Jingyu, Zhao Yiman and others gave their lives for their country."
         },
         {
           "name": "一二·九运动",
+          "name_en": "December 9 Movement",
           "years": "1935年12月9日",
+          "years_en": "December 9, 1935",
           "leader": "北平学生",
+          "leader_en": "Students in Beiping",
           "result": "促进抗日救亡高潮",
-          "description": "华北危机中北平学生抗日救亡示威，高呼“停止内战，一致抗日”，促进全国抗日救亡运动新高潮。"
+          "result_en": "The movement helped bring resistance to Japan and the campaign for national salvation to a new peak.",
+          "description": "华北危机中北平学生抗日救亡示威，高呼“停止内战，一致抗日”，促进全国抗日救亡运动新高潮。",
+          "description_en": "Amid the crisis in North China, students in Beiping demonstrated under the slogan “Stop the civil war, unite against Japan.” Their protests helped bring the nationwide movement to resist Japan and save the country to a new height."
         }
       ],
       "leaders": [
         {
           "name": "毛泽东",
+          "name_en": "Mao Zedong",
           "role": "中共中央领导人",
+          "role_en": "Leader of the Central Committee of the Communist Party of China",
           "years": "1893—1976",
-          "note": "提出持久战方针，领导敌后抗战"
+          "years_en": "1893–1976",
+          "note": "提出持久战方针，领导敌后抗战",
+          "note_en": "He advocated a protracted war and led resistance behind enemy lines."
         },
         {
           "name": "朱德",
+          "name_en": "Zhu De",
           "role": "八路军总指挥",
+          "role_en": "Commander-in-chief of the Eighth Route Army",
           "years": "1886—1976",
-          "note": "率八路军开赴华北抗日前线"
+          "years_en": "1886–1976",
+          "note": "率八路军开赴华北抗日前线",
+          "note_en": "He led the Eighth Route Army to the front against Japan in North China."
         },
         {
           "name": "彭德怀",
+          "name_en": "Peng Dehuai",
           "role": "八路军副总指挥",
+          "role_en": "Deputy commander-in-chief of the Eighth Route Army",
           "years": "1898—1974",
-          "note": "指挥百团大战"
+          "years_en": "1898–1974",
+          "note": "指挥百团大战",
+          "note_en": "He commanded the Hundred Regiments Offensive."
         },
         {
           "name": "蒋介石",
+          "name_en": "Chiang Kai-shek",
           "role": "国民政府军事委员会委员长",
+          "role_en": "Chairman of the Nationalist government’s Military Affairs Commission",
           "years": "1887—1975",
-          "note": "领导正面战场，但后期消极抗日、积极反共"
+          "years_en": "1887–1975",
+          "note": "领导正面战场，但后期消极抗日、积极反共",
+          "note_en": "He led the conventional front. Later he became passive in resisting Japan and active in opposing the Communists."
         },
         {
           "name": "李宗仁",
+          "name_en": "Li Zongren",
           "role": "第五战区司令长官",
+          "role_en": "Commander of the Fifth War Zone",
           "years": "1891—1969",
-          "note": "指挥台儿庄战役，取得正面战场最大胜利"
+          "years_en": "1891–1969",
+          "note": "指挥台儿庄战役，取得正面战场最大胜利",
+          "note_en": "He commanded the Battle of Taierzhuang and won the greatest victory on the conventional front."
         }
       ],
       "key_events": [
         {
           "event": "九一八事变",
+          "event_en": "September 18 Incident",
           "date": "1931年9月18日",
-          "description": "日本关东军炸毁柳条湖铁路并炮轰沈阳，东北沦陷，中国局部抗战开始"
+          "date_en": "September 18, 1931",
+          "description": "日本关东军炸毁柳条湖铁路并炮轰沈阳，东北沦陷，中国局部抗战开始",
+          "description_en": "Japan’s Kwantung Army blew up the railway at Liutiaohu and shelled Shenyang. The northeast fell, and local resistance to Japan began in China."
         },
         {
           "event": "西安事变",
+          "event_en": "Xi’an Incident",
           "date": "1936年12月12日",
-          "description": "张学良、杨虎城发动“兵谏”逼蒋抗日，和平解决后十年内战基本结束，抗日民族统一战线初步形成"
+          "date_en": "December 12, 1936",
+          "description": "张学良、杨虎城发动“兵谏”逼蒋抗日，和平解决后十年内战基本结束，抗日民族统一战线初步形成",
+          "description_en": "Zhang Xueliang and Yang Hucheng used military pressure to compel Chiang to resist Japan. The peaceful resolution largely ended ten years of civil war, and a national united front against Japan began to take shape."
         },
         {
           "event": "七七事变（卢沟桥事变）",
+          "event_en": "July 7 Incident (Marco Polo Bridge Incident)",
           "date": "1937年7月7日",
-          "description": "日军炮轰宛平城，中国军队奋起抵抗，全民族抗战爆发"
+          "date_en": "July 7, 1937",
+          "description": "日军炮轰宛平城，中国军队奋起抵抗，全民族抗战爆发",
+          "description_en": "Japanese forces shelled the walled town of Wanping. Chinese troops fought back, and nationwide resistance began."
         },
         {
           "event": "南京大屠杀",
+          "event_en": "Nanjing Massacre",
           "date": "1937年12月13日起",
-          "description": "日军攻陷南京后屠杀中国军民30万人以上，是日本侵略者对中华民族犯下的滔天罪行"
+          "date_en": "From December 13, 1937",
+          "description": "日军攻陷南京后屠杀中国军民30万人以上，是日本侵略者对中华民族犯下的滔天罪行",
+          "description_en": "After capturing Nanjing, Japanese troops massacred more than 300,000 Chinese soldiers and civilians. This was a grave crime committed by the Japanese invaders against the Chinese nation."
         },
         {
           "event": "台儿庄战役",
+          "event_en": "Battle of Taierzhuang",
           "date": "1938年3—4月",
-          "description": "李宗仁指挥，正面战场抗战以来最大胜利"
+          "date_en": "March–April 1938",
+          "description": "李宗仁指挥，正面战场抗战以来最大胜利",
+          "description_en": "Under Li Zongren’s command, Chinese forces won their greatest victory on the conventional front since the war of resistance began."
         },
         {
           "event": "百团大战",
+          "event_en": "Hundred Regiments Offensive",
           "date": "1940年8—12月",
-          "description": "彭德怀指挥八路军在华北发动大规模进攻，毙伤日伪军4万余人，提高了共产党和八路军的威望"
+          "date_en": "August–December 1940",
+          "description": "彭德怀指挥八路军在华北发动大规模进攻，毙伤日伪军4万余人，提高了共产党和八路军的威望",
+          "description_en": "Peng Dehuai directed a major Eighth Route Army offensive in North China. It killed or wounded more than 40,000 Japanese and collaborationist troops and raised the standing of the Communist Party and the Eighth Route Army."
         },
         {
           "event": "中共七大",
+          "event_en": "Seventh National Congress of the Communist Party of China",
           "date": "1945年4月",
-          "description": "把毛泽东思想确立为党的指导思想并写入党章"
+          "date_en": "April 1945",
+          "description": "把毛泽东思想确立为党的指导思想并写入党章",
+          "description_en": "The congress established Mao Zedong Thought as the Party’s guiding ideology and wrote it into the Party Constitution."
         },
         {
           "event": "台湾光复",
+          "event_en": "Recovery of Taiwan",
           "date": "1945年10月",
-          "description": "抗战胜利后，被日本殖民统治50年的台湾重新回到祖国怀抱，台湾是中国领土不可分割的一部分。"
+          "date_en": "October 1945",
+          "description": "抗战胜利后，被日本殖民统治50年的台湾重新回到祖国怀抱，台湾是中国领土不可分割的一部分。",
+          "description_en": "After victory in the war of resistance, Taiwan returned to the motherland after 50 years of Japanese colonial rule. Taiwan is an inseparable part of Chinese territory."
         },
         {
           "event": "日本投降",
+          "event_en": "Japan surrenders",
           "date": "1945年8月15日",
-          "description": "日本宣布无条件投降，9月2日签署投降书，抗战取得完全胜利"
+          "date_en": "August 15, 1945",
+          "description": "日本宣布无条件投降，9月2日签署投降书，抗战取得完全胜利",
+          "description_en": "Japan announced its unconditional surrender and signed the instrument of surrender on September 2. The war of resistance ended in complete victory."
         }
       ]
     },
     {
       "period": "解放战争与新中国成立",
+      "period_en": "War of Liberation and the Founding of New China",
       "period_years": "1945—1949",
+      "period_years_en": "1945–1949",
+      "summary": "内战全面爆发后，中华人民共和国于1949年成立。",
+      "summary_en": "Full-scale civil war broke out, and the People’s Republic of China was founded in 1949.",
       "overview": "重庆谈判争取和平未果，全面内战爆发，人民解放军经过战略反攻与三大战役决战，渡江战役解放南京，最终建立中华人民共和国。",
+      "overview_en": "The Chongqing negotiations failed to secure peace and full-scale civil war broke out. The People’s Liberation Army launched a strategic counteroffensive, fought three decisive campaigns and liberated Nanjing in the Yangtze River Crossing Campaign. The People’s Republic of China was ultimately established.",
       "wars": [
         {
           "name": "解放战争",
+          "name_en": "War of Liberation",
           "years": "1946—1949",
+          "years_en": "1946–1949",
           "parties": "人民解放军 vs 国民党军队",
+          "parties_en": "People’s Liberation Army vs. Kuomintang forces",
           "result": "推翻国民党反动统治，建立新中国",
-          "description": "中国共产党领导人民推翻帝国主义、封建主义、官僚资本主义“三座大山”的人民革命战争。"
+          "result_en": "The Kuomintang’s reactionary rule was overthrown and New China was founded.",
+          "description": "中国共产党领导人民推翻帝国主义、封建主义、官僚资本主义“三座大山”的人民革命战争。",
+          "description_en": "In this people’s revolutionary war, the Communist Party of China led the people in toppling the “three great mountains” of imperialism, feudalism and bureaucrat-capitalism."
         }
       ],
       "treaties": [
         {
           "name": "《双十协定》",
+          "name_en": "Double Tenth Agreement",
           "date": "1945年10月10日",
+          "date_en": "October 10, 1945",
           "content": [
             "国共双方同意和平建国的基本方针"
           ],
-          "impact": "表明中共和平诚意，在政治上赢得主动"
+          "content_en": [
+            "The Kuomintang and the Communists agreed on the basic principle of building the country peacefully."
+          ],
+          "impact": "表明中共和平诚意，在政治上赢得主动",
+          "impact_en": "It demonstrated the Communist Party’s sincere desire for peace and gave it the political initiative."
         }
       ],
       "uprisings": [],
       "leaders": [
         {
           "name": "毛泽东",
+          "name_en": "Mao Zedong",
           "role": "中共中央主席、中央军委主席",
+          "role_en": "Chairman of the Party Central Committee and the Central Military Commission",
           "years": "1893—1976",
-          "note": "指挥三大战役和渡江战役，领导建立新中国"
+          "years_en": "1893–1976",
+          "note": "指挥三大战役和渡江战役，领导建立新中国",
+          "note_en": "He directed the three major campaigns and the Yangtze River Crossing Campaign and led the founding of New China."
         },
         {
           "name": "周恩来",
+          "name_en": "Zhou Enlai",
           "role": "中共中央领导核心",
+          "role_en": "Member of the core leadership of the Party Central Committee",
           "years": "1898—1976",
-          "note": "参与指挥解放战争，新中国首任总理"
+          "years_en": "1898–1976",
+          "note": "参与指挥解放战争，新中国首任总理",
+          "note_en": "He helped direct the War of Liberation and became the first premier of New China."
         },
         {
           "name": "朱德",
+          "name_en": "Zhu De",
           "role": "中国人民解放军总司令",
+          "role_en": "Commander-in-chief of the Chinese People’s Liberation Army",
           "years": "1886—1976",
-          "note": "发布向全国进军的命令"
+          "years_en": "1886–1976",
+          "note": "发布向全国进军的命令",
+          "note_en": "He issued the order to advance across the country."
         },
         {
           "name": "林彪",
+          "name_en": "Lin Biao",
           "role": "第四野战军司令员",
+          "role_en": "Commander of the Fourth Field Army",
           "years": "1907—1971",
-          "note": "指挥辽沈、平津战役"
+          "years_en": "1907–1971",
+          "note": "指挥辽沈、平津战役",
+          "note_en": "He commanded the Liaoshen and Pingjin campaigns."
         },
         {
           "name": "陈毅",
+          "name_en": "Chen Yi",
           "role": "第三野战军司令员",
+          "role_en": "Commander of the Third Field Army",
           "years": "1901—1972",
-          "note": "指挥淮海战役、渡江战役，新中国十大元帅之一"
+          "years_en": "1901–1972",
+          "note": "指挥淮海战役、渡江战役，新中国十大元帅之一",
+          "note_en": "He commanded the Huaihai and Yangtze River Crossing campaigns and was one of the Ten Marshals of New China."
         },
         {
           "name": "粟裕",
+          "name_en": "Su Yu",
           "role": "第三野战军副司令员",
+          "role_en": "Deputy commander of the Third Field Army",
           "years": "1907—1984",
-          "note": "淮海战役主要指挥者之一，新中国十大大将之首"
+          "years_en": "1907–1984",
+          "note": "淮海战役主要指挥者之一，新中国十大大将之首",
+          "note_en": "He was a principal commander of the Huaihai Campaign and ranked first among the Ten Senior Generals of New China."
         },
         {
           "name": "邓小平",
+          "name_en": "Deng Xiaoping",
           "role": "第二野战军政委",
+          "role_en": "Political commissar of the Second Field Army",
           "years": "1904—1997",
-          "note": "与刘伯承率军挺进大别山"
+          "years_en": "1904–1997",
+          "note": "与刘伯承率军挺进大别山",
+          "note_en": "He and Liu Bocheng led troops into the Dabie Mountains."
         }
       ],
       "key_events": [
         {
           "event": "重庆谈判",
+          "event_en": "Chongqing negotiations",
           "date": "1945年8—10月",
-          "description": "毛泽东赴重庆与蒋介石谈判，签订《双十协定》，表明中共和平诚意"
+          "date_en": "August–October 1945",
+          "description": "毛泽东赴重庆与蒋介石谈判，签订《双十协定》，表明中共和平诚意",
+          "description_en": "Mao Zedong went to Chongqing to negotiate with Chiang Kai-shek. The signing of the Double Tenth Agreement demonstrated the Communist Party’s sincere desire for peace."
         },
         {
           "event": "全面内战爆发",
+          "event_en": "Full-scale civil war breaks out",
           "date": "1946年6月",
-          "description": "国民党军队进攻中原解放区，人民解放军粉碎其全面进攻和重点进攻"
+          "date_en": "June 1946",
+          "description": "国民党军队进攻中原解放区，人民解放军粉碎其全面进攻和重点进攻",
+          "description_en": "Kuomintang forces attacked the Central Plains Liberated Area. The People’s Liberation Army defeated both their general offensive and their concentrated offensives."
         },
         {
           "event": "挺进大别山",
+          "event_en": "Advance into the Dabie Mountains",
           "date": "1947年6月",
-          "description": "刘伯承、邓小平率军千里跃进大别山，揭开战略反攻序幕"
+          "date_en": "June 1947",
+          "description": "刘伯承、邓小平率军千里跃进大别山，揭开战略反攻序幕",
+          "description_en": "Liu Bocheng and Deng Xiaoping led their troops on a thousand-li advance into the Dabie Mountains, opening the strategic counteroffensive."
         },
         {
           "event": "三大战役",
+          "event_en": "Three major campaigns",
           "date": "1948年9月—1949年1月",
-          "description": "辽沈、淮海、平津三大战役歼灭和改编国民党军队150多万人，国民党军队主力基本被消灭"
+          "date_en": "September 1948–January 1949",
+          "description": "辽沈、淮海、平津三大战役歼灭和改编国民党军队150多万人，国民党军队主力基本被消灭",
+          "description_en": "The Liaoshen, Huaihai and Pingjin campaigns eliminated or reorganized Kuomintang units comprising more than 1.5 million troops. The main body of the Kuomintang army was largely destroyed."
         },
         {
           "event": "渡江战役与南京解放",
+          "event_en": "The Yangtze River Crossing Campaign and the liberation of Nanjing",
           "date": "1949年4月",
-          "description": "百万雄师过大江，4月23日解放南京，国民党政权覆灭"
+          "date_en": "April 1949",
+          "description": "百万雄师过大江，4月23日解放南京，国民党政权覆灭",
+          "description_en": "A million troops crossed the Yangtze River. Nanjing was liberated on April 23, and the Kuomintang regime fell."
         },
         {
           "event": "开国大典",
+          "event_en": "Founding ceremony of the People’s Republic",
           "date": "1949年10月1日",
-          "description": "中华人民共和国成立，结束半殖民地半封建社会历史，中国人民从此站起来了"
+          "date_en": "October 1, 1949",
+          "description": "中华人民共和国成立，结束半殖民地半封建社会历史，中国人民从此站起来了",
+          "description_en": "The founding of the People’s Republic of China ended the era of semicolonial, semifeudal society. From that moment, the Chinese people stood up."
         }
       ]
     }
@@ -744,954 +1215,1552 @@
   "figures": [
     {
       "name": "林则徐",
+      "name_en": "Lin Zexu",
       "birth": "1785",
       "death": "1850",
       "category": "开眼看世界/民族英雄",
+      "category_en": "Looking out at the world / National hero",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "禁烟名臣",
+      "role_en": "Renowned official who opposed opium",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin_Zexu.jpg?width=600",
       "famous_quote": "苟利国家生死以，岂因祸福避趋之",
-      "note": "虎门销烟，被誉为“近代中国睁眼看世界的第一人”。"
+      "famous_quote_en": "If it benefits the country, I will give my life for it. How could I avoid it because of misfortune or seek it because of good fortune?",
+      "note": "虎门销烟，被誉为“近代中国睁眼看世界的第一人”。",
+      "note_en": "He destroyed opium at Humen and was hailed as “the first person in modern China to open his eyes to the world.”"
     },
     {
       "name": "魏源",
+      "name_en": "Wei Yuan",
       "birth": "1794",
       "death": "1857",
       "category": "开眼看世界",
+      "category_en": "Looking out at the world",
+      "themes": ["改革", "抵抗", "科学"],
+      "themes_en": ["Reform", "Resistance", "Science"],
       "role": "思想家",
+      "role_en": "Thinker",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wei_Yuan.png?width=600",
       "famous_quote": "师夷长技以制夷",
-      "note": "编《海国图志》，提出学习西方先进技术抵御侵略。"
+      "famous_quote_en": "Learn the foreigners’ superior techniques to control the foreigners.",
+      "note": "编《海国图志》，提出学习西方先进技术抵御侵略。",
+      "note_en": "He compiled the Illustrated Treatise on the Maritime Kingdoms and proposed learning advanced Western technology to resist aggression."
     },
     {
       "name": "关天培",
+      "name_en": "Guan Tianpei",
       "birth": "1781",
       "death": "1841",
       "category": "爱国将领",
+      "category_en": "Patriotic military leader",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "广东水师提督",
+      "role_en": "Commander of the Guangdong navy",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guan_Tianpei.jpg?width=600",
-      "note": "虎门之战中壮烈殉国。"
+      "note": "虎门之战中壮烈殉国。",
+      "note_en": "He died heroically for his country at the Battle of Humen."
     },
     {
       "name": "陈化成",
+      "name_en": "Chen Huacheng",
       "birth": "1776",
       "death": "1842",
       "category": "爱国将领",
+      "category_en": "Patriotic military leader",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "江南提督",
+      "role_en": "Military commander of Jiangnan",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Huacheng.jpg?width=600",
-      "note": "吴淞之战中壮烈殉国。"
+      "note": "吴淞之战中壮烈殉国。",
+      "note_en": "He died heroically for his country at the Battle of Wusong."
     },
     {
       "name": "洪秀全",
+      "name_en": "Hong Xiuquan",
       "birth": "1814",
       "death": "1864",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "太平天国天王",
+      "role_en": "Heavenly King of the Taiping Heavenly Kingdom",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Xiuquan.jpg?width=600",
-      "note": "创立拜上帝会，领导金田起义，1853年定都天京。"
+      "note": "创立拜上帝会，领导金田起义，1853年定都天京。",
+      "note_en": "He founded the God Worshipping Society, led the Jintian Uprising and made Tianjing his capital in 1853."
     },
     {
       "name": "杨秀清",
+      "name_en": "Yang Xiuqing",
       "birth": "1823",
       "death": "1856",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "太平天国东王",
+      "role_en": "Eastern King of the Taiping Heavenly Kingdom",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%A8%E7%A7%80%E6%B8%85.jpg?width=600",
-      "note": "太平天国实际军政首脑之一，天京事变中被杀。"
+      "note": "太平天国实际军政首脑之一，天京事变中被杀。",
+      "note_en": "He was one of the Taiping leaders who held effective military and political power. He was killed in the Tianjing Incident."
     },
     {
       "name": "石达开",
+      "name_en": "Shi Dakai",
       "birth": "1831",
       "death": "1863",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "太平天国翼王",
+      "role_en": "Wing King of the Taiping Heavenly Kingdom",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%9F%B3%E8%BE%BE%E5%BC%80.png?width=600",
-      "note": "屡建战功，天京事变后负气出走，后在四川兵败就义。"
+      "note": "屡建战功，天京事变后负气出走，后在四川兵败就义。",
+      "note_en": "He distinguished himself repeatedly in battle. He left in anger after the Tianjing Incident and was later defeated and executed in Sichuan."
     },
     {
       "name": "李秀成",
+      "name_en": "Li Xiucheng",
       "birth": "1823",
       "death": "1864",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "太平天国忠王",
+      "role_en": "Loyal King of the Taiping Heavenly Kingdom",
       "image": null,
-      "note": "太平天国后期支柱将领，苦撑危局。"
+      "note": "太平天国后期支柱将领，苦撑危局。",
+      "note_en": "A mainstay of the Taiping army in its later years, he struggled to hold it together in a time of crisis."
     },
     {
       "name": "陈玉成",
+      "name_en": "Chen Yucheng",
       "birth": "1837",
       "death": "1862",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "太平天国英王",
+      "role_en": "Heroic King of the Taiping Heavenly Kingdom",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%99%88%E7%8E%89%E6%88%90.png?width=600",
-      "note": "太平天国后期青年名将，兵败被俘就义。"
+      "note": "太平天国后期青年名将，兵败被俘就义。",
+      "note_en": "A celebrated young general in the later years of the Taiping movement, he was captured and executed after defeat."
     },
     {
       "name": "洪仁玕",
+      "name_en": "Hong Rengan",
       "birth": "1822",
       "death": "1864",
       "category": "农民起义领袖",
+      "category_en": "Peasant uprising leader",
+      "themes": ["改革", "革命"],
+      "themes_en": ["Reform", "Revolution"],
       "role": "太平天国干王",
+      "role_en": "Shield King of the Taiping Heavenly Kingdom",
       "image": null,
-      "note": "著《资政新篇》，提出向西方学习、发展资本主义的方案。"
+      "note": "著《资政新篇》，提出向西方学习、发展资本主义的方案。",
+      "note_en": "In A New Treatise on Aids to Administration, he proposed a plan to learn from the West and develop capitalism."
     },
     {
       "name": "曾国藩",
+      "name_en": "Zeng Guofan",
       "birth": "1811",
       "death": "1872",
       "category": "洋务派",
+      "category_en": "Self-Strengthening Movement",
+      "themes": ["改革", "科学"],
+      "themes_en": ["Reform", "Science"],
       "role": "湘军统帅",
+      "role_en": "Commander of the Xiang Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zeng_Guofan.jpg?width=600",
-      "note": "创办安庆内军械所，洋务运动重要代表人物。"
+      "note": "创办安庆内军械所，洋务运动重要代表人物。",
+      "note_en": "He founded the Anqing Arsenal and was a leading figure in the Self-Strengthening Movement."
     },
     {
       "name": "李鸿章",
+      "name_en": "Li Hongzhang",
       "birth": "1823",
       "death": "1901",
       "category": "洋务派",
+      "category_en": "Self-Strengthening Movement",
+      "themes": ["改革", "科学", "外交"],
+      "themes_en": ["Reform", "Science", "Diplomacy"],
       "role": "直隶总督、北洋大臣",
+      "role_en": "Governor-general of Zhili and minister of Beiyang affairs",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Hongzhang.jpg?width=600",
-      "note": "创办江南制造总局、轮船招商局，组建北洋海军，是洋务运动核心人物。"
+      "note": "创办江南制造总局、轮船招商局，组建北洋海军，是洋务运动核心人物。",
+      "note_en": "He founded the Jiangnan Arsenal and the China Merchants Steam Navigation Company and organized the Beiyang Navy. He was a central figure in the Self-Strengthening Movement."
     },
     {
       "name": "左宗棠",
+      "name_en": "Zuo Zongtang",
       "birth": "1812",
       "death": "1885",
       "category": "洋务派/民族英雄",
+      "category_en": "Self-Strengthening Movement / National hero",
+      "themes": ["改革", "抵抗", "科学"],
+      "themes_en": ["Reform", "Resistance", "Science"],
       "role": "陕甘总督",
+      "role_en": "Governor-general of Shaanxi and Gansu",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuo_Zongtang.jpg?width=600",
-      "note": "创办福州船政局，率军收复新疆，维护祖国统一。"
+      "note": "创办福州船政局，率军收复新疆，维护祖国统一。",
+      "note_en": "He founded the Fuzhou Navy Yard and led troops to recover Xinjiang, safeguarding national unity."
     },
     {
       "name": "张之洞",
+      "name_en": "Zhang Zhidong",
       "birth": "1837",
       "death": "1909",
       "category": "洋务派",
+      "category_en": "Self-Strengthening Movement",
+      "themes": ["改革", "科学"],
+      "themes_en": ["Reform", "Science"],
       "role": "湖广总督",
+      "role_en": "Governor-general of Huguang",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhang_Zhidong.jpg?width=600",
-      "note": "创办汉阳铁厂、湖北织布局，洋务运动后期代表。"
+      "note": "创办汉阳铁厂、湖北织布局，洋务运动后期代表。",
+      "note_en": "He founded the Hanyang Iron Works and the Hubei Textile Mill and was a leading figure in the later Self-Strengthening Movement."
     },
     {
       "name": "奕䜣",
+      "name_en": "Yixin",
       "birth": "1833",
       "death": "1898",
       "category": "洋务派",
+      "category_en": "Self-Strengthening Movement",
+      "themes": ["改革", "外交"],
+      "themes_en": ["Reform", "Diplomacy"],
       "role": "恭亲王",
+      "role_en": "Prince Gong",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Felice_Beato_%28British%2C_born_Italy_-_Portrait_of_Prince_Kung%2C_Brother_of_the_Emperor_of_China%2C_Who_Signed_the_Treaty_-_Google_Art_Project.jpg?width=600",
-      "note": "中央洋务派代表，主持总理衙门，支持洋务运动。"
+      "note": "中央洋务派代表，主持总理衙门，支持洋务运动。",
+      "note_en": "He represented the self-strengthening faction at court, headed the Zongli Yamen and supported the Self-Strengthening Movement."
     },
     {
       "name": "邓世昌",
+      "name_en": "Deng Shichang",
       "birth": "1849",
       "death": "1894",
       "category": "爱国将领/民族英雄",
+      "category_en": "Patriotic military leader / National hero",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "致远舰管带",
+      "role_en": "Captain of the Zhiyuan",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DengXiChang_CHN.png?width=600",
       "famous_quote": "吾辈从军卫国，早置生死于度外",
-      "note": "黄海海战中下令撞向敌舰，与全舰将士壮烈殉国。"
+      "famous_quote_en": "We who joined the military to defend our country have long since put life and death out of our minds.",
+      "note": "黄海海战中下令撞向敌舰，与全舰将士壮烈殉国。",
+      "note_en": "At the Battle of the Yellow Sea, he ordered his ship to ram an enemy vessel. He and the officers and men aboard gave their lives for their country."
     },
     {
       "name": "冯子材",
+      "name_en": "Feng Zicai",
       "birth": "1818",
       "death": "1903",
       "category": "爱国将领",
+      "category_en": "Patriotic military leader",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "清军老将",
+      "role_en": "Veteran Qing general",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Feng_Zicai.jpg?width=600",
-      "note": "中法战争中指挥镇南关大捷，扭转战局。"
+      "note": "中法战争中指挥镇南关大捷，扭转战局。",
+      "note_en": "He commanded the victory at Zhennan Pass that turned the tide of the Sino-French War."
     },
     {
       "name": "刘永福",
+      "name_en": "Liu Yongfu",
       "birth": "1837",
       "death": "1917",
       "category": "爱国将领",
+      "category_en": "Patriotic military leader",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "黑旗军首领",
+      "role_en": "Leader of the Black Flag Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Yongfu_2.jpg?width=600",
-      "note": "领导台湾人民反割台斗争，誓死保卫祖国疆土。"
+      "note": "领导台湾人民反割台斗争，誓死保卫祖国疆土。",
+      "note_en": "He led the people of Taiwan in resisting the island’s cession and vowed to defend his homeland’s territory to the death."
     },
     {
       "name": "康有为",
+      "name_en": "Kang Youwei",
       "birth": "1858",
       "death": "1927",
       "category": "资产阶级维新派",
+      "category_en": "Bourgeois reformer",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "维新派领袖",
+      "role_en": "Leader of the reformers",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kang_Youwei.jpg?width=600",
-      "note": "发起公车上书，推动百日维新。"
+      "note": "发起公车上书，推动百日维新。",
+      "note_en": "He initiated the Petition of the Examination Candidates and promoted the Hundred Days’ Reform."
     },
     {
       "name": "梁启超",
+      "name_en": "Liang Qichao",
       "birth": "1873",
       "death": "1929",
       "category": "资产阶级维新派",
+      "category_en": "Bourgeois reformer",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "维新派宣传家",
+      "role_en": "Public advocate of reform",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liang_Qichao_portrait.jpg?width=600",
-      "note": "康有为的学生，维新宣传健将，后亦为著名学者。"
+      "note": "康有为的学生，维新宣传健将，后亦为著名学者。",
+      "note_en": "A student of Kang Youwei and a leading voice for reform, he later became a renowned scholar."
     },
     {
       "name": "谭嗣同",
+      "name_en": "Tan Sitong",
       "birth": "1865",
       "death": "1898",
       "category": "资产阶级维新派",
+      "category_en": "Bourgeois reformer",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "戊戌六君子之首",
+      "role_en": "Foremost of the Six Gentlemen of 1898",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tansitong.jpg?width=600",
       "famous_quote": "我自横刀向天笑，去留肝胆两昆仑",
-      "note": "甘为变法流血，临刑从容就义。"
+      "famous_quote_en": "I hold my blade across me and laugh toward heaven. Those who leave and those who stay, two Kunluns in courage and loyalty.",
+      "note": "甘为变法流血，临刑从容就义。",
+      "note_en": "He was willing to shed his blood for reform and faced execution calmly."
     },
     {
       "name": "严复",
+      "name_en": "Yan Fu",
       "birth": "1854",
       "death": "1921",
       "category": "资产阶级维新派",
+      "category_en": "Bourgeois reformer",
+      "themes": ["改革", "科学"],
+      "themes_en": ["Reform", "Science"],
       "role": "启蒙思想家",
+      "role_en": "Enlightenment thinker",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yan_fu.jpg?width=600",
-      "note": "翻译《天演论》，宣传“物竞天择，适者生存”。"
+      "note": "翻译《天演论》，宣传“物竞天择，适者生存”。",
+      "note_en": "He translated Evolution and Ethics and spread the idea of “competition among living things, natural selection and survival of the fittest.”"
     },
     {
       "name": "光绪帝（载湉）",
+      "name_en": "Guangxu Emperor (Zaitian)",
       "birth": "1871",
       "death": "1908",
       "category": "晚清皇帝",
+      "category_en": "Late Qing emperor",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "清德宗",
+      "role_en": "Emperor Dezong of Qing",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%85%89%E7%BB%AA%E5%B8%9D.jpg?width=600",
-      "note": "支持戊戌变法，被慈禧太后幽禁。"
+      "note": "支持戊戌变法，被慈禧太后幽禁。",
+      "note_en": "He supported the Reform of 1898 and was placed under house arrest by Empress Dowager Cixi."
     },
     {
       "name": "慈禧太后",
+      "name_en": "Empress Dowager Cixi",
       "birth": "1835",
       "death": "1908",
       "category": "晚清统治者",
+      "category_en": "Late Qing ruler",
+      "themes": ["改革", "外交"],
+      "themes_en": ["Reform", "Diplomacy"],
       "role": "清末实际统治者",
+      "role_en": "De facto ruler of the late Qing",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Ci-Xi_Imperial_Dowager_Empress_%289.2%29.PNG?width=600",
-      "note": "发动戊戌政变，镇压义和团，签订《辛丑条约》。"
+      "note": "发动戊戌政变，镇压义和团，签订《辛丑条约》。",
+      "note_en": "She launched the coup of 1898, suppressed the Boxers and signed the Boxer Protocol."
     },
     {
       "name": "孙中山",
+      "name_en": "Sun Yat-sen",
       "birth": "1866",
       "death": "1925",
       "category": "资产阶级革命派",
+      "category_en": "Bourgeois revolutionary",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "民主革命先行者",
+      "role_en": "Pioneer of the democratic revolution",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun_Yat-sen_2.jpg?width=600",
       "famous_quote": "振兴中华",
-      "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命推翻帝制，被尊为“国父”。"
+      "famous_quote_en": "Revitalize China.",
+      "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命推翻帝制，被尊为“国父”。",
+      "note_en": "He founded the Revive China Society and the Tongmenghui, proposed the Three Principles of the People and led the Revolution of 1911 that overthrew the monarchy. He is honored as the “Father of the Nation.”"
     },
     {
       "name": "黄兴",
+      "name_en": "Huang Xing",
       "birth": "1874",
       "death": "1916",
       "category": "资产阶级革命派",
+      "category_en": "Bourgeois revolutionary",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "革命党军事领袖",
+      "role_en": "Military leader of the revolutionaries",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang_Xing.jpg?width=600",
-      "note": "黄花岗起义、武昌起义的重要组织者。"
+      "note": "黄花岗起义、武昌起义的重要组织者。",
+      "note_en": "He was a key organizer of the Huanghuagang and Wuchang uprisings."
     },
     {
       "name": "宋教仁",
+      "name_en": "Song Jiaoren",
       "birth": "1882",
       "death": "1913",
       "category": "资产阶级革命派",
+      "category_en": "Bourgeois revolutionary",
+      "themes": ["改革", "革命"],
+      "themes_en": ["Reform", "Revolution"],
       "role": "国民党骨干",
+      "role_en": "Leading member of the Kuomintang",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song_Jiaoren.jpg?width=600",
-      "note": "力主责任内阁制，后被刺杀。"
+      "note": "力主责任内阁制，后被刺杀。",
+      "note_en": "He strongly advocated a cabinet accountable to parliament. He was later assassinated."
     },
     {
       "name": "秋瑾",
+      "name_en": "Qiu Jin",
       "birth": "1875",
       "death": "1907",
       "category": "资产阶级革命派",
+      "category_en": "Bourgeois revolutionary",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "女革命家",
+      "role_en": "Woman revolutionary",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Qiu_Jin.jpg?width=600",
       "famous_quote": "身不得，男儿列；心却比，男儿烈",
-      "note": "“鉴湖女侠”，为革命英勇就义。"
+      "famous_quote_en": "Though my body cannot join the ranks of men, my heart burns more fiercely than a man’s.",
+      "note": "“鉴湖女侠”，为革命英勇就义。",
+      "note_en": "Known as the “Woman Knight of Mirror Lake,” she gave her life for the revolution."
     },
     {
       "name": "陈独秀",
+      "name_en": "Chen Duxiu",
       "birth": "1879",
       "death": "1942",
       "category": "新文化运动/建党先驱",
+      "category_en": "New Culture Movement / Party founder",
+      "themes": ["改革", "科学", "革命"],
+      "themes_en": ["Reform", "Science", "Revolution"],
       "role": "中共主要创始人",
+      "role_en": "Principal founder of the Communist Party of China",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Duxiu.jpg?width=600",
-      "note": "创办《新青年》，领导新文化运动，中共一大当选中央局书记。"
+      "note": "创办《新青年》，领导新文化运动，中共一大当选中央局书记。",
+      "note_en": "He founded New Youth, led the New Culture Movement and was elected secretary of the Central Bureau at the Party’s First National Congress."
     },
     {
       "name": "李大钊",
+      "name_en": "Li Dazhao",
       "birth": "1889",
       "death": "1927",
       "category": "新文化运动/建党先驱",
+      "category_en": "New Culture Movement / Party founder",
+      "themes": ["改革", "革命"],
+      "themes_en": ["Reform", "Revolution"],
       "role": "马克思主义先驱",
+      "role_en": "Pioneer of Marxism",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Dazhao.jpg?width=600",
-      "note": "最早在中国传播马克思主义，中共主要创始人，1927年英勇就义。"
+      "note": "最早在中国传播马克思主义，中共主要创始人，1927年英勇就义。",
+      "note_en": "He was the first to spread Marxism in China and a principal founder of the Communist Party of China. He died heroically in 1927."
     },
     {
       "name": "鲁迅",
+      "name_en": "Lu Xun",
       "birth": "1881",
       "death": "1936",
       "category": "文学家、思想家",
+      "category_en": "Writer and thinker",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "新文化运动主将",
+      "role_en": "Leading figure in the New Culture Movement",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LuXun1930.jpg?width=600",
       "famous_quote": "我以我血荐轩辕",
-      "note": "以笔为武器批判封建礼教，中国现代文学奠基人。"
+      "famous_quote_en": "With my blood I make an offering to Xuanyuan.",
+      "note": "以笔为武器批判封建礼教，中国现代文学奠基人。",
+      "note_en": "He used his pen as a weapon against feudal ethics and laid the foundations of modern Chinese literature."
     },
     {
       "name": "胡适",
+      "name_en": "Hu Shi",
       "birth": "1891",
       "death": "1962",
       "category": "新文化运动",
+      "category_en": "New Culture Movement",
+      "themes": ["改革"],
+      "themes_en": ["Reform"],
       "role": "学者",
+      "role_en": "Scholar",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hu_Shi.jpg?width=600",
-      "note": "提倡白话文，新文化运动代表人物。"
+      "note": "提倡白话文，新文化运动代表人物。",
+      "note_en": "He advocated writing in the vernacular and was a leading figure in the New Culture Movement."
     },
     {
       "name": "毛泽东",
+      "name_en": "Mao Zedong",
       "birth": "1893",
       "death": "1976",
       "category": "中国共产党领导人",
+      "category_en": "Communist Party of China leader",
+      "themes": ["抵抗", "革命"],
+      "themes_en": ["Resistance", "Revolution"],
       "role": "党和国家主要缔造者",
+      "role_en": "Principal founder of the Party and the state",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg?width=600",
       "famous_quote": "红军不怕远征难，万水千山只等闲",
-      "note": "开辟“农村包围城市”道路，领导新民主主义革命取得胜利，是中华人民共和国的主要缔造者。"
+      "famous_quote_en": "The Red Army fears no hardship of the long expedition. Ten thousand rivers and a thousand mountains are all ordinary to it.",
+      "note": "开辟“农村包围城市”道路，领导新民主主义革命取得胜利，是中华人民共和国的主要缔造者。",
+      "note_en": "He pioneered the strategy of “encircling the cities from the countryside,” led the New Democratic Revolution to victory and was a principal founder of the People’s Republic of China."
     },
     {
       "name": "周恩来",
+      "name_en": "Zhou Enlai",
       "birth": "1898",
       "death": "1976",
       "category": "中国共产党领导人",
+      "category_en": "Communist Party of China leader",
+      "themes": ["外交", "革命"],
+      "themes_en": ["Diplomacy", "Revolution"],
       "role": "国务院总理",
+      "role_en": "Premier of the State Council",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People%27s_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg?width=600",
       "famous_quote": "为中华之崛起而读书",
-      "note": "南昌起义、遵义会议重要领导人，新中国首任总理。"
+      "famous_quote_en": "Study for the rise of China.",
+      "note": "南昌起义、遵义会议重要领导人，新中国首任总理。",
+      "note_en": "He was a key leader in the Nanchang Uprising and at the Zunyi Conference, and the first premier of New China."
     },
     {
       "name": "朱德",
+      "name_en": "Zhu De",
       "birth": "1886",
       "death": "1976",
       "category": "中国共产党领导人",
+      "category_en": "Communist Party of China leader",
+      "themes": ["抵抗", "革命"],
+      "themes_en": ["Resistance", "Revolution"],
       "role": "中国人民解放军总司令",
+      "role_en": "Commander-in-chief of the Chinese People’s Liberation Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhu_De.jpg?width=600",
-      "note": "人民军队创建者之一，被誉为“红军之父”。"
+      "note": "人民军队创建者之一，被誉为“红军之父”。",
+      "note_en": "One of the founders of the people’s army, he was hailed as the “Father of the Red Army.”"
     },
     {
       "name": "刘少奇",
+      "name_en": "Liu Shaoqi",
       "birth": "1898",
       "death": "1969",
       "category": "中国共产党领导人",
+      "category_en": "Communist Party of China leader",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "国家主席",
+      "role_en": "President of the People’s Republic of China",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Shaoqi.jpg?width=600",
-      "note": "中共重要领导人，新中国国家主席。"
+      "note": "中共重要领导人，新中国国家主席。",
+      "note_en": "He was an important Communist Party leader and president of New China."
     },
     {
       "name": "邓小平",
+      "name_en": "Deng Xiaoping",
       "birth": "1904",
       "death": "1997",
       "category": "中国共产党领导人",
+      "category_en": "Communist Party of China leader",
+      "themes": ["改革", "革命"],
+      "themes_en": ["Reform", "Revolution"],
       "role": "改革开放总设计师",
+      "role_en": "Chief architect of reform and opening up",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deng_Xiaoping_1979.jpg?width=600",
-      "note": "解放战争中与刘伯承挺进大别山，后为改革开放总设计师。"
+      "note": "解放战争中与刘伯承挺进大别山，后为改革开放总设计师。",
+      "note_en": "He advanced into the Dabie Mountains with Liu Bocheng during the War of Liberation. He later became the chief architect of reform and opening up."
     },
     {
       "name": "蒋介石",
+      "name_en": "Chiang Kai-shek",
       "birth": "1887",
       "death": "1975",
       "category": "国民党",
+      "category_en": "Kuomintang",
+      "themes": ["抵抗", "革命"],
+      "themes_en": ["Resistance", "Revolution"],
       "role": "国民政府主要领导人",
+      "role_en": "Principal leader of the Nationalist government",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang_Kai-shek.jpg?width=600",
-      "note": "黄埔军校校长。1927年发动四一二反革命政变背叛革命、大肆屠杀共产党人和革命群众；抗战后期消极抗日、积极反共；1946年发动全面内战，最终败退台湾。"
+      "note": "黄埔军校校长。1927年发动四一二反革命政变背叛革命、大肆屠杀共产党人和革命群众；抗战后期消极抗日、积极反共；1946年发动全面内战，最终败退台湾。",
+      "note_en": "He was commandant of Whampoa Military Academy. In 1927 he betrayed the revolution by launching the April 12 Counterrevolutionary Coup and massacring Communists and revolutionary supporters on a large scale. Late in the war against Japan, he became passive in resisting Japan and active in opposing the Communists. In 1946 he launched a full-scale civil war and ultimately retreated to Taiwan in defeat."
     },
     {
       "name": "汪精卫",
+      "name_en": "Wang Jingwei",
       "birth": "1883",
       "death": "1944",
       "category": "国民党（汉奸）",
+      "category_en": "Kuomintang (collaborator)",
+      "themes": [],
+      "themes_en": [],
       "role": "亲日派",
+      "role_en": "Member of the pro-Japanese faction",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg?width=600",
-      "note": "抗战中投靠日本，沦为汉奸。"
+      "note": "抗战中投靠日本，沦为汉奸。",
+      "note_en": "He sided with Japan during the war of resistance and became a traitor to China."
     },
     {
       "name": "张学良",
+      "name_en": "Zhang Xueliang",
       "birth": "1901",
       "death": "2001",
       "category": "国民党将领",
+      "category_en": "Kuomintang general",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "东北军统帅",
+      "role_en": "Commander of the Northeast Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chang_Shueliang.jpg?width=600",
-      "note": "发动西安事变，逼蒋抗日，是中华民族的功臣。"
+      "note": "发动西安事变，逼蒋抗日，是中华民族的功臣。",
+      "note_en": "He initiated the Xi’an Incident to force Chiang to resist Japan, rendering an important service to the Chinese nation."
     },
     {
       "name": "杨虎城",
+      "name_en": "Yang Hucheng",
       "birth": "1893",
       "death": "1949",
       "category": "国民党将领",
+      "category_en": "Kuomintang general",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "西北军将领",
+      "role_en": "Northwest Army general",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yang_Hucheng_1937_%28cropped%29.jpg?width=600",
-      "note": "与张学良发动西安事变，后被杀害。"
+      "note": "与张学良发动西安事变，后被杀害。",
+      "note_en": "He launched the Xi’an Incident with Zhang Xueliang and was later killed."
     },
     {
       "name": "李宗仁",
+      "name_en": "Li Zongren",
       "birth": "1891",
       "death": "1969",
       "category": "国民党将领",
+      "category_en": "Kuomintang general",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "第五战区司令长官",
+      "role_en": "Commander of the Fifth War Zone",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Zongren.jpg?width=600",
-      "note": "指挥台儿庄战役，取得正面战场最大胜利。"
+      "note": "指挥台儿庄战役，取得正面战场最大胜利。",
+      "note_en": "He commanded the Battle of Taierzhuang and won the greatest victory on the conventional front."
     },
     {
       "name": "傅作义",
+      "name_en": "Fu Zuoyi",
       "birth": "1895",
       "death": "1974",
       "category": "国民党将领",
+      "category_en": "Kuomintang general",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "华北“剿总”司令",
+      "role_en": "Commander of the North China Bandit Suppression Headquarters",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fu_Zuoyi3.jpg?width=600",
-      "note": "平津战役中率部接受和平改编，使北平和平解放。"
+      "note": "平津战役中率部接受和平改编，使北平和平解放。",
+      "note_en": "During the Pingjin Campaign, he led his troops in accepting peaceful reorganization, enabling the peaceful liberation of Beiping."
     },
     {
       "name": "彭德怀",
+      "name_en": "Peng Dehuai",
       "birth": "1898",
       "death": "1974",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["抵抗", "革命"],
+      "themes_en": ["Resistance", "Revolution"],
       "role": "八路军副总指挥",
+      "role_en": "Deputy commander-in-chief of the Eighth Route Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peng_Dehuai.jpg?width=600",
-      "note": "指挥百团大战，解放战争中任第一野战军司令员。"
+      "note": "指挥百团大战，解放战争中任第一野战军司令员。",
+      "note_en": "He commanded the Hundred Regiments Offensive and served as commander of the First Field Army during the War of Liberation."
     },
     {
       "name": "贺龙",
+      "name_en": "He Long",
       "birth": "1896",
       "death": "1969",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "南昌起义领导人",
+      "role_en": "Leader of the Nanchang Uprising",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/He_Long.jpg?width=600",
-      "note": "南昌起义主要领导人，新中国十大元帅之一。"
+      "note": "南昌起义主要领导人，新中国十大元帅之一。",
+      "note_en": "He was a principal leader of the Nanchang Uprising and one of the Ten Marshals of New China."
     },
     {
       "name": "叶挺",
+      "name_en": "Ye Ting",
       "birth": "1896",
       "death": "1946",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["抵抗", "革命"],
+      "themes_en": ["Resistance", "Revolution"],
       "role": "新四军军长",
+      "role_en": "Commander of the New Fourth Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ye_Ting.jpg?width=600",
-      "note": "北伐“铁军”名将，南昌起义、广州起义领导人，新四军军长。"
+      "note": "北伐“铁军”名将，南昌起义、广州起义领导人，新四军军长。",
+      "note_en": "A celebrated general of the “Iron Army” in the Northern Expedition, he led the Nanchang and Guangzhou uprisings and commanded the New Fourth Army."
     },
     {
       "name": "陈毅",
+      "name_en": "Chen Yi",
       "birth": "1901",
       "death": "1972",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "第三野战军司令员",
+      "role_en": "Commander of the Third Field Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Yi.jpg?width=600",
-      "note": "指挥淮海战役、渡江战役，新中国十大元帅之一。"
+      "note": "指挥淮海战役、渡江战役，新中国十大元帅之一。",
+      "note_en": "He commanded the Huaihai and Yangtze River Crossing campaigns and was one of the Ten Marshals of New China."
     },
     {
       "name": "粟裕",
+      "name_en": "Su Yu",
       "birth": "1907",
       "death": "1984",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "第三野战军副司令员",
+      "role_en": "Deputy commander of the Third Field Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Suyu1955.jpg?width=600",
-      "note": "淮海战役主要指挥者之一，新中国十大大将之首。"
+      "note": "淮海战役主要指挥者之一，新中国十大大将之首。",
+      "note_en": "He was a principal commander of the Huaihai Campaign and ranked first among the Ten Senior Generals of New China."
     },
     {
       "name": "刘伯承",
+      "name_en": "Liu Bocheng",
       "birth": "1892",
       "death": "1986",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "第二野战军司令员",
+      "role_en": "Commander of the Second Field Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Bocheng.jpg?width=600",
-      "note": "与邓小平率军挺进大别山，新中国十大元帅之一。"
+      "note": "与邓小平率军挺进大别山，新中国十大元帅之一。",
+      "note_en": "He led troops into the Dabie Mountains with Deng Xiaoping and was one of the Ten Marshals of New China."
     },
     {
       "name": "聂荣臻",
+      "name_en": "Nie Rongzhen",
       "birth": "1899",
       "death": "1992",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "华北军区司令员",
+      "role_en": "Commander of the North China Military Region",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marshal_Nie_Rongzhen.jpg?width=600",
-      "note": "指挥平津战役，新中国十大元帅之一。"
+      "note": "指挥平津战役，新中国十大元帅之一。",
+      "note_en": "He commanded the Pingjin Campaign and was one of the Ten Marshals of New China."
     },
     {
       "name": "罗荣桓",
+      "name_en": "Luo Ronghuan",
       "birth": "1902",
       "death": "1963",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "第四野战军政委",
+      "role_en": "Political commissar of the Fourth Field Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Luo_Ronghuan.jpg?width=600",
-      "note": "参与指挥辽沈、平津战役，新中国十大元帅之一。"
+      "note": "参与指挥辽沈、平津战役，新中国十大元帅之一。",
+      "note_en": "He helped command the Liaoshen and Pingjin campaigns and was one of the Ten Marshals of New China."
     },
     {
       "name": "林彪",
+      "name_en": "Lin Biao",
       "birth": "1907",
       "death": "1971",
       "category": "中国共产党军事家",
+      "category_en": "Communist Party of China military strategist",
+      "themes": ["革命"],
+      "themes_en": ["Revolution"],
       "role": "第四野战军司令员",
+      "role_en": "Commander of the Fourth Field Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Linbiao2.jpg?width=600",
-      "note": "指挥辽沈、平津战役，新中国十大元帅之一。"
+      "note": "指挥辽沈、平津战役，新中国十大元帅之一。",
+      "note_en": "He commanded the Liaoshen and Pingjin campaigns and was one of the Ten Marshals of New China."
     },
     {
       "name": "杨靖宇",
+      "name_en": "Yang Jingyu",
       "birth": "1905",
       "death": "1940",
       "category": "抗日英雄",
+      "category_en": "Hero of the resistance against Japan",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "东北抗日联军领导人",
+      "role_en": "Leader of the Northeast Anti-Japanese United Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yang_jingyu.jpg?width=600",
-      "note": "孤身与日寇周旋数日壮烈殉国，胃里只有树皮、草根和棉絮。"
+      "note": "孤身与日寇周旋数日壮烈殉国，胃里只有树皮、草根和棉絮。",
+      "note_en": "He held out alone against the Japanese invaders for several days before giving his life for his country. His stomach contained only bark, grass roots and cotton padding."
     },
     {
       "name": "赵一曼",
+      "name_en": "Zhao Yiman",
       "birth": "1905",
       "death": "1936",
       "category": "抗日英雄",
+      "category_en": "Hero of the resistance against Japan",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "东北抗联女英雄",
+      "role_en": "Heroine of the Northeast Anti-Japanese United Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhao_Yiman.jpg?width=600",
-      "note": "被俘后坚贞不屈，写下给幼子的遗书从容就义。"
+      "note": "被俘后坚贞不屈，写下给幼子的遗书从容就义。",
+      "note_en": "She remained steadfast after capture, wrote a farewell letter to her young son and faced execution calmly."
     },
     {
       "name": "张自忠",
+      "name_en": "Zhang Zizhong",
       "birth": "1891",
       "death": "1940",
       "category": "抗日英烈",
+      "category_en": "Martyr of the resistance against Japan",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "第33集团军总司令",
+      "role_en": "Commander-in-chief of the 33rd Army Group",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chang_Tzu-Chung.jpg?width=600",
-      "note": "抗战中牺牲的国民党最高级别将领，壮烈殉国。"
+      "note": "抗战中牺牲的国民党最高级别将领，壮烈殉国。",
+      "note_en": "He was the highest-ranking Kuomintang general to give his life for his country in the war against Japan."
     },
     {
       "name": "左权",
+      "name_en": "Zuo Quan",
       "birth": "1905",
       "death": "1942",
       "category": "抗日英烈",
+      "category_en": "Martyr of the resistance against Japan",
+      "themes": ["抵抗"],
+      "themes_en": ["Resistance"],
       "role": "八路军副总参谋长",
+      "role_en": "Deputy chief of staff of the Eighth Route Army",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuo_Quan.jpg?width=600",
-      "note": "抗战中牺牲的八路军最高级别将领。"
+      "note": "抗战中牺牲的八路军最高级别将领。",
+      "note_en": "He was the highest-ranking Eighth Route Army commander killed in the war against Japan."
     }
   ],
   "scientists": [
     {
       "name": "于敏",
+      "name_en": "Yu Min",
       "title": "中国氢弹之父",
+      "title_en": "Father of China’s hydrogen bomb",
       "birth": "1926",
       "death": "2019",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋",
         "共和国勋章",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer",
+        "Medal of the Republic",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "中国氢弹理论设计的主要完成者，实现氢弹原理重大突破。",
+      "contribution_en": "He was a principal architect of the theoretical design of China’s hydrogen bomb and achieved a major breakthrough in understanding its underlying principles.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%8E%E6%95%8F%E5%A4%AB%E5%A9%A6%E8%88%8A%E7%85%A7%E7%89%87_%28cropped%29.png?width=600"
     },
     {
       "name": "王大珩",
+      "name_en": "Wang Daheng",
       "title": "中国光学之父",
+      "title_en": "Father of optics in China",
       "birth": "1915",
       "death": "2011",
       "field": "应用光学",
+      "field_en": "Applied optics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国光学事业奠基人，领导研制多种光学与卫星设备。",
+      "contribution_en": "He laid the foundations of optics in China and led the development of several types of optical and satellite equipment.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E5%B9%B4%E7%8E%8B%E5%A4%A7%E7%8F%A9.jpg?width=600"
     },
     {
       "name": "王希季",
+      "name_en": "Wang Xiji",
       "title": "中国探空火箭/卫星技术专家",
+      "title_en": "Chinese specialist in sounding rockets and satellite technology",
       "birth": "1921",
       "death": "2026",
       "field": "航天技术",
+      "field_en": "Aerospace technology",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国卫星与运载火箭技术主要奠基人之一，2026年8月12日逝世，享年105岁。",
+      "contribution_en": "He was one of the principal founders of China’s satellite and launch vehicle technologies. He died on August 12, 2026, aged 105.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Xiji.jpg?width=600"
     },
     {
       "name": "王淦昌",
+      "name_en": "Wang Ganchang",
       "title": "中国核科学奠基人之一",
+      "title_en": "One of the founders of nuclear science in China",
       "birth": "1907",
       "death": "1998",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国核武器研制的主要科学技术领导人之一。",
+      "contribution_en": "He was one of the principal scientific and technical leaders of China’s nuclear weapons development program.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Ganchang_early_1950s.jpg?width=600"
     },
     {
       "name": "邓稼先",
+      "name_en": "Deng Jiaxian",
       "title": "两弹元勋（原子弹之父）",
+      "title_en": "Pioneer of the Two Bombs program (father of the atomic bomb)",
       "birth": "1924",
       "death": "1986",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋",
         "两弹元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer",
+        "Pioneer of the Two Bombs program"
+      ],
       "contribution": "中国核武器理论研究工作的奠基者和开拓者之一，为原子弹、氢弹研制作出重大贡献。",
+      "contribution_en": "He helped establish and pioneer theoretical research on nuclear weapons in China and made major contributions to the development of the atomic and hydrogen bombs.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deng_Jiaxian_1949.jpg?width=600"
     },
     {
       "name": "朱光亚",
+      "name_en": "Zhu Guangya",
       "title": "两弹元勋",
+      "title_en": "Pioneer of the Two Bombs program",
       "birth": "1924",
       "death": "2011",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国核武器研制的重要组织者与领导者之一。",
+      "contribution_en": "He was a key organizer and leader in the development of China’s nuclear weapons.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%B1%E5%85%89%E4%BA%9E%E5%BC%B5%E6%96%87%E8%A3%95%E6%A5%8A%E6%8C%AF%E5%AF%A7%E6%9D%8E%E6%94%BF%E9%81%93.jpg?width=600"
     },
     {
       "name": "孙家栋",
+      "name_en": "Sun Jiadong",
       "title": "中国卫星之父",
+      "title_en": "Father of China’s satellites",
       "birth": "1929",
       "death": null,
       "field": "航天技术",
+      "field_en": "Aerospace technology",
       "honors": [
         "两弹一星元勋",
         "共和国勋章",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer",
+        "Medal of the Republic",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "中国第一颗人造卫星“东方红一号”总体设计负责人，主持多型卫星研制。截至2026-12-17健在，为23位元勋中唯一在世者。",
+      "contribution_en": "He was responsible for the overall design of Dong Fang Hong 1, China’s first artificial satellite, and led the development of several types of satellites. As of December 17, 2026, he was the only one of the 23 pioneers still living.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%AD%99%E5%AE%B6%E6%A0%8B%E9%99%A2%E5%A3%AB.jpg?width=600"
     },
     {
       "name": "任新民",
+      "name_en": "Ren Xinmin",
       "title": "中国航天推进技术奠基人",
+      "title_en": "Founder of Chinese aerospace propulsion technology",
       "birth": "1915",
       "death": "2017",
       "field": "航天推进",
+      "field_en": "Aerospace propulsion",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国液体火箭发动机与运载火箭技术的主要开拓者。",
+      "contribution_en": "He was a leading pioneer of liquid-fueled rocket engines and launch vehicle technology in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E4%BB%BB%E6%96%B0%E6%B0%91.jpg?width=600"
     },
     {
       "name": "吴自良",
+      "name_en": "Wu Ziliang",
       "title": "材料科学家",
+      "title_en": "Materials scientist",
       "birth": "1917",
       "death": "2008",
       "field": "材料科学",
+      "field_en": "Materials science",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "攻克铀同位素分离膜技术，为核武器研制提供关键材料。",
+      "contribution_en": "He overcame challenges in membrane technology for separating uranium isotopes, supplying a key material for nuclear weapons development.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wu_Ziliang_and_Xu_Ren.jpg?width=600"
     },
     {
       "name": "陈芳允",
+      "name_en": "Chen Fangyun",
       "title": "电子学家",
+      "title_en": "Electronics scientist",
       "birth": "1916",
       "death": "2000",
       "field": "无线电电子学",
+      "field_en": "Radio electronics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国卫星测控与无线电跟踪技术的奠基人之一。",
+      "contribution_en": "He helped establish China’s satellite tracking and control and radio tracking technologies.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E9%99%88%E8%8A%B3%E5%85%81.jpg?width=600"
     },
     {
       "name": "陈能宽",
+      "name_en": "Chen Nengkuan",
       "title": "核武器科学家",
+      "title_en": "Nuclear weapons scientist",
       "birth": "1923",
       "death": "2016",
       "field": "爆轰物理",
+      "field_en": "Detonation physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国核武器爆轰物理与装药设计的重要开拓者。",
+      "contribution_en": "He was an important pioneer in detonation physics and charge design for China’s nuclear weapons.",
       "image": null
     },
     {
       "name": "杨嘉墀",
+      "name_en": "Yang Jiachi",
       "title": "航天与自动控制专家",
+      "title_en": "Specialist in aerospace and automatic control",
       "birth": "1919",
       "death": "2006",
       "field": "自动控制",
+      "field_en": "Automatic control",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国卫星与自动控制技术的重要奠基人。",
+      "contribution_en": "He played a key role in laying the foundations of satellite and automatic control technology in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%A8%E5%98%89%E5%A2%80%E6%AF%95%E4%B8%9A%E7%85%A7.png?width=600"
     },
     {
       "name": "周光召",
+      "name_en": "Zhou Guangzhao",
       "title": "理论物理学家",
+      "title_en": "Theoretical physicist",
       "birth": "1929",
       "death": "2024",
       "field": "理论物理",
+      "field_en": "Theoretical physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "在核武器理论研究中作出重要贡献，曾任中国科协主席。",
+      "contribution_en": "He made important contributions to theoretical research on nuclear weapons and served as president of the China Association for Science and Technology.",
       "image": null
     },
     {
       "name": "钱学森",
+      "name_en": "Qian Xuesen",
       "title": "中国航天之父、中国导弹之父",
+      "title_en": "Father of China’s space and missile programs",
       "birth": "1911",
       "death": "2009",
       "field": "航天/力学",
+      "field_en": "Aerospace / Mechanics",
       "honors": [
         "两弹一星元勋",
         "国家杰出贡献科学家"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer",
+        "Scientist of Outstanding National Contribution"
+      ],
       "contribution": "中国航天事业和导弹事业的奠基人，主持“两弹一星”总体技术。",
+      "contribution_en": "He laid the foundations of China’s space and missile programs and directed the overall technical work of “Two Bombs, One Satellite.”",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%AD%B8%E5%9C%8B%E5%BE%8C%E7%9A%84%E9%8C%A2%E5%AD%B8%E6%A3%AE.png?width=600"
     },
     {
       "name": "屠守锷",
+      "name_en": "Tu Shou'e",
       "title": "中国洲际导弹之父",
+      "title_en": "Father of China’s intercontinental missiles",
       "birth": "1917",
       "death": "2012",
       "field": "导弹总体设计",
+      "field_en": "Missile systems design",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国洲际导弹与运载火箭总体设计的主要负责人。",
+      "contribution_en": "He had primary responsibility for the overall design of China’s intercontinental missiles and launch vehicles.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B1%A0%E5%AE%88%E9%94%B7%E9%99%A2%E5%A3%AB.jpg?width=600"
     },
     {
       "name": "黄纬禄",
+      "name_en": "Huang Weilu",
       "title": "中国固体导弹之父",
+      "title_en": "Father of China’s solid-fueled missiles",
       "birth": "1916",
       "death": "2011",
       "field": "导弹技术",
+      "field_en": "Missile technology",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国固体战略导弹技术的开拓者。",
+      "contribution_en": "He pioneered solid-fueled strategic missile technology in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E9%BB%84%E7%BA%AC%E7%A6%84.jpg?width=600"
     },
     {
       "name": "程开甲",
+      "name_en": "Cheng Kaijia",
       "title": "中国核试验基地奠基人",
+      "title_en": "Founder of China’s nuclear test base",
       "birth": "1918",
       "death": "2018",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "中国核试验总体设计与现场指挥的开拓者，被称为“核试验司令”。",
+      "contribution_en": "He pioneered the overall design and on-site direction of Chinese nuclear tests and was known as the “commander of nuclear tests.”",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%A8%8B%E5%BC%80%E7%94%B2.jpg?width=600"
     },
     {
       "name": "彭桓武",
+      "name_en": "Peng Huanwu",
       "title": "理论物理学家",
+      "title_en": "Theoretical physicist",
       "birth": "1915",
       "death": "2007",
       "field": "理论物理",
+      "field_en": "Theoretical physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国核武器理论研究的开拓者之一。",
+      "contribution_en": "He was one of the pioneers of theoretical research on nuclear weapons in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%BD%AD%E6%A1%93%E6%AD%A6%E5%AD%A6%E5%A3%AB.jpg?width=600"
     },
     {
       "name": "姚桐斌",
+      "name_en": "Yao Tongbin",
       "title": "冶金材料学家",
+      "title_en": "Metallurgical materials scientist",
       "birth": "1922",
       "death": "1968",
       "field": "冶金材料",
+      "field_en": "Metallurgical materials",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国航天材料与工艺技术的重要开拓者。",
+      "contribution_en": "He was a leading pioneer of aerospace materials and processing technology in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yao_Tongbin.jpg?width=600"
     },
     {
       "name": "钱骥",
+      "name_en": "Qian Ji",
       "title": "空间技术专家",
+      "title_en": "Space technology specialist",
       "birth": "1917",
       "death": "1983",
       "field": "空间技术",
+      "field_en": "Space technology",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国卫星研制与空间探测技术的重要奠基人。",
+      "contribution_en": "He helped lay the foundations of satellite development and space exploration technology in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E9%92%B1%E9%AA%A5.jpg?width=600"
     },
     {
       "name": "钱三强",
+      "name_en": "Qian Sanqiang",
       "title": "中国原子能科学之父",
+      "title_en": "Father of atomic energy science in China",
       "birth": "1913",
       "death": "1992",
       "field": "核物理",
+      "field_en": "Nuclear physics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国原子能事业的奠基人，被誉为“中国原子弹之父”。",
+      "contribution_en": "He laid the foundations of China’s atomic energy program and was hailed as the “father of China’s atomic bomb.”",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%92%B1%E4%B8%89%E5%BC%BA%E4%BD%95%E6%B3%BD%E6%85%A7.jpg?width=600"
     },
     {
       "name": "郭永怀",
+      "name_en": "Guo Yonghuai",
       "title": "空气动力学家",
+      "title_en": "Aerodynamicist",
       "birth": "1909",
       "death": "1968",
       "field": "空气动力学",
+      "field_en": "Aerodynamics",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国力学与空气动力学、核武器研制的重要开拓者，因飞机失事牺牲。",
+      "contribution_en": "He was a leading pioneer of mechanics, aerodynamics and nuclear weapons development in China. He died in a plane crash.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%83%AD%E6%B0%B8%E6%87%B7.jpg?width=600"
     },
     {
       "name": "赵九章",
+      "name_en": "Zhao Jiuzhang",
       "title": "中国人造卫星之父",
+      "title_en": "Father of China’s artificial satellites",
       "birth": "1907",
       "death": "1968",
       "field": "地球物理/空间科学",
+      "field_en": "Geophysics / Space science",
       "honors": [
         "两弹一星元勋"
       ],
+      "honors_en": [
+        "“Two Bombs, One Satellite” pioneer"
+      ],
       "contribution": "中国卫星事业的主要倡导者和奠基人之一。",
+      "contribution_en": "He was one of the leading advocates and founders of China’s satellite program.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhao_jiu_zhang_in_1933.jpg?width=600"
     },
     {
       "name": "詹天佑",
+      "name_en": "Zhan Tianyou",
       "title": "中国铁路之父",
+      "title_en": "Father of China’s railways",
       "birth": "1861",
       "death": "1919",
       "field": "铁路工程",
+      "field_en": "Railway engineering",
       "honors": [],
+      "honors_en": [],
       "contribution": "主持修建中国人自行设计施工的第一条铁路干线——京张铁路。",
+      "contribution_en": "He directed the construction of the Beijing–Zhangjiakou Railway, the first trunk railway designed and built independently by Chinese engineers.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1918%E5%B9%B4%E8%A9%B9%E5%A4%A9%E4%BD%91.jpg?width=600"
     },
     {
       "name": "李四光",
+      "name_en": "Li Siguang",
       "title": "中国地质力学奠基人",
+      "title_en": "Founder of geomechanics in China",
       "birth": "1889",
       "death": "1971",
       "field": "地质学",
+      "field_en": "Geology",
       "honors": [],
+      "honors_en": [],
       "contribution": "创立地质力学，为中国石油勘探和地震预报作出重大贡献。",
+      "contribution_en": "He founded geomechanics and made major contributions to oil exploration and earthquake prediction in China.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Siguang.jpg?width=600"
     },
     {
       "name": "竺可桢",
+      "name_en": "Zhu Kezhen",
       "title": "中国气象学/物候学奠基人",
+      "title_en": "Founder of meteorology and phenology in China",
       "birth": "1890",
       "death": "1974",
       "field": "气象学",
+      "field_en": "Meteorology",
       "honors": [],
+      "honors_en": [],
       "contribution": "中国近代气象学和地理学的奠基人，浙江大学校长。",
+      "contribution_en": "He laid the foundations of modern meteorology and geography in China and served as president of Zhejiang University.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhu_Kezhen.jpg?width=600"
     },
     {
       "name": "侯德榜",
+      "name_en": "Hou Debang",
       "title": "侯氏制碱法创始人",
+      "title_en": "Inventor of the Hou process for producing soda ash",
       "birth": "1890",
       "death": "1974",
       "field": "化学工程",
+      "field_en": "Chemical engineering",
       "honors": [],
+      "honors_en": [],
       "contribution": "发明“侯氏制碱法”，中国近代化学工业奠基人之一。",
+      "contribution_en": "He invented the Hou process for producing soda ash and was one of the founders of China’s modern chemical industry.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BE%AF%E5%BE%B7%E6%A6%9C%E9%99%A2%E5%A3%AB.jpg?width=600"
     },
     {
       "name": "茅以升",
+      "name_en": "Mao Yisheng",
       "title": "中国桥梁工程奠基人",
+      "title_en": "Founder of bridge engineering in China",
       "birth": "1896",
       "death": "1989",
       "field": "桥梁工程",
+      "field_en": "Bridge engineering",
       "honors": [],
+      "honors_en": [],
       "contribution": "主持修建中国人自行设计建造的第一座公路铁路两用桥——钱塘江大桥。",
+      "contribution_en": "He directed construction of the Qiantang River Bridge, the first combined road and rail bridge independently designed and built by Chinese engineers.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Yisheng.jpg?width=600"
     },
     {
       "name": "华罗庚",
+      "name_en": "Hua Luogeng",
       "title": "著名数学家",
+      "title_en": "Renowned mathematician",
       "birth": "1910",
       "death": "1985",
       "field": "数学",
+      "field_en": "Mathematics",
       "honors": [],
+      "honors_en": [],
       "contribution": "解析数论等领域的国际著名数学家，提出“华氏定理”。",
+      "contribution_en": "An internationally renowned mathematician in analytic number theory and other fields, he formulated Hua’s theorem.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hua_Luogeng_1956.jpg?width=600"
     },
     {
       "name": "钱伟长",
+      "name_en": "Qian Weichang",
       "title": "中国近代力学奠基人",
+      "title_en": "Founder of modern mechanics in China",
       "birth": "1912",
       "death": "2010",
       "field": "力学/应用数学",
+      "field_en": "Mechanics / Applied mathematics",
       "honors": [],
+      "honors_en": [],
       "contribution": "中国近代力学与应用数学的奠基人之一，提出“钱伟长方程”。",
+      "contribution_en": "He was one of the founders of modern mechanics and applied mathematics in China and proposed the Qian Weichang equation.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Weichang_1937.jpg?width=600"
     },
     {
       "name": "袁隆平",
+      "name_en": "Yuan Longping",
       "title": "世界杂交水稻之父",
+      "title_en": "Father of hybrid rice worldwide",
       "birth": "1930",
       "death": "2021",
       "field": "农业科学",
+      "field_en": "Agricultural science",
       "honors": [
         "共和国勋章",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "Medal of the Republic",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "成功培育杂交水稻，为解决中国和世界粮食安全作出重大贡献。",
+      "contribution_en": "He successfully bred hybrid rice, making a major contribution to food security in China and around the world.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuan_Longping_at_news_conference_%28cropped%29.png?width=600"
     },
     {
       "name": "屠呦呦",
+      "name_en": "Tu Youyou",
       "title": "中国首位诺贝尔科学奖得主",
+      "title_en": "China’s first Nobel laureate in the sciences",
       "birth": "1930",
       "death": null,
       "field": "药学",
+      "field_en": "Pharmacy",
       "honors": [
         "诺贝尔生理学或医学奖",
         "共和国勋章",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "Nobel Prize in Physiology or Medicine",
+        "Medal of the Republic",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "发现青蒿素，为全球疟疾防治作出重大贡献，2015年获诺贝尔奖。截至2026-12-17健在。",
+      "contribution_en": "She discovered artemisinin, making a major contribution to malaria prevention and treatment worldwide. She won the Nobel Prize in 2015 and was living as of December 17, 2026.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg?width=600"
     },
     {
       "name": "陈景润",
+      "name_en": "Chen Jingrun",
       "title": "著名数学家",
+      "title_en": "Renowned mathematician",
       "birth": "1933",
       "death": "1996",
       "field": "数学",
+      "field_en": "Mathematics",
       "honors": [],
+      "honors_en": [],
       "contribution": "在哥德巴赫猜想研究上取得“1+2”的重大成果，被称为“陈氏定理”。",
+      "contribution_en": "His major “1 + 2” result in research on the Goldbach conjecture is known as Chen’s theorem.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Jingrun.jpg?width=600"
     },
     {
       "name": "黄旭华",
+      "name_en": "Huang Xuhua",
       "title": "中国核潜艇之父",
+      "title_en": "Father of China’s nuclear submarines",
       "birth": "1926",
       "death": "2025",
       "field": "船舶工程",
+      "field_en": "Naval architecture",
       "honors": [
         "共和国勋章",
         "国家最高科学技术奖"
       ],
+      "honors_en": [
+        "Medal of the Republic",
+        "State Preeminent Science and Technology Award"
+      ],
       "contribution": "中国第一代核潜艇总设计师，2025年2月6日逝世，享年99岁。",
+      "contribution_en": "He was chief designer of China’s first generation of nuclear submarines. He died on February 6, 2025, aged 99.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang_Xuhua_in_1952_%28image_only%29.jpg?width=600"
     },
     {
       "name": "钟南山",
+      "name_en": "Zhong Nanshan",
       "title": "著名呼吸病学专家",
+      "title_en": "Renowned specialist in respiratory medicine",
       "birth": "1936",
       "death": null,
       "field": "呼吸病学",
+      "field_en": "Respiratory medicine",
       "honors": [
         "共和国勋章"
       ],
+      "honors_en": [
+        "Medal of the Republic"
+      ],
       "contribution": "中国抗击非典和新冠疫情的重要领军人物。截至2026-12-17健在。",
+      "contribution_en": "He played a leading role in China’s response to SARS and COVID-19 and was living as of December 17, 2026.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhong_Nanshan.jpg?width=600"
     }
   ],
   "relationship_network": [
     {
       "relation": "睁眼看世界的思想传承",
+      "relation_en": "The idea of opening one’s eyes to the world",
       "parties": [
         "林则徐",
         "魏源"
       ],
-      "note": "林则徐编译《四洲志》，魏源受其启发编《海国图志》，提出“师夷长技以制夷”，洋务派继承并实践。"
+      "parties_en": [
+        "Lin Zexu",
+        "Wei Yuan"
+      ],
+      "note": "林则徐编译《四洲志》，魏源受其启发编《海国图志》，提出“师夷长技以制夷”，洋务派继承并实践。",
+      "note_en": "Lin Zexu compiled and translated the Gazetteer of the Four Continents. Inspired by him, Wei Yuan compiled the Illustrated Treatise on the Maritime Kingdoms and wrote, “Learn the foreigners’ superior techniques to control the foreigners.” Advocates of self-strengthening carried this idea forward in practice."
     },
     {
       "relation": "湘淮军与洋务派同僚",
+      "relation_en": "The Xiang and Huai armies and the Self-Strengthening Movement",
       "parties": [
         "曾国藩",
         "李鸿章"
       ],
-      "note": "曾国藩创建湘军，李鸿章创建淮军，师生/上下级关系，同为洋务运动核心人物。"
+      "parties_en": [
+        "Zeng Guofan",
+        "Li Hongzhang"
+      ],
+      "note": "曾国藩创建湘军，李鸿章创建淮军，师生/上下级关系，同为洋务运动核心人物。",
+      "note_en": "Zeng Guofan founded the Xiang Army and Li Hongzhang founded the Huai Army. They were teacher and student as well as superior and subordinate. Both were central figures in the Self-Strengthening Movement."
     },
     {
       "relation": "洋务派地方实力派",
+      "relation_en": "Regional leaders of the Self-Strengthening Movement",
       "parties": [
         "奕䜣",
         "曾国藩",
@@ -1699,66 +2768,119 @@
         "左宗棠",
         "张之洞"
       ],
-      "note": "中央（奕䜣）支持、地方（曾李左张）实践，共同推动“自强求富”。"
+      "parties_en": [
+        "Yixin",
+        "Zeng Guofan",
+        "Li Hongzhang",
+        "Zuo Zongtang",
+        "Zhang Zhidong"
+      ],
+      "note": "中央（奕䜣）支持、地方（曾李左张）实践，共同推动“自强求富”。",
+      "note_en": "Yixin provided support at court, while Zeng Guofan, Li Hongzhang, Zuo Zongtang and Zhang Zhidong put the policies into practice in the provinces. Together they promoted “self-strengthening and the pursuit of wealth.”"
     },
     {
       "relation": "维新派师友",
+      "relation_en": "Teachers and friends among the reformers",
       "parties": [
         "康有为",
         "梁启超",
         "谭嗣同",
         "严复"
       ],
-      "note": "康梁为师生，谭嗣同激进实践，严复思想启蒙；背后是光绪帝支持与慈禧太后反对的对立。"
+      "parties_en": [
+        "Kang Youwei",
+        "Liang Qichao",
+        "Tan Sitong",
+        "Yan Fu"
+      ],
+      "note": "康梁为师生，谭嗣同激进实践，严复思想启蒙；背后是光绪帝支持与慈禧太后反对的对立。",
+      "note_en": "Kang Youwei taught Liang Qichao. Tan Sitong pursued radical reform in practice, while Yan Fu promoted intellectual enlightenment. Behind their efforts lay a conflict between the Guangxu Emperor’s support and Empress Dowager Cixi’s opposition."
     },
     {
       "relation": "革命派战友",
+      "relation_en": "Comrades in the revolution",
       "parties": [
         "孙中山",
         "黄兴",
         "宋教仁",
         "秋瑾"
       ],
-      "note": "孙中山为领袖提出三民主义，黄兴主军事，宋教仁主宪政，秋瑾为女革命家，共同推动辛亥革命。"
+      "parties_en": [
+        "Sun Yat-sen",
+        "Huang Xing",
+        "Song Jiaoren",
+        "Qiu Jin"
+      ],
+      "note": "孙中山为领袖提出三民主义，黄兴主军事，宋教仁主宪政，秋瑾为女革命家，共同推动辛亥革命。",
+      "note_en": "Their leader Sun Yat-sen proposed the Three Principles of the People. Huang Xing led military affairs, Song Jiaoren focused on constitutional government, and Qiu Jin was a woman revolutionary. Together they advanced the Revolution of 1911."
     },
     {
       "relation": "“南陈北李”相约建党",
+      "relation_en": "“Chen in the south and Li in the north” agree to found the Party",
       "parties": [
         "陈独秀",
         "李大钊"
       ],
-      "note": "陈独秀在上海、李大钊在北京共同创建中国共产党，毛泽东、董必武等13人出席中共一大。"
+      "parties_en": [
+        "Chen Duxiu",
+        "Li Dazhao"
+      ],
+      "note": "陈独秀在上海、李大钊在北京共同创建中国共产党，毛泽东、董必武等13人出席中共一大。",
+      "note_en": "Chen Duxiu in Shanghai and Li Dazhao in Beijing jointly founded the Communist Party of China. Thirteen people, including Mao Zedong and Dong Biwu, attended its First National Congress."
     },
     {
       "relation": "黄埔军校搭档",
+      "relation_en": "Partners at Whampoa Military Academy",
       "parties": [
         "孙中山",
         "蒋介石",
         "周恩来"
       ],
-      "note": "孙中山创办黄埔军校，蒋介石任校长，周恩来任政治部主任，黄埔师生后分化为国共两党将领。"
+      "parties_en": [
+        "Sun Yat-sen",
+        "Chiang Kai-shek",
+        "Zhou Enlai"
+      ],
+      "note": "孙中山创办黄埔军校，蒋介石任校长，周恩来任政治部主任，黄埔师生后分化为国共两党将领。",
+      "note_en": "Sun Yat-sen founded Whampoa Military Academy, Chiang Kai-shek was its commandant and Zhou Enlai directed its Political Department. Teachers and students at Whampoa later became commanders on both the Kuomintang and Communist sides."
     },
     {
       "relation": "井冈山会师",
+      "relation_en": "Joining forces at Jinggangshan",
       "parties": [
         "毛泽东",
         "朱德",
         "陈毅"
       ],
-      "note": "朱德、陈毅率南昌起义余部与毛泽东秋收起义部队会师，合编红四军，形成“朱毛红军”。"
+      "parties_en": [
+        "Mao Zedong",
+        "Zhu De",
+        "Chen Yi"
+      ],
+      "note": "朱德、陈毅率南昌起义余部与毛泽东秋收起义部队会师，合编红四军，形成“朱毛红军”。",
+      "note_en": "Zhu De and Chen Yi led the remaining forces from the Nanchang Uprising to join Mao Zedong’s Autumn Harvest Uprising troops. They merged into the Fourth Red Army, known as the “Zhu–Mao Red Army.”"
     },
     {
       "relation": "西安事变",
+      "relation_en": "Xi’an Incident",
       "parties": [
         "张学良",
         "杨虎城",
         "蒋介石",
         "周恩来"
       ],
-      "note": "张学良、杨虎城“兵谏”扣蒋，周恩来代表中共促成和平解决，抗日民族统一战线初步形成。"
+      "parties_en": [
+        "Zhang Xueliang",
+        "Yang Hucheng",
+        "Chiang Kai-shek",
+        "Zhou Enlai"
+      ],
+      "note": "张学良、杨虎城“兵谏”扣蒋，周恩来代表中共促成和平解决，抗日民族统一战线初步形成。",
+      "note_en": "Zhang Xueliang and Yang Hucheng detained Chiang to press their demands by military means. Zhou Enlai represented the Communist Party in bringing about a peaceful resolution. A national united front against Japan began to take shape."
     },
     {
       "relation": "抗战两个战场",
+      "relation_en": "Two fronts in the war against Japan",
       "parties": [
         "李宗仁",
         "彭德怀",
@@ -1767,10 +2889,20 @@
         "杨靖宇",
         "赵一曼"
       ],
-      "note": "正面战场李宗仁（台儿庄）、张自忠（殉国），敌后战场彭德怀（百团大战）、左权（殉国），东北抗联杨靖宇、赵一曼。"
+      "parties_en": [
+        "Li Zongren",
+        "Peng Dehuai",
+        "Zhang Zizhong",
+        "Zuo Quan",
+        "Yang Jingyu",
+        "Zhao Yiman"
+      ],
+      "note": "正面战场李宗仁（台儿庄）、张自忠（殉国），敌后战场彭德怀（百团大战）、左权（殉国），东北抗联杨靖宇、赵一曼。",
+      "note_en": "Li Zongren fought at Taierzhuang on the conventional front, where Zhang Zizhong gave his life. Behind enemy lines, Peng Dehuai commanded the Hundred Regiments Offensive and Zuo Quan gave his life. Yang Jingyu and Zhao Yiman served in the Northeast Anti-Japanese United Army."
     },
     {
       "relation": "解放战争指挥",
+      "relation_en": "Command in the War of Liberation",
       "parties": [
         "毛泽东",
         "朱德",
@@ -1782,10 +2914,23 @@
         "聂荣臻",
         "罗荣桓"
       ],
-      "note": "毛泽东、朱德发布向全国进军命令，林彪、罗荣桓、聂荣臻指挥辽沈/平津，陈毅、粟裕、刘伯承、邓小平指挥淮海/渡江。"
+      "parties_en": [
+        "Mao Zedong",
+        "Zhu De",
+        "Lin Biao",
+        "Chen Yi",
+        "Su Yu",
+        "Liu Bocheng",
+        "Deng Xiaoping",
+        "Nie Rongzhen",
+        "Luo Ronghuan"
+      ],
+      "note": "毛泽东、朱德发布向全国进军命令，林彪、罗荣桓、聂荣臻指挥辽沈/平津，陈毅、粟裕、刘伯承、邓小平指挥淮海/渡江。",
+      "note_en": "Mao Zedong and Zhu De issued the order to advance across the country. Lin Biao, Luo Ronghuan and Nie Rongzhen directed the Liaoshen and Pingjin campaigns. Chen Yi, Su Yu, Liu Bocheng and Deng Xiaoping directed the Huaihai and Yangtze River Crossing campaigns."
     },
     {
       "relation": "“两弹一星”元勋群体",
+      "relation_en": "Pioneers of “Two Bombs, One Satellite”",
       "parties": [
         "钱学森",
         "邓稼先",
@@ -1794,10 +2939,20 @@
         "孙家栋",
         "郭永怀"
       ],
-      "note": "23位元勋在“两弹一星”工程中协同攻关：钱学森总技术、钱三强原子能、邓稼先/于敏核武理论、孙家栋卫星、郭永怀空气动力学。"
+      "parties_en": [
+        "Qian Xuesen",
+        "Deng Jiaxian",
+        "Qian Sanqiang",
+        "Yu Min",
+        "Sun Jiadong",
+        "Guo Yonghuai"
+      ],
+      "note": "23位元勋在“两弹一星”工程中协同攻关：钱学森总技术、钱三强原子能、邓稼先/于敏核武理论、孙家栋卫星、郭永怀空气动力学。",
+      "note_en": "The 23 pioneers worked together on the challenges of “Two Bombs, One Satellite.” Qian Xuesen oversaw the overall technical effort. Qian Sanqiang worked on atomic energy, Deng Jiaxian and Yu Min on nuclear weapons theory, Sun Jiadong on satellites and Guo Yonghuai on aerodynamics."
     },
     {
       "relation": "近代科学报国群体",
+      "relation_en": "Serving the country through modern science",
       "parties": [
         "李四光",
         "华罗庚",
@@ -1806,13 +2961,26 @@
         "茅以升",
         "詹天佑"
       ],
-      "note": "近代以来一批科学家学成归国、报效国家，奠定中国现代科学事业基础。"
+      "parties_en": [
+        "Li Siguang",
+        "Hua Luogeng",
+        "Zhu Kezhen",
+        "Qian Weichang",
+        "Mao Yisheng",
+        "Zhan Tianyou"
+      ],
+      "note": "近代以来一批科学家学成归国、报效国家，奠定中国现代科学事业基础。",
+      "note_en": "In modern times, a group of scientists returned home after completing their studies to serve their country. They laid the foundations of modern science in China."
     }
   ],
   "image_notes": {
     "source": "肖像图引用维基百科/维基共享资源（Wikimedia）条目主图，均为权威的正式肖像或历史照片（公有领域/自由许可），不使用丑化、讽刺或虚构图片。",
+    "source_en": "Portraits use the main images from Wikipedia or Wikimedia Commons entries. They are authoritative official portraits or historical photographs in the public domain or under free licenses. No derogatory, satirical or fictional images are used.",
     "verified": "所有非 null 的 image 均已于 2026-12-17 通过维基百科 pageimages API 或 HTTP 200 校验为真实文件；image 为 null 表示无可用正式肖像（如李秀成仅有雕像、洪仁玕/陈能宽/周光召维基无主图）。",
+    "verified_en": "On December 17, 2026, all non-null image values were verified as real files using Wikipedia’s pageimages API or an HTTP 200 response. A null image means no suitable official portrait was available. For example, only a statue was available for Li Xiucheng, and Wikipedia had no main image for Hong Rengan, Chen Nengkuan or Zhou Guangzhao.",
     "portrait_note": "太平天国人物（杨秀清、石达开、陈玉成等）无真实照片传世，所用为其通行画像；其余均为本人正式照片或画像。",
-    "offline": "如需离线使用，可将图片下载到 img/history/people/<拼音>.jpg，并把 image 字段替换为本地相对路径（如 ../img/history/people/lin-zexu.jpg）。"
+    "portrait_note_en": "No authentic photographs survive of Taiping figures such as Yang Xiuqing, Shi Dakai and Chen Yucheng. Their commonly used portraits appear here. The remaining images are official photographs or portraits of the individuals.",
+    "offline": "如需离线使用，可将图片下载到 img/history/people/<拼音>.jpg，并把 image 字段替换为本地相对路径（如 ../img/history/people/lin-zexu.jpg）。",
+    "offline_en": "For offline use, download images to img/history/people/<pinyin>.jpg and replace the image field with a local relative path such as ../img/history/people/lin-zexu.jpg."
   }
 }

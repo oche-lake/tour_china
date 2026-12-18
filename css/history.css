@@ -1,6 +1,8 @@
 /* The directory and the selected dynasty share an anchor on wide screens. */
 .history .intro .button { width: fit-content; max-width: 100%; }
 .history .wrap > h2 {
+    max-width: 38ch;
+    margin-inline: auto;
     text-align: center;
     margin-bottom: .65rem;
     font-size: var(--title-size);
@@ -23,7 +25,16 @@
     text-underline-offset: .16em;
 }
 .history-downloads { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1rem; font-weight: 600; }
-.period :where([lang="zh"]) { font-size: 1rem; line-height: 1.8; overflow-wrap: anywhere; }
+.period p { line-height: 1.7; }
+.period p .tr[lang="zh"] { line-height: 1.85; }
+html[data-lang="both"] .history :is(.period, #history-sources, .story) p .tr[lang="zh"] {
+    margin-top: .4em;
+    font-size: .94em;
+    line-height: 1.7;
+    color: var(--muted);
+    opacity: 1;
+}
+html[data-lang="both"] .history .dynasty-date .tr[lang="zh"] { margin-top: 0; }
 .chronicle {
     display: grid;
     align-items: start;
@@ -74,6 +85,17 @@
     color: var(--ink);
 }
 .dynasties a small { display: block; margin-top: .18rem; font-weight: 450; opacity: .85; }
+/* Keep each period on one short row of names above a row of dates. */
+html[data-lang="both"] .dynasties a,
+html[data-lang="both"] .dynasties a small {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: .5rem;
+    align-items: baseline;
+}
+html[data-lang="both"] .dynasties a { row-gap: 0; }
+html[data-lang="both"] .dynasties a small { grid-column: 1 / -1; }
+html[data-lang="both"] .dynasties .tr[lang="zh"] { text-align: right; font-size: .92em; }
 
 .dynasties a::before, .events li::before {
     content: "";
@@ -91,11 +113,13 @@
 .dynasties a[aria-current] { color: white; background: var(--red); }
 .dynasties a[aria-current]::before { border-color: var(--red); }
 .periods { min-width: 0; }
-.period { padding: clamp(1.15rem,2.4vw,2.2rem); scroll-margin-top: 1rem; }
+.period { padding: clamp(1.15rem,2.4vw,2.2rem); scroll-margin-top: 1rem; overflow-wrap: anywhere; }
 .period + .period { margin-top: var(--space); }
 .period[hidden] + .period { margin-top: 0; }
+.period .history-handoff { margin-top: var(--space); }
+.events .event-map-link { grid-column: 1 / -1; }
 .period h3 {
-    font: 650 clamp(1.85rem, 2.6vw, 2.5rem)/1.3 var(--zh-heading);
+    font: 650 clamp(1.85rem, 2.6vw, 2.5rem)/1.3 var(--serif);
     text-wrap: balance;
 }
 .period h3:focus { outline: none; }
@@ -127,7 +151,7 @@
 }
 .period .territory-notes { color: var(--muted); font-size: .93rem; }
 .territory { container-type: inline-size; }
-.territory-view { display: grid; gap: var(--space); align-items: start; }
+.territory-view { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space); align-items: start; }
 .territory-copy p:first-child { margin: 0; }
 @container (min-width: 42rem) {
     .territory-view:has(.territory-map) {
@@ -143,7 +167,7 @@
     cursor: zoom-in;
 }
 .territory-map .map-open:focus-visible { outline-offset: 3px; }
-.map-open:hover .map-caption span { text-decoration: underline; }
+.map-open:hover .map-caption > span { text-decoration: underline; }
 .map-open img { height: auto; aspect-ratio: 38 / 25; }
 .map-caption {
     display: flex;
@@ -155,7 +179,7 @@
     line-height: 1.35;
     font-size: .91rem;
 }
-.map-caption span { color: #ffdf97; font-weight: 600; white-space: nowrap; }
+.map-caption > span { color: #ffdf97; font-weight: 600; white-space: nowrap; }
 .territory-map figcaption { margin-top: .55rem; font-size: .83rem; color: var(--muted); }
 .map-key { display: block; margin-bottom: .2rem; }
 .map-key::before {
@@ -268,13 +292,45 @@ body:has(#atlas-viewer[open]) { overflow: hidden; }
 }
 .rulers { list-style: none; margin: 0; padding: 0; }
 .rulers li + li { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid #b2804561; }
-.rulers strong, .events strong { display: block; font: 700 1.12rem/1.55 var(--zh-heading); }
+.rulers strong, .events strong { display: block; font: 700 1.12rem/1.45 var(--serif); }
+.story-grid strong .tr[lang="zh"] { font-family: var(--zh-heading); }
 .reign, .event-date { display: block; color: var(--subheading); font-weight: 650; font-size: .92rem; }
 .story-grid p { margin: .28rem 0 0; }
 .events { margin: 0 0 0 .45rem; padding: 0; list-style: none; }
 .events li { position: relative; padding: 0 0 1.1rem 1.3rem; border-left: 1px solid var(--rule); }
 .events li::before { top: .35rem; left: calc(-.25rem - 2.5px); background: var(--accent); }
 .events li:last-child { border-color: transparent; padding-bottom: 0; }
+/* Align the two dates with the corresponding titles, even if a title wraps. */
+@supports (grid-template-rows: subgrid) {
+    html[data-lang="both"] :is(.period-heading, .rulers li, .events li) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) fit-content(50%);
+        column-gap: .75rem;
+    }
+    html[data-lang="both"] :is(.period-heading h3, .story-grid strong, .dynasty-date, .reign, .event-date) {
+        display: grid;
+        grid-row: 1 / 3;
+        grid-template-rows: subgrid;
+        align-items: baseline;
+    }
+    html[data-lang="both"] :is(.dynasty-date, .reign, .event-date) { text-align: right; margin: 0; }
+    html[data-lang="both"] .story-grid li p { grid-column: 1 / -1; }
+    html[data-lang="both"] .story-grid :is(strong, .reign, .event-date) .tr[lang="zh"] {
+        text-spacing-trim: space-all;
+    }
+    @media (max-width: 520px) {
+        html[data-lang="both"] .period .period-heading {
+            grid-template-columns: minmax(0, 1fr) 34%;
+            column-gap: .4rem;
+        }
+        html[data-lang="both"] .period-heading h3 { font-size: clamp(1.32rem, 5.6vw, 1.65rem); }
+        html[data-lang="both"] .period-heading .dynasty-date { font-size: .82rem; }
+    }
+    @media (max-width: 390px) {
+        html[data-lang="both"] .story-grid strong { font-size: 1rem; }
+        html[data-lang="both"] :is(.reign, .event-date) { font-size: .83rem; }
+    }
+}
 .pager { display: flex; justify-content: space-between; gap: .6rem; margin-top: 1rem; }
 .pager a {
     background: var(--control);
@@ -283,6 +339,7 @@ body:has(#atlas-viewer[open]) { overflow: hidden; }
     border: 1px solid #bb813d91;
     border-radius: .55rem;
     align-content: center;
+    overflow-wrap: anywhere;
     font-size: 1rem;
     font-weight: 650;
 }
@@ -293,7 +350,10 @@ body:has(#atlas-viewer[open]) { overflow: hidden; }
 @media (max-width: 850px) {
     .chronicle { grid-template-columns: minmax(0,1fr); }
     .dynasty-menu { position: static; }
-    .dynasties { max-height: 46dvh; }
+    .dynasties { width: 100%; max-height: 46dvh; }
+    html[data-lang="both"] .dynasties a { padding: .45rem .65rem .45rem 1.95rem; font-size: .94rem; }
+    html[data-lang="both"] .dynasties a::before { left: .7rem; }
+    html[data-lang="both"] .dynasties a::after { left: calc(.95rem + 1.5px); }
     .history .intro .button { font-size: .9rem; }
     .history .wrap > h2 { font-size: clamp(1.2rem, 5.6vw, 1.75rem); }
     .timeline-intro { font-size: .95rem; }

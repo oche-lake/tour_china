@@ -49,6 +49,97 @@ def history_page():
     return replace_blocks(html, {'history': timeline}, indent_content=False)
 
 
+def modern_history_page():
+    """Bundle the source for file previews and a readable copy for browsers without JS."""
+    data = load_json('modern_history.json')
+
+    def pair(obj, *keys):
+        def text(suffix):
+            values = [obj[key + suffix] for key in keys]
+            return escape(' · '.join(' · '.join(v) if isinstance(v, list) else v for v in values))
+        return (f'<span class="tr" lang="en">{text("_en")}</span>'
+                f'<span class="tr" lang="zh">{text("")}</span>')
+
+    lines = ['<noscript><section class="modern-static">',
+             '<label><input type="checkbox"> Show Chinese alongside English</label>',
+             f'<h1>{pair(data, "title")}</h1>',
+             f'<p>{pair(data, "scope")}</p>', '<h2>Timeline</h2>']
+    sections = [('wars', 'Wars'), ('treaties', 'Treaties'), ('uprisings', 'Uprisings'),
+                ('leaders', 'Leaders'), ('key_events', 'Key Events')]
+    total = len(data['periods'])
+    for number, period in enumerate(data['periods'], 1):
+        lines.append(f'<details><summary>{pair(period, "period", "period_years")}</summary>'
+                     f'<div id="reading-period-{number}" tabindex="-1" class="takeaway">'
+                     f'<b>In one sentence</b><p>{pair(period, "summary")}</p></div>'
+                     f'<p>{pair(period, "overview")}</p>')
+        for key, title in sections:
+            if not period[key]:
+                continue
+            lines.append(f'<h3>{title}</h3><ol>')
+            for item in period[key]:
+                name = 'name' if 'name' in item else 'event'
+                date = 'years' if 'years' in item else 'date'
+                fields = ('parties', 'leader', 'role', 'note', 'result', 'description')
+                if key == 'treaties':
+                    fields = ('content', 'impact')
+                details = ''.join(f'<p>{pair(item, k)}</p>' for k in fields if k in item)
+                if 'place' in item:
+                    details += (f'<a class="event-map-link" href="html/travel.html?city={escape(item["place"])}#map">'
+                                'See it on the map →</a>')
+                lines.append(f'<li><strong>{pair(item, name, date)}</strong>{details}</li>')
+            lines.append('</ol>')
+        lines.append('<nav class="period-pager" aria-label="Historical periods">')
+        if number > 1:
+            lines.append(f'<a rel="prev" href="#reading-period-{number - 1}">← Previous</a>')
+        lines.append(f'<span>Period {number} of {total}</span>')
+        if number < total:
+            lines.append(f'<a rel="next" href="#reading-period-{number + 1}">Next →</a>')
+        lines.append('</nav>')
+        lines.append('</details>')
+    lines.append(f'<details><summary>About the timeline</summary><p>{pair(data, "timeline_note")}</p>'
+                 f'<p>{pair(data, "territory_note")}</p></details>')
+    for key, title in [('figures', 'Figures'), ('scientists', 'Scientists')]:
+        lines.append(f'<h2>{title}</h2>')
+        if key == 'figures':
+            themes = {en: zh for person in data[key]
+                      for zh, en in zip(person['themes'], person['themes_en'])}
+            lines.append('<div class="static-figures"><fieldset class="static-themes"><legend>Themes</legend>'
+                         '<label><input name="figure-theme" type="radio" value="" checked>All themes</label>')
+            for en, zh in themes.items():
+                name = pair({'theme': zh, 'theme_en': en}, 'theme')
+                lines.append(f'<label><input name="figure-theme" type="radio" value="{escape(en)}">'
+                             f'<span>{name}</span></label>')
+            lines.append('</fieldset>')
+        for person in data[key]:
+            dates = person['birth'] + ('–' + person['death'] if person['death'] else '')
+            if person.get('alive', person['death'] is None):
+                dates += ' · Living'
+            tags = f' data-themes="{escape(" ".join(person["themes_en"]))}"' if key == 'figures' else ''
+            lines.append(f'<details{tags}><summary>{pair(person, "name")} · {escape(dates)}</summary>')
+            if person.get('themes'):
+                lines.append(f'<p><b>Themes</b> {pair(person, "themes")}</p>')
+            for field in ('category', 'role', 'title', 'field', 'honors', 'note', 'contribution', 'famous_quote'):
+                if person.get(field):
+                    lines.append(f'<p>{pair(person, field)}</p>')
+            lines.append('</details>')
+        if key == 'figures':
+            lines.append('</div>')
+    lines.append('<h2>Relationships</h2>')
+    for group in data['relationship_network']:
+        lines.append(f'<details><summary>{pair(group, "relation")}</summary>'
+                     f'<p>{pair(group, "parties")}</p><p>{pair(group, "note")}</p></details>')
+    lines.append(f'<details><summary>Data and image notes</summary>'
+                 f'<p>Reference date {pair(data, "reference_date")}</p><p>{pair(data, "alive_rule")}</p>')
+    notes = data['image_notes']
+    lines.extend(f'<p>{pair(notes, key)}</p>' for key in notes if not key.endswith('_en'))
+    lines.append('</details><a href="data/modern_history.json" download>Download JSON ↓</a>'
+                 '<p class="source-note">Based on the mainstream Chinese textbook narrative.</p></section></noscript>')
+    source = compact(data).replace('<', r'\u003c')
+    lines.append(f'<script type="application/json" id="modern-data">{source}</script>')
+    html = (ROOT / 'modern-history.html').read_text(encoding='utf-8')
+    return replace_blocks(html, {'modern-fallback': '\n        '.join(lines)})
+
+
 def boundaries(name):
     source = (ROOT / f'js/{name}.js').read_text(encoding='utf-8')
     return json.loads(source.split(f'const {name} = ', 1)[1].strip().rstrip(';'))
@@ -146,7 +237,7 @@ def replace_blocks(html, blocks, indent_content=True):
 
 def offline_assets():
     paths = ['manifest.webmanifest', 'docs/map-data.txt', 'data/map.json.gz',
-             'data/history.json', 'data/history-maps.json', 'data/modern_history.json',
+             'data/history.json', 'data/history-maps.json', 'data/glossary.json', 'data/modern_history.json',
              'img/history/LICENSE.txt', 'img/history/sources.zip',
              'img/city-map.svg', 'img/historical_site.webp', 'img/logo.webp', 'img/corner.webp']
     paths.extend('img/history/' + entry['map']['image']
@@ -175,10 +266,12 @@ if __name__ == '__main__':
     geometry = {key: boundaries(key) for key in ('regions', 'subdivisions')}
     travel = travel_page(load_json('cities.json'), geometry['regions'])
     history = history_page()
+    modern = modern_history_page()
     # Keep identical boundary data intact across gzip and Python versions.
     compressed = ROOT / 'data/map.json.gz'
     if not compressed.exists() or json.loads(gzip.decompress(compressed.read_bytes())) != geometry:
         write_if_changed('data/map.json.gz', gzip.compress(compact(geometry).encode(), mtime=0))
     write_if_changed('html/travel.html', travel.encode())
     write_if_changed('html/history.html', history.encode())
+    write_if_changed('modern-history.html', modern.encode())
     write_if_changed('offline-assets.js', offline_assets().encode())

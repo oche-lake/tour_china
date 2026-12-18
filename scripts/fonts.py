@@ -13,10 +13,12 @@ source = Path(sys.argv[1])
 output = ROOT / 'fonts'
 output.mkdir(exist_ok=True)
 paths = ['*.html', 'html/*.html', 'js/*.js', 'css/*.css', 'data/cities.json',
-         'data/history.json', 'data/history-maps.json', 'data/modern_history.json']
+         'data/history.json', 'data/history-maps.json', 'data/glossary.json', 'data/modern_history.json']
 text = ''.join(file.read_text(encoding='utf-8') for pattern in paths for file in ROOT.glob(pattern))
 han = set(re.findall(r'[\u3000-\u303f\u3400-\u9fff\uff01-\uff60]', text))
 latin = set(map(chr, range(32, 127))) | set(re.findall(r'[\u0020-\u024f\u1e00-\u1eff\u2000-\u206f]', text))
+# Keep tone-marked vowels in the local fallback for letters missing from Playfair.
+han.update(c for c in latin if not c.isascii() and c.isalpha())
 for family, filename, glyphs, weight in [
     ('NotoSansSC', 'noto-sans-sc', han, (400, 700)),
     ('NotoSerifSC', 'noto-serif-sc', han, (400, 700)),

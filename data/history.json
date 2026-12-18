@@ -1,1054 +1,1670 @@
 {
   "title": "中国历史概览（教材主流叙事）",
+  "title_en": "An Overview of Chinese History (Mainstream Textbook Narrative)",
   "scope": "从文明起源到清朝（1840年前）",
+  "scope_en": "From the origins of civilization to the Qing dynasty before 1840",
   "dynasties": [
     {
       "dynasty": "文明起源与早期国家",
+      "dynasty_en": "Origins of Civilization and Early States",
       "period": "c. 3000—2070 BCE",
+      "period_en": "c. 3000–2070 BCE",
+      "summary": "良渚和陶寺见证了不同地区早期城市的兴起。",
+      "summary_en": "Liangzhu and Taosi show how early cities emerged in different regions.",
       "territory": {
         "summary": "并非单一国家疆域。教材以良渚、陶寺、牛河梁等考古文化呈现“多元一体”的文明起源格局，强调长江、黄河、西辽河等多个区域同时出现早期城市、礼仪建筑和社会分化。",
+        "summary_en": "This area did not belong to a single state. Chinese textbooks present the archaeological cultures of Liangzhu, Taosi, Niuheliang and other sites as evidence of “unity in diversity” in the origins of civilization. They emphasize that early cities, ceremonial buildings and social distinctions emerged at the same time in several regions, including the basins of the Yangtze River, the Yellow River and the West Liao River.",
         "key_regions": ["长江下游", "黄河中游", "西辽河流域"],
-        "notes": "此阶段不宜用“疆域”描述；教材的表述重点是“满天星斗”式的文明起源，而非统一政权。"
+        "key_regions_en": ["Lower Yangtze River", "Middle Yellow River", "West Liao River basin"],
+        "notes": "此阶段不宜用“疆域”描述；教材的表述重点是“满天星斗”式的文明起源，而非统一政权。",
+        "notes_en": "“Territory” is an unsuitable term for this period. Chinese textbooks present the origins of civilization as “a sky full of stars,” with many centers and no unified government."
       },
       "emperors": [
         {
           "name": "尧、舜、禹（传说人物）",
+          "name_en": "Yao, Shun and Yu (legendary figures)",
           "reign": "传说时代，无确切在位年份",
-          "note": "教材以禅让传说引出早期国家的形成，禹被视为夏的奠基者。年份存疑，不作精确纪年。"
+          "reign_en": "Legendary era, exact reign dates unknown",
+          "note": "教材以禅让传说引出早期国家的形成，禹被视为夏的奠基者。年份存疑，不作精确纪年。",
+          "note_en": "Chinese textbooks present the formation of early states through legends of abdication in favor of a worthy successor. Yu is regarded as the founder of Xia. The dates are uncertain, so no precise chronology is given."
         }
       ],
       "core_events": [
         {
           "event": "良渚古城与水利系统",
+          "event_en": "The ancient city of Liangzhu and its water management system",
           "date": "c. 3300—2300 BCE",
-          "description": "长江下游出现大规模古城和水利工程，显示复杂社会组织和稻作农业的发达，是中华五千年文明的实证之一。"
+          "date_en": "c. 3300–2300 BCE",
+          "description": "长江下游出现大规模古城和水利工程，显示复杂社会组织和稻作农业的发达，是中华五千年文明的实证之一。",
+          "description_en": "A large city and extensive waterworks emerged along the lower Yangtze River. They show the complexity of social organization and the development of rice farming, providing evidence of 5,000 years of Chinese civilization."
         },
         {
           "event": "陶寺遗址的社会分化",
+          "event_en": "Social distinctions at Taosi",
           "date": "c. 2300—1900 BCE",
-          "description": "黄河中游出现大型城址和等级化墓葬，教材用以说明早期社会分层和权力集中的出现。"
+          "date_en": "c. 2300–1900 BCE",
+          "description": "黄河中游出现大型城址和等级化墓葬，教材用以说明早期社会分层和权力集中的出现。",
+          "description_en": "Large urban sites and burials that differed by rank emerged along the middle Yellow River. Chinese textbooks present these as evidence of early social stratification and the concentration of power."
         },
         {
           "event": "“万邦”时代",
+          "event_en": "The age of “myriad states”",
           "date": "c. 3000—2070 BCE",
-          "description": "多个区域文化并行发展、相互交流，教材借此强调中华文明起源的多元性，而非单一中心向外扩张。"
+          "date_en": "c. 3000–2070 BCE",
+          "description": "多个区域文化并行发展、相互交流，教材借此强调中华文明起源的多元性，而非单一中心向外扩张。",
+          "description_en": "Regional cultures developed in parallel and interacted. Chinese textbooks present this as evidence of the diverse origins of Chinese civilization and question the idea of expansion from a single center."
         }
       ]
     },
     {
       "dynasty": "夏",
+      "dynasty_en": "Xia",
       "period": "约前2070—约前1600",
+      "period_en": "c. 2070–c. 1600 BCE",
+      "summary": "教材以启继禹位说明王位世袭制的出现。",
+      "summary_en": "Chinese textbooks use Qi’s succession to Yu to illustrate the emergence of hereditary rule.",
       "territory": {
         "summary": "教材表述为“夏朝统治的中心区域在今河南中西部和山西南部”，以二里头遗址为重要考古对应。疆域范围不宜精确划定，属于早期国家的“核心区”而非后世意义上的领土。",
+        "summary_en": "Chinese textbooks present “central and western Henan and southern Shanxi today” as the heartland of Xia rule. The site at Erlitou is an important archaeological point of comparison. Precise boundaries would be misleading. This was the core area of an early state, before the later concept of territorial rule.",
         "key_regions": ["河南中西部", "山西南部"],
-        "notes": "二里头文化与夏的对应关系存在学术讨论，教材措辞为“一般认为是夏朝都城遗址”，年份和边界均标注“约”。"
+        "key_regions_en": ["Central and western Henan", "Southern Shanxi"],
+        "notes": "二里头文化与夏的对应关系存在学术讨论，教材措辞为“一般认为是夏朝都城遗址”，年份和边界均标注“约”。",
+        "notes_en": "Scholars debate the connection between the Erlitou culture and Xia. Chinese textbooks present Erlitou as “generally considered the site of a Xia capital” and mark both dates and boundaries as approximate (“c.”)."
       },
       "emperors": [
         {
           "name": "禹",
+          "name_en": "Yu",
           "reign": "约前2070—？",
-          "note": "传统记载中的夏朝建立者，以治水闻名。在位年份存疑。"
+          "reign_en": "c. 2070 BCE–?",
+          "note": "传统记载中的夏朝建立者，以治水闻名。在位年份存疑。",
+          "note_en": "Traditional accounts describe Yu as the founder of Xia, famous for controlling floods. His reign dates are uncertain."
         },
         {
           "name": "启",
+          "name_en": "Qi",
           "reign": "？",
-          "note": "禹之子，传统叙述中“家天下”代替禅让的开端。年份存疑。"
+          "reign_en": "?",
+          "note": "禹之子，传统叙述中“家天下”代替禅让的开端。年份存疑。",
+          "note_en": "Yu’s son. In traditional accounts, his succession marked the beginning of hereditary rule in place of abdication in favor of a worthy successor. The dates are uncertain."
         },
         {
           "name": "桀",
+          "name_en": "Jie",
           "reign": "？—约前1600",
-          "note": "夏朝末代君主，传统叙事中的暴君典型，被商汤所灭。"
+          "reign_en": "?–c. 1600 BCE",
+          "note": "夏朝末代君主，传统叙事中的暴君典型，被商汤所灭。",
+          "note_en": "The last ruler of Xia, portrayed in traditional accounts as the archetypal tyrant. Tang of Shang overthrew him."
         }
       ],
       "core_events": [
         {
           "event": "禹建立夏朝",
+          "event_en": "Yu founds Xia",
           "date": "约前2070",
-          "description": "教材以“禹建立夏朝”作为中国历史上第一个王朝出现的标志，原始社会结束、奴隶社会开始。年份标注“约”。"
+          "date_en": "c. 2070 BCE",
+          "description": "教材以“禹建立夏朝”作为中国历史上第一个王朝出现的标志，原始社会结束、奴隶社会开始。年份标注“约”。",
+          "description_en": "Chinese textbooks present Yu’s founding of Xia as the emergence of China’s first dynasty, the end of primitive society and the beginning of slave society. The date is marked “c.” for approximate."
         },
         {
           "event": "世袭制代替禅让制",
+          "event_en": "Hereditary succession replaces abdication in favor of a worthy successor",
           "date": "约前2070年后",
-          "description": "启继禹位，教材将这一转变概括为“公天下”变为“家天下”，是早期国家制度的重要变化。"
+          "date_en": "After c. 2070 BCE",
+          "description": "启继禹位，教材将这一转变概括为“公天下”变为“家天下”，是早期国家制度的重要变化。",
+          "description_en": "Qi succeeded Yu. Chinese textbooks present this shift from “a realm held in common” to “a realm held by one family” as a major change in the institutions of the early state."
         },
         {
           "event": "商汤灭夏",
+          "event_en": "Tang of Shang overthrows Xia",
           "date": "约前1600",
-          "description": "汤推翻夏桀统治，建立商朝，教材将其作为夏商更替的关键节点。"
+          "date_en": "c. 1600 BCE",
+          "description": "汤推翻夏桀统治，建立商朝，教材将其作为夏商更替的关键节点。",
+          "description_en": "Tang overthrew Jie of Xia and founded the Shang dynasty. Chinese textbooks present this as the turning point in the transition from Xia to Shang."
         }
       ]
     },
     {
       "dynasty": "商",
+      "dynasty_en": "Shang",
       "period": "约前1600—前1046",
+      "period_en": "c. 1600–1046 BCE",
+      "summary": "甲骨文和青铜礼器让我们了解商朝的王权与礼仪。",
+      "summary_en": "Oracle bone inscriptions and ritual bronzes reveal how Shang kings ruled and conducted ceremonies.",
       "territory": {
         "summary": "教材表述为“商朝的统治区域以河南中东部和河北南部为中心，势力东到大海，西达陕西西部，北至河北北部，南抵长江流域”，但强调其控制方式以都城和军事据点为核心，并非均匀的行政管辖。",
+        "summary_en": "Chinese textbooks present central and eastern Henan and southern Hebei as the center of Shang rule. Its influence reached the sea to the east, western Shaanxi to the west, northern Hebei to the north and the Yangtze River basin to the south. They emphasize that control centered on the capital and military strongholds, with uneven administrative reach.",
         "key_regions": ["河南中东部", "河北南部", "长江流域（势力所及）"],
-        "notes": "商朝多次迁都，盘庚迁殷后稳定于安阳。疆域描述为“势力范围”，不是精确边界。"
+        "key_regions_en": ["Central and eastern Henan", "Southern Hebei", "Yangtze River basin (within the Shang sphere of influence)"],
+        "notes": "商朝多次迁都，盘庚迁殷后稳定于安阳。疆域描述为“势力范围”，不是精确边界。",
+        "notes_en": "The Shang moved their capital several times before Pan Geng’s move to Yin established a lasting center at Anyang. The description gives a sphere of influence with no precise borders."
       },
       "emperors": [
         {
           "name": "汤",
+          "name_en": "Tang",
           "reign": "约前1600—？",
-          "note": "商朝建立者，教材重点人物。"
+          "reign_en": "c. 1600 BCE–?",
+          "note": "商朝建立者，教材重点人物。",
+          "note_en": "Founder of the Shang dynasty. Chinese textbooks present him as a key figure."
         },
         {
           "name": "盘庚",
+          "name_en": "Pan Geng",
           "reign": "约前1300",
-          "note": "迁都于殷（今河南安阳），商朝统治中心由此稳定。年份为教材通行说法。"
+          "reign_en": "c. 1300 BCE",
+          "note": "迁都于殷（今河南安阳），商朝统治中心由此稳定。年份为教材通行说法。",
+          "note_en": "He moved the capital to Yin, in present-day Anyang, Henan, giving Shang rule a stable center. Chinese textbooks present this as the conventional date."
         },
         {
           "name": "纣（帝辛）",
+          "name_en": "Zhou (Di Xin)",
           "reign": "？—前1046",
-          "note": "商朝末代君主，教材以“纣王暴政”解释商亡。"
+          "reign_en": "?–1046 BCE",
+          "note": "商朝末代君主，教材以“纣王暴政”解释商亡。",
+          "note_en": "The last ruler of Shang. Chinese textbooks present King Zhou’s tyranny as the explanation for the fall of Shang."
         }
       ],
       "core_events": [
         {
           "event": "盘庚迁殷",
+          "event_en": "Pan Geng moves the capital to Yin",
           "date": "约前1300",
-          "description": "商朝迁都至殷，此后国势稳定，青铜文化和甲骨文高度发展，教材将此作为商朝历史的重要转折。"
+          "date_en": "c. 1300 BCE",
+          "description": "商朝迁都至殷，此后国势稳定，青铜文化和甲骨文高度发展，教材将此作为商朝历史的重要转折。",
+          "description_en": "After the move to Yin, the Shang state stabilized. Bronze culture and oracle bone writing developed to a high level. Chinese textbooks present the move as a major turning point in Shang history."
         },
         {
           "event": "甲骨文的成熟",
+          "event_en": "Oracle bone writing reaches maturity",
           "date": "商朝后期",
-          "description": "殷墟出土的甲骨文是中国已知最早的成熟文字系统，教材强调其对中国文字发展和商朝历史研究的意义。"
+          "date_en": "Late Shang",
+          "description": "殷墟出土的甲骨文是中国已知最早的成熟文字系统，教材强调其对中国文字发展和商朝历史研究的意义。",
+          "description_en": "The oracle bone inscriptions unearthed at Yinxu are the earliest known fully developed writing system in China. Chinese textbooks present them as important both to the development of Chinese writing and to the study of Shang history."
         },
         {
           "event": "青铜器的鼎盛",
+          "event_en": "The height of bronze casting",
           "date": "商朝",
-          "description": "司母戊鼎、四羊方尊等代表商代青铜铸造的最高水平，教材将其作为商代手工业和王权礼仪的象征。"
+          "date_en": "Shang dynasty",
+          "description": "司母戊鼎、四羊方尊等代表商代青铜铸造的最高水平，教材将其作为商代手工业和王权礼仪的象征。",
+          "description_en": "The Simuwu Ding and the Four-Ram Square Zun exemplify the finest Shang bronze casting. Chinese textbooks present them as symbols of Shang craftsmanship and the rituals of royal power."
         },
         {
           "event": "武王伐纣（牧野之战）",
+          "event_en": "King Wu campaigns against King Zhou (Battle of Muye)",
           "date": "前1046",
-          "description": "周武王在牧野击败商军，商朝灭亡，西周建立。年份为教材通行的前1046年。"
+          "date_en": "1046 BCE",
+          "description": "周武王在牧野击败商军，商朝灭亡，西周建立。年份为教材通行的前1046年。",
+          "description_en": "King Wu of Zhou defeated the Shang army at Muye. The Shang dynasty fell and the Western Zhou began. Chinese textbooks present 1046 BCE as the conventional date."
         }
       ]
     },
     {
       "dynasty": "西周",
+      "dynasty_en": "Western Zhou",
       "period": "前1046—前771",
+      "period_en": "1046–771 BCE",
+      "summary": "西周以分封制和礼乐制度维系政治秩序。",
+      "summary_en": "The Western Zhou maintained political order through the enfeoffment system, ritual and music.",
       "territory": {
         "summary": "教材表述为“西周疆域东到大海，南跨长江，东北到辽宁，西到甘肃东部”，通过分封制将王畿以外的土地和人民授予诸侯，形成“封建亲戚，以藩屏周”的政治地理格局。",
+        "summary_en": "Chinese textbooks present Western Zhou territory as extending east to the sea, south across the Yangtze River, northeast to Liaoning and west to eastern Gansu. Under the enfeoffment system, the king granted lands and people outside the royal domain to regional lords. This arrangement placed relatives in fiefs to serve as a protective screen for Zhou.",
         "key_regions": ["镐京（宗周）", "洛邑（成周）", "分封诸侯国"],
-        "notes": "西周没有郡县制下的精确边界；教材强调的是分封制下的间接统治，而非直接行政管辖。"
+        "key_regions_en": ["Haojing (Zongzhou)", "Luoyi (Chengzhou)", "States granted to regional lords"],
+        "notes": "西周没有郡县制下的精确边界；教材强调的是分封制下的间接统治，而非直接行政管辖。",
+        "notes_en": "Western Zhou lacked the precise boundaries associated with the commandery and county system. Chinese textbooks present the enfeoffment system as a means of ruling indirectly through regional lords."
       },
       "emperors": [
         {
           "name": "周武王（姬发）",
+          "name_en": "King Wu of Zhou (Ji Fa)",
           "reign": "前1046—前1043",
-          "note": "西周建立者，牧野之战灭商。"
+          "reign_en": "1046–1043 BCE",
+          "note": "西周建立者，牧野之战灭商。",
+          "note_en": "Founder of the Western Zhou. He defeated Shang at the Battle of Muye."
         },
         {
           "name": "周成王（姬诵）",
+          "name_en": "King Cheng of Zhou (Ji Song)",
           "reign": "前1042—前1021",
-          "note": "周公辅政，营建洛邑，巩固分封制度。"
+          "reign_en": "1042–1021 BCE",
+          "note": "周公辅政，营建洛邑，巩固分封制度。",
+          "note_en": "The Duke of Zhou acted as regent. Luoyi was built and the enfeoffment system was consolidated."
         },
         {
           "name": "周幽王（姬宫湦）",
+          "name_en": "King You of Zhou (Ji Gongsheng)",
           "reign": "前781—前771",
-          "note": "西周末代君主，犬戎攻破镐京，西周灭亡。"
+          "reign_en": "781–771 BCE",
+          "note": "西周末代君主，犬戎攻破镐京，西周灭亡。",
+          "note_en": "The last Western Zhou ruler. The Quanrong captured Haojing and the Western Zhou fell."
         }
       ],
       "core_events": [
         {
           "event": "分封制的推行",
+          "event_en": "Introduction of the enfeoffment system",
           "date": "西周初年",
-          "description": "周王将土地和人民分封给王族、功臣和先代贵族，建立诸侯国，教材将其作为西周国家结构的基本制度。"
+          "date_en": "Early Western Zhou",
+          "description": "周王将土地和人民分封给王族、功臣和先代贵族，建立诸侯国，教材将其作为西周国家结构的基本制度。",
+          "description_en": "Zhou kings granted lands and people to members of the royal family, meritorious officials and nobles of earlier dynasties, creating states under regional lords. Chinese textbooks present this as the foundation of the Western Zhou state."
         },
         {
           "event": "周公制礼作乐",
+          "event_en": "The Duke of Zhou establishes rites and music",
           "date": "西周初年",
-          "description": "教材叙述周公完善礼乐制度，以宗法制和礼乐秩序维护等级关系，是西周政治文化的重要内容。"
+          "date_en": "Early Western Zhou",
+          "description": "教材叙述周公完善礼乐制度，以宗法制和礼乐秩序维护等级关系，是西周政治文化的重要内容。",
+          "description_en": "Chinese textbooks present the Duke of Zhou’s refinement of the system of rites and music as an important part of Western Zhou political culture. Kinship rules and the ritual order upheld distinctions of rank."
         },
         {
           "event": "国人暴动",
+          "event_en": "Uprising of the people of the capital",
           "date": "前841",
-          "description": "镐京国人驱逐周厉王，教材将其作为西周由盛转衰的标志性事件，也是中国历史上有确切纪年的开始。"
+          "date_en": "841 BCE",
+          "description": "镐京国人驱逐周厉王，教材将其作为西周由盛转衰的标志性事件，也是中国历史上有确切纪年的开始。",
+          "description_en": "The people of Haojing drove out King Li of Zhou. Chinese textbooks present this as a turning point from prosperity to decline for the Western Zhou and the beginning of a securely dated chronology in Chinese history."
         },
         {
           "event": "犬戎攻破镐京",
+          "event_en": "The Quanrong capture Haojing",
           "date": "前771",
-          "description": "周幽王被杀，西周灭亡，次年周平王东迁洛邑，东周开始。"
+          "date_en": "771 BCE",
+          "description": "周幽王被杀，西周灭亡，次年周平王东迁洛邑，东周开始。",
+          "description_en": "King You of Zhou was killed and the Western Zhou fell. The next year, King Ping of Zhou moved the capital east to Luoyi, beginning the Eastern Zhou."
         }
       ]
     },
     {
       "dynasty": "春秋",
+      "dynasty_en": "Spring and Autumn Period",
       "period": "前770—前476",
+      "period_en": "770–476 BCE",
+      "summary": "周王室衰微，诸侯竞相争夺霸主地位。",
+      "summary_en": "As the Zhou royal house weakened, regional lords competed for supremacy.",
       "territory": {
         "summary": "教材不给出统一的“春秋疆域”，而是描述为“王室衰微，诸侯争霸”的政治格局：齐、晋、楚、秦等大国在各自区域扩张，周王仅保留名义上的天下共主地位。",
+        "summary_en": "Chinese textbooks present a political order in which “the royal house declined and regional lords competed for supremacy.” Major states such as Qi, Jin, Chu and Qin expanded in their respective regions. The Zhou king retained only nominal authority as their common sovereign. There was no single territory for the period.",
         "key_regions": ["中原", "东方（齐）", "北方（晋）", "南方（楚）", "西方（秦）"],
-        "notes": "春秋时期的“疆域”应理解为各诸侯国的势力范围，而非一个统一国家的边界。"
+        "key_regions_en": ["Central Plains", "East (Qi)", "North (Jin)", "South (Chu)", "West (Qin)"],
+        "notes": "春秋时期的“疆域”应理解为各诸侯国的势力范围，而非一个统一国家的边界。",
+        "notes_en": "“Territory” here refers to the spheres of influence of the regional lords and their states. There was no unified state with a common border."
       },
       "emperors": [
         {
           "name": "周平王",
+          "name_en": "King Ping of Zhou",
           "reign": "前770—前720",
-          "note": "东迁洛邑，东周开始。"
+          "reign_en": "770–720 BCE",
+          "note": "东迁洛邑，东周开始。",
+          "note_en": "He moved the capital east to Luoyi, beginning the Eastern Zhou."
         },
         {
           "name": "齐桓公",
+          "name_en": "Duke Huan of Qi",
           "reign": "前685—前643",
-          "note": "春秋首霸，“尊王攘夷”，教材重点人物。"
+          "reign_en": "685–643 BCE",
+          "note": "春秋首霸，“尊王攘夷”，教材重点人物。",
+          "note_en": "The first overlord of the Spring and Autumn period, associated with the call to “honor the king and repel outsiders.” Chinese textbooks present him as a key figure."
         },
         {
           "name": "晋文公",
+          "name_en": "Duke Wen of Jin",
           "reign": "前636—前628",
-          "note": "城濮之战败楚，成为中原霸主。"
+          "reign_en": "636–628 BCE",
+          "note": "城濮之战败楚，成为中原霸主。",
+          "note_en": "He defeated Chu at the Battle of Chengpu and became overlord of the Central Plains."
         }
       ],
       "core_events": [
         {
           "event": "周平王东迁",
+          "event_en": "King Ping of Zhou moves east",
           "date": "前770",
-          "description": "周王室东迁洛邑，标志着东周开始，也是春秋时期“王室衰微”的起点。"
+          "date_en": "770 BCE",
+          "description": "周王室东迁洛邑，标志着东周开始，也是春秋时期“王室衰微”的起点。",
+          "description_en": "The Zhou court’s move east to Luoyi marked the start of the Eastern Zhou and the beginning of the royal house’s decline in the Spring and Autumn period."
         },
         {
           "event": "齐桓公首霸",
+          "event_en": "Duke Huan of Qi becomes the first overlord",
           "date": "前7世纪",
-          "description": "齐桓公任用管仲改革，以“尊王攘夷”号令诸侯，教材将其作为春秋争霸的开端。"
+          "date_en": "7th century BCE",
+          "description": "齐桓公任用管仲改革，以“尊王攘夷”号令诸侯，教材将其作为春秋争霸的开端。",
+          "description_en": "Duke Huan appointed Guan Zhong to carry out reforms and rallied the regional lords to “honor the king and repel outsiders.” Chinese textbooks present this as the beginning of the struggle for supremacy in the Spring and Autumn period."
         },
         {
           "event": "城濮之战",
+          "event_en": "Battle of Chengpu",
           "date": "前632",
-          "description": "晋文公率军大败楚军，确立晋国中原霸主地位，是教材中春秋争霸的关键战役。"
+          "date_en": "632 BCE",
+          "description": "晋文公率军大败楚军，确立晋国中原霸主地位，是教材中春秋争霸的关键战役。",
+          "description_en": "Duke Wen led Jin to a decisive victory over Chu, establishing Jin’s dominance in the Central Plains. Chinese textbooks present this as a key battle in the struggle for supremacy."
         },
         {
           "event": "铁农具和牛耕的出现",
+          "event_en": "Iron farm tools and ox-drawn plows appear",
           "date": "春秋后期",
-          "description": "教材将铁制农具和牛耕的使用视为生产力显著提高的标志，是春秋战国社会变革的经济基础。"
+          "date_en": "Late Spring and Autumn period",
+          "description": "教材将铁制农具和牛耕的使用视为生产力显著提高的标志，是春秋战国社会变革的经济基础。",
+          "description_en": "Chinese textbooks present the use of iron farm tools and ox-drawn plows as a sign of a sharp rise in productivity. These advances laid the economic foundations for social changes in the Spring and Autumn and Warring States periods."
         }
       ]
     },
     {
       "dynasty": "战国",
+      "dynasty_en": "Warring States Period",
       "period": "前475—前221",
+      "period_en": "475–221 BCE",
+      "summary": "商鞅变法增强了秦国的经济和军事实力。",
+      "summary_en": "Shang Yang’s reforms strengthened Qin’s economy and army.",
       "territory": {
         "summary": "教材以“战国七雄”为基本格局：齐、楚、燕、韩、赵、魏、秦各据一方，兼并战争持续，最终由秦完成统一。",
+        "summary_en": "Chinese textbooks present the period in terms of the “Seven Powers of the Warring States.” Qi, Chu, Yan, Han, Zhao, Wei and Qin each held a region. Wars of annexation continued until Qin achieved unification.",
         "key_regions": ["齐（东方）", "楚（南方）", "秦（西方）", "燕（北方）", "韩、赵、魏（中原）"],
-        "notes": "战国时期的“疆域”是七雄各自的领土范围，不是统一王朝的疆域。"
+        "key_regions_en": ["Qi (east)", "Chu (south)", "Qin (west)", "Yan (north)", "Han, Zhao and Wei (Central Plains)"],
+        "notes": "战国时期的“疆域”是七雄各自的领土范围，不是统一王朝的疆域。",
+        "notes_en": "The territories of this period belonged to the seven powers individually. They did not form a unified dynasty."
       },
       "emperors": [
         {
           "name": "秦孝公",
+          "name_en": "Duke Xiao of Qin",
           "reign": "前361—前338",
-          "note": "任用商鞅变法，秦国崛起的关键君主。"
+          "reign_en": "361–338 BCE",
+          "note": "任用商鞅变法，秦国崛起的关键君主。",
+          "note_en": "He appointed Shang Yang to carry out reforms and played a key role in the rise of Qin."
         },
         {
           "name": "赵武灵王",
+          "name_en": "King Wuling of Zhao",
           "reign": "前325—前299",
-          "note": "推行“胡服骑射”，教材中民族交融与军事改革的典型。"
+          "reign_en": "325–299 BCE",
+          "note": "推行“胡服骑射”，教材中民族交融与军事改革的典型。",
+          "note_en": "He promoted the dress of northern peoples and archery on horseback. Chinese textbooks present this as a classic example of exchange among ethnic groups and of military reform."
         },
         {
           "name": "秦王政（秦始皇）",
+          "name_en": "King Zheng of Qin (Qin Shi Huang)",
           "reign": "前246—前210（秦王在位至前221，后为皇帝）",
-          "note": "完成统一，建立秦朝。"
+          "reign_en": "246–210 BCE (king of Qin until 221 BCE, then emperor)",
+          "note": "完成统一，建立秦朝。",
+          "note_en": "He completed unification and founded the Qin dynasty."
         }
       ],
       "core_events": [
         {
           "event": "商鞅变法",
+          "event_en": "Shang Yang’s reforms",
           "date": "前356、前350",
-          "description": "秦国推行奖励耕战、废除井田、建立县制等改革，教材将其视为秦国富国强兵、最终统一的基础。"
+          "date_en": "356 and 350 BCE",
+          "description": "秦国推行奖励耕战、废除井田、建立县制等改革，教材将其视为秦国富国强兵、最终统一的基础。",
+          "description_en": "Qin rewarded farming and military service, abolished the well-field system and established counties. Chinese textbooks present these reforms as the basis for Qin’s wealth, military strength and eventual unification of the states."
         },
         {
           "event": "都江堰的修建",
+          "event_en": "Construction of the Dujiangyan irrigation system",
           "date": "约前256",
-          "description": "秦国蜀郡太守李冰主持修建都江堰，使成都平原成为“天府之国”，教材作为战国水利工程的代表。"
+          "date_en": "c. 256 BCE",
+          "description": "秦国蜀郡太守李冰主持修建都江堰，使成都平原成为“天府之国”，教材作为战国水利工程的代表。",
+          "description_en": "Li Bing, governor of Qin’s Shu Commandery, directed construction of Dujiangyan, turning the Chengdu Plain into a “land of plenty.” Chinese textbooks present it as a leading example of water engineering in the Warring States period."
         },
         {
           "event": "长平之战",
+          "event_en": "Battle of Changping",
           "date": "前260",
-          "description": "秦大败赵，东方六国从此无力单独抗秦，教材将其作为战国兼并战争的决定性战役之一。"
+          "date_en": "260 BCE",
+          "description": "秦大败赵，东方六国从此无力单独抗秦，教材将其作为战国兼并战争的决定性战役之一。",
+          "description_en": "Qin decisively defeated Zhao. From then on, none of the six eastern states could resist Qin alone. Chinese textbooks present this as one of the decisive battles in the wars of annexation."
         },
         {
           "event": "胡服骑射",
+          "event_en": "Northern dress and mounted archery",
           "date": "前307",
-          "description": "赵武灵王学习北方民族服饰和骑兵战术，教材用以说明战国时期的民族交融和军事变革。"
+          "date_en": "307 BCE",
+          "description": "赵武灵王学习北方民族服饰和骑兵战术，教材用以说明战国时期的民族交融和军事变革。",
+          "description_en": "King Wuling of Zhao adopted the clothing and cavalry tactics of northern peoples. Chinese textbooks present this as an example of interaction among ethnic groups and of military change during the Warring States period."
         },
         {
           "event": "百家争鸣",
+          "event_en": "Debates among the Hundred Schools of Thought",
           "date": "春秋战国时期",
-          "description": "儒、道、墨、法等学派著书立说、相互辩难，教材将其视为中国思想文化史上第一次高峰。"
+          "date_en": "Spring and Autumn and Warring States periods",
+          "description": "儒、道、墨、法等学派著书立说、相互辩难，教材将其视为中国思想文化史上第一次高峰。",
+          "description_en": "Confucians, Daoists, Mohists, Legalists and other thinkers wrote works, advanced their ideas and debated one another. Chinese textbooks present this as the first high point in China’s intellectual and cultural history."
         }
       ]
     },
     {
       "dynasty": "秦",
+      "dynasty_en": "Qin",
       "period": "前221—前207",
+      "period_en": "221–207 BCE",
+      "summary": "秦统一六国后，推行统一的文字、货币和度量衡。",
+      "summary_en": "After conquering the six states, Qin standardized writing, currency, weights and measures.",
       "territory": {
         "summary": "教材经典表述：“东至海暨朝鲜，西至临洮、羌中，南至北向户，北据河为塞，并阴山至辽东。”这是中国历史上第一个统一多民族国家的疆域，首次将岭南、河套等地区纳入中央政权直接管辖。",
+        "summary_en": "Chinese textbooks present Qin rule as extending “in the east to the sea and Korea, in the west to Lintao and Qiangzhong, and in the south to households with north-facing doors. In the north, the Yellow River served as a defensive barrier and the frontier followed the Yin Mountains to Liaodong.” This was the territory of the first unified multiethnic state in Chinese history. Regions including Lingnan and Hetao came under direct central rule for the first time.",
         "key_regions": ["东海", "陇西", "岭南", "河套", "辽东"],
-        "notes": "秦朝在北击匈奴、南征百越后疆域大幅扩展；教材强调其“奠定后世疆域基础”的开创性意义。"
+        "key_regions_en": ["East China Sea", "Longxi", "Lingnan", "Hetao", "Liaodong"],
+        "notes": "秦朝在北击匈奴、南征百越后疆域大幅扩展；教材强调其“奠定后世疆域基础”的开创性意义。",
+        "notes_en": "Qin territory expanded considerably after campaigns against the Xiongnu in the north and the Baiyue in the south. Chinese textbooks present this expansion as a pioneering step that “laid the territorial foundations for later generations.”"
       },
       "emperors": [
         {
           "name": "秦始皇（嬴政）",
+          "name_en": "Qin Shi Huang (Ying Zheng)",
           "reign": "前221—前210",
-          "note": "完成统一，称“始皇帝”，推行郡县制、统一文字货币度量衡。"
+          "reign_en": "221–210 BCE",
+          "note": "完成统一，称“始皇帝”，推行郡县制、统一文字货币度量衡。",
+          "note_en": "He completed unification, took the title “First Emperor,” introduced the commandery and county system and standardized writing, currency, weights and measures."
         },
         {
           "name": "秦二世（胡亥）",
+          "name_en": "Second Emperor of Qin (Huhai)",
           "reign": "前210—前207",
-          "note": "秦朝第二位皇帝，在位期间爆发大规模农民起义，秦朝迅速崩溃。"
+          "reign_en": "210–207 BCE",
+          "note": "秦朝第二位皇帝，在位期间爆发大规模农民起义，秦朝迅速崩溃。",
+          "note_en": "The second Qin emperor. Large-scale peasant uprisings broke out during his reign and the dynasty quickly collapsed."
         }
       ],
       "core_events": [
         {
           "event": "秦灭六国",
+          "event_en": "Qin conquers the six states",
           "date": "前230—前221",
-          "description": "秦先后灭韩、赵、魏、楚、燕、齐，结束春秋战国五百余年的分裂局面。"
+          "date_en": "230–221 BCE",
+          "description": "秦先后灭韩、赵、魏、楚、燕、齐，结束春秋战国五百余年的分裂局面。",
+          "description_en": "Qin conquered Han, Zhao, Wei, Chu, Yan and Qi in succession, ending more than five centuries of division during the Spring and Autumn and Warring States periods."
         },
         {
           "event": "秦朝建立与皇帝制度",
+          "event_en": "The founding of Qin and the imperial institution",
           "date": "前221",
-          "description": "嬴政称“始皇帝”，定都咸阳，建立中国历史上第一个统一的多民族的中央集权国家。"
+          "date_en": "221 BCE",
+          "description": "嬴政称“始皇帝”，定都咸阳，建立中国历史上第一个统一的多民族的中央集权国家。",
+          "description_en": "Ying Zheng took the title “First Emperor,” made Xianyang his capital and established China’s first unified, multiethnic, centralized state."
         },
         {
           "event": "郡县制全面推行",
+          "event_en": "Extension of the commandery and county system throughout the empire",
           "date": "前221年后",
-          "description": "废除分封制，地方设郡县，长官由中央任免，教材将其作为中央集权制度的核心内容。"
+          "date_en": "After 221 BCE",
+          "description": "废除分封制，地方设郡县，长官由中央任免，教材将其作为中央集权制度的核心内容。",
+          "description_en": "Qin abolished the enfeoffment system and established local commanderies and counties. The central government appointed and dismissed their officials. Chinese textbooks present this as a core feature of centralized government."
         },
         {
           "event": "统一文字、货币、度量衡",
+          "event_en": "Standardization of writing, currency, weights and measures",
           "date": "前221年后",
-          "description": "以小篆为通用文字，统一货币和度量衡，教材强调其对经济文化交流和统一国家认同的作用。"
+          "date_en": "After 221 BCE",
+          "description": "以小篆为通用文字，统一货币和度量衡，教材强调其对经济文化交流和统一国家认同的作用。",
+          "description_en": "Qin adopted the small seal script for general use and standardized currency, weights and measures. Chinese textbooks present these measures as important for economic and cultural exchange and a shared identity within the unified state."
         },
         {
           "event": "北击匈奴、修筑长城",
+          "event_en": "Campaign against the Xiongnu and construction of the Great Wall",
           "date": "前214",
-          "description": "蒙恬北击匈奴，连接和修筑西起临洮、东到辽东的万里长城，教材作为秦朝巩固北部边疆的重大工程。"
+          "date_en": "214 BCE",
+          "description": "蒙恬北击匈奴，连接和修筑西起临洮、东到辽东的万里长城，教材作为秦朝巩固北部边疆的重大工程。",
+          "description_en": "Meng Tian campaigned north against the Xiongnu and built and connected sections of the Great Wall from Lintao in the west to Liaodong in the east. Chinese textbooks present this as a major project to secure Qin’s northern frontier."
         },
         {
           "event": "陈胜吴广起义",
+          "event_en": "Uprising of Chen Sheng and Wu Guang",
           "date": "前209",
-          "description": "中国历史上第一次大规模农民起义，教材将其作为秦朝暴政导致灭亡的直接导火线。"
+          "date_en": "209 BCE",
+          "description": "中国历史上第一次大规模农民起义，教材将其作为秦朝暴政导致灭亡的直接导火线。",
+          "description_en": "This was the first large-scale peasant uprising in Chinese history. Chinese textbooks present it as the immediate trigger for the fall of Qin under oppressive rule."
         },
         {
           "event": "巨鹿之战",
+          "event_en": "Battle of Julu",
           "date": "前207",
-          "description": "项羽以少胜多歼灭秦军主力，加速秦朝灭亡。"
+          "date_en": "207 BCE",
+          "description": "项羽以少胜多歼灭秦军主力，加速秦朝灭亡。",
+          "description_en": "Outnumbered, Xiang Yu destroyed the main Qin army, hastening the fall of the dynasty."
         }
       ]
     },
     {
       "dynasty": "西汉",
+      "dynasty_en": "Western Han",
       "period": "前202—公元9",
+      "period_en": "202 BCE–9 CE",
+      "summary": "张骞出使西域，为丝绸之路的开通创造了条件。",
+      "summary_en": "Zhang Qian’s missions to the Western Regions helped open the Silk Road.",
       "territory": {
         "summary": "教材表述：西汉疆域在秦朝基础上进一步拓展，东到大海，西到西域，南到越南中部，北到蒙古高原南缘。汉武帝时期通过河西四郡、西域都护府的设置，将西域纳入版图。",
+        "summary_en": "Chinese textbooks present the Western Han as expanding beyond Qin territory to the sea in the east, the Western Regions in the west, central Vietnam in the south and the southern edge of the Mongolian Plateau in the north. In this account, the establishment of the four commanderies of Hexi and the Protectorate of the Western Regions brought the Western Regions into Han territory during the reign of Emperor Wu of Han.",
         "key_regions": ["长安", "河西走廊", "西域", "朝鲜半岛北部", "越南北部"],
-        "notes": "西汉极盛疆域“东并朝鲜、南据交趾、西逾葱岭、北抵大漠”；西域都护府的设立（前60）是教材强调的新疆正式归属中央政权的标志。"
+        "key_regions_en": ["Chang'an", "Hexi Corridor", "Western Regions", "Northern Korean Peninsula", "Northern Vietnam"],
+        "notes": "西汉极盛疆域“东并朝鲜、南据交趾、西逾葱岭、北抵大漠”；西域都护府的设立（前60）是教材强调的新疆正式归属中央政权的标志。",
+        "notes_en": "At its height, the Western Han “incorporated Korea in the east, held Jiaozhi in the south, extended beyond the Pamirs in the west and reached the great desert in the north.” Chinese textbooks present the establishment of the Protectorate of the Western Regions in 60 BCE as marking the formal incorporation of Xinjiang under central rule."
       },
       "emperors": [
         {
           "name": "汉高祖（刘邦）",
+          "name_en": "Emperor Gaozu of Han (Liu Bang)",
           "reign": "前202—前195",
-          "note": "西汉建立者，定都长安。"
+          "reign_en": "202–195 BCE",
+          "note": "西汉建立者，定都长安。",
+          "note_en": "Founder of the Western Han. He made Chang'an the capital."
         },
         {
           "name": "汉文帝（刘恒）",
+          "name_en": "Emperor Wen of Han (Liu Heng)",
           "reign": "前180—前157",
-          "note": "与景帝并称“文景之治”，休养生息。"
+          "reign_en": "180–157 BCE",
+          "note": "与景帝并称“文景之治”，休养生息。",
+          "note_en": "His reign and that of Emperor Jing are known together as the “Rule of Wen and Jing.” Their policies allowed the population to recover."
         },
         {
           "name": "汉武帝（刘彻）",
+          "name_en": "Emperor Wu of Han (Liu Che)",
           "reign": "前141—前87",
-          "note": "西汉鼎盛时期君主，教材核心人物：推恩令、罢黜百家、张骞通西域、北击匈奴。"
+          "reign_en": "141–87 BCE",
+          "note": "西汉鼎盛时期君主，教材核心人物：推恩令、罢黜百家、张骞通西域、北击匈奴。",
+          "note_en": "He ruled at the height of the Western Han. Chinese textbooks present him as a central figure, highlighting the Edict of Grace, the dismissal of other schools of thought, Zhang Qian’s missions to the Western Regions and the northern campaigns against the Xiongnu."
         },
         {
           "name": "汉宣帝（刘询）",
+          "name_en": "Emperor Xuan of Han (Liu Xun)",
           "reign": "前74—前49",
-          "note": "设立西域都护（前60），西汉疆域与治理达到极盛。"
+          "reign_en": "74–49 BCE",
+          "note": "设立西域都护（前60），西汉疆域与治理达到极盛。",
+          "note_en": "He established the post of Protector-General of the Western Regions in 60 BCE. The Western Han reached its height in territorial extent and administration."
         }
       ],
       "core_events": [
         {
           "event": "文景之治",
+          "event_en": "The Rule of Wen and Jing",
           "date": "前180—前141",
-          "description": "文帝、景帝推行休养生息、轻徭薄赋，教材作为中国历史上第一个治世典范。"
+          "date_en": "180–141 BCE",
+          "description": "文帝、景帝推行休养生息、轻徭薄赋，教材作为中国历史上第一个治世典范。",
+          "description_en": "Emperors Wen and Jing reduced labor obligations and taxes to allow the population to recover. Chinese textbooks present their rule as the first model of good government in Chinese history."
         },
         {
           "event": "汉武帝大一统",
+          "event_en": "Political unification under Emperor Wu of Han",
           "date": "前141—前87",
-          "description": "推恩令削弱诸侯、盐铁官营、罢黜百家尊崇儒术，教材将其概括为政治、经济、思想上的全面大一统。"
+          "date_en": "141–87 BCE",
+          "description": "推恩令削弱诸侯、盐铁官营、罢黜百家尊崇儒术，教材将其概括为政治、经济、思想上的全面大一统。",
+          "description_en": "The Edict of Grace weakened the regional lords. The state took control of salt and iron and elevated Confucian learning above other schools. Chinese textbooks present these measures as a program of political unification encompassing the economy and intellectual life."
         },
         {
           "event": "张骞通西域",
+          "event_en": "Zhang Qian opens contact with the Western Regions",
           "date": "前138、前119",
-          "description": "张骞两次出使西域，开辟丝绸之路，教材作为中西交通和汉朝经略西域的开端。"
+          "date_en": "138 and 119 BCE",
+          "description": "张骞两次出使西域，开辟丝绸之路，教材作为中西交通和汉朝经略西域的开端。",
+          "description_en": "Zhang Qian made two diplomatic missions to the Western Regions, opening the Silk Road. Chinese textbooks present these missions as the beginning of contact between China and the West and of Han efforts to administer the Western Regions."
         },
         {
           "event": "西域都护府设立",
+          "event_en": "Establishment of the Protectorate of the Western Regions",
           "date": "前60",
-          "description": "西汉政府设置西域都护，教材明确表述“标志着西域开始正式归属中央政权”。"
+          "date_en": "60 BCE",
+          "description": "西汉政府设置西域都护，教材明确表述“标志着西域开始正式归属中央政权”。",
+          "description_en": "The Western Han government established the post of Protector-General of the Western Regions. Chinese textbooks present this as “marking the start of formal central rule over the Western Regions.”"
         },
         {
           "event": "漠北之战",
+          "event_en": "Battle of Mobei",
           "date": "前119",
-          "description": "卫青、霍去病大败匈奴，教材作为汉匈关系的重要转折，此后匈奴远遁。"
+          "date_en": "119 BCE",
+          "description": "卫青、霍去病大败匈奴，教材作为汉匈关系的重要转折，此后匈奴远遁。",
+          "description_en": "Wei Qing and Huo Qubing decisively defeated the Xiongnu. Chinese textbooks present this as a major turning point in Han relations with the Xiongnu, who subsequently retreated far from the area."
         },
         {
           "event": "丝绸之路的开通",
+          "event_en": "Opening of the Silk Road",
           "date": "前2世纪后期起",
-          "description": "以长安为起点，经河西走廊、西域通往中亚和欧洲的贸易与文化通道，教材强调其东西方交流意义。"
+          "date_en": "From the late 2nd century BCE",
+          "description": "以长安为起点，经河西走廊、西域通往中亚和欧洲的贸易与文化通道，教材强调其东西方交流意义。",
+          "description_en": "This route for trade and cultural exchange ran from Chang'an through the Hexi Corridor and the Western Regions to Central Asia and Europe. Chinese textbooks present it as an important link between East and West."
         }
       ]
     },
     {
       "dynasty": "东汉",
+      "dynasty_en": "Eastern Han",
       "period": "25—220",
+      "period_en": "25–220",
+      "summary": "蔡伦改进造纸术，使纸张得到广泛使用。",
+      "summary_en": "Cai Lun’s improvements to papermaking brought paper into widespread use.",
       "territory": {
         "summary": "教材表述：东汉疆域“大致与西汉相当”，但西域的管辖有所收缩和反复。班超经营西域后，东汉重新设立西域都护。",
+        "summary_en": "Chinese textbooks present Eastern Han territory as “roughly comparable to that of the Western Han,” although its authority in the Western Regions contracted and fluctuated. After Ban Chao’s work there, the Eastern Han restored the post of Protector-General of the Western Regions.",
         "key_regions": ["洛阳", "西域", "河西走廊"],
-        "notes": "东汉对西域的控制不如西汉稳定；教材重点讲班超经营西域和东汉中后期豪强割据对疆域的实际影响。"
+        "key_regions_en": ["Luoyang", "Western Regions", "Hexi Corridor"],
+        "notes": "东汉对西域的控制不如西汉稳定；教材重点讲班超经营西域和东汉中后期豪强割据对疆域的实际影响。",
+        "notes_en": "Eastern Han control over the Western Regions was less stable than that of the Western Han. Chinese textbooks present Ban Chao’s work in the Western Regions and the rise of powerful local families with independent domains in the middle and late Eastern Han as important influences on the territory the dynasty actually controlled."
       },
       "emperors": [
         {
           "name": "汉光武帝（刘秀）",
+          "name_en": "Emperor Guangwu of Han (Liu Xiu)",
           "reign": "25—57",
-          "note": "东汉建立者，定都洛阳，教材称“光武中兴”。"
+          "reign_en": "25–57",
+          "note": "东汉建立者，定都洛阳，教材称“光武中兴”。",
+          "note_en": "He founded the Eastern Han and made Luoyang its capital. Chinese textbooks present his reign as the “Guangwu Restoration.”"
         },
         {
           "name": "汉明帝（刘庄）",
+          "name_en": "Emperor Ming of Han (Liu Zhuang)",
           "reign": "57—75",
-          "note": "派遣班超出使西域，佛教传入中原。"
+          "reign_en": "57–75",
+          "note": "派遣班超出使西域，佛教传入中原。",
+          "note_en": "He sent Ban Chao on a mission to the Western Regions. Buddhism reached the Central Plains."
         },
         {
           "name": "汉献帝（刘协）",
+          "name_en": "Emperor Xian of Han (Liu Xie)",
           "reign": "189—220",
-          "note": "东汉末代皇帝，220年曹丕逼禅，东汉灭亡。"
+          "reign_en": "189–220",
+          "note": "东汉末代皇帝，220年曹丕逼禅，东汉灭亡。",
+          "note_en": "The last Eastern Han emperor. In 220, Cao Pi forced him to abdicate, ending the Eastern Han."
         }
       ],
       "core_events": [
         {
           "event": "光武中兴",
+          "event_en": "The Guangwu Restoration",
           "date": "25—57",
-          "description": "刘秀建立东汉，释放奴婢、整顿吏治、恢复生产，教材作为东汉初年的治世。"
+          "date_en": "25–57",
+          "description": "刘秀建立东汉，释放奴婢、整顿吏治、恢复生产，教材作为东汉初年的治世。",
+          "description_en": "Liu Xiu founded the Eastern Han, freed enslaved people, reformed the administration and restored production. Chinese textbooks present the early Eastern Han as a period of good government."
         },
         {
           "event": "班超经营西域",
+          "event_en": "Ban Chao in the Western Regions",
           "date": "73—102",
-          "description": "班超长期在西域活动，重新打通丝绸之路，教材将其与西汉张骞并列为经略西域的代表人物。"
+          "date_en": "73–102",
+          "description": "班超长期在西域活动，重新打通丝绸之路，教材将其与西汉张骞并列为经略西域的代表人物。",
+          "description_en": "Ban Chao spent many years in the Western Regions and reopened the Silk Road. Chinese textbooks present him alongside Zhang Qian of the Western Han as a leading figure in Han efforts to administer the Western Regions."
         },
         {
           "event": "蔡伦改进造纸术",
+          "event_en": "Cai Lun improves papermaking",
           "date": "105",
-          "description": "蔡伦改进造纸工艺，使纸张得以广泛使用，教材将其列为中国“四大发明”之一的关键节点。"
+          "date_en": "105",
+          "description": "蔡伦改进造纸工艺，使纸张得以广泛使用，教材将其列为中国“四大发明”之一的关键节点。",
+          "description_en": "Cai Lun improved the papermaking process, making widespread use of paper possible. Chinese textbooks present this as a milestone in the development of one of China’s “Four Great Inventions.”"
         },
         {
           "event": "黄巾起义",
+          "event_en": "Yellow Turban Uprising",
           "date": "184",
-          "description": "张角领导的农民起义，教材作为东汉统治崩溃、军阀割据局面形成的直接原因。"
+          "date_en": "184",
+          "description": "张角领导的农民起义，教材作为东汉统治崩溃、军阀割据局面形成的直接原因。",
+          "description_en": "Zhang Jiao led this peasant uprising. Chinese textbooks present it as a direct cause of the collapse of Eastern Han rule and the division of territory among warlords."
         }
       ]
     },
     {
       "dynasty": "三国",
+      "dynasty_en": "Three Kingdoms",
       "period": "220—280",
+      "period_en": "220–280",
+      "summary": "魏、蜀、吴三国分别据有北方、西南和江东。",
+      "summary_en": "Of the Three Kingdoms, Wei held the north, Shu the southwest and Wu the Jiangdong region.",
       "territory": {
         "summary": "教材以“三国鼎立”为基本格局：魏据北方，蜀据西南，吴据江东。三国各自在其控制区内建立政权，没有统一的国家疆域。",
+        "summary_en": "Chinese textbooks present the Three Kingdoms as a three-way balance of power. Wei held the north, Shu the southwest and Wu the Jiangdong region. Each kingdom established its own government in the territory it controlled. There was no single unified state.",
         "key_regions": ["魏（北方）", "蜀（四川、汉中）", "吴（江东、岭南）"],
-        "notes": "三国时期是分裂时期，教材的叙事重点是“鼎立”格局的形成和各自区域的开发，而非统一疆域。"
+        "key_regions_en": ["Wei (north)", "Shu (Sichuan and Hanzhong)", "Wu (Jiangdong and Lingnan)"],
+        "notes": "三国时期是分裂时期，教材的叙事重点是“鼎立”格局的形成和各自区域的开发，而非统一疆域。",
+        "notes_en": "The Three Kingdoms period was a time of division. Chinese textbooks present the emergence of this three-way balance and the development of each region as the main themes of the period."
       },
       "emperors": [
         {
           "name": "曹丕（魏文帝）",
+          "name_en": "Cao Pi (Emperor Wen of Wei)",
           "reign": "220—226",
-          "note": "代汉建魏，定都洛阳，三国鼎立开始。"
+          "reign_en": "220–226",
+          "note": "代汉建魏，定都洛阳，三国鼎立开始。",
+          "note_en": "He replaced Han with Wei and made Luoyang the capital. The balance of power among the Three Kingdoms began to take shape."
         },
         {
           "name": "刘备（蜀汉昭烈帝）",
+          "name_en": "Liu Bei (Emperor Zhaolie of Shu Han)",
           "reign": "221—223",
-          "note": "称帝于成都，国号汉，教材称“蜀汉”。"
+          "reign_en": "221–223",
+          "note": "称帝于成都，国号汉，教材称“蜀汉”。",
+          "note_en": "He proclaimed himself emperor in Chengdu and named his state Han. Chinese textbooks present it under the name “Shu Han.”"
         },
         {
           "name": "孙权（吴大帝）",
+          "name_en": "Sun Quan (Emperor Da of Wu)",
           "reign": "229—252",
-          "note": "称帝于建业（今南京），吴国建立。"
+          "reign_en": "229–252",
+          "note": "称帝于建业（今南京），吴国建立。",
+          "note_en": "He proclaimed himself emperor in Jianye, present-day Nanjing, founding the state of Wu."
         }
       ],
       "core_events": [
         {
           "event": "曹丕代汉",
+          "event_en": "Cao Pi replaces Han",
           "date": "220",
-          "description": "曹丕废汉献帝，建立魏国，东汉灭亡，三国时代开始。"
+          "date_en": "220",
+          "description": "曹丕废汉献帝，建立魏国，东汉灭亡，三国时代开始。",
+          "description_en": "Cao Pi deposed Emperor Xian of Han and founded Wei. The Eastern Han ended and the Three Kingdoms period began."
         },
         {
           "event": "刘备称帝",
+          "event_en": "Liu Bei proclaims himself emperor",
           "date": "221",
-          "description": "刘备在成都称帝，国号汉，史称蜀汉。"
+          "date_en": "221",
+          "description": "刘备在成都称帝，国号汉，史称蜀汉。",
+          "description_en": "Liu Bei proclaimed himself emperor in Chengdu. He called his state Han, known to historians as Shu Han."
         },
         {
           "event": "孙权称帝",
+          "event_en": "Sun Quan proclaims himself emperor",
           "date": "229",
-          "description": "孙权在建业称帝，吴国正式建立，三国鼎立格局完全形成。"
+          "date_en": "229",
+          "description": "孙权在建业称帝，吴国正式建立，三国鼎立格局完全形成。",
+          "description_en": "Sun Quan proclaimed himself emperor in Jianye. Wu was formally established, completing the division of power among the Three Kingdoms."
         },
         {
           "event": "赤壁之战",
+          "event_en": "Battle of Red Cliffs",
           "date": "208",
-          "description": "孙刘联军大败曹操，教材作为三国鼎立局面形成的关键战役（发生于东汉末年，但直接导向三国格局）。"
+          "date_en": "208",
+          "description": "孙刘联军大败曹操，教材作为三国鼎立局面形成的关键战役（发生于东汉末年，但直接导向三国格局）。",
+          "description_en": "The allied forces of Sun Quan and Liu Bei decisively defeated Cao Cao. Chinese textbooks present this as a crucial battle in the formation of the Three Kingdoms. It took place in the late Eastern Han and led directly to the three-way balance of power."
         }
       ]
     },
     {
       "dynasty": "西晋",
+      "dynasty_en": "Western Jin",
       "period": "266—316",
+      "period_en": "266–316",
+      "summary": "西晋灭吴后短暂统一全国，皇族内乱消耗了国力。",
+      "summary_en": "The Western Jin briefly reunited China by conquering Wu, but fighting within the imperial family weakened the dynasty.",
       "territory": {
         "summary": "教材表述：西晋短暂统一全国，疆域“东到大海，西到葱岭，南到南海，北到蒙古高原”，基本继承曹魏的北方版图并灭吴统一南方。",
+        "summary_en": "Chinese textbooks present the Western Jin as briefly unifying the country. Its territory “reached the sea in the east, the Pamirs in the west, the South China Sea in the south and the Mongolian Plateau in the north.” It inherited most of Cao Wei’s northern territory and brought the south under its rule by conquering Wu.",
         "key_regions": ["洛阳", "北方", "江南"],
-        "notes": "西晋的统一仅维持了很短时间，教材强调其“短暂统一”和随后迅速崩溃的特点。"
+        "key_regions_en": ["Luoyang", "The north", "Jiangnan"],
+        "notes": "西晋的统一仅维持了很短时间，教材强调其“短暂统一”和随后迅速崩溃的特点。",
+        "notes_en": "Unity under the Western Jin lasted only a short time. Chinese textbooks present this “brief unification” and the rapid collapse that followed as defining features of the dynasty."
       },
       "emperors": [
         {
           "name": "晋武帝（司马炎）",
+          "name_en": "Emperor Wu of Jin (Sima Yan)",
           "reign": "266—290",
-          "note": "代魏建晋，280年灭吴统一全国。"
+          "reign_en": "266–290",
+          "note": "代魏建晋，280年灭吴统一全国。",
+          "note_en": "He replaced Wei with Jin and unified the country by conquering Wu in 280."
         },
         {
           "name": "晋惠帝（司马衷）",
+          "name_en": "Emperor Hui of Jin (Sima Zhong)",
           "reign": "290—307",
-          "note": "“八王之乱”在此期间爆发，西晋走向崩溃。"
+          "reign_en": "290–307",
+          "note": "“八王之乱”在此期间爆发，西晋走向崩溃。",
+          "note_en": "The War of the Eight Princes broke out during his reign, and the Western Jin moved toward collapse."
         }
       ],
       "core_events": [
         {
           "event": "西晋建立",
+          "event_en": "Founding of the Western Jin",
           "date": "266",
-          "description": "司马炎代魏称帝，建立西晋，定都洛阳。"
+          "date_en": "266",
+          "description": "司马炎代魏称帝，建立西晋，定都洛阳。",
+          "description_en": "Sima Yan replaced Wei, proclaimed himself emperor and founded the Western Jin with its capital at Luoyang."
         },
         {
           "event": "西晋灭吴，统一全国",
+          "event_en": "The Western Jin conquers Wu and unifies the country",
           "date": "280",
-          "description": "西晋灭吴，结束三国分裂局面，教材作为中国历史上又一次短暂统一的标志。"
+          "date_en": "280",
+          "description": "西晋灭吴，结束三国分裂局面，教材作为中国历史上又一次短暂统一的标志。",
+          "description_en": "The Western Jin conquest of Wu ended the division among the Three Kingdoms. Chinese textbooks present it as marking another brief period of unity in Chinese history."
         },
         {
           "event": "八王之乱",
+          "event_en": "War of the Eight Princes",
           "date": "291—306",
-          "description": "西晋皇族内乱，教材作为西晋国力耗尽、北方少数民族内迁并建立政权的重要背景。"
+          "date_en": "291–306",
+          "description": "西晋皇族内乱，教材作为西晋国力耗尽、北方少数民族内迁并建立政权的重要背景。",
+          "description_en": "Civil war broke out within the Western Jin imperial family. Chinese textbooks present it as important background to the exhaustion of the dynasty’s resources and the movement of northern ethnic minorities into the interior, where they established their own states."
         },
         {
           "event": "永嘉之乱与西晋灭亡",
+          "event_en": "The Disaster of Yongjia and the fall of the Western Jin",
           "date": "311、316",
-          "description": "匈奴攻陷洛阳、长安，西晋灭亡，教材作为中原人口南迁和东晋建立的开端。"
+          "date_en": "311 and 316",
+          "description": "匈奴攻陷洛阳、长安，西晋灭亡，教材作为中原人口南迁和东晋建立的开端。",
+          "description_en": "The Xiongnu captured Luoyang and Chang'an, bringing the Western Jin to an end. Chinese textbooks present these events as the beginning of migration south from the Central Plains and the process that led to the founding of the Eastern Jin."
         }
       ]
     },
     {
       "dynasty": "东晋",
+      "dynasty_en": "Eastern Jin",
       "period": "317—420",
+      "period_en": "317–420",
+      "summary": "北方人口南迁，带来劳动力和技术，推动江南开发。",
+      "summary_en": "Migrants from the north brought labor and skills that helped develop Jiangnan.",
       "territory": {
         "summary": "教材表述：东晋偏安江南，疆域大致为“淮河以南、长江流域至岭南”，北方则处于“十六国”分裂局面。",
+        "summary_en": "Chinese textbooks present the Eastern Jin as holding a limited domain in Jiangnan, roughly “south of the Huai River, from the Yangtze River basin to Lingnan.” The north was divided among the Sixteen Kingdoms.",
         "key_regions": ["建康（今南京）", "江南", "岭南"],
-        "notes": "东晋是南方政权，教材强调“偏安”与“北伐”的张力，以及江南地区的进一步开发。"
+        "key_regions_en": ["Jiankang (present-day Nanjing)", "Jiangnan", "Lingnan"],
+        "notes": "东晋是南方政权，教材强调“偏安”与“北伐”的张力，以及江南地区的进一步开发。",
+        "notes_en": "The Eastern Jin was a southern regime. Chinese textbooks present two central themes of the period. One is the tension between holding the south and campaigning in the north. The other is the further development of Jiangnan."
       },
       "emperors": [
         {
           "name": "晋元帝（司马睿）",
+          "name_en": "Emperor Yuan of Jin (Sima Rui)",
           "reign": "317—323",
-          "note": "东晋建立者，定都建康，依靠王导等士族支持。"
+          "reign_en": "317–323",
+          "note": "东晋建立者，定都建康，依靠王导等士族支持。",
+          "note_en": "He founded the Eastern Jin, made Jiankang its capital and relied on the support of Wang Dao and other members of prominent families."
         },
         {
           "name": "晋孝武帝（司马曜）",
+          "name_en": "Emperor Xiaowu of Jin (Sima Yao)",
           "reign": "372—396",
-          "note": "淝水之战时在位的皇帝。"
+          "reign_en": "372–396",
+          "note": "淝水之战时在位的皇帝。",
+          "note_en": "He was emperor at the time of the Battle of Fei River."
         }
       ],
       "core_events": [
         {
           "event": "东晋建立",
+          "event_en": "Founding of the Eastern Jin",
           "date": "317",
-          "description": "司马睿在建康称晋王，次年称帝，东晋开始，北方进入十六国时期。"
+          "date_en": "317",
+          "description": "司马睿在建康称晋王，次年称帝，东晋开始，北方进入十六国时期。",
+          "description_en": "Sima Rui proclaimed himself King of Jin at Jiankang and became emperor the following year. The Eastern Jin began, and the north entered the period of the Sixteen Kingdoms."
         },
         {
           "event": "淝水之战",
+          "event_en": "Battle of Fei River",
           "date": "383",
-          "description": "东晋以少胜多击败前秦，教材作为南北对峙格局得以延续的关键战役。"
+          "date_en": "383",
+          "description": "东晋以少胜多击败前秦，教材作为南北对峙格局得以延续的关键战役。",
+          "description_en": "A smaller Eastern Jin force defeated the larger army of Former Qin. Chinese textbooks present the battle as crucial to the continuation of the north–south standoff."
         },
         {
           "event": "江南地区的开发",
+          "event_en": "Development of Jiangnan",
           "date": "东晋南朝",
-          "description": "北方人口大量南迁，带来劳动力和先进技术，教材将其作为江南经济开发的重要阶段。"
+          "date_en": "Eastern Jin and Southern Dynasties",
+          "description": "北方人口大量南迁，带来劳动力和先进技术，教材将其作为江南经济开发的重要阶段。",
+          "description_en": "Large numbers of people moved south from the north, bringing labor and advanced techniques. Chinese textbooks present this as an important stage in the economic development of Jiangnan."
         }
       ]
     },
     {
       "dynasty": "南北朝",
+      "dynasty_en": "Northern and Southern Dynasties",
       "period": "420—589",
+      "period_en": "420–589",
+      "summary": "南北对峙期间，北魏孝文帝的改革促进了民族交融。",
+      "summary_en": "While north and south remained divided, reforms under Emperor Xiaowen of Northern Wei encouraged interaction among ethnic groups.",
       "territory": {
         "summary": "教材表述为“南北对峙”：南朝（宋、齐、梁、陈）据江南，北朝（北魏及后来的东魏、西魏、北齐、北周）据黄河流域。北魏曾统一北方，但南北始终未合。",
+        "summary_en": "Chinese textbooks present a “standoff between north and south.” The Southern Dynasties (Song, Qi, Liang and Chen) held Jiangnan. The Northern Dynasties (Northern Wei and later Eastern Wei, Western Wei, Northern Qi and Northern Zhou) held the Yellow River basin. Northern Wei unified the north for a time, but north and south remained divided.",
         "key_regions": ["南朝：建康", "北朝：洛阳、平城", "淮河—秦岭一线"],
-        "notes": "南北朝是分裂时期；教材的叙事重点是北魏孝文帝改革所体现的民族交融，以及它为隋唐统一奠定基础。"
+        "key_regions_en": ["Southern Dynasties — Jiankang", "Northern Dynasties — Luoyang and Pingcheng", "The line along the Huai River and Qinling Mountains"],
+        "notes": "南北朝是分裂时期；教材的叙事重点是北魏孝文帝改革所体现的民族交融，以及它为隋唐统一奠定基础。",
+        "notes_en": "This was a period of division. Chinese textbooks present the reforms of Emperor Xiaowen of Northern Wei as an example of integration among ethnic groups and explain how this laid the foundations for unity under the Sui and Tang."
       },
       "emperors": [
         {
           "name": "北魏孝文帝（拓跋宏/元宏）",
+          "name_en": "Emperor Xiaowen of Northern Wei (Tuoba Hong / Yuan Hong)",
           "reign": "471—499",
-          "note": "迁都洛阳，推行汉化改革，教材中民族交融的核心人物。"
+          "reign_en": "471–499",
+          "note": "迁都洛阳，推行汉化改革，教材中民族交融的核心人物。",
+          "note_en": "He moved the capital to Luoyang and introduced reforms promoting the adoption of Han customs. Chinese textbooks present him as a central figure in the integration of ethnic groups."
         },
         {
           "name": "宋武帝（刘裕）",
+          "name_en": "Emperor Wu of Song (Liu Yu)",
           "reign": "420—422",
-          "note": "南朝宋建立者，南朝的开始。"
+          "reign_en": "420–422",
+          "note": "南朝宋建立者，南朝的开始。",
+          "note_en": "He founded the southern Song state, the first of the Southern Dynasties."
         },
         {
           "name": "陈后主（陈叔宝）",
+          "name_en": "Last Ruler of Chen (Chen Shubao)",
           "reign": "582—589",
-          "note": "南朝陈末代君主，589年隋灭陈，南北朝结束。"
+          "reign_en": "582–589",
+          "note": "南朝陈末代君主，589年隋灭陈，南北朝结束。",
+          "note_en": "The last ruler of the southern Chen dynasty. The Sui conquest of Chen in 589 ended the Northern and Southern Dynasties period."
         }
       ],
       "core_events": [
         {
           "event": "北魏统一北方",
+          "event_en": "Northern Wei unifies the north",
           "date": "439",
-          "description": "北魏太武帝统一黄河流域，结束十六国分裂，教材作为北朝的开始。"
+          "date_en": "439",
+          "description": "北魏太武帝统一黄河流域，结束十六国分裂，教材作为北朝的开始。",
+          "description_en": "Emperor Taiwu of Northern Wei unified the Yellow River basin, ending the division of the Sixteen Kingdoms. Chinese textbooks present this as the beginning of the Northern Dynasties."
         },
         {
           "event": "北魏孝文帝改革",
+          "event_en": "Reforms of Emperor Xiaowen of Northern Wei",
           "date": "471—499",
-          "description": "迁都洛阳、说汉语、穿汉服、改汉姓、通婚姻，教材将其作为民族交融的典范，并强调其“为隋唐盛世奠定基础”。"
+          "date_en": "471–499",
+          "description": "迁都洛阳、说汉语、穿汉服、改汉姓、通婚姻，教材将其作为民族交融的典范，并强调其“为隋唐盛世奠定基础”。",
+          "description_en": "The reforms moved the capital to Luoyang and promoted speaking Chinese, wearing Han clothing, adopting Han surnames and intermarriage. Chinese textbooks present the reforms as a model of ethnic integration that “laid the foundations for the prosperity of the Sui and Tang.”"
         },
         {
           "event": "江南经济持续开发",
+          "event_en": "Continued economic development of Jiangnan",
           "date": "南朝",
-          "description": "南方社会相对安定，农业、手工业和商业发展，教材作为中国经济重心南移的重要阶段。"
+          "date_en": "Southern Dynasties",
+          "description": "南方社会相对安定，农业、手工业和商业发展，教材作为中国经济重心南移的重要阶段。",
+          "description_en": "Relative stability in the south allowed agriculture, handicrafts and commerce to develop. Chinese textbooks present this as an important stage in the southward shift of China’s economic center."
         },
         {
           "event": "隋灭陈，统一南北",
+          "event_en": "Sui conquers Chen and unifies north and south",
           "date": "589",
-          "description": "隋文帝灭陈，结束南北朝分裂，教材作为中国历史上第二次大统一的完成。"
+          "date_en": "589",
+          "description": "隋文帝灭陈，结束南北朝分裂，教材作为中国历史上第二次大统一的完成。",
+          "description_en": "Emperor Wen of Sui conquered Chen, ending the division between the Northern and Southern Dynasties. Chinese textbooks present this as the completion of the second great unification in Chinese history."
         }
       ]
     },
     {
       "dynasty": "隋",
+      "dynasty_en": "Sui",
       "period": "581—618",
+      "period_en": "581–618",
+      "summary": "隋朝统一南北，开凿大运河促进南北经济交流。",
+      "summary_en": "The Sui reunited north and south and built the Grand Canal to foster trade between them.",
       "territory": {
         "summary": "教材表述：隋朝统一南北后，疆域“东到大海，西到西域，南到南海，北到蒙古高原”，重新奠定了统一多民族国家的版图。",
+        "summary_en": "Chinese textbooks present the reunification of north and south under the Sui as restoring the territory of a unified multiethnic state. Its borders “reached the sea in the east, the Western Regions in the west, the South China Sea in the south and the Mongolian Plateau in the north.”",
         "key_regions": ["长安", "洛阳", "江南", "河西走廊"],
-        "notes": "隋朝虽短，但重新统一并开凿大运河，教材强调其“承前启后”的制度贡献。"
+        "key_regions_en": ["Chang'an", "Luoyang", "Jiangnan", "Hexi Corridor"],
+        "notes": "隋朝虽短，但重新统一并开凿大运河，教材强调其“承前启后”的制度贡献。",
+        "notes_en": "During its short rule, the Sui reunited the country and built the Grand Canal. Chinese textbooks present the dynasty’s institutional contributions as “a bridge between past and future.”"
       },
       "emperors": [
         {
           "name": "隋文帝（杨坚）",
+          "name_en": "Emperor Wen of Sui (Yang Jian)",
           "reign": "581—604",
-          "note": "建立隋朝，589年统一全国，开创“开皇之治”。"
+          "reign_en": "581–604",
+          "note": "建立隋朝，589年统一全国，开创“开皇之治”。",
+          "note_en": "He founded the Sui, unified the country in 589 and inaugurated the “Rule of Kaihuang.”"
         },
         {
           "name": "隋炀帝（杨广）",
+          "name_en": "Emperor Yang of Sui (Yang Guang)",
           "reign": "604—618",
-          "note": "开凿大运河、创设进士科，但暴政导致隋亡。"
+          "reign_en": "604–618",
+          "note": "开凿大运河、创设进士科，但暴政导致隋亡。",
+          "note_en": "He had the Grand Canal built and established the jinshi examination. His oppressive rule led to the dynasty’s fall."
         }
       ],
       "core_events": [
         {
           "event": "隋朝建立",
+          "event_en": "Founding of the Sui",
           "date": "581",
-          "description": "杨坚代北周称帝，建立隋朝，定都长安。"
+          "date_en": "581",
+          "description": "杨坚代北周称帝，建立隋朝，定都长安。",
+          "description_en": "Yang Jian replaced the Northern Zhou, proclaimed himself emperor and founded the Sui dynasty with its capital at Chang'an."
         },
         {
           "event": "隋统一全国",
+          "event_en": "Sui unifies the country",
           "date": "589",
-          "description": "隋灭陈，结束南北朝分裂，教材作为继秦汉之后又一次大一统。"
+          "date_en": "589",
+          "description": "隋灭陈，结束南北朝分裂，教材作为继秦汉之后又一次大一统。",
+          "description_en": "The Sui conquest of Chen ended the division between the Northern and Southern Dynasties. Chinese textbooks present this as another major political unification after the Qin and Han."
         },
         {
           "event": "开凿大运河",
+          "event_en": "Construction of the Grand Canal",
           "date": "605年起",
-          "description": "以洛阳为中心，北通涿郡、南达余杭，教材强调其对南北经济交流和巩固统一的作用。"
+          "date_en": "From 605",
+          "description": "以洛阳为中心，北通涿郡、南达余杭，教材强调其对南北经济交流和巩固统一的作用。",
+          "description_en": "Centered on Luoyang, the canal reached Zhuo Commandery in the north and Yuhang in the south. Chinese textbooks present it as important to economic exchange between north and south and to the consolidation of unity."
         },
         {
           "event": "科举制的创立",
+          "event_en": "Founding of the imperial examination system",
           "date": "隋文帝、隋炀帝时期",
-          "description": "隋文帝开始分科考试，隋炀帝设进士科，教材将科举制的正式创立作为隋朝最重要的制度贡献之一。"
+          "date_en": "Reigns of Emperor Wen of Sui and Emperor Yang of Sui",
+          "description": "隋文帝开始分科考试，隋炀帝设进士科，教材将科举制的正式创立作为隋朝最重要的制度贡献之一。",
+          "description_en": "Emperor Wen of Sui introduced examinations by subject, and Emperor Yang established the jinshi examination. Chinese textbooks present the formal creation of the imperial examination system as one of the Sui dynasty’s most important institutional contributions."
         }
       ]
     },
     {
       "dynasty": "唐",
+      "dynasty_en": "Tang",
       "period": "618—907",
+      "period_en": "618–907",
+      "summary": "玄奘西行与鉴真东渡展现了唐代的文化交流。",
+      "summary_en": "Xuanzang’s journey to India and Jianzhen’s voyage to Japan illustrate the cultural exchanges of the Tang dynasty.",
       "territory": {
         "summary": "教材表述：唐朝极盛时期疆域“东至大海，西达咸海，东北至外兴安岭、库页岛一带，南及南海”，是当时世界上疆域最辽阔、国力最强盛的国家之一。",
+        "summary_en": "Chinese textbooks present the Tang at its height as one of the world’s largest and most powerful states at the time. Its territory “reached the sea in the east, the Aral Sea in the west, the area of the Stanovoy Range and Sakhalin in the northeast, and the South China Sea in the south.”",
         "key_regions": ["长安", "洛阳", "安西都护府", "北庭都护府", "南海"],
-        "notes": "唐朝通过都护府、羁縻州等制度管理边疆；教材强调唐朝“开放包容”的民族政策和对外交流。"
+        "key_regions_en": ["Chang'an", "Luoyang", "Anxi Protectorate", "Beiting Protectorate", "South China Sea"],
+        "notes": "唐朝通过都护府、羁縻州等制度管理边疆；教材强调唐朝“开放包容”的民族政策和对外交流。",
+        "notes_en": "The Tang administered frontier regions through protectorates, indirectly governed prefectures and other institutions. Chinese textbooks present the dynasty’s policies toward ethnic groups and its exchanges with other countries as “open and inclusive.”"
       },
       "emperors": [
         {
           "name": "唐高祖（李渊）",
+          "name_en": "Emperor Gaozu of Tang (Li Yuan)",
           "reign": "618—626",
-          "note": "唐朝建立者，定都长安。"
+          "reign_en": "618–626",
+          "note": "唐朝建立者，定都长安。",
+          "note_en": "Founder of the Tang dynasty. He made Chang'an its capital."
         },
         {
           "name": "唐太宗（李世民）",
+          "name_en": "Emperor Taizong of Tang (Li Shimin)",
           "reign": "626—649",
-          "note": "“贞观之治”，教材核心人物：虚心纳谏、完善三省六部制、被尊为“天可汗”。"
+          "reign_en": "626–649",
+          "note": "“贞观之治”，教材核心人物：虚心纳谏、完善三省六部制、被尊为“天可汗”。",
+          "note_en": "Chinese textbooks present him as a central figure in the Reign of Zhenguan. He welcomed frank advice, refined the system of Three Departments and Six Ministries and was honored as “Heavenly Khagan.”"
         },
         {
           "name": "武则天",
+          "name_en": "Wu Zetian",
           "reign": "690—705（称帝；实际掌权自655年起）",
-          "note": "中国历史上唯一的女皇帝，教材强调其“政启开元，治宏贞观”。"
+          "reign_en": "690–705 (as emperor, in effective control from 655)",
+          "note": "中国历史上唯一的女皇帝，教材强调其“政启开元，治宏贞观”。",
+          "note_en": "The only woman in Chinese history to reign as emperor. Chinese textbooks present her rule as having “paved the way for Kaiyuan and carried forward the achievements of Zhenguan.”"
         },
         {
           "name": "唐玄宗（李隆基）",
+          "name_en": "Emperor Xuanzong of Tang (Li Longji)",
           "reign": "712—756",
-          "note": "“开元盛世”，唐朝鼎盛时期；后期爆发安史之乱。"
+          "reign_en": "712–756",
+          "note": "“开元盛世”，唐朝鼎盛时期；后期爆发安史之乱。",
+          "note_en": "The prosperity of the Kaiyuan era marked the high point of the Tang dynasty. The An Lushan Rebellion broke out late in his reign."
         }
       ],
       "core_events": [
         {
           "event": "贞观之治",
+          "event_en": "Reign of Zhenguan",
           "date": "626—649",
-          "description": "唐太宗推行轻徭薄赋、虚心纳谏、完善制度，教材作为中国古代治世的典范。"
+          "date_en": "626–649",
+          "description": "唐太宗推行轻徭薄赋、虚心纳谏、完善制度，教材作为中国古代治世的典范。",
+          "description_en": "Emperor Taizong of Tang reduced labor obligations and taxes, welcomed frank advice and improved institutions. Chinese textbooks present his reign as a model of good government in ancient China."
         },
         {
           "event": "完善三省六部制",
+          "event_en": "Refining the system of Three Departments and Six Ministries",
           "date": "唐朝",
-          "description": "中书决策、门下审议、尚书执行，教材将其作为中国古代中央官制成熟的重要标志。"
+          "date_en": "Tang dynasty",
+          "description": "中书决策、门下审议、尚书执行，教材将其作为中国古代中央官制成熟的重要标志。",
+          "description_en": "The Secretariat made decisions, the Chancellery reviewed them and the Department of State Affairs carried them out. Chinese textbooks present this division of responsibilities as a major sign of the maturity of ancient China’s central administration."
         },
         {
           "event": "科举制的发展",
+          "event_en": "Development of the imperial examination system",
           "date": "唐朝",
-          "description": "唐太宗增加考试科目，武则天首创殿试和武举，教材将唐朝作为科举制走向完备的关键时期。"
+          "date_en": "Tang dynasty",
+          "description": "唐太宗增加考试科目，武则天首创殿试和武举，教材将唐朝作为科举制走向完备的关键时期。",
+          "description_en": "Emperor Taizong of Tang expanded the range of examination subjects. Wu Zetian introduced palace examinations and military examinations. Chinese textbooks present the Tang as a key period in the development of a comprehensive imperial examination system."
         },
         {
           "event": "文成公主入藏",
+          "event_en": "Princess Wencheng goes to Tibet",
           "date": "641",
-          "description": "唐太宗以文成公主嫁吐蕃赞普松赞干布，教材作为汉藏民族交融和唐朝开明民族政策的典型事件。"
+          "date_en": "641",
+          "description": "唐太宗以文成公主嫁吐蕃赞普松赞干布，教材作为汉藏民族交融和唐朝开明民族政策的典型事件。",
+          "description_en": "Emperor Taizong of Tang arranged for Princess Wencheng to marry Songtsen Gampo, ruler of the Tibetan Empire. Chinese textbooks present the marriage as an example of integration between Han and Tibetan peoples and of the Tang dynasty’s openness toward different ethnic groups."
         },
         {
           "event": "开元盛世",
+          "event_en": "Prosperity of the Kaiyuan era",
           "date": "713—741",
-          "description": "唐玄宗前期政治稳定、经济繁荣，教材作为唐朝国力鼎盛的标志。"
+          "date_en": "713–741",
+          "description": "唐玄宗前期政治稳定、经济繁荣，教材作为唐朝国力鼎盛的标志。",
+          "description_en": "The early reign of Emperor Xuanzong of Tang was politically stable and economically prosperous. Chinese textbooks present this period as the height of Tang power."
         },
         {
           "event": "安史之乱",
+          "event_en": "An Lushan Rebellion",
           "date": "755—763",
-          "description": "安禄山、史思明叛乱，教材作为唐朝由盛转衰的转折点。"
+          "date_en": "755–763",
+          "description": "安禄山、史思明叛乱，教材作为唐朝由盛转衰的转折点。",
+          "description_en": "An Lushan and Shi Siming rebelled. Chinese textbooks present the rebellion as the turning point from prosperity to decline for the Tang."
         },
         {
           "event": "玄奘西行与鉴真东渡",
+          "event_en": "Xuanzang travels west and Jianzhen sails east",
           "date": "7世纪",
-          "description": "玄奘赴天竺取经，鉴真东渡日本传播佛法，教材作为唐朝对外开放和文化交流的代表。"
+          "date_en": "7th century",
+          "description": "玄奘赴天竺取经，鉴真东渡日本传播佛法，教材作为唐朝对外开放和文化交流的代表。",
+          "description_en": "Xuanzang went to India to obtain Buddhist scriptures. Jianzhen sailed to Japan to spread Buddhist teachings. Chinese textbooks present these journeys as examples of Tang openness to the outside world and cultural exchange."
         }
       ]
     },
     {
       "dynasty": "北宋",
+      "dynasty_en": "Northern Song",
       "period": "960—1127",
+      "period_en": "960–1127",
+      "summary": "北宋时，毕昇发明泥活字，降低了印书成本。",
+      "summary_en": "During the Northern Song, Bi Sheng invented movable clay type, making books cheaper to print.",
       "territory": {
         "summary": "教材表述：北宋结束五代十国分裂，但并未完全统一中国。其疆域“东到大海，南到南海，西到陕西、甘肃一带，北到河北中部”，与辽、西夏等政权并立。",
+        "summary_en": "Chinese textbooks present the Northern Song as ending the division of the Five Dynasties and Ten Kingdoms while achieving only partial unification of China. Its territory “reached the sea in the east, the South China Sea in the south, the area of Shaanxi and Gansu in the west and central Hebei in the north.” It coexisted with the Liao, Western Xia and other states.",
         "key_regions": ["东京（开封）", "中原", "江南", "四川"],
-        "notes": "北宋是“局部统一”的王朝；教材强调其“重文轻武”和与辽、西夏的并立格局。"
+        "key_regions_en": ["Eastern Capital (Kaifeng)", "Central Plains", "Jiangnan", "Sichuan"],
+        "notes": "北宋是“局部统一”的王朝；教材强调其“重文轻武”和与辽、西夏的并立格局。",
+        "notes_en": "The Northern Song achieved “partial unification.” Chinese textbooks present its preference for civil over military authority and its coexistence with the Liao and Western Xia as defining features."
       },
       "emperors": [
         {
           "name": "宋太祖（赵匡胤）",
+          "name_en": "Emperor Taizu of Song (Zhao Kuangyin)",
           "reign": "960—976",
-          "note": "陈桥兵变建立北宋，结束五代十国分裂。"
+          "reign_en": "960–976",
+          "note": "陈桥兵变建立北宋，结束五代十国分裂。",
+          "note_en": "He founded the Northern Song through the Chenqiao Mutiny and ended the division of the Five Dynasties and Ten Kingdoms."
         },
         {
           "name": "宋神宗（赵顼）",
+          "name_en": "Emperor Shenzong of Song (Zhao Xu)",
           "reign": "1067—1085",
-          "note": "支持王安石变法。"
+          "reign_en": "1067–1085",
+          "note": "支持王安石变法。",
+          "note_en": "He supported Wang Anshi’s reforms."
         },
         {
           "name": "宋徽宗（赵佶）",
+          "name_en": "Emperor Huizong of Song (Zhao Ji)",
           "reign": "1100—1126",
-          "note": "北宋末代皇帝之一，靖康之变中被金俘虏。"
+          "reign_en": "1100–1126",
+          "note": "北宋末代皇帝之一，靖康之变中被金俘虏。",
+          "note_en": "One of the last Northern Song emperors. Jin forces captured him in the Jingkang Incident."
         }
       ],
       "core_events": [
         {
           "event": "陈桥兵变与北宋建立",
+          "event_en": "The Chenqiao Mutiny and the founding of the Northern Song",
           "date": "960",
-          "description": "赵匡胤代后周称帝，建立北宋，定都东京（开封）。"
+          "date_en": "960",
+          "description": "赵匡胤代后周称帝，建立北宋，定都东京（开封）。",
+          "description_en": "Zhao Kuangyin replaced the Later Zhou, proclaimed himself emperor and founded the Northern Song. He made the Eastern Capital (Kaifeng) his seat of government."
         },
         {
           "event": "杯酒释兵权",
+          "event_en": "Relinquishing military command over a cup of wine",
           "date": "961",
-          "description": "宋太祖解除禁军将领兵权，教材作为北宋“重文轻武”、加强中央集权的标志性事件。"
+          "date_en": "961",
+          "description": "宋太祖解除禁军将领兵权，教材作为北宋“重文轻武”、加强中央集权的标志性事件。",
+          "description_en": "Emperor Taizu of Song relieved the commanders of the imperial guard of their military authority. Chinese textbooks present this as a hallmark of the Northern Song preference for civil over military authority and its efforts to strengthen central control."
         },
         {
           "event": "澶渊之盟",
+          "event_en": "Treaty of Chanyuan",
           "date": "1005",
-          "description": "北宋与辽订立和约，教材作为宋辽长期并立格局形成的标志，此后双方保持百余年和平。"
+          "date_en": "1005",
+          "description": "北宋与辽订立和约，教材作为宋辽长期并立格局形成的标志，此后双方保持百余年和平。",
+          "description_en": "The Northern Song and Liao concluded a peace agreement. Chinese textbooks present the treaty as marking the beginning of their long coexistence. The two sides maintained peace for over a century."
         },
         {
           "event": "王安石变法",
+          "event_en": "Wang Anshi’s reforms",
           "date": "1069—1085",
-          "description": "宋神宗时期推行青苗法、募役法、方田均税法等，教材作为北宋富国强兵的重要改革尝试。"
+          "date_en": "1069–1085",
+          "description": "宋神宗时期推行青苗法、募役法、方田均税法等，教材作为北宋富国强兵的重要改革尝试。",
+          "description_en": "Measures under Emperor Shenzong of Song included the Green Sprouts Law, the Hired Service Law and the Land Survey and Equal Tax Law. Chinese textbooks present them as a major Northern Song attempt to enrich the state and strengthen its armed forces."
         },
         {
           "event": "活字印刷术的发明",
+          "event_en": "Invention of movable type printing",
           "date": "北宋（11世纪）",
-          "description": "毕昇发明泥活字印刷术，教材将其列为“四大发明”之一，强调其降低书籍成本、推动文化传播的意义。"
+          "date_en": "Northern Song (11th century)",
+          "description": "毕昇发明泥活字印刷术，教材将其列为“四大发明”之一，强调其降低书籍成本、推动文化传播的意义。",
+          "description_en": "Bi Sheng invented printing with movable clay type. Chinese textbooks present the invention as one of the “Four Great Inventions,” emphasizing its role in reducing the cost of books and spreading culture."
         },
         {
           "event": "靖康之变",
+          "event_en": "Jingkang Incident",
           "date": "1127",
-          "description": "金军攻陷东京，俘虏徽、钦二帝，北宋灭亡，教材作为宋金关系的重要转折。"
+          "date_en": "1127",
+          "description": "金军攻陷东京，俘虏徽、钦二帝，北宋灭亡，教材作为宋金关系的重要转折。",
+          "description_en": "Jin forces captured the Eastern Capital and took Emperors Huizong and Qinzong prisoner. The Northern Song fell. Chinese textbooks present this as a major turning point in Song–Jin relations."
         }
       ]
     },
     {
       "dynasty": "南宋",
+      "dynasty_en": "Southern Song",
       "period": "1127—1279",
+      "period_en": "1127–1279",
+      "summary": "南宋时，经济重心南移，泉州、广州海外贸易兴盛。",
+      "summary_en": "By the Southern Song, China’s economic center had shifted south, and overseas trade flourished in Quanzhou and Guangzhou.",
       "territory": {
         "summary": "教材表述：南宋偏安江南，疆域“淮河—秦岭以南”，与金、蒙古先后对峙。",
+        "summary_en": "Chinese textbooks present the Southern Song as holding a limited domain in Jiangnan, “south of the Huai River–Qinling Mountains line.” It faced first the Jin and then the Mongols.",
         "key_regions": ["临安（今杭州）", "江南", "岭南", "四川"],
-        "notes": "南宋是南方政权；教材强调其经济重心南移的完成和海外贸易的繁荣。"
+        "key_regions_en": ["Lin'an (present-day Hangzhou)", "Jiangnan", "Lingnan", "Sichuan"],
+        "notes": "南宋是南方政权；教材强调其经济重心南移的完成和海外贸易的繁荣。",
+        "notes_en": "The Southern Song was a southern regime. Chinese textbooks present the final shift of China’s economic center to the south and the growth of overseas trade as key developments."
       },
       "emperors": [
         {
           "name": "宋高宗（赵构）",
+          "name_en": "Emperor Gaozong of Song (Zhao Gou)",
           "reign": "1127—1162",
-          "note": "南宋建立者，定都临安。"
+          "reign_en": "1127–1162",
+          "note": "南宋建立者，定都临安。",
+          "note_en": "He founded the Southern Song and made Lin'an its capital."
         },
         {
           "name": "宋孝宗（赵昚）",
+          "name_en": "Emperor Xiaozong of Song (Zhao Shen)",
           "reign": "1162—1189",
-          "note": "南宋最有作为的皇帝之一，为岳飞平反。"
+          "reign_en": "1162–1189",
+          "note": "南宋最有作为的皇帝之一，为岳飞平反。",
+          "note_en": "One of the most accomplished Southern Song emperors. He cleared Yue Fei’s name."
         },
         {
           "name": "宋末帝（赵昺）",
+          "name_en": "Last Emperor of Song (Zhao Bing)",
           "reign": "1278—1279",
-          "note": "南宋末代皇帝，崖山海战后南宋灭亡。"
+          "reign_en": "1278–1279",
+          "note": "南宋末代皇帝，崖山海战后南宋灭亡。",
+          "note_en": "The last Southern Song emperor. The dynasty fell after the naval Battle of Yamen."
         }
       ],
       "core_events": [
         {
           "event": "南宋建立",
+          "event_en": "Founding of the Southern Song",
           "date": "1127",
-          "description": "赵构在应天府称帝，后定都临安，南宋开始。"
+          "date_en": "1127",
+          "description": "赵构在应天府称帝，后定都临安，南宋开始。",
+          "description_en": "Zhao Gou proclaimed himself emperor in Yingtian Prefecture and later made Lin'an the capital. The Southern Song began."
         },
         {
           "event": "岳飞抗金",
+          "event_en": "Yue Fei resists the Jin",
           "date": "12世纪",
-          "description": "岳飞率军北伐，教材作为南宋军民抗金斗争的代表，强调其“精忠报国”的精神象征。"
+          "date_en": "12th century",
+          "description": "岳飞率军北伐，教材作为南宋军民抗金斗争的代表，强调其“精忠报国”的精神象征。",
+          "description_en": "Yue Fei led his army on northern expeditions. Chinese textbooks present him as representative of Southern Song military and civilian resistance to the Jin and as a symbol of “serving the country with utmost loyalty.”"
         },
         {
           "event": "经济重心南移的完成",
+          "event_en": "Completion of the southward shift of China’s economic center",
           "date": "南宋",
-          "description": "“苏湖熟，天下足”，教材将南宋作为中国古代经济重心南移最终完成的时期。"
+          "date_en": "Southern Song",
+          "description": "“苏湖熟，天下足”，教材将南宋作为中国古代经济重心南移最终完成的时期。",
+          "description_en": "“When Suzhou and Huzhou have a good harvest, the whole land has enough.” Chinese textbooks present the Southern Song as the period when the southward shift of ancient China’s economic center was finally complete."
         },
         {
           "event": "海外贸易的繁荣",
+          "event_en": "Flourishing overseas trade",
           "date": "南宋",
-          "description": "泉州、广州等港口兴盛，指南针应用于航海，教材作为南宋对外开放和经济活力的体现。"
+          "date_en": "Southern Song",
+          "description": "泉州、广州等港口兴盛，指南针应用于航海，教材作为南宋对外开放和经济活力的体现。",
+          "description_en": "Ports such as Quanzhou and Guangzhou prospered, and sailors used the compass for navigation. Chinese textbooks present these developments as evidence of the Southern Song’s openness to the world and economic vitality."
         },
         {
           "event": "崖山海战",
+          "event_en": "Naval Battle of Yamen",
           "date": "1279",
-          "description": "元军击败南宋最后抵抗力量，南宋灭亡，元朝统一全国。"
+          "date_en": "1279",
+          "description": "元军击败南宋最后抵抗力量，南宋灭亡，元朝统一全国。",
+          "description_en": "Yuan forces defeated the last defenders of the Southern Song. The Southern Song fell and the Yuan unified the country."
         }
       ]
     },
     {
       "dynasty": "元",
+      "dynasty_en": "Yuan",
       "period": "1271—1368",
+      "period_en": "1271–1368",
+      "summary": "元朝统一全国，设行省管理地方事务。",
+      "summary_en": "The Yuan reunited China and established provinces to govern local affairs.",
       "territory": {
         "summary": "教材经典表述：“北逾阴山，西极流沙，东尽辽左，南越海表。”元朝疆域空前辽阔，“今天的新疆、西藏、云南、东北广大地区，台湾及南海诸岛，都在元朝的统治范围之内”。",
+        "summary_en": "Chinese textbooks present the reach of the Yuan in these terms. “To the north it extended beyond the Yin Mountains, to the west as far as the shifting sands, to the east to the lands east of the Liao River, and to the south beyond the sea.” They describe the territory as unprecedented in size and state that “present-day Xinjiang, Tibet, Yunnan, vast areas of the northeast, Taiwan and the islands of the South China Sea were all under Yuan rule.”",
         "key_regions": ["大都（今北京）", "岭北行省", "辽阳行省", "云南行省", "宣政院辖地（西藏）"],
-        "notes": "元朝首次将西藏纳入中央政权直接管辖（宣政院），并设澎湖巡检司管辖台湾。教材强调行省制度对后世省级行政区划的开创性意义。"
+        "key_regions_en": ["Dadu (present-day Beijing)", "Lingbei Province", "Liaoyang Province", "Yunnan Province", "Territory administered by the Bureau of Buddhist and Tibetan Affairs (Tibet)"],
+        "notes": "元朝首次将西藏纳入中央政权直接管辖（宣政院），并设澎湖巡检司管辖台湾。教材强调行省制度对后世省级行政区划的开创性意义。",
+        "notes_en": "The Yuan first placed Tibet under direct central administration through the Bureau of Buddhist and Tibetan Affairs and established the Penghu Patrol Office to administer Taiwan. Chinese textbooks present the Yuan system of provinces as a model for later provincial administrative divisions."
       },
       "emperors": [
         {
           "name": "元世祖（忽必烈）",
+          "name_en": "Emperor Shizu of Yuan (Kublai Khan)",
           "reign": "1260—1294（1271年定国号为元）",
-          "note": "元朝建立者，定都大都，灭南宋统一全国。"
+          "reign_en": "1260–1294 (adopted the dynastic name Yuan in 1271)",
+          "note": "元朝建立者，定都大都，灭南宋统一全国。",
+          "note_en": "He founded the Yuan dynasty, made Dadu its capital and unified the country by conquering the Southern Song."
         },
         {
           "name": "元成宗（铁穆耳）",
+          "name_en": "Emperor Chengzong of Yuan (Temür)",
           "reign": "1294—1307",
-          "note": "元朝第二位皇帝，维持了元初的稳定局面。"
+          "reign_en": "1294–1307",
+          "note": "元朝第二位皇帝，维持了元初的稳定局面。",
+          "note_en": "The second Yuan emperor. He maintained the stability of the early Yuan."
         },
         {
           "name": "元顺帝（妥懽帖睦尔）",
+          "name_en": "Emperor Shun of Yuan (Toghon Temür)",
           "reign": "1333—1368",
-          "note": "元朝末代皇帝，红巾军起义后退出中原。"
+          "reign_en": "1333–1368",
+          "note": "元朝末代皇帝，红巾军起义后退出中原。",
+          "note_en": "The last Yuan emperor. He withdrew from the Central Plains after the Red Turban Rebellion."
         }
       ],
       "core_events": [
         {
           "event": "忽必烈建立元朝",
+          "event_en": "Kublai Khan founds the Yuan dynasty",
           "date": "1271",
-          "description": "忽必烈定国号为“元”，次年定都大都，教材作为元朝正式建立的标志。"
+          "date_en": "1271",
+          "description": "忽必烈定国号为“元”，次年定都大都，教材作为元朝正式建立的标志。",
+          "description_en": "Kublai Khan adopted the dynastic name “Yuan” and made Dadu the capital the following year. Chinese textbooks present the adoption of the name as marking the formal founding of the dynasty."
         },
         {
           "event": "元灭南宋，统一全国",
+          "event_en": "The Yuan conquers the Southern Song and unifies the country",
           "date": "1279",
-          "description": "崖山海战后南宋灭亡，元朝完成对全国的统一，教材作为中国历史上第一次由少数民族完成的大一统。"
+          "date_en": "1279",
+          "description": "崖山海战后南宋灭亡，元朝完成对全国的统一，教材作为中国历史上第一次由少数民族完成的大一统。",
+          "description_en": "The Southern Song fell after the naval Battle of Yamen, completing Yuan unification of the country. Chinese textbooks present this as the first time an ethnic minority achieved full political unification in Chinese history."
         },
         {
           "event": "行省制度的推行",
+          "event_en": "Introduction of the system of provinces",
           "date": "元朝",
-          "description": "地方设行中书省，教材将其作为中国古代地方行政制度的重大变革，并强调“省级行政区的设立始于元代”。"
+          "date_en": "Yuan dynasty",
+          "description": "地方设行中书省，教材将其作为中国古代地方行政制度的重大变革，并强调“省级行政区的设立始于元代”。",
+          "description_en": "The Yuan set up regional branch secretariats. Chinese textbooks present this as a major change in local administration in ancient China and emphasize that “the establishment of provincial administrative divisions began under the Yuan.”"
         },
         {
           "event": "宣政院管辖西藏",
+          "event_en": "The Bureau of Buddhist and Tibetan Affairs administers Tibet",
           "date": "元朝",
-          "description": "中央设宣政院管理佛教事务和西藏地区，教材明确表述“西藏正式成为中央政府直接管辖的行政区域”。"
+          "date_en": "Yuan dynasty",
+          "description": "中央设宣政院管理佛教事务和西藏地区，教材明确表述“西藏正式成为中央政府直接管辖的行政区域”。",
+          "description_en": "The central government established the Bureau of Buddhist and Tibetan Affairs to manage Buddhist affairs and Tibet. Chinese textbooks present this in explicit terms. “Tibet formally became an administrative region under the direct jurisdiction of the central government.”"
         },
         {
           "event": "澎湖巡检司的设置",
+          "event_en": "Establishment of the Penghu Patrol Office",
           "date": "元朝",
-          "description": "元朝在澎湖设巡检司，管辖澎湖和琉球（台湾），教材作为台湾自古以来是中国领土的重要历史依据。"
+          "date_en": "Yuan dynasty",
+          "description": "元朝在澎湖设巡检司，管辖澎湖和琉球（台湾），教材作为台湾自古以来是中国领土的重要历史依据。",
+          "description_en": "The Yuan established a patrol office in Penghu to administer Penghu and Liuqiu (Taiwan). Chinese textbooks present this as important historical evidence for the view that Taiwan has been Chinese territory since ancient times."
         },
         {
           "event": "红巾军起义",
+          "event_en": "Red Turban Rebellion",
           "date": "1351年起",
-          "description": "元末大规模农民起义，教材作为元朝统治崩溃、明朝建立的前奏。"
+          "date_en": "From 1351",
+          "description": "元末大规模农民起义，教材作为元朝统治崩溃、明朝建立的前奏。",
+          "description_en": "A large-scale peasant uprising late in the Yuan dynasty. Chinese textbooks present it as the prelude to the collapse of Yuan rule and the founding of the Ming."
         }
       ]
     },
     {
       "dynasty": "明",
+      "dynasty_en": "Ming",
       "period": "1368—1644",
+      "period_en": "1368–1644",
+      "summary": "明代郑和七次远航，最远到达东非和红海沿岸。",
+      "summary_en": "During the Ming, Zheng He led seven voyages that reached as far as East Africa and the shores of the Red Sea.",
       "territory": {
         "summary": "教材表述：明朝疆域“东到大海，西到西藏，南到南海，北到长城一带”，前期通过郑和下西洋展示海上影响力，但北部始终面临蒙古势力的压力。",
+        "summary_en": "Chinese textbooks present Ming territory as reaching “the sea in the east, Tibet in the west, the South China Sea in the south and the area of the Great Wall in the north.” Zheng He’s voyages demonstrated the early Ming’s influence at sea. The north faced continuing pressure from Mongol forces.",
         "key_regions": ["北京", "南京", "长城沿线", "西藏（乌思藏都司）", "南海"],
-        "notes": "明朝的北部边界大致以长城为界；教材强调其“重修长城”和“郑和下西洋”所体现的国力与对外交往。"
+        "key_regions_en": ["Beijing", "Nanjing", "Along the Great Wall", "Tibet (Ü-Tsang Regional Military Commission)", "South China Sea"],
+        "notes": "明朝的北部边界大致以长城为界；教材强调其“重修长城”和“郑和下西洋”所体现的国力与对外交往。",
+        "notes_en": "The northern border of the Ming roughly followed the Great Wall. Chinese textbooks present the rebuilding of the Great Wall and Zheng He’s voyages as illustrations of Ming power and contacts with the outside world."
       },
       "emperors": [
         {
           "name": "明太祖（朱元璋）",
+          "name_en": "Emperor Taizu of Ming (Zhu Yuanzhang)",
           "reign": "1368—1398",
-          "note": "明朝建立者，定都南京，废除丞相制度。"
+          "reign_en": "1368–1398",
+          "note": "明朝建立者，定都南京，废除丞相制度。",
+          "note_en": "He founded the Ming dynasty, made Nanjing the capital and abolished the office of chancellor."
         },
         {
           "name": "明成祖（朱棣）",
+          "name_en": "Emperor Chengzu of Ming (Zhu Di)",
           "reign": "1402—1424",
-          "note": "迁都北京，派郑和下西洋，编纂《永乐大典》。"
+          "reign_en": "1402–1424",
+          "note": "迁都北京，派郑和下西洋，编纂《永乐大典》。",
+          "note_en": "He moved the capital to Beijing, sent Zheng He on voyages to the Western Seas and commissioned the Yongle Encyclopedia."
         },
         {
           "name": "明神宗（朱翊钧）",
+          "name_en": "Emperor Shenzong of Ming (Zhu Yijun)",
           "reign": "1572—1620",
-          "note": "万历年间，张居正改革；后期明朝走向衰落。"
+          "reign_en": "1572–1620",
+          "note": "万历年间，张居正改革；后期明朝走向衰落。",
+          "note_en": "Zhang Juzheng carried out reforms during the Wanli era. The Ming entered a period of decline later in the reign."
         },
         {
           "name": "明思宗（朱由检）",
+          "name_en": "Emperor Sizong of Ming (Zhu Youjian)",
           "reign": "1627—1644",
-          "note": "明朝末代皇帝，李自成攻入北京后自缢。"
+          "reign_en": "1627–1644",
+          "note": "明朝末代皇帝，李自成攻入北京后自缢。",
+          "note_en": "The last Ming emperor. He hanged himself after Li Zicheng entered Beijing."
         }
       ],
       "core_events": [
         {
           "event": "明朝建立",
+          "event_en": "Founding of the Ming",
           "date": "1368",
-          "description": "朱元璋在应天府称帝，建立明朝，同年攻占大都，元朝在中原的统治结束。"
+          "date_en": "1368",
+          "description": "朱元璋在应天府称帝，建立明朝，同年攻占大都，元朝在中原的统治结束。",
+          "description_en": "Zhu Yuanzhang proclaimed himself emperor in Yingtian Prefecture and founded the Ming dynasty. That same year, his forces captured Dadu, ending Yuan rule in the Central Plains."
         },
         {
           "event": "废除丞相制度",
+          "event_en": "Abolition of the office of chancellor",
           "date": "1380",
-          "description": "朱元璋废除中书省和丞相，权分六部，教材作为明朝君主专制空前加强的标志。"
+          "date_en": "1380",
+          "description": "朱元璋废除中书省和丞相，权分六部，教材作为明朝君主专制空前加强的标志。",
+          "description_en": "Zhu Yuanzhang abolished the Secretariat and the office of chancellor, dividing their powers among the Six Ministries. Chinese textbooks present this as a sign of the unprecedented growth of autocratic imperial power under the Ming."
         },
         {
           "event": "郑和下西洋",
+          "event_en": "Zheng He’s voyages to the Western Seas",
           "date": "1405—1433",
-          "description": "郑和七次远航，最远到达非洲东海岸和红海沿岸，教材作为中国古代规模最大的海上对外交往活动。"
+          "date_en": "1405–1433",
+          "description": "郑和七次远航，最远到达非洲东海岸和红海沿岸，教材作为中国古代规模最大的海上对外交往活动。",
+          "description_en": "Zheng He made seven long voyages, reaching as far as the east coast of Africa and the shores of the Red Sea. Chinese textbooks present them as the largest undertaking in maritime relations with other countries in ancient China."
         },
         {
           "event": "迁都北京",
+          "event_en": "The capital moves to Beijing",
           "date": "1421",
-          "description": "明成祖正式迁都北京，教材作为明朝政治中心北移和北京作为全国性都城地位确立的标志。"
+          "date_en": "1421",
+          "description": "明成祖正式迁都北京，教材作为明朝政治中心北移和北京作为全国性都城地位确立的标志。",
+          "description_en": "Emperor Chengzu of Ming formally moved the capital to Beijing. Chinese textbooks present this as marking the northward shift of the Ming political center and the establishment of Beijing’s status as a national capital."
         },
         {
           "event": "重修长城",
+          "event_en": "Rebuilding the Great Wall",
           "date": "明朝",
-          "description": "明朝大规模修筑长城，东起鸭绿江、西至嘉峪关，教材作为明朝北部防御体系的核心工程。"
+          "date_en": "Ming dynasty",
+          "description": "明朝大规模修筑长城，东起鸭绿江、西至嘉峪关，教材作为明朝北部防御体系的核心工程。",
+          "description_en": "The Ming carried out extensive work on the Great Wall from the Yalu River in the east to Jiayu Pass in the west. Chinese textbooks present it as the main construction project in the Ming northern defense system."
         },
         {
           "event": "张居正改革",
+          "event_en": "Zhang Juzheng’s reforms",
           "date": "1572—1582",
-          "description": "推行一条鞭法，教材作为明朝中后期最重要的赋税改革，简化税制、增加财政收入。"
+          "date_en": "1572–1582",
+          "description": "推行一条鞭法，教材作为明朝中后期最重要的赋税改革，简化税制、增加财政收入。",
+          "description_en": "The Single Whip Law simplified taxation and increased government revenue. Chinese textbooks present its introduction as the most important tax reform of the middle and late Ming."
         },
         {
           "event": "李自成起义与明朝灭亡",
+          "event_en": "Li Zicheng’s uprising and the fall of the Ming",
           "date": "1644",
-          "description": "李自成攻入北京，崇祯帝自缢，明朝灭亡，教材作为明末社会矛盾和农民战争的总爆发。"
+          "date_en": "1644",
+          "description": "李自成攻入北京，崇祯帝自缢，明朝灭亡，教材作为明末社会矛盾和农民战争的总爆发。",
+          "description_en": "Li Zicheng entered Beijing, the Chongzhen Emperor hanged himself and the Ming dynasty fell. Chinese textbooks present these events as the culmination of social tensions and peasant warfare in the late Ming."
         }
       ]
     },
     {
       "dynasty": "清（1840年前）",
+      "dynasty_en": "Qing (before 1840)",
       "period": "1636—1840",
+      "period_en": "1636–1840",
+      "summary": "清朝巩固边疆，同时严格限制对外贸易。",
+      "summary_en": "The Qing consolidated control over frontier regions while tightly restricting foreign trade.",
       "territory": {
         "summary": "教材经典表述：“西跨葱岭，西北达巴尔喀什湖，北接西伯利亚，东北至黑龙江以北的外兴安岭和库页岛，东临太平洋，东南到台湾及其附属岛屿钓鱼岛、赤尾屿，南至南海诸岛。”这是清朝全盛时期的疆域，奠定了现代中国版图的基础。",
+        "summary_en": "Chinese textbooks present the Qing at its height in these terms. “In the west it crossed the Pamirs, in the northwest it reached Lake Balkhash, and in the north it bordered Siberia. In the northeast it reached the Stanovoy Range north of the Amur River and the island of Sakhalin. It faced the Pacific Ocean in the east, extended to Taiwan and its outlying islands of Diaoyu and Chiwei in the southeast, and reached the islands of the South China Sea in the south.” This territory laid the foundations for the map of modern China.",
         "key_regions": ["北京", "新疆（伊犁将军）", "西藏（驻藏大臣）", "台湾（台湾府）", "南海诸岛"],
-        "notes": "清朝通过平定准噶尔、设驻藏大臣、设台湾府、册封达赖班禅等制度，将边疆地区纳入中央有效管辖。教材强调清朝“统一多民族国家巩固和发展”的集大成意义。"
+        "key_regions_en": ["Beijing", "Xinjiang (General of Ili)", "Tibet (imperial residents)", "Taiwan (Taiwan Prefecture)", "Islands of the South China Sea"],
+        "notes": "清朝通过平定准噶尔、设驻藏大臣、设台湾府、册封达赖班禅等制度，将边疆地区纳入中央有效管辖。教材强调清朝“统一多民族国家巩固和发展”的集大成意义。",
+        "notes_en": "The Qing brought frontier regions under effective central administration by subduing the Dzungars, appointing imperial residents in Tibet, establishing Taiwan Prefecture and conferring titles on the Dalai and Panchen Lamas. Chinese textbooks present the Qing as the culmination of the “consolidation and development of a unified multiethnic state.”"
       },
       "emperors": [
         {
           "name": "清太祖（努尔哈赤）",
+          "name_en": "Emperor Taizu of Qing (Nurhaci)",
           "reign": "1616—1626（后金大汗）",
-          "note": "建立后金，清朝的奠基者。"
+          "reign_en": "1616–1626 (khan of Later Jin)",
+          "note": "建立后金，清朝的奠基者。",
+          "note_en": "He founded the Later Jin and laid the foundations of the Qing dynasty."
         },
         {
           "name": "清太宗（皇太极）",
+          "name_en": "Emperor Taizong of Qing (Hong Taiji)",
           "reign": "1626—1643",
-          "note": "1636年改国号为清，清朝正式建立。"
+          "reign_en": "1626–1643",
+          "note": "1636年改国号为清，清朝正式建立。",
+          "note_en": "In 1636 he changed the dynastic name to Qing, formally founding the Qing dynasty."
         },
         {
           "name": "清世祖（顺治）",
+          "name_en": "Emperor Shizu of Qing (Shunzhi)",
           "reign": "1643—1661（1644年入关）",
-          "note": "清军入关后第一位皇帝，定都北京。"
+          "reign_en": "1643–1661 (Qing forces entered through the pass in 1644)",
+          "note": "清军入关后第一位皇帝，定都北京。",
+          "note_en": "The first emperor after Qing forces entered through the pass. He made Beijing the capital."
         },
         {
           "name": "清圣祖（康熙）",
+          "name_en": "Emperor Shengzu of Qing (Kangxi)",
           "reign": "1661—1722",
-          "note": "平三藩、收台湾、抗击沙俄、三征噶尔丹，教材核心人物。"
+          "reign_en": "1661–1722",
+          "note": "平三藩、收台湾、抗击沙俄、三征噶尔丹，教材核心人物。",
+          "note_en": "He put down the Revolt of the Three Feudatories, took Taiwan, resisted Tsarist Russia and led three campaigns against Galdan. Chinese textbooks present him as a central figure."
         },
         {
           "name": "清世宗（雍正）",
+          "name_en": "Emperor Shizong of Qing (Yongzheng)",
           "reign": "1722—1735",
-          "note": "设军机处、推行摊丁入亩、设立驻藏大臣。"
+          "reign_en": "1722–1735",
+          "note": "设军机处、推行摊丁入亩、设立驻藏大臣。",
+          "note_en": "He established the Grand Council, incorporated the head tax into the land tax and appointed imperial residents in Tibet."
         },
         {
           "name": "清高宗（乾隆）",
+          "name_en": "Emperor Gaozong of Qing (Qianlong)",
           "reign": "1735—1796",
-          "note": "平定大小和卓、设伊犁将军，清朝疆域达到极盛，“康乾盛世”的完成者。"
+          "reign_en": "1735–1796",
+          "note": "平定大小和卓、设伊犁将军，清朝疆域达到极盛，“康乾盛世”的完成者。",
+          "note_en": "He subdued the Elder and Younger Khojas and established the post of General of Ili. Qing territory reached its greatest extent under him, bringing the “Prosperous Age of Kangxi and Qianlong” to its culmination."
         }
       ],
       "core_events": [
         {
           "event": "清朝建立与入关",
+          "event_en": "Founding of the Qing and entry through the pass",
           "date": "1636、1644",
-          "description": "皇太极改国号为清；1644年清军入关，定都北京，逐步统一全国。"
+          "date_en": "1636 and 1644",
+          "description": "皇太极改国号为清；1644年清军入关，定都北京，逐步统一全国。",
+          "description_en": "Hong Taiji changed the dynastic name to Qing. In 1644 Qing forces entered through the pass, made Beijing the capital and gradually unified the country."
         },
         {
           "event": "郑成功收复台湾",
+          "event_en": "Zheng Chenggong recovers Taiwan",
           "date": "1662",
-          "description": "郑成功驱逐荷兰殖民者，收复台湾，教材作为维护国家领土主权的重大事件。"
+          "date_en": "1662",
+          "description": "郑成功驱逐荷兰殖民者，收复台湾，教材作为维护国家领土主权的重大事件。",
+          "description_en": "Zheng Chenggong expelled the Dutch colonizers and recovered Taiwan. Chinese textbooks present this as a major event in the defense of national territorial sovereignty."
         },
         {
           "event": "设置台湾府",
+          "event_en": "Establishment of Taiwan Prefecture",
           "date": "1684",
-          "description": "清朝在台湾设府，隶属福建省，教材作为台湾正式纳入清朝行政管辖的标志。"
+          "date_en": "1684",
+          "description": "清朝在台湾设府，隶属福建省，教材作为台湾正式纳入清朝行政管辖的标志。",
+          "description_en": "The Qing established a prefecture in Taiwan under Fujian Province. Chinese textbooks present this as marking the formal incorporation of Taiwan into the Qing administrative system."
         },
         {
           "event": "雅克萨之战与《尼布楚条约》",
+          "event_en": "Battle of Albazin and Treaty of Nerchinsk",
           "date": "1685—1689",
-          "description": "清朝抗击沙俄侵略，签订《尼布楚条约》，教材作为划定中俄东段边界的第一个平等条约。"
+          "date_en": "1685–1689",
+          "description": "清朝抗击沙俄侵略，签订《尼布楚条约》，教材作为划定中俄东段边界的第一个平等条约。",
+          "description_en": "The Qing resisted aggression by Tsarist Russia and signed the Treaty of Nerchinsk. Chinese textbooks present it as the first treaty concluded on equal terms to define the eastern section of the border between China and Russia."
         },
         {
           "event": "平定准噶尔与设伊犁将军",
+          "event_en": "Defeat of the Dzungars and creation of the post of General of Ili",
           "date": "1755—1759、1762",
-          "description": "清朝平定准噶尔部和大、小和卓叛乱，设伊犁将军管辖新疆，教材作为巩固西北边疆的关键举措。"
+          "date_en": "1755–1759 and 1762",
+          "description": "清朝平定准噶尔部和大、小和卓叛乱，设伊犁将军管辖新疆，教材作为巩固西北边疆的关键举措。",
+          "description_en": "The Qing subdued the Dzungars and put down the rebellion of the Elder and Younger Khojas. It established the post of General of Ili to administer Xinjiang. Chinese textbooks present these as key measures to consolidate the northwestern frontier."
         },
         {
           "event": "设立驻藏大臣",
+          "event_en": "Appointment of imperial residents in Tibet",
           "date": "1727",
-          "description": "清朝在西藏设驻藏大臣，与达赖、班禅共同管理西藏事务，教材作为中央政府对西藏行使主权的制度保障。"
+          "date_en": "1727",
+          "description": "清朝在西藏设驻藏大臣，与达赖、班禅共同管理西藏事务，教材作为中央政府对西藏行使主权的制度保障。",
+          "description_en": "The Qing appointed imperial residents in Tibet to administer Tibetan affairs jointly with the Dalai and Panchen Lamas. Chinese textbooks present this institution as a safeguard for the central government’s exercise of sovereignty over Tibet."
         },
         {
           "event": "军机处的设立",
+          "event_en": "Establishment of the Grand Council",
           "date": "雍正时期",
-          "description": "雍正帝设军机处，教材作为清朝君主专制达到顶峰的标志。"
+          "date_en": "Reign of the Yongzheng Emperor",
+          "description": "雍正帝设军机处，教材作为清朝君主专制达到顶峰的标志。",
+          "description_en": "The Yongzheng Emperor established the Grand Council. Chinese textbooks present its creation as marking the high point of autocratic imperial power under the Qing."
         },
         {
           "event": "闭关锁国政策",
+          "event_en": "Policy of restricting foreign contact",
           "date": "清朝前期",
-          "description": "严格限制对外贸易，教材作为清朝逐渐落后于世界潮流的重要原因，并以此引出鸦片战争。"
+          "date_en": "Early Qing",
+          "description": "严格限制对外贸易，教材作为清朝逐渐落后于世界潮流的重要原因，并以此引出鸦片战争。",
+          "description_en": "The Qing severely restricted foreign trade. Chinese textbooks present this policy as an important reason why the Qing gradually fell behind global developments and use it to introduce the Opium War."
         }
       ]
     }

@@ -9,6 +9,11 @@
           "良渚",
           "陶寺",
           "牛河梁"
+        ],
+        "labels_en": [
+          "Liangzhu",
+          "Taosi",
+          "Niuheliang"
         ]
       }
     },
@@ -19,6 +24,9 @@
         "image": "xia.svg",
         "labels": [
           "二里头"
+        ],
+        "labels_en": [
+          "Erlitou"
         ]
       }
     },
@@ -30,6 +38,10 @@
         "labels": [
           "安阳",
           "郑州"
+        ],
+        "labels_en": [
+          "Anyang",
+          "Zhengzhou"
         ]
       }
     },
@@ -41,6 +53,10 @@
         "labels": [
           "镐京",
           "洛邑"
+        ],
+        "labels_en": [
+          "Haojing",
+          "Luoyi"
         ]
       }
     },
@@ -55,6 +71,13 @@
           "楚",
           "秦",
           "周"
+        ],
+        "labels_en": [
+          "Qi",
+          "Jin",
+          "Chu",
+          "Qin",
+          "Zhou"
         ]
       }
     },
@@ -74,6 +97,15 @@
           "齐",
           "楚",
           "燕"
+        ],
+        "labels_en": [
+          "Qin",
+          "Wei",
+          "Zhao",
+          "Han",
+          "Qi",
+          "Chu",
+          "Yan"
         ]
       }
     },
@@ -83,7 +115,9 @@
       "area_km2": {
         "value": 3500000,
         "display": "约 350 万 km²",
-        "note": "极盛约在前214年（北击匈奴、南平百越后）。另有340万、360万等估算，口径差异主要来自对岭南、河套控制范围的判断。"
+        "display_en": "c. 3.5 million km²",
+        "note": "极盛约在前214年（北击匈奴、南平百越后）。另有340万、360万等估算，口径差异主要来自对岭南、河套控制范围的判断。",
+        "note_en": "Qin reached its greatest extent c. 214 BCE, after defeating the Xiongnu in the north and subduing the Baiyue in the south. Other estimates include 3.4 million and 3.6 million km². The differences largely reflect judgments about how much of Lingnan and Hetao Qin controlled."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -94,6 +128,9 @@
         "snapshot": "s_qin",
         "labels": [
           "秦"
+        ],
+        "labels_en": [
+          "Qin"
         ]
       },
       "territory": {
@@ -106,7 +143,9 @@
       "area_km2": {
         "value": 6090000,
         "display": "约 609 万 km²",
-        "note": "极盛约在前60年西域都护府设立后。另有1020万等更高估算，可能将西域羁縻范围计入；609万指较稳定的直接控制区。"
+        "display_en": "c. 6.09 million km²",
+        "note": "极盛约在前60年西域都护府设立后。另有1020万等更高估算，可能将西域羁縻范围计入；609万指较稳定的直接控制区。",
+        "note_en": "The Western Han reached its greatest extent c. 60 BCE, after the establishment of the Protectorate of the Western Regions. Higher estimates such as 10.2 million km² may include areas under indirect rule in the Western Regions. The figure of 6.09 million km² refers to areas under relatively stable direct control."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -117,6 +156,10 @@
         "labels": [
           "汉",
           "西域都护府"
+        ],
+        "labels_en": [
+          "Han",
+          "Protectorate of the Western Regions"
         ],
         "has_overlays": true
       }
@@ -133,6 +176,10 @@
           "东汉",
           "西域都护府"
         ],
+        "labels_en": [
+          "Eastern Han",
+          "Protectorate of the Western Regions"
+        ],
         "has_overlays": true
       }
     },
@@ -148,6 +195,11 @@
           "魏",
           "蜀汉",
           "吴"
+        ],
+        "labels_en": [
+          "Wei",
+          "Shu Han",
+          "Wu"
         ]
       }
     },
@@ -161,6 +213,9 @@
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
         "labels": [
           "晋"
+        ],
+        "labels_en": [
+          "Jin"
         ]
       }
     },
@@ -175,6 +230,10 @@
         "labels": [
           "东晋",
           "前秦（苻坚一统北方）"
+        ],
+        "labels_en": [
+          "Eastern Jin",
+          "Former Qin (Fu Jian unifies the north)"
         ]
       }
     },
@@ -189,6 +248,10 @@
         "labels": [
           "北魏",
           "齐"
+        ],
+        "labels_en": [
+          "Northern Wei",
+          "Qi"
         ]
       }
     },
@@ -204,6 +267,10 @@
           "隋",
           "西海·鄯善等四郡"
         ],
+        "labels_en": [
+          "Sui",
+          "Four commanderies including Xihai and Shanshan"
+        ],
         "has_overlays": true
       }
     },
@@ -213,7 +280,9 @@
       "area_km2": {
         "value": 12370000,
         "display": "约 1237 万 km²",
-        "note": "极盛约在661—663年（高宗龙朔年间）。另有1240万、1251万、1076万等说，差异来自对都护府、羁縻州和朝贡体系是否计入面积的不同处理。"
+        "display_en": "c. 12.37 million km²",
+        "note": "极盛约在661—663年（高宗龙朔年间）。另有1240万、1251万、1076万等说，差异来自对都护府、羁縻州和朝贡体系是否计入面积的不同处理。",
+        "note_en": "The Tang reached its greatest extent c. 661–663, during Emperor Gaozong’s Longshuo era. Other estimates include 12.4 million, 12.51 million and 10.76 million km². They differ in whether they count protectorates, indirectly governed prefectures and territories in the tributary system."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -227,6 +296,13 @@
           "昆陵 · 濛池都护府",
           "安北都护府",
           "吐谷浑（唐册封诺曷钵）"
+        ],
+        "labels_en": [
+          "Tang",
+          "Anxi Protectorate",
+          "Kunling and Mengchi Protectorates",
+          "Anbei Protectorate",
+          "Tuyuhun (the Tang court confers a title on Nuohebo)"
         ],
         "has_overlays": true
       }
@@ -244,6 +320,12 @@
           "辽",
           "西夏",
           "大理"
+        ],
+        "labels_en": [
+          "Song",
+          "Liao",
+          "Western Xia",
+          "Dali"
         ]
       }
     },
@@ -260,6 +342,12 @@
           "金",
           "西夏",
           "大理"
+        ],
+        "labels_en": [
+          "Southern Song",
+          "Jin",
+          "Western Xia",
+          "Dali"
         ]
       }
     },
@@ -269,7 +357,9 @@
       "area_km2": {
         "value": 13720000,
         "display": "约 1372 万 km²",
-        "note": "极盛约在1310年（武宗时期，取得窝阔台汗国漠西领土后）。另有1500万、1680万等说；若计入蒙古其他汗国，面积会显著更高，但那些汗国并非元朝直接管辖。"
+        "display_en": "c. 13.72 million km²",
+        "note": "极盛约在1310年（武宗时期，取得窝阔台汗国漠西领土后）。另有1500万、1680万等说；若计入蒙古其他汗国，面积会显著更高，但那些汗国并非元朝直接管辖。",
+        "note_en": "The Yuan reached its greatest extent c. 1310, during Emperor Wuzong’s reign, after acquiring the Ögedei Khanate’s lands west of the Gobi. Other estimates include 15 million and 16.8 million km². Counting the other Mongol khanates would yield a much larger area. Those khanates were outside direct Yuan jurisdiction."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -279,6 +369,9 @@
         "snapshot": "s_yuan",
         "labels": [
           "元"
+        ],
+        "labels_en": [
+          "Yuan"
         ]
       }
     },
@@ -288,7 +381,9 @@
       "area_km2": {
         "value": 9970000,
         "display": "约 997 万 km²",
-        "note": "极盛在永乐年间（1403—1424），包括奴儿干都司、哈密卫及短暂设置的交趾布政使司。另有710万、1000万、1233万等说，差异主要来自对东北、安南控制是否计入的判断。"
+        "display_en": "c. 9.97 million km²",
+        "note": "极盛在永乐年间（1403—1424），包括奴儿干都司、哈密卫及短暂设置的交趾布政使司。另有710万、1000万、1233万等说，差异主要来自对东北、安南控制是否计入的判断。",
+        "note_en": "The Ming reached its greatest extent during the Yongle era (1403–1424). This estimate includes the Nurgan Regional Military Commission, the Hami Guard and the short-lived Jiaozhi Provincial Administration Commission. Other estimates include 7.1 million, 10 million and 12.33 million km². They differ mainly in whether they count areas under Ming control in the northeast and Annam."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -301,6 +396,11 @@
           "交趾布政司（1407—1427）",
           "哈密卫（关西七卫）"
         ],
+        "labels_en": [
+          "Ming",
+          "Jiaozhi Provincial Administration Commission (1407–1427)",
+          "Hami Guard (Seven Guards West of the Pass)"
+        ],
         "has_overlays": true
       }
     },
@@ -310,7 +410,9 @@
       "area_km2": {
         "value": 13100000,
         "display": "约 1310 万 km²",
-        "note": "极盛约在嘉庆二十五年（1820）前后；另有1333万（学术论文）、1380万、1470万等说。清朝面积口径相对统一，但不同来源对藩部、朝贡国的处理仍有差异。"
+        "display_en": "c. 13.1 million km²",
+        "note": "极盛约在嘉庆二十五年（1820）前后；另有1333万（学术论文）、1380万、1470万等说。清朝面积口径相对统一，但不同来源对藩部、朝贡国的处理仍有差异。",
+        "note_en": "The Qing reached its greatest extent c. 1820, the 25th year of the Jiaqing era. Other estimates include 13.33 million km² in an academic paper, 13.8 million and 14.7 million km². Estimates of Qing territory use relatively consistent criteria, though sources still differ in their treatment of frontier dependencies and tributary states."
       },
       "map": {
         "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
@@ -320,6 +422,9 @@
         "snapshot": "s_qing_e",
         "labels": [
           "清"
+        ],
+        "labels_en": [
+          "Qing"
         ]
       }
     }

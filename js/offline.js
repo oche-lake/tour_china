@@ -7,29 +7,37 @@
     status.role = 'status';
     document.body.append(status);
 
-    function display(label, disabled) {
+    let current;
+    function display(key, disabled) {
+        current = {key, disabled};
+        const label = RR.t(key);
+        status.lang = RR.lang === 'zh' ? 'zh' : 'en';
         status.textContent = label;
         for (const button of buttons) {
             button.hidden = false;
+            button.lang = status.lang;
             button.textContent = label;
             button.disabled = disabled;
         }
     }
+    RR.onChange(() => {
+        if (current) display(current.key, current.disabled);
+    });
     async function connect() {
         await navigator.serviceWorker.register(url, { updateViaCache: 'none' });
         const registration = await navigator.serviceWorker.ready;
         function ask(type) {
             const channel = new MessageChannel();
             channel.port1.onmessage = ({data}) => {
-                if (data === 'ready') display('Saved offline ✓', true);
-                else if (data === 'error') display('Retry offline download', false);
-                else display('Save offline', false);
+                if (data === 'ready') display('offline.saved', true);
+                else if (data === 'error') display('offline.retry', false);
+                else display('offline.save', false);
             };
             registration.active.postMessage(type, [channel.port2]);
         }
         buttons.forEach(button => {
             button.onclick = () => {
-                display('Saving…', true);
+                display('offline.saving', true);
                 ask('save');
             };
         });

@@ -3,29 +3,36 @@
 
     const byId = id => document.getElementById(id);
 
-    // All text from the file, including dates and image notes, is literal text.
-    function element(tag, className, value) {
+    function create(tag, cls) {
         const node = document.createElement(tag);
-        if (className) node.className = className;
-        if (value != null) node.textContent = value;
+        if (cls) node.className = cls;
+        if (tag === 'button') node.type = 'button';
         return node;
     }
 
-    function chinese(tag, className, value) {
-        const node = element(tag, className, value);
-        node.lang = 'zh';
+    // Data is literal text. The language switch controls only the paired spans.
+    function bilingual(tag, cls, zh, en) {
+        if (typeof en !== 'string' || !en.trim()) throw new Error('Missing English translation for ' + zh);
+        const node = create(tag, cls);
+        for (const [lang, value] of [['en', en], ['zh', zh]]) {
+            const span = create('span', 'tr');
+            span.lang = lang;
+            span.textContent = value;
+            node.append(span);
+        }
         return node;
     }
 
-    function button(className, label) {
-        const node = element('button', className, label);
-        node.type = 'button';
+    function label(tag, cls, key) {
+        const node = create(tag, cls);
+        node.dataset.i18n = key;
+        node.textContent = RR.t(key);
         return node;
     }
 
     // Both sets of tabs keep the original array order. Only the selected tab
     // participates in the normal Tab sequence. Arrow keys move within the row.
-    function tabs(tablist, container, prefix, entries) {
+    function tabs(tablist, container, prefix, entries, onSelect) {
         const controls = [];
         const panels = [];
         function select(index) {
@@ -34,6 +41,7 @@
                 control.tabIndex = i === index ? 0 : -1;
                 panels[i].hidden = i !== index;
             });
+            onSelect?.(index);
         }
         entries.forEach(({tab, panel}, index) => {
             tab.id = `${prefix}-tab-${index}`;
@@ -63,48 +71,68 @@
             container.append(panel);
         });
         select(0);
+        return select;
+    }
+
+    function appendPlaceLink(row, item) {
+        if (!item.place) return;
+        const link = label('a', 'event-map-link', 'history.seeMap');
+        link.href = 'html/travel.html?city=' + encodeURIComponent(item.place) + '#map';
+        row.append(link);
     }
 
     function record(item, section, figureName) {
-        const row = element('li', 'record');
-        const title = chinese('h3', 'record-heading');
-        title.append(section === 'leaders' ? figureName(item.name) : item.name,
-            element('span', 'record-date', item.years ?? item.date));
+        const row = create('li', 'record');
+        const title = create('h3', 'record-heading');
+        title.append(section === 'leaders' ? figureName(item.name, item.name_en)
+            : bilingual('span', 'record-name', item.name, item.name_en),
+            bilingual('span', 'record-date', item.years ?? item.date, item.years_en ?? item.date_en));
         row.append(title);
         if (section === 'treaties') {
-            const terms = chinese('ul', 'terms');
-            for (const term of item.content) terms.append(element('li', '', term));
-            row.append(terms, chinese('p', 'outcome', item.impact));
+            const terms = create('ul', 'terms');
+            item.content.forEach((term, i) => terms.append(bilingual('li', '', term, item.content_en[i])));
+            row.append(terms, bilingual('p', 'outcome', item.impact, item.impact_en));
         } else if (section === 'leaders') {
-            row.append(chinese('p', 'record-role', item.role), chinese('p', '', item.note));
+            row.append(bilingual('p', 'record-role', item.role, item.role_en),
+                bilingual('p', '', item.note, item.note_en));
         } else {
-            row.append(chinese('p', 'record-role', item.parties ?? item.leader),
-                chinese('p', 'outcome', item.result), chinese('p', '', item.description));
+            row.append(bilingual('p', 'record-role', item.parties ?? item.leader, item.parties_en ?? item.leader_en),
+                bilingual('p', 'outcome', item.result, item.result_en),
+                bilingual('p', '', item.description, item.description_en));
         }
+        appendPlaceLink(row, item);
         return row;
     }
 
     function periodPanel(period, index, figureName) {
-        const panel = element('div', 'period-panel');
-        const heading = element('header', 'period-intro');
-        heading.append(chinese('h2', '', period.period), chinese('p', '', period.overview));
-        const columns = element('div', 'period-columns');
-        const topics = element('div');
-        const list = element('div', 'topic-tabs');
+        const panel = create('div', 'period-panel');
+        const heading = create('header', 'period-intro');
+        const title = bilingual('h2', '', period.period, period.period_en);
+        title.tabIndex = -1;
+        const takeaway = create('div', 'takeaway');
+        takeaway.append(label('b', '', 'history.takeaway'),
+            bilingual('p', '', period.summary, period.summary_en));
+        heading.append(title, takeaway,
+            bilingual('p', '', period.overview, period.overview_en));
+        const columns = create('div', 'period-columns');
+        const topics = create('div');
+        const list = create('div', 'topic-tabs');
         list.setAttribute('role', 'tablist');
-        list.setAttribute('aria-label', 'Topics');
-        const content = element('div');
+        list.dataset.i18nAria = 'modern.topics';
+        const content = create('div');
         const entries = [];
-        for (const [key, label] of [
-            ['wars', 'Wars'], ['treaties', 'Treaties'],
-            ['uprisings', 'Uprisings'], ['leaders', 'Leaders']
+        for (const [key, titleKey] of [
+            ['wars', 'modern.wars'], ['treaties', 'modern.treaties'],
+            ['uprisings', 'modern.uprisings'], ['leaders', 'modern.leaders']
         ]) {
             const items = period[key];
             if (!items?.length) continue;
-            const tab = button('topic-tab', label);
-            tab.append(element('span', '', items.length));
-            const group = element('div');
-            const rows = element('ul', 'records');
+            const tab = label('button', 'topic-tab', titleKey);
+            const count = create('span');
+            count.textContent = items.length;
+            tab.append(count);
+            const group = create('div');
+            const rows = create('ul', 'records');
             for (const item of items) rows.append(record(item, key, figureName));
             group.append(rows);
             entries.push({tab, panel: group});
@@ -116,21 +144,26 @@
         }
 
         if (period.key_events?.length) {
-            const events = element('section', 'key-events');
+            const events = create('section', 'key-events');
             events.id = `events-${index}`;
-            const title = element('h3', '', 'Key Events');
-            title.append(element('span', '', period.key_events.length));
-            const sequence = chinese('ol', 'event-line');
+            const title = label('h3', '', 'modern.events');
+            const count = create('span');
+            count.textContent = period.key_events.length;
+            title.append(count);
+            const sequence = create('ol', 'event-line');
             for (const item of period.key_events) {
-                const li = element('li');
-                li.append(element('span', 'event-date', item.date), element('h4', '', item.event),
-                    element('p', '', item.description));
+                const li = create('li');
+                li.append(bilingual('span', 'event-date', item.date, item.date_en),
+                    bilingual('h4', '', item.event, item.event_en),
+                    bilingual('p', '', item.description, item.description_en));
+                appendPlaceLink(li, item);
                 sequence.append(li);
             }
             events.append(title, sequence);
             columns.append(events);
             if (entries.length) {
-                const jump = element('a', 'event-jump', 'Key Events ↓');
+                const jump = create('a', 'event-jump');
+                jump.append(label('span', '', 'modern.events'), ' ↓');
                 jump.href = '#' + events.id;
                 heading.append(jump);
             }
@@ -141,20 +174,43 @@
 
     function renderPeriods(periods, figureName) {
         const entries = periods.map((period, index) => {
-            const tab = button('period-tab');
-            tab.append(chinese('span', 'period-years', period.period_years),
-                chinese('span', 'period-label', period.period));
+            const tab = create('button', 'period-tab');
+            tab.append(bilingual('span', 'period-years', period.period_years, period.period_years_en),
+                bilingual('span', 'period-label', period.period, period.period_en));
             if (period.overlaps) {
                 tab.classList.add('overlap');
                 tab.setAttribute('aria-describedby', 'timeline-note');
             }
             return {tab, panel: periodPanel(period, index, figureName)};
         });
-        tabs(byId('period-tabs'), byId('period-panels'), 'period', entries);
+        const previous = byId('period-prev');
+        const next = byId('period-next');
+        const position = byId('period-position');
+        let current = 0;
+        function updatePosition() {
+            position.lang = RR.lang === 'zh' ? 'zh' : 'en';
+            position.textContent = RR.t('modern.position', {current: current + 1, total: entries.length});
+        }
+        // Tab clicks, arrow keys, deep links and the pager all select the same panel.
+        const select = tabs(byId('period-tabs'), byId('period-panels'), 'period', entries, index => {
+            current = index;
+            previous.disabled = index === 0;
+            next.disabled = index === entries.length - 1;
+            updatePosition();
+        });
+        function goTo(index) {
+            select(index);
+            const panel = entries[index].panel;
+            panel.querySelector('h2').focus({preventScroll: true});
+            panel.scrollIntoView({block: 'start'});
+        }
+        previous.addEventListener('click', () => goTo(current - 1));
+        next.addEventListener('click', () => goTo(current + 1));
+        RR.onChange(updatePosition);
     }
 
     function portrait(person, expanded) {
-        const frame = element('span', 'portrait');
+        const frame = create('span', 'portrait');
         frame.setAttribute('aria-hidden', 'true');
         frame.dataset.color = person.name.codePointAt(0) % 5;
         frame.textContent = Array.from(person.name)[0];
@@ -173,29 +229,35 @@
 
     function biography(person, expanded = false) {
         const tag = expanded ? 'div' : 'span';
-        const bio = chinese(tag, 'biography');
-        const head = element(tag, 'person-head');
-        const info = element(tag, 'person-info');
-        const name = element(expanded ? 'h2' : 'strong', 'person-name', person.name);
+        const bio = create(tag, 'biography');
+        const head = create(tag, 'person-head');
+        const info = create(tag, 'person-info');
+        const name = bilingual(expanded ? 'h2' : 'strong', 'person-name', person.name, person.name_en);
         if (expanded) {
             name.id = 'profile-name';
             name.tabIndex = -1;
         }
         // The supplied file uses null death dates for living people.
         const living = person.alive ?? (person.death === null);
-        const dates = element('span', 'lifespan',
-            person.death == null ? person.birth : `${person.birth}–${person.death}`);
-        if (living) dates.append(element('span', 'living', '健在 / Living'));
-        info.append(name, dates, element('span', 'occupation', person.role ?? person.title));
+        const dates = create('span', 'lifespan');
+        dates.textContent = person.death == null ? person.birth : person.birth + '–' + person.death;
+        if (living) dates.append(label('span', 'living', 'modern.living'));
+        info.append(name, dates, bilingual('span', 'occupation', person.role ?? person.title, person.role_en ?? person.title_en));
         head.append(portrait(person, expanded), info);
-        bio.append(head, element('span', 'classification', person.category ?? person.field));
+        bio.append(head, bilingual('span', 'classification', person.category ?? person.field, person.category_en ?? person.field_en));
+        if (expanded && person.themes?.length) {
+            const list = create('div', 'profile-themes');
+            list.append(label('b', '', 'modern.themes'));
+            person.themes.forEach((theme, i) => list.append(bilingual('span', 'honor', theme, person.themes_en[i])));
+            bio.append(list);
+        }
         if (person.honors?.length) {
-            const honors = element('span', 'honors');
-            for (const honor of person.honors) honors.append(element('span', 'honor', honor));
+            const honors = create('span', 'honors');
+            person.honors.forEach((honor, i) => honors.append(bilingual('span', 'honor', honor, person.honors_en[i])));
             bio.append(honors);
         }
-        bio.append(element('span', 'bio-note', person.note ?? person.contribution));
-        if (person.famous_quote) bio.append(element('span', 'quotation', person.famous_quote));
+        bio.append(bilingual('span', 'bio-note', person.note ?? person.contribution, person.note_en ?? person.contribution_en));
+        if (person.famous_quote) bio.append(bilingual('span', 'quotation', person.famous_quote, person.famous_quote_en));
         return bio;
     }
 
@@ -206,10 +268,10 @@
         const back = byId('profile-back');
         const trail = [];
 
-        function figureName(name) {
+        function figureName(name, en) {
             const match = lookup.get(name);
-            if (!match) return element('span', '', name);
-            const link = button('figure-link', name);
+            if (!match) return bilingual('span', '', name, en);
+            const link = bilingual('button', 'figure-link', name, en);
             link.setAttribute('aria-haspopup', 'dialog');
             link.addEventListener('click', () => open(match));
             return link;
@@ -219,19 +281,22 @@
             content.replaceChildren(biography(person, true));
             const groups = network.filter(group => group.parties.includes(person.name));
             if (groups.length) {
-                const section = element('section', 'relationships');
-                section.append(element('h3', '', 'Relationships'));
+                const section = create('section', 'relationships');
+                section.append(label('h3', '', 'modern.relationships'));
                 for (const group of groups) {
-                    const row = chinese('div', 'relation');
-                    const names = element('div', 'parties');
-                    for (const name of group.parties) {
-                        names.append(name === person.name && lookup.has(name) ? element('strong', '', name) : figureName(name));
-                    }
-                    row.append(element('h4', '', group.relation), names, element('p', '', group.note));
+                    const row = create('div', 'relation');
+                    const names = create('div', 'parties');
+                    group.parties.forEach((name, i) => {
+                        const en = group.parties_en[i];
+                        names.append(name === person.name ? bilingual('strong', '', name, en) : figureName(name, en));
+                    });
+                    row.append(bilingual('h4', '', group.relation, group.relation_en), names,
+                        bilingual('p', '', group.note, group.note_en));
                     section.append(row);
                 }
                 content.append(section);
             }
+            RR.apply(content);
             back.hidden = trail.length < 2;
             if (!dialog.open) dialog.showModal();
             dialog.scrollTop = 0;
@@ -254,18 +319,38 @@
         return {open, figureName};
     }
 
+    // Match names across spacing, hyphenation, apostrophes and tone marks.
+    const normalize = name => name.normalize('NFKD').toLowerCase().replace(/[\p{Mark}\p{Dash_Punctuation}\s’']/gu, '');
+
     function cards(people, grid, open) {
-        return people.map(person => {
-            const item = element('li');
-            const card = button('person-card');
+        return people.map((person, index) => {
+            const item = create('li');
+            const card = create('button', 'person-card');
             card.setAttribute('aria-haspopup', 'dialog');
-            card.setAttribute('aria-label', person.name);
-            card.append(biography(person));
+            const bio = biography(person);
+            const name = bio.querySelector('.person-name');
+            name.id = grid.id + '-name-' + index;
+            card.setAttribute('aria-labelledby', name.id);
+            card.append(bio);
             card.addEventListener('click', () => open(person));
             item.append(card);
             grid.append(item);
-            return {item, person};
+            return {item, person, names: [normalize(person.name), normalize(person.name_en)]};
         });
+    }
+
+    function figureFilters(group, choices, cls, allKey, choose) {
+        for (const [zh, en] of [['', ''], ...choices]) {
+            const control = zh ? create('button', cls) : label('button', cls, allKey);
+            if (zh) control.append(bilingual('span', '', zh, en));
+            control.setAttribute('aria-pressed', !zh);
+            control.setAttribute('aria-controls', 'figure-grid');
+            control.addEventListener('click', () => {
+                for (const button of group.children) button.setAttribute('aria-pressed', button === control);
+                choose(zh);
+            });
+            group.append(control);
+        }
     }
 
     function directory(figures, scientists, open) {
@@ -273,52 +358,68 @@
         const scientistCards = cards(scientists, byId('scientist-grid'), open);
         const search = byId('name-search');
         const picker = byId('category-picker');
-        const filters = byId('category-filters');
         const field = byId('field-filter');
+        const categories = new Map(figures.map(p => [p.category, p.category_en]));
+        const themes = new Map(figures.flatMap(p => p.themes.map((zh, i) => [zh, p.themes_en[i]])));
+        const fields = new Map(scientists.map(p => [p.field, p.field_en]));
         let category = '';
+        let theme = '';
 
         function update() {
-            const query = search.value.trim().toLowerCase();
+            const query = normalize(search.value);
             function apply(entries, matches) {
                 let count = 0;
-                for (const {item, person} of entries) {
-                    item.hidden = !person.name.toLowerCase().includes(query) || !matches(person);
+                for (const {item, person, names} of entries) {
+                    item.hidden = !names.some(name => name.includes(query)) || !matches(person);
                     if (!item.hidden) count++;
                 }
                 return count;
             }
-            const figureCount = apply(figureCards, p => !category || p.category === category);
+            const figureCount = apply(figureCards, p =>
+                (!category || p.category === category) && (!theme || p.themes.includes(theme)));
             const scientistCount = apply(scientistCards, p => !field.value || p.field === field.value);
             byId('figure-count').textContent = figureCount;
             byId('scientist-count').textContent = scientistCount;
             byId('no-figures').hidden = figureCount > 0;
             byId('no-scientists').hidden = scientistCount > 0;
-            byId('search-status').textContent = `${figureCount} figures, ${scientistCount} scientists`;
+            const status = byId('search-status');
+            status.lang = RR.lang === 'zh' ? 'zh' : 'en';
+            status.textContent = RR.t('modern.counts', {figures: figureCount, scientists: scientistCount});
+            const current = byId('current-category');
+            current.replaceChildren(category
+                ? bilingual('span', '', category, categories.get(category))
+                : label('span', '', 'modern.all'));
             return {figureCount, scientistCount};
         }
 
         const narrow = matchMedia('(max-width: 640px)');
         picker.open = !narrow.matches;
-        for (const value of ['', ...new Set(figures.map(p => p.category))]) {
-            const control = button('category-filter', value || 'All');
-            if (value) control.lang = 'zh';
-            control.setAttribute('aria-pressed', value === category);
-            control.setAttribute('aria-controls', 'figure-grid');
-            control.addEventListener('click', () => {
-                category = value;
-                for (const other of filters.children) other.setAttribute('aria-pressed', other === control);
-                byId('current-category').textContent = value || 'All';
-                update();
-                if (narrow.matches) {
-                    picker.open = false;
-                    picker.querySelector('summary').focus({preventScroll: true});
-                    byId('figures').scrollIntoView();
-                }
-            });
-            filters.append(control);
+        figureFilters(byId('theme-filters'), themes, 'theme-filter', 'modern.allThemes', value => {
+            theme = value;
+            update();
+        });
+        figureFilters(byId('category-filters'), categories, 'category-filter', 'modern.all', value => {
+            category = value;
+            update();
+            if (narrow.matches) {
+                picker.open = false;
+                picker.querySelector('summary').focus({preventScroll: true});
+                byId('figures').scrollIntoView();
+            }
+        });
+        // Native options accept plain text. Keep the original field as the stable value.
+        for (const value of fields.keys()) field.add(new Option(value, value));
+        function refreshLanguage() {
+            for (const option of field.options) {
+                const zh = option.value;
+                if (!zh) continue;
+                const en = fields.get(zh);
+                option.lang = RR.lang === 'zh' ? 'zh' : 'en';
+                option.textContent = RR.lang === 'both' ? en + ' · ' + zh : RR.lang === 'zh' ? zh : en;
+            }
+            update();
         }
-        byId('current-category').textContent = 'All';
-        for (const value of new Set(scientists.map(p => p.field))) field.add(new Option(value, value));
+        RR.onChange(refreshLanguage);
         field.addEventListener('change', update);
         // Wait until a Chinese input method has committed the name before moving the page.
         function searchByName() {
@@ -332,7 +433,7 @@
         search.addEventListener('input', event => {
             if (!event.isComposing) searchByName();
         });
-        update();
+        refreshLanguage();
     }
 
     function followSectionLink() {
@@ -348,16 +449,20 @@
     }
 
     function render(data) {
-        byId('history-title').textContent = data.title;
-        byId('history-scope').textContent = data.scope;
-        byId('reference-date').textContent = data.reference_date;
-        byId('timeline-note').textContent = data.timeline_note;
-        byId('territory-note').textContent = data.territory_note;
-        byId('alive-rule').textContent = data.alive_rule;
-        for (const note of Object.values(data.image_notes)) byId('image-notes').append(element('p', '', note));
+        for (const [id, key] of [
+            ['history-title', 'title'], ['history-scope', 'scope'], ['reference-date', 'reference_date'],
+            ['timeline-note', 'timeline_note'], ['territory-note', 'territory_note'], ['alive-rule', 'alive_rule']
+        ]) {
+            byId(id).replaceChildren(bilingual('span', '', data[key], data[key + '_en']));
+        }
+        for (const [key, note] of Object.entries(data.image_notes)) {
+            if (!key.endsWith('_en')) byId('image-notes').append(bilingual('p', '', note, data.image_notes[key + '_en']));
+        }
         const {open, figureName} = profiles(data.figures, data.relationship_network);
         renderPeriods(data.periods, figureName);
         directory(data.figures, data.scientists, open);
+        RR.apply(byId('reader'));
+        byId('people-shortcuts').hidden = false;
         byId('reader').hidden = false;
         // The initial URL and browser history can both point to a hidden period.
         window.addEventListener('hashchange', followSectionLink);
@@ -367,6 +472,11 @@
     async function start() {
         byId('loading').hidden = false;
         try {
+            if (location.protocol === 'file:') {
+                render(JSON.parse(byId('modern-data').textContent));
+                byId('loading').hidden = true;
+                return;
+            }
             const response = await fetch('data/modern_history.json');
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const data = await response.json();

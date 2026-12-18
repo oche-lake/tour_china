@@ -4,6 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
+    <script src="../js/i18n.js"></script>
     <script src="../js/theme.js"></script>
     <script src="../js/navigation.js" defer></script>
     <link rel="stylesheet" href="../css/styles.css" />
@@ -30,26 +31,26 @@
     <header class="site-header">
         <a class="head" href="../index.html">
             <img class="brand-logo" src="../img/logo.webp" alt="" />
-            <span class="logo-name">Roots &amp; Routes<small>Discover China</small></span>
+            <span class="logo-name">Roots &amp; Routes<small><span class="tr" lang="en">Discover China</span><span class="tr" lang="zh">探索中国</span></small></span>
         </a>
 
-        <nav class="main-nav" aria-label="Main">
+        <nav class="main-nav" aria-label="Main" data-i18n-aria="nav.main">
             <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="culture.html">Culture</a></li>
-                <li><a href="travel.html">Travel</a></li>
-                <li><a href="food.html">Food</a></li>
+                <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="culture.html" data-i18n="nav.culture">Culture</a></li>
+                <li><a href="travel.html" data-i18n="nav.travel">Travel</a></li>
+                <li><a href="food.html" data-i18n="nav.food">Food</a></li>
                 <li>
                     <details class="history-menu">
-                        <summary>History</summary>
+                        <summary data-i18n="nav.history">History</summary>
                         <div class="history-links">
-                            <a href="history.html">Ancient History</a>
-                            <a href="../modern-history.html">Modern History</a>
+                            <a href="history.html" data-i18n="nav.ancient">Ancient History</a>
+                            <a href="../modern-history.html" data-i18n="nav.modern">Modern History</a>
                         </div>
                     </details>
                 </li>
-                <li><a href="apps.html">Apps</a></li>
-                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li><a href="apps.html" data-i18n="nav.apps">Apps</a></li>
+                <li><a href="gallery.html" aria-current="page" data-i18n="nav.gallery">Gallery</a></li>
             </ul>
         </nav>
     </header>
@@ -130,14 +131,14 @@
         </dialog>
     </main>
     <footer>
-        <a class="head" href="../index.html" aria-label="Roots and Routes home">
+        <a class="head" href="../index.html" aria-label="Roots and Routes home" data-i18n-aria="footer.home">
             <img loading="lazy" class="brand-logo" src="../img/logo.webp" alt="" />
             <span class="logo-name">Roots &amp; Routes</span>
         </a>
         <div class="footer-links">
-            <a href="about.html">About</a>
-            <a href="about.html#sources">Sources</a>
-            <a href="about.html#credits">Credits</a>
+            <a href="about.html" data-i18n="footer.about">About</a>
+            <a href="about.html#sources" data-i18n="footer.sources">Sources</a>
+            <a href="about.html#credits" data-i18n="footer.credits">Credits</a>
             <button type="button" class="offline-save" hidden>Save offline</button>
         </div>
         <small>© 2026 Roots &amp; Routes</small>
