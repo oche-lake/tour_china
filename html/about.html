@@ -4,6 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js" defer></script>
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <title>About | Roots &amp; Routes</title>
@@ -37,7 +39,15 @@
                 <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
-                <li><a href="history.html">History</a></li>
+                <li>
+                    <details class="history-menu">
+                        <summary>History</summary>
+                        <div class="history-links">
+                            <a href="history.html">Ancient History</a>
+                            <a href="../modern-history.html">Modern History</a>
+                        </div>
+                    </details>
+                </li>
                 <li><a href="apps.html">Apps</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
@@ -83,11 +93,13 @@
                 <li><a href="https://whc.unesco.org/en/list/441/">UNESCO · Mausoleum of the First Qin Emperor</a></li>
             </ul>
             <h3>City guides</h3>
-            <p>Each stop in our <a href="travel.html#guides">city guides</a> links to its address listing. Daily budgets and seasonal suggestions are planning estimates. Check the entrance, opening days and reservation rules before you leave.</p>
+            <p>Each stop in our <a href="travel.html#guides">city guides</a> links to a place listing or visitor guide. We chose the editor’s picks for their cultural significance or distinctive landscapes. Follow the link on each pick to learn more. Daily budgets and visit times are estimates. Check the entrance, opening days and reservation rules before you leave.</p>
             <h2 id="credits">Credits</h2>
+            <p>We use local subsets of <a href="../fonts/NotoSerifSC-OFL.txt">Noto Serif SC</a> and <a href="../fonts/NotoSansSC-OFL.txt">Noto Sans SC</a>. Routes Display is our subset of <a href="../fonts/PlayfairDisplay-OFL.txt">Playfair Display</a>. All three fonts are available through <a href="https://github.com/google/fonts">Google Fonts</a>.</p>
             <p>The Mandarin recordings in our <a href="apps.html#phrases">phrasebook</a> use the synthetic Chinese voice from <a href="https://github.com/myshell-ai/MeloTTS">MeloTTS</a>, generated locally with <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a>.</p>
             <p>The icons in the <a href="apps.html#downloads">app guide</a> come from each publisher’s Apple App Store listing. The guide links to the store pages used to check seller and developer names. Icons and names belong to their respective owners.</p>
             <p>Roots &amp; Routes is an independent cultural discovery project. The panoramic scenes, gallery images, dishes and family album are illustrations made with OpenAI ImageGen. The album depicts an imagined family. The city guide also uses the project’s original town image.</p>
+            <p>The <a href="history.html#history-sources">history timeline and its sources</a> draw on Chinese curriculum materials, museums and official histories. Its original sketches show broad historical regions. Each period links to its own reading list.</p>
             <p>The travel map uses simplified public-domain <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/">province boundaries</a> and <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/">regional outlines</a> from Natural Earth. The map is for exploring places. Boundaries follow the source’s conventions and city pins mark approximate centers. Use a navigation app for directions.</p>
             <p>Zoom in for local boundaries from <a href="https://github.com/BarbarossaWang/cn-atlas">cn-atlas</a>, <a href="https://github.com/esmjs/geo">@esmjs/geo</a> and Natural Earth. These lines show cities and prefectures in most provinces, and districts or counties in municipalities. The sources use different dates and scales, so lines may differ from current administrative boundaries. <a href="../docs/map-data.txt">Map sources and licenses</a></p>
         </section>

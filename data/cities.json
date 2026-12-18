@@ -1,11 +1,20 @@
 [
   {
-    "name": "Beijing",
+    "id": "beijing",
     "region": "Beijing",
+    "regionZh": "北京",
+    "name": "Beijing",
     "zh": "北京",
     "lon": 116.41,
     "lat": 39.9,
     "outing": "Explore the Temple of Heaven, then look for a nearby noodle shop. Compare the names of the gates when you plan your walk.",
+    "season": "April–May or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 120,
+      "max": 280
+    },
+    "transit": "Start at Tiantandongmen station for the park’s east gate. Use a bus or taxi between the temple and Jingshan.",
     "walk": [
       "北京 天坛 半日游",
       "Half a day at the Temple of Heaven"
@@ -18,13 +27,6 @@
       "北京 免费景点 攻略",
       "Free attractions in Beijing"
     ],
-    "id": "beijing",
-    "costCny": [
-      120,
-      280
-    ],
-    "season": "April–May or September–October",
-    "transit": "Start at Tiantandongmen station for the park’s east gate. Use a bus or taxi between the temple and Jingshan.",
     "places": [
       {
         "id": "heaven",
@@ -36,7 +38,12 @@
         "lon": 116.4129,
         "lat": 39.8822,
         "tip": "Follow the covered walkway to the Hall of Prayer for Good Harvests. Look up at the painted beams under the round roof.",
-        "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"
+        "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "locality": "Beijing",
+        "localityZh": "北京",
+        "selection": "core"
       },
       {
         "id": "jingshan",
@@ -48,7 +55,12 @@
         "lon": 116.3907,
         "lat": 39.925,
         "tip": "Climb to the central pavilion and trace the north–south axis through the palace courtyards below.",
-        "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"
+        "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
+        "category": "Views",
+        "visitMinutes": 60,
+        "locality": "Beijing",
+        "localityZh": "北京",
+        "selection": "core"
       },
       {
         "id": "beihai",
@@ -60,17 +72,84 @@
         "lon": 116.3839,
         "lat": 39.9257,
         "tip": "Cross the bridge to Jade Flower Island. Walk the shore for a view back toward the White Dagoba.",
+        "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "locality": "Beijing",
+        "localityZh": "北京",
+        "selection": "core"
+      },
+      {
+        "id": "palace-museum",
+        "name": "Forbidden City · Meridian Gate",
+        "zh": "故宫博物院午门",
+        "locality": "Beijing",
+        "localityZh": "北京",
+        "address": "北京市东城区景山前街4号故宫午门",
+        "addressEn": "Meridian Gate, 4 Jingshan Front Street, Dongcheng, Beijing",
+        "pinyin": "běi jīng shì dōng chéng qū jǐng shān qián jiē 4 hào gù gōng wǔ mén",
+        "lon": 116.3913,
+        "lat": 39.9146,
+        "category": "Heritage",
+        "visitMinutes": 240,
+        "selection": "core",
+        "tip": "Approach the Meridian Gate on foot and walk north through the courtyards. Check the museum’s reservation and pedestrian access instructions before leaving.",
+        "source": "https://www.bjdch.gov.cn/zwgk/sjgk/sjxz/cydc/202302/t20230224_3028782.html"
+      },
+      {
+        "id": "summer-palace",
+        "name": "Summer Palace",
+        "zh": "颐和园",
+        "locality": "Beijing",
+        "localityZh": "北京",
+        "address": "北京市海淀区宫门前街甲23号",
+        "addressEn": "23A Gongmenqian Street, Haidian, Beijing",
+        "pinyin": "běi jīng shì hǎi diàn qū gōng mén qián jiē jiǎ 23 hào",
+        "lon": 116.275,
+        "lat": 39.999,
+        "category": "Gardens",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Walk beside Kunming Lake under the Long Corridor. Look up for painted scenes from folk tales between the beams.",
         "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"
+      },
+      {
+        "id": "mutianyu",
+        "name": "Great Wall at Mutianyu",
+        "zh": "慕田峪长城",
+        "locality": "Huairou",
+        "localityZh": "怀柔",
+        "address": "北京市怀柔区渤海镇慕田峪村",
+        "addressEn": "Mutianyu Village, Bohai, Huairou, Beijing",
+        "pinyin": "běi jīng shì huái róu qū bó hǎi zhèn mù tián yù cūn",
+        "lon": 116.56,
+        "lat": 40.43,
+        "category": "Heritage",
+        "visitMinutes": 240,
+        "selection": "editorPick",
+        "tip": "Pick two watchtowers as your turnaround points and check where your return lift departs.",
+        "source": "https://www.bjhr.gov.cn/zt/yjhrgmqm/dwjs/202402/t20240226_3570562.html",
+        "whyVisit": "Here you can follow the wall from tower to tower and see how it takes advantage of the wooded ridgeline.",
+        "selectionSource": "https://whc.unesco.org/en/list/438/"
       }
     ]
   },
   {
-    "name": "Xi’an",
+    "id": "xian",
     "region": "Shaanxi",
+    "regionZh": "陕西",
+    "name": "Xi’an",
     "zh": "西安",
     "lon": 108.94,
     "lat": 34.26,
     "outing": "Start near the South Gate of the city wall and walk toward the Bell Tower. Look for a bowl of wide noodles with hot chili oil.",
+    "season": "April–May or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 220
+    },
+    "transit": "Ride to Yongningmen and walk north toward the Bell Tower. Use the underpass at the roundabout.",
     "walk": [
       "西安 城墙 钟楼 步行路线",
       "A walk from the city wall to the Bell Tower"
@@ -83,13 +162,6 @@
       "西安 穷游 交通攻略",
       "Getting around Xi’an on a budget"
     ],
-    "id": "xian",
-    "costCny": [
-      90,
-      220
-    ],
-    "season": "April–May or September–October",
-    "transit": "Ride to Yongningmen and walk north toward the Bell Tower. Use the underpass at the roundabout.",
     "places": [
       {
         "id": "south-gate",
@@ -101,7 +173,12 @@
         "lon": 108.9422,
         "lat": 34.2528,
         "tip": "Walk a short stretch of the wall and compare the streets inside the gate with those outside.",
-        "source": "https://you.ctrip.com/sight/xian7/1475031.html"
+        "source": "https://you.ctrip.com/sight/xian7/1475031.html",
+        "category": "Heritage",
+        "visitMinutes": 90,
+        "locality": "Xi’an",
+        "localityZh": "西安",
+        "selection": "core"
       },
       {
         "id": "bell",
@@ -113,7 +190,12 @@
         "lon": 108.9423,
         "lat": 34.261,
         "tip": "Find a view across the roundabout as the tower lights come on. Try a toasted flatbread stuffed with meat nearby.",
-        "source": "https://you.ctrip.com/sight/xian7/52702.html"
+        "source": "https://you.ctrip.com/sight/xian7/52702.html",
+        "category": "Heritage",
+        "visitMinutes": 45,
+        "locality": "Xi’an",
+        "localityZh": "西安",
+        "selection": "core"
       },
       {
         "id": "steles",
@@ -125,17 +207,84 @@
         "lon": 108.9475,
         "lat": 34.254,
         "tip": "Pick one character you recognize and compare its brush strokes across different stone inscriptions.",
-        "source": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+        "source": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html",
+        "category": "Museums",
+        "visitMinutes": 120,
+        "locality": "Xi’an",
+        "localityZh": "西安",
+        "selection": "core"
+      },
+      {
+        "id": "terracotta",
+        "name": "Terracotta Army",
+        "zh": "秦始皇帝陵博物院兵马俑",
+        "locality": "Xi’an",
+        "localityZh": "西安",
+        "address": "西安市临潼区秦陵北路与秦俑馆公路交叉口附近",
+        "addressEn": "Near Qinling North Road and Qinyongguan Road, Lintong, Xi’an",
+        "pinyin": "xī ān shì lín tóng qū qín líng běi lù yǔ qín yǒng guǎn gōng lù jiāo chā kǒu fù jìn",
+        "lon": 109.273,
+        "lat": 34.385,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Look along the rows in Pit 1, then compare the hairstyles, armor and posture of the figures shown up close.",
+        "source": "https://www.amap.com/place/B0FFKLMRSY"
+      },
+      {
+        "id": "goose-pagoda",
+        "name": "Giant Wild Goose Pagoda",
+        "zh": "大雁塔",
+        "locality": "Xi’an",
+        "localityZh": "西安",
+        "address": "西安市雁塔区慈恩路1号大慈恩寺内",
+        "addressEn": "Da Ci’en Temple, 1 Ci’en Road, Yanta, Xi’an",
+        "pinyin": "xī ān shì yàn tǎ qū cí ēn lù 1 hào dà cí ēn sì nèi",
+        "lon": 108.96,
+        "lat": 34.219,
+        "category": "Sacred sites",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Look for the story of Xuanzang’s travels and the Buddhist texts he brought back. Step out onto the square to see the tower’s tapering sides.",
+        "source": "https://www.amap.com/place/B001D023F0"
+      },
+      {
+        "id": "huashan",
+        "name": "Mount Hua",
+        "zh": "华山风景名胜区",
+        "locality": "Huayin",
+        "localityZh": "华阴",
+        "address": "陕西省渭南市华阴市华山风景名胜区游客中心",
+        "addressEn": "Mount Hua Visitor Center, Huayin, Weinan, Shaanxi",
+        "pinyin": "shǎn xī shěng wèi nán shì huá yīn shì huà shān fēng jǐng míng shèng qū yóu kè zhōng xīn",
+        "lon": 110.09,
+        "lat": 34.56,
+        "category": "Views",
+        "visitMinutes": 360,
+        "selection": "editorPick",
+        "tip": "Choose your ascent and descent routes at the visitor center. Check cable car return times and leave room for queues.",
+        "source": "https://www.amap.com/place/B0FFFN5933",
+        "whyVisit": "A series of granite peaks offers changing views along some of the steepest stairways on a Chinese sacred mountain.",
+        "selectionSource": "https://visitcn.com.cn/en/attractions/huashan-mountain"
       }
     ]
   },
   {
-    "name": "Shanghai",
+    "id": "shanghai",
     "region": "Shanghai",
+    "regionZh": "上海",
+    "name": "Shanghai",
     "zh": "上海",
     "lon": 121.47,
     "lat": 31.23,
     "outing": "Walk along the Bund just before sunset. Compare the old waterfront buildings with the towers across the river in Pudong.",
+    "season": "April–May or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 150,
+      "max": 340
+    },
+    "transit": "Walk east from East Nanjing Road station to the river. Take the metro to People’s Square for the museum.",
     "walk": [
       "上海 外滩 夜景 散步路线",
       "An evening walk along the Bund"
@@ -148,13 +297,6 @@
       "上海 免费博物馆 预约",
       "Booking free museum visits in Shanghai"
     ],
-    "id": "shanghai",
-    "costCny": [
-      150,
-      340
-    ],
-    "season": "April–May or October–November",
-    "transit": "Walk east from East Nanjing Road station to the river. Take the metro to People’s Square for the museum.",
     "places": [
       {
         "id": "bund",
@@ -166,7 +308,12 @@
         "lon": 121.4902,
         "lat": 31.2381,
         "tip": "Reach the promenade before sunset. Watch the skyline change across the river and turn around to see the old bank buildings.",
-        "source": "https://www.meet-in-shanghai.net/cn/attraction/bund-305667/"
+        "source": "https://www.meet-in-shanghai.net/cn/attraction/bund-305667/",
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "locality": "Shanghai",
+        "localityZh": "上海",
+        "selection": "core"
       },
       {
         "id": "yu",
@@ -178,7 +325,12 @@
         "lon": 121.487,
         "lat": 31.2272,
         "tip": "Look through the patterned garden windows, then share a basket of soup dumplings in the surrounding lanes.",
-        "source": "https://www.yugarden.com.cn/page/ArticleView/message.html"
+        "source": "https://www.yugarden.com.cn/page/ArticleView/message.html",
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "locality": "Shanghai",
+        "localityZh": "上海",
+        "selection": "core"
       },
       {
         "id": "sh-museum",
@@ -190,17 +342,84 @@
         "lon": 121.4705,
         "lat": 31.2283,
         "tip": "Check which exhibitions are at the square before booking. Leave time to walk through the plaza outside.",
-        "source": "https://www.shanghaimuseum.cn/mu/frontend/pg/infomation/about"
+        "source": "https://www.shanghaimuseum.cn/mu/frontend/pg/infomation/about",
+        "category": "Museums",
+        "visitMinutes": 150,
+        "locality": "Shanghai",
+        "localityZh": "上海",
+        "selection": "core"
+      },
+      {
+        "id": "pearl",
+        "name": "Oriental Pearl Tower",
+        "zh": "东方明珠广播电视塔",
+        "locality": "Shanghai",
+        "localityZh": "上海",
+        "address": "上海市浦东新区世纪大道1号",
+        "addressEn": "1 Century Avenue, Pudong, Shanghai",
+        "pinyin": "shàng hǎi shì pǔ dōng xīn qū shì jì dà dào 1 hào",
+        "lon": 121.499,
+        "lat": 31.24,
+        "category": "Views",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look back across the water at the buildings of the Bund. Trace the curve of the Huangpu as it passes the old city.",
+        "source": "https://whlyj.sh.gov.cn/5ajjq/20191008/0022-29706.html"
+      },
+      {
+        "id": "wukang",
+        "name": "Wukang Mansion",
+        "zh": "武康大楼",
+        "locality": "Shanghai",
+        "localityZh": "上海",
+        "address": "上海市徐汇区淮海中路1850号",
+        "addressEn": "1850 Huaihai Middle Road, Xuhui, Shanghai",
+        "pinyin": "shàng hǎi shì xú huì qū huái hǎi zhōng lù 1850 hào",
+        "lon": 121.437,
+        "lat": 31.203,
+        "category": "Neighborhoods",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "View the wedge-shaped apartment building from the opposite pavement. Follow Wukang Road past the shaded residential façades.",
+        "source": "https://www.amap.com/place/B00155ITJ1"
+      },
+      {
+        "id": "zhujiajiao",
+        "name": "Zhujiajiao Water Town",
+        "zh": "朱家角古镇",
+        "locality": "Qingpu",
+        "localityZh": "青浦",
+        "address": "上海市青浦区朱家角镇课植园路555号朱家角古镇游客中心",
+        "addressEn": "Visitor Center, 555 Kezhiyuan Road, Zhujiajiao, Qingpu, Shanghai",
+        "pinyin": "shàng hǎi shì qīng pǔ qū zhū jiā jiǎo zhèn kè zhí yuán lù 555 hào zhū jiā jiǎo gǔ zhèn yóu kè zhōng xīn",
+        "lon": 121.052,
+        "lat": 31.11,
+        "category": "Neighborhoods",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Pick up a walking map at the visitor center and loop back along the opposite bank after crossing Fangsheng Bridge.",
+        "source": "https://www.zhujiajiao.com/cn/contact/",
+        "whyVisit": "Stone bridges connect canalside lanes in a trading town that grew around the waterways of the Yangtze delta.",
+        "selectionSource": "https://english.shanghai.gov.cn/en-CityTour/20240823/073fc55cc65043deaf99220090afac0f.html"
       }
     ]
   },
   {
-    "name": "Chengdu",
+    "id": "chengdu",
     "region": "Sichuan",
+    "regionZh": "四川",
+    "name": "Chengdu",
     "zh": "成都",
     "lon": 104.07,
     "lat": 30.57,
     "outing": "Spend an afternoon at a teahouse in People’s Park. Look at nearby restaurants before choosing a dinner spot for hot pot.",
+    "season": "March–May or September–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 240
+    },
+    "transit": "Use People’s Park station for tea. The cottage and Wuhou Shrine are west and southwest of the center, so allow time for a bus ride.",
     "walk": [
       "成都 人民公园 喝茶 攻略",
       "Tea at People’s Park"
@@ -213,13 +432,6 @@
       "成都 平价小吃 路线",
       "An affordable snack tour in Chengdu"
     ],
-    "id": "chengdu",
-    "costCny": [
-      100,
-      240
-    ],
-    "season": "March–May or September–November",
-    "transit": "Use People’s Park station for tea. The cottage and Wuhou Shrine are west and southwest of the center, so allow time for a bus ride.",
     "places": [
       {
         "id": "people",
@@ -231,7 +443,12 @@
         "lon": 104.057,
         "lat": 30.6581,
         "tip": "Order jasmine tea in a covered cup at a lakeside teahouse. Notice how the fragrance changes with each refill.",
-        "source": "https://mainlandportal.com/zh/chengdu/venues/people-s-park-b2a37b"
+        "source": "https://mainlandportal.com/zh/chengdu/venues/people-s-park-b2a37b",
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "locality": "Chengdu",
+        "localityZh": "成都",
+        "selection": "core"
       },
       {
         "id": "wuhou",
@@ -243,7 +460,12 @@
         "lon": 104.043,
         "lat": 30.646,
         "tip": "Follow the red walls through the bamboo. Walk over to Jinli afterward to look for sweet rice dumplings.",
-        "source": "https://daolan.wuhouci.net.cn/intro.html"
+        "source": "https://daolan.wuhouci.net.cn/intro.html",
+        "category": "Heritage",
+        "visitMinutes": 120,
+        "locality": "Chengdu",
+        "localityZh": "成都",
+        "selection": "core"
       },
       {
         "id": "dufu",
@@ -255,17 +477,84 @@
         "lon": 104.0239,
         "lat": 30.6606,
         "tip": "Bring a translation of one of Du Fu’s poems. Read it beside the stream and compare the setting with his words.",
-        "source": "https://www.cddfct.cn/"
+        "source": "https://www.cddfct.cn/",
+        "category": "Museums",
+        "visitMinutes": 120,
+        "locality": "Chengdu",
+        "localityZh": "成都",
+        "selection": "core"
+      },
+      {
+        "id": "panda",
+        "name": "Chengdu Research Base of Giant Panda Breeding",
+        "zh": "成都大熊猫繁育研究基地",
+        "locality": "Chengdu",
+        "localityZh": "成都",
+        "address": "成都市成华区熊猫大道1375号",
+        "addressEn": "1375 Panda Avenue, Chenghua, Chengdu",
+        "pinyin": "chéng dū shì chéng huá qū xióng māo dà dào 1375 hào",
+        "lon": 104.144,
+        "lat": 30.739,
+        "category": "Wildlife",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Choose an early entry slot, check the enclosure board and leave time for the red panda trails as well as the giant pandas.",
+        "source": "https://www.panda.org.cn/cn/about/introduction/"
+      },
+      {
+        "id": "irrigation",
+        "name": "Dujiangyan Irrigation System",
+        "zh": "都江堰景区",
+        "locality": "Dujiangyan",
+        "localityZh": "都江堰",
+        "address": "成都市都江堰市公园路",
+        "addressEn": "Gongyuan Road, Dujiangyan, Chengdu",
+        "pinyin": "chéng dū shì dū jiāng yàn shì gōng yuán lù",
+        "lon": 103.612,
+        "lat": 31.002,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Follow the water from the Fish Mouth divider toward the channel cut through the rock. Use the site diagrams to trace how the flow splits.",
+        "source": "https://ditu.amap.com/place/B0L0J5GQND"
+      },
+      {
+        "id": "jiuzhaigou",
+        "name": "Jiuzhaigou Valley",
+        "zh": "九寨沟风景名胜区",
+        "locality": "Jiuzhaigou",
+        "localityZh": "九寨沟",
+        "address": "四川省阿坝藏族羌族自治州九寨沟县漳扎镇九寨沟游客中心",
+        "addressEn": "Jiuzhaigou Visitor Center, Zhangzha, Jiuzhaigou County, Aba, Sichuan",
+        "pinyin": "sì chuān shěng ā bà zàng zú qiāng zú zì zhì zhōu jiǔ zhài gōu xiàn zhāng zhā zhèn jiǔ zhài gōu yóu kè zhōng xīn",
+        "lon": 103.91,
+        "lat": 33.26,
+        "category": "Nature",
+        "visitMinutes": 420,
+        "selection": "editorPick",
+        "tip": "Stay near the valley to get an early start. Combine shuttle rides with boardwalk sections between the lakes.",
+        "source": "https://ditu.amap.com/place/B03450MPT7",
+        "whyVisit": "Mineral deposits form natural dams that divide the valley into a staircase of clear lakes and waterfalls.",
+        "selectionSource": "https://whc.unesco.org/en/list/637"
       }
     ]
   },
   {
-    "name": "Guilin",
+    "id": "guilin",
     "region": "Guangxi",
+    "regionZh": "广西",
+    "name": "Guilin",
     "zh": "桂林",
     "lon": 110.29,
     "lat": 25.27,
     "outing": "Spend the morning by Elephant Trunk Hill on the Li River. Walk north for rice noodles in the old lanes, then cross the river for Seven Star Park.",
+    "season": "April–May or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 230
+    },
+    "transit": "Stay on the west bank for the hill and lanes. Cross Liberation Bridge on foot or by bus for Seven Star Park.",
     "walk": [
       "桂林 阳朔 漓江 一日游",
       "A day trip from Guilin to Yangshuo on the Li River"
@@ -278,13 +567,6 @@
       "桂林 阳朔 公共交通 省钱",
       "Saving money on public transit from Guilin to Yangshuo"
     ],
-    "id": "guilin",
-    "costCny": [
-      90,
-      230
-    ],
-    "season": "April–May or September–October",
-    "transit": "Stay on the west bank for the hill and lanes. Cross Liberation Bridge on foot or by bus for Seven Star Park.",
     "places": [
       {
         "id": "elephant",
@@ -296,7 +578,12 @@
         "lon": 110.2929,
         "lat": 25.267,
         "tip": "Look for the gap between the elephant’s trunk and the riverbank. Move along the bank to see its reflection form a circle.",
-        "source": "https://travelchinakit.com/zh/places/elephant-trunk-hill"
+        "source": "https://travelchinakit.com/zh/places/elephant-trunk-hill",
+        "category": "Nature",
+        "visitMinutes": 75,
+        "locality": "Guilin",
+        "localityZh": "桂林",
+        "selection": "core"
       },
       {
         "id": "lanes",
@@ -308,7 +595,12 @@
         "lon": 110.2934,
         "lat": 25.2809,
         "tip": "Start with a bowl of Guilin rice noodles. Mix the seasoning through the noodles before adding broth.",
-        "source": "https://www.amap.com/place/B0FFJO1PRH"
+        "source": "https://www.amap.com/place/B0FFJO1PRH",
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "locality": "Guilin",
+        "localityZh": "桂林",
+        "selection": "core"
       },
       {
         "id": "seven",
@@ -320,17 +612,84 @@
         "lon": 110.3109,
         "lat": 25.2747,
         "tip": "Cross Flower Bridge and see if you can pick out the camel shape in the limestone at Camel Hill.",
-        "source": "https://zouzou.app/zh/cities/guilin/seven-star-park"
+        "source": "https://zouzou.app/zh/cities/guilin/seven-star-park",
+        "category": "Nature",
+        "visitMinutes": 150,
+        "locality": "Guilin",
+        "localityZh": "桂林",
+        "selection": "core"
+      },
+      {
+        "id": "reed-flute",
+        "name": "Reed Flute Cave",
+        "zh": "芦笛岩",
+        "locality": "Guilin",
+        "localityZh": "桂林",
+        "address": "桂林市秀峰区芦笛路1号",
+        "addressEn": "1 Ludi Road, Xiufeng, Guilin",
+        "pinyin": "guì lín shì xiù fēng qū lú dí lù 1 hào",
+        "lon": 110.267,
+        "lat": 25.304,
+        "category": "Nature",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Watch how the limestone columns appear to continue below the surface of the underground pools.",
+        "source": "https://ditu.amap.com/place/B03050663D"
+      },
+      {
+        "id": "jinlong",
+        "name": "Yulong River · Jinlong Bridge Wharf",
+        "zh": "遇龙河金龙桥码头",
+        "locality": "Yangshuo",
+        "localityZh": "阳朔",
+        "address": "桂林市阳朔县白沙镇金龙桥码头",
+        "addressEn": "Jinlong Bridge Wharf, Baisha, Yangshuo County, Guilin",
+        "pinyin": "guì lín shì yáng shuò xiàn bái shā zhèn jīn lóng qiáo mǎ tóu",
+        "lon": 110.381,
+        "lat": 24.819,
+        "category": "Nature",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Use the wharf as a starting point for a riverside walk or bamboo raft ride. Check the landing point before arranging a pickup.",
+        "source": "https://you.ctrip.com/sight/yangshuo702/145127038.html"
+      },
+      {
+        "id": "longji",
+        "name": "Longji Rice Terraces",
+        "zh": "龙脊梯田平安寨",
+        "locality": "Longsheng",
+        "localityZh": "龙胜",
+        "address": "广西壮族自治区桂林市龙胜各族自治县龙脊镇平安村",
+        "addressEn": "Ping’an Village, Longji, Longsheng, Guilin, Guangxi",
+        "pinyin": "guǎng xī zhuàng zú zì zhì qū guì lín shì lóng shèng gè zú zì zhì xiàn lóng jí zhèn píng ān cūn",
+        "lon": 110.11,
+        "lat": 25.758,
+        "category": "Nature",
+        "visitMinutes": 240,
+        "selection": "editorPick",
+        "tip": "Choose the Ping’an entrance and follow the marked paths between lookouts. Leave the narrow field banks to farmers.",
+        "source": "https://www.weather.com.cn/guangxi/guilin/ls/sjly/jqjt/01/1774763.shtml",
+        "whyVisit": "The stepped paddies make an entire hillside into a working irrigation system, with water passing from field to field.",
+        "selectionSource": "https://www.fao.org/fileadmin/templates/giahs_assets/GIAHS_test/02_GIAHS_around_the_world/01_Designated_sites/02_Asia_and_the_Pacific/02_China/15_Rice_Terraces/01_Proposal/Rice_Terraces_System_in_Southern_Mountainous_and_Hilly_Areas_of_China-20180201.pdf#page=2"
       }
     ]
   },
   {
-    "name": "Hangzhou",
+    "id": "hangzhou",
     "region": "Zhejiang",
+    "regionZh": "浙江",
+    "name": "Hangzhou",
     "zh": "杭州",
     "lon": 120.15,
     "lat": 30.26,
     "outing": "Walk the north shore of West Lake from Broken Bridge to Gushan. Save the quieter hours of the morning for the causeway.",
+    "season": "March–April or October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 110,
+      "max": 260
+    },
+    "transit": "Take the metro to Fengqi Road and walk west to the lake. Follow the causeway on foot to Gushan.",
     "walk": [
       "杭州 西湖 白堤 徒步",
       "A lakeside walk on Bai Causeway"
@@ -343,13 +702,6 @@
       "杭州 西湖 免费景点",
       "Free stops around West Lake"
     ],
-    "id": "hangzhou",
-    "costCny": [
-      110,
-      260
-    ],
-    "season": "March–April or October",
-    "transit": "Take the metro to Fengqi Road and walk west to the lake. Follow the causeway on foot to Gushan.",
     "places": [
       {
         "id": "broken",
@@ -361,7 +713,12 @@
         "lon": 120.1476,
         "lat": 30.261,
         "tip": "Start at the east end of Bai Causeway. Look back toward Baoshu Pagoda from the middle of the bridge.",
-        "source": "https://you.ctrip.com/sight/hangzhou14/2031.html"
+        "source": "https://you.ctrip.com/sight/hangzhou14/2031.html",
+        "category": "Views",
+        "visitMinutes": 60,
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "selection": "core"
       },
       {
         "id": "yue",
@@ -373,7 +730,12 @@
         "lon": 120.125,
         "lat": 30.253,
         "tip": "Visit the memorial halls devoted to the Song general Yue Fei and compare the inscriptions in the courtyard.",
-        "source": "https://you.ctrip.com/sight/hangzhou14/140707.html"
+        "source": "https://you.ctrip.com/sight/hangzhou14/140707.html",
+        "category": "Heritage",
+        "visitMinutes": 75,
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "selection": "core"
       },
       {
         "id": "gushan",
@@ -385,17 +747,84 @@
         "lon": 120.1354,
         "lat": 30.253,
         "tip": "Check the Gushan exhibition list, then walk along the lake and order a cup of local Longjing green tea.",
-        "source": "https://www.amap.com/place/B023B06XVX"
+        "source": "https://www.amap.com/place/B023B06XVX",
+        "category": "Museums",
+        "visitMinutes": 90,
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "selection": "core"
+      },
+      {
+        "id": "lingyin",
+        "name": "Lingyin Temple",
+        "zh": "灵隐寺",
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "address": "杭州市西湖区法云弄1号",
+        "addressEn": "1 Fayun Lane, Xihu, Hangzhou",
+        "pinyin": "háng zhōu shì xī hú qū fǎ yún lòng 1 hào",
+        "lon": 120.102,
+        "lat": 30.241,
+        "category": "Sacred sites",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Look for carvings across the stream on Feilai Peak. Confirm the temple and scenic area admission arrangements before visiting.",
+        "source": "https://www.lingyinsi.org/"
+      },
+      {
+        "id": "tea-museum",
+        "name": "China National Tea Museum · Shuangfeng",
+        "zh": "中国茶叶博物馆双峰馆区",
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "address": "杭州市西湖区龙井路88号",
+        "addressEn": "88 Longjing Road, Xihu, Hangzhou",
+        "pinyin": "háng zhōu shì xī hú qū lóng jǐng lù 88 hào",
+        "lon": 120.124,
+        "lat": 30.234,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Compare tea-processing tools and the different leaf shapes in the galleries. Walk out toward the tea fields afterward.",
+        "source": "https://www.teamuseum.cn/mobile/basicIntroduction.htm"
+      },
+      {
+        "id": "liangzhu",
+        "name": "Liangzhu Ancient City Ruins Park",
+        "zh": "良渚古城遗址公园",
+        "locality": "Hangzhou",
+        "localityZh": "杭州",
+        "address": "浙江省杭州市余杭区瓶窑镇凤都路与104国道交叉口西北侧良渚古城遗址公园",
+        "addressEn": "Northwest of Fengdu Road and National Highway 104, Pingyao, Yuhang, Hangzhou, Zhejiang",
+        "pinyin": "zhè jiāng shěng háng zhōu shì yú háng qū píng yáo zhèn fèng dū lù yǔ 104 guó dào jiāo chā kǒu xī běi cè liáng zhǔ gǔ chéng yí zhǐ gōng yuán",
+        "lon": 119.984,
+        "lat": 30.396,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Start with a map of the ancient walls and waterways. Allow separate travel time for the Liangzhu Museum.",
+        "source": "https://gs.ctrip.com/html5/you/sight/hangzhou14/65183916.html",
+        "whyVisit": "The earthworks reveal how a society of rice growers built a city and managed water around five thousand years ago.",
+        "selectionSource": "https://whc.unesco.org/en/list/1592"
       }
     ]
   },
   {
-    "name": "Suzhou",
+    "id": "suzhou",
     "region": "Jiangsu",
+    "regionZh": "江苏",
+    "name": "Suzhou",
     "zh": "苏州",
     "lon": 120.62,
     "lat": 31.32,
     "outing": "Spend a morning comparing the rock gardens and framed views of two classical gardens with the modern museum courtyard.",
+    "season": "April–May or September–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 120,
+      "max": 260
+    },
+    "transit": "Walk between the museum, the Humble Administrator’s Garden and Lion Grove. Plan separate rides to Tiger Hill and Nanjing.",
     "walk": [
       "苏州 苏州园林 步行路线",
       "A walking route between gardens"
@@ -408,13 +837,6 @@
       "苏州 园林 门票 优惠",
       "Garden admission discounts"
     ],
-    "id": "suzhou",
-    "costCny": [
-      120,
-      260
-    ],
-    "season": "April–May or September–November",
-    "transit": "Plan all three stops on foot. For the museum, use the main site on Dongbei Street when choosing your ride.",
     "places": [
       {
         "id": "humble",
@@ -426,7 +848,12 @@
         "lon": 120.6247,
         "lat": 31.3242,
         "tip": "Follow the pond’s edge. Notice how a pavilion disappears behind a wall and then reappears through a framed opening.",
-        "source": "https://visitsz.wglj.suzhou.com.cn/scenic-spot-detail.aspx?id=58"
+        "source": "https://visitsz.wglj.suzhou.com.cn/scenic-spot-detail.aspx?id=58",
+        "category": "Gardens",
+        "visitMinutes": 120,
+        "locality": "Suzhou",
+        "localityZh": "苏州",
+        "selection": "core"
       },
       {
         "id": "su-museum",
@@ -438,7 +865,12 @@
         "lon": 120.6225,
         "lat": 31.3229,
         "tip": "Look at the jagged stones against the courtyard wall. Compare their silhouette with a landscape painting.",
-        "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/8dee494a6a564f64bfaef77cc1f84f17.shtml"
+        "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/8dee494a6a564f64bfaef77cc1f84f17.shtml",
+        "category": "Museums",
+        "visitMinutes": 120,
+        "locality": "Suzhou",
+        "localityZh": "苏州",
+        "selection": "core"
       },
       {
         "id": "lion",
@@ -450,17 +882,84 @@
         "lon": 120.6258,
         "lat": 31.3215,
         "tip": "Trace a winding path through the rock garden. Look for lion shapes from the pavilions across the pond.",
-        "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml"
+        "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml",
+        "category": "Gardens",
+        "visitMinutes": 75,
+        "locality": "Suzhou",
+        "localityZh": "苏州",
+        "selection": "core"
+      },
+      {
+        "id": "pingjiang",
+        "name": "Pingjiang Road",
+        "zh": "平江路历史街区",
+        "locality": "Suzhou",
+        "localityZh": "苏州",
+        "address": "苏州市姑苏区平江路",
+        "addressEn": "Pingjiang Road, Gusu, Suzhou",
+        "pinyin": "sū zhōu shì gū sū qū píng jiāng lù",
+        "lon": 120.631,
+        "lat": 31.315,
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Walk beside the canal and turn onto a stone bridge. Listen for a live storytelling performance in the tea shops.",
+        "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202612/e531580d364f4cff87a9abb1207e7634.shtml"
+      },
+      {
+        "id": "tiger-hill",
+        "name": "Tiger Hill",
+        "zh": "虎丘山风景名胜区",
+        "locality": "Suzhou",
+        "localityZh": "苏州",
+        "address": "苏州市姑苏区虎丘山门内8号",
+        "addressEn": "8 Huqiu Shanmennei, Gusu, Suzhou",
+        "pinyin": "sū zhōu shì gū sū qū hǔ qiū shān mén nèi 8 hào",
+        "lon": 120.577,
+        "lat": 31.338,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Find the leaning pagoda through the trees. Follow the paths down to Sword Pond and look for carved characters in the rock.",
+        "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yeying/202609/b0dd60242a1e4db4a9e86f8c31eaf5f4.shtml"
+      },
+      {
+        "id": "ming-xiaoling",
+        "name": "Ming Xiaoling Mausoleum",
+        "zh": "明孝陵",
+        "locality": "Nanjing",
+        "localityZh": "南京",
+        "address": "江苏省南京市玄武区中山门外石象路",
+        "addressEn": "Shixiang Road, outside Zhongshan Gate, Xuanwu, Nanjing, Jiangsu",
+        "pinyin": "jiāng sū shěng nán jīng shì xuán wǔ qū zhōng shān mén wài shí xiàng lù",
+        "lon": 118.835,
+        "lat": 32.055,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "editorPick",
+        "tip": "Walk the Sacred Way slowly and look for both standing and kneeling animals before continuing to the tomb.",
+        "source": "https://zschina.nanjing.gov.cn/fjms/fwzn/wcsp/202508/t20250806_5623033.html",
+        "whyVisit": "The approach to the first Ming emperor’s tomb bends through wooded foothills lined with monumental stone animals.",
+        "selectionSource": "https://whc.unesco.org/en/list/1004/"
       }
     ]
   },
   {
-    "name": "Guangzhou",
+    "id": "guangzhou",
     "region": "Guangdong",
+    "regionZh": "广东",
+    "name": "Guangzhou",
     "zh": "广州",
     "lon": 113.26,
     "lat": 23.13,
     "outing": "Start with morning tea and shrimp dumplings in Liwan. Walk under the arcades before heading to the river for the skyline.",
+    "season": "October–December",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 110,
+      "max": 260
+    },
+    "transit": "Take the metro to Chen Clan Academy for the old city. Allow a separate ride east to Zhujiang New Town.",
     "walk": [
       "广州 荔湾 骑楼 徒步",
       "Covered sidewalks in Liwan"
@@ -473,13 +972,6 @@
       "广州 珠江 免费夜景",
       "Free evening views of the Pearl River"
     ],
-    "id": "guangzhou",
-    "costCny": [
-      110,
-      260
-    ],
-    "season": "October–December",
-    "transit": "Take the metro to Chen Clan Academy for the old city. Allow a separate ride east to Zhujiang New Town.",
     "places": [
       {
         "id": "chen",
@@ -491,7 +983,12 @@
         "lon": 113.2397,
         "lat": 23.1257,
         "tip": "Look for tiny figures on the roof ridges. Compare the ceramic scenes with the carved wooden panels inside.",
-        "source": "https://gz.bendibao.com/jingdian/chenjiaci/"
+        "source": "https://gz.bendibao.com/jingdian/chenjiaci/",
+        "category": "Heritage",
+        "visitMinutes": 100,
+        "locality": "Guangzhou",
+        "localityZh": "广州",
+        "selection": "core"
       },
       {
         "id": "gd-museum",
@@ -503,7 +1000,12 @@
         "lon": 113.321,
         "lat": 23.115,
         "tip": "Look for objects linked to maritime trade. Walk south across the plaza for a view of Canton Tower.",
-        "source": "https://www.gdmuseum.org.cn/col666/"
+        "source": "https://www.gdmuseum.org.cn/col666/",
+        "category": "Museums",
+        "visitMinutes": 120,
+        "locality": "Guangzhou",
+        "localityZh": "广州",
+        "selection": "core"
       },
       {
         "id": "yongqing",
@@ -515,17 +1017,84 @@
         "lon": 113.2361,
         "lat": 23.112,
         "tip": "Walk beneath the arcades on Enning Road and look for a dessert shop serving double-skin milk pudding.",
-        "source": "https://www.amap.com/place/B0FFHK3TWH"
+        "source": "https://www.amap.com/place/B0FFHK3TWH",
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "locality": "Guangzhou",
+        "localityZh": "广州",
+        "selection": "core"
+      },
+      {
+        "id": "canton-tower",
+        "name": "Canton Tower",
+        "zh": "广州塔",
+        "locality": "Guangzhou",
+        "localityZh": "广州",
+        "address": "广州市海珠区阅江西路222号",
+        "addressEn": "222 Yuejiang West Road, Haizhu, Guangzhou",
+        "pinyin": "guǎng zhōu shì hǎi zhū qū yuè jiāng xī lù 222 hào",
+        "lon": 113.319,
+        "lat": 23.108,
+        "category": "Views",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Compare the tower’s twisted lattice from the riverside and the plaza. If going up, pick a clear evening to see both banks.",
+        "source": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/csmp/content/post_9190964.html"
+      },
+      {
+        "id": "yuexiu",
+        "name": "Yuexiu Park",
+        "zh": "越秀公园",
+        "locality": "Guangzhou",
+        "localityZh": "广州",
+        "address": "广州市越秀区解放北路960号",
+        "addressEn": "960 Jiefang North Road, Yuexiu, Guangzhou",
+        "pinyin": "guǎng zhōu shì yuè xiù qū jiě fàng běi lù 960 hào",
+        "lon": 113.26,
+        "lat": 23.139,
+        "category": "Gardens",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Find the Five Rams sculpture and read the city’s founding legend. Follow the shaded path toward the old city wall.",
+        "source": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664487.html?eqid=99bbec7b000693980000000664812d9b"
+      },
+      {
+        "id": "zili",
+        "name": "Zili Village Watchtowers",
+        "zh": "自力村碉楼群",
+        "locality": "Kaiping",
+        "localityZh": "开平",
+        "address": "广东省江门市开平市塘口镇自力村",
+        "addressEn": "Zili Village, Tangkou, Kaiping, Jiangmen, Guangdong",
+        "pinyin": "guǎng dōng shěng jiāng mén shì kāi píng shì táng kǒu zhèn zì lì cūn",
+        "lon": 112.566,
+        "lat": 22.355,
+        "category": "Heritage",
+        "visitMinutes": 120,
+        "selection": "editorPick",
+        "tip": "Look up at the balconies and rooflines of several towers, then step into one of the houses open to visitors.",
+        "source": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/dl/content/post_3545728.html",
+        "whyVisit": "Overseas Chinese families brought architectural ideas home to Kaiping. You can spot those influences in the village’s defensive towers.",
+        "selectionSource": "https://whc.unesco.org/en/list/1112"
       }
     ]
   },
   {
-    "name": "Chongqing",
+    "id": "chongqing",
     "region": "Chongqing",
+    "regionZh": "重庆",
+    "name": "Chongqing",
     "zh": "重庆",
     "lon": 106.55,
     "lat": 29.56,
     "outing": "Visit the museum in daylight and finish beside the river as the lights come on at Hongya Cave.",
+    "season": "March–April or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 240
+    },
+    "transit": "Check the level as well as the street. At Hongya Cave, the river road and the upper street are several floors apart.",
     "walk": [
       "重庆 洪崖洞 夜景 机位",
       "Where to photograph Hongya Cave at night"
@@ -538,13 +1107,6 @@
       "重庆 两江 公交 路线",
       "Local buses along the two rivers"
     ],
-    "id": "chongqing",
-    "costCny": [
-      100,
-      240
-    ],
-    "season": "March–April or October–November",
-    "transit": "Check the level as well as the street. At Hongya Cave, the river road and the upper street are several floors apart.",
     "places": [
       {
         "id": "hongya",
@@ -556,7 +1118,12 @@
         "lon": 106.5787,
         "lat": 29.5649,
         "tip": "See the stacked riverside buildings from the lower promenade at dusk. Look for sour and spicy sweet potato noodles.",
-        "source": "https://whlyw.cq.gov.cn/zjwl/yzq/jqjd_1/202203/t20220304_10463056.html"
+        "source": "https://whlyw.cq.gov.cn/zjwl/yzq/jqjd_1/202203/t20220304_10463056.html",
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "locality": "Chongqing",
+        "localityZh": "重庆",
+        "selection": "core"
       },
       {
         "id": "three",
@@ -568,7 +1135,12 @@
         "lon": 106.5477,
         "lat": 29.5641,
         "tip": "Look for old photographs of riverside towns and compare the waterline with contemporary views.",
-        "source": "https://whlyw.cq.gov.cn/hdjl_221/xzzq/202601/t20260115_15320860.html"
+        "source": "https://whlyw.cq.gov.cn/hdjl_221/xzzq/202601/t20260115_15320860.html",
+        "category": "Museums",
+        "visitMinutes": 150,
+        "locality": "Chongqing",
+        "localityZh": "重庆",
+        "selection": "core"
       },
       {
         "id": "huguang",
@@ -580,17 +1152,84 @@
         "lon": 106.5841,
         "lat": 29.5558,
         "tip": "Study the carved stages and courtyards where merchants and migrants gathered far from home.",
-        "source": "https://dfz.cq.gov.cn/zqlswh/fjms_417821/202311/t20231102_12510896.html"
+        "source": "https://dfz.cq.gov.cn/zqlswh/fjms_417821/202311/t20231102_12510896.html",
+        "category": "Heritage",
+        "visitMinutes": 75,
+        "locality": "Chongqing",
+        "localityZh": "重庆",
+        "selection": "core"
+      },
+      {
+        "id": "baodingshan",
+        "name": "Dazu Rock Carvings · Baodingshan",
+        "zh": "大足石刻宝顶山景区",
+        "locality": "Dazu",
+        "localityZh": "大足",
+        "address": "重庆市大足区宝顶镇宝顶山景区",
+        "addressEn": "Baodingshan, Baoding Town, Dazu, Chongqing",
+        "pinyin": "chóng qìng shì dà zú qū bǎo dǐng zhèn bǎo dǐng shān jǐng qū",
+        "lon": 105.793,
+        "lat": 29.749,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Study the carved scenes of family life around the Great Buddha Bend. Allow a separate day for the journey west from central Chongqing.",
+        "source": "https://www.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729064.html"
+      },
+      {
+        "id": "ciqikou",
+        "name": "Ciqikou Old Town",
+        "zh": "磁器口古镇",
+        "locality": "Chongqing",
+        "localityZh": "重庆",
+        "address": "重庆市沙坪坝区磁南街1号",
+        "addressEn": "1 Cinan Street, Shapingba, Chongqing",
+        "pinyin": "chóng qìng shì shā píng bà qū cí nán jiē 1 hào",
+        "lon": 106.45,
+        "lat": 29.581,
+        "category": "Neighborhoods",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Follow a steep side lane down toward the Jialing River and try a small bag of twisted fried dough.",
+        "source": "https://www.amap.com/place/B00170IFE4"
+      },
+      {
+        "id": "wulong-bridges",
+        "name": "Wulong Three Natural Bridges",
+        "zh": "武隆天生三桥",
+        "locality": "Wulong",
+        "localityZh": "武隆",
+        "address": "重庆市武隆区仙女山街道银杏大道游客接待中心",
+        "addressEn": "Visitor Center, Yinxing Avenue, Xiannüshan, Wulong, Chongqing",
+        "pinyin": "chóng qìng shì wǔ lóng qū xiān nǚ shān jiē dào yín xìng dà dào yóu kè jiē dài zhōng xīn",
+        "lon": 107.72,
+        "lat": 29.38,
+        "category": "Nature",
+        "visitMinutes": 210,
+        "selection": "editorPick",
+        "tip": "Start at the transfer center on Yinxing Avenue. Leave time for the shuttle and the descent into the gorge.",
+        "source": "https://www.haoliday.com/zh/explore/chongqing/p/wulong-visitor-center",
+        "whyVisit": "The path passes beneath three enormous limestone arches, giving you a sense of their scale from the canyon floor.",
+        "selectionSource": "https://whc.unesco.org/en/list/1248/"
       }
     ]
   },
   {
-    "name": "Xiamen",
+    "id": "xiamen",
     "region": "Fujian",
+    "regionZh": "福建",
+    "name": "Xiamen",
     "zh": "厦门",
     "lon": 118.09,
     "lat": 24.45,
     "outing": "Walk the botanical garden in the cool of the morning, then visit South Putuo Temple and the harbor lanes at Shapowei.",
+    "season": "March–April or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 120,
+      "max": 280
+    },
+    "transit": "Use the west gate for the botanical garden. A short bus or taxi ride south brings you to the temple and waterfront.",
     "walk": [
       "厦门 沙坡尾 老街 散步",
       "A stroll through Shapowei"
@@ -603,13 +1242,6 @@
       "厦门 环岛路 公交",
       "Public buses along the coast"
     ],
-    "id": "xiamen",
-    "costCny": [
-      120,
-      280
-    ],
-    "season": "March–April or October–November",
-    "transit": "Use the west gate for the botanical garden. A short bus or taxi ride south brings you to the temple and waterfront.",
     "places": [
       {
         "id": "nanputuo",
@@ -621,7 +1253,12 @@
         "lon": 118.0965,
         "lat": 24.445,
         "tip": "Pause by the lotus ponds before entering the halls. Look for a box of the temple’s vegetarian pastries.",
-        "source": "https://you.ctrip.com/sight/xiamen21/2344.html"
+        "source": "https://you.ctrip.com/sight/xiamen21/2344.html",
+        "category": "Sacred sites",
+        "visitMinutes": 75,
+        "locality": "Xiamen",
+        "localityZh": "厦门",
+        "selection": "core"
       },
       {
         "id": "botanic",
@@ -633,7 +1270,12 @@
         "lon": 118.092,
         "lat": 24.4537,
         "tip": "Choose a short route to the rainforest or the succulent garden. The paths climb quickly beyond the lake.",
-        "source": "https://www.xiamenbg.cn/Dp/time"
+        "source": "https://www.xiamenbg.cn/Dp/time",
+        "category": "Gardens",
+        "visitMinutes": 150,
+        "locality": "Xiamen",
+        "localityZh": "厦门",
+        "selection": "core"
       },
       {
         "id": "shapowei",
@@ -645,17 +1287,84 @@
         "lon": 118.0836,
         "lat": 24.4409,
         "tip": "Explore the studios near the old fishing harbor. Try a bowl of satay noodles with your choice of toppings.",
-        "source": "https://www.xiamenbg.cn/Dp/Detail?actionName=shopping&noticeId=1644"
+        "source": "https://www.xiamenbg.cn/Dp/Detail?actionName=shopping&noticeId=1644",
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "locality": "Xiamen",
+        "localityZh": "厦门",
+        "selection": "core"
+      },
+      {
+        "id": "sunlight",
+        "name": "Sunlight Rock · Gulangyu",
+        "zh": "日光岩",
+        "locality": "Xiamen",
+        "localityZh": "厦门",
+        "address": "厦门市思明区鼓浪屿晃岩路",
+        "addressEn": "Huangyan Road, Gulangyu, Siming, Xiamen",
+        "pinyin": "xià mén shì sī míng qū gǔ làng yǔ huǎng yán lù",
+        "lon": 118.061,
+        "lat": 24.444,
+        "category": "Views",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Take a ferry to the island and walk to the rock. From the top, pick out red roofs against the shipping channel.",
+        "source": "https://you.ctrip.com/sight/xiamen21/2345.html"
+      },
+      {
+        "id": "aoyuan",
+        "name": "Jimei Turtle Garden",
+        "zh": "集美鳌园",
+        "locality": "Xiamen",
+        "localityZh": "厦门",
+        "address": "厦门市集美区鳌园路19号",
+        "addressEn": "19 Aoyuan Road, Jimei, Xiamen",
+        "pinyin": "xià mén shì jí měi qū áo yuán lù 19 hào",
+        "lon": 118.102,
+        "lat": 24.568,
+        "category": "Heritage",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Read the granite reliefs along the approach to the memorial and learn about educator Tan Kah Kee’s ties to Southeast Asia.",
+        "source": "https://ditu.amap.com/place/B02500442P"
+      },
+      {
+        "id": "tianluokeng",
+        "name": "Tianluokeng Tulou Cluster",
+        "zh": "田螺坑土楼群",
+        "locality": "Nanjing County",
+        "localityZh": "南靖",
+        "address": "福建省漳州市南靖县书洋镇上版村田螺坑土楼群上观景台",
+        "addressEn": "Upper viewpoint, Tianluokeng, Shangban Village, Shuyang, Nanjing County, Zhangzhou, Fujian",
+        "pinyin": "fú jiàn shěng zhāng zhōu shì nán jìng xiàn shū yáng zhèn shàng bǎn cūn tián luó kēng tǔ lóu qún shàng guān jǐng tái",
+        "lon": 117.056,
+        "lat": 24.597,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "editorPick",
+        "tip": "Start at the upper lookout, then walk down to the courtyards. Ask before photographing living spaces.",
+        "source": "https://www.amap.com/place/B02540QDDR",
+        "whyVisit": "Four round earthen homes surround a square one. From above, you can see how entire households shared a fortified compound.",
+        "selectionSource": "https://whc.unesco.org/en/list/1113"
       }
     ]
   },
   {
-    "name": "Wuhan",
+    "id": "wuhan",
     "region": "Hubei",
+    "regionZh": "湖北",
+    "name": "Wuhan",
     "zh": "武汉",
     "lon": 114.31,
     "lat": 30.58,
     "outing": "Try a local noodle breakfast before climbing to Yellow Crane Tower. Spend the afternoon with the bronze bells at the museum.",
+    "season": "March–April or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 220
+    },
+    "transit": "Group the tower and museum on the Wuchang side. Allow time to cross the Yangtze to Hanyang for the terrace.",
     "walk": [
       "武汉 黄鹤楼 长江大桥 徒步",
       "A walk from the tower toward the bridge"
@@ -668,13 +1377,6 @@
       "武汉 免费博物馆 预约",
       "Booking free museum visits"
     ],
-    "id": "wuhan",
-    "costCny": [
-      90,
-      220
-    ],
-    "season": "March–April or October–November",
-    "transit": "Group the tower and museum on the Wuchang side. Allow time to cross the Yangtze to Hanyang for the terrace.",
     "places": [
       {
         "id": "crane",
@@ -686,7 +1388,12 @@
         "lon": 114.298,
         "lat": 30.5445,
         "tip": "Look out over the Yangtze and spot the double-deck bridge. Start the morning with hot dry noodles dressed in sesame paste.",
-        "source": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml"
+        "source": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml",
+        "category": "Views",
+        "visitMinutes": 90,
+        "locality": "Wuhan",
+        "localityZh": "武汉",
+        "selection": "core"
       },
       {
         "id": "hb-museum",
@@ -698,7 +1405,12 @@
         "lon": 114.3593,
         "lat": 30.5617,
         "tip": "Find the bronze bells from the tomb of Marquis Yi. Compare their shapes and imagine the space needed to play them.",
-        "source": "https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200805_2740545.shtml"
+        "source": "https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200805_2740545.shtml",
+        "category": "Museums",
+        "visitMinutes": 150,
+        "locality": "Wuhan",
+        "localityZh": "武汉",
+        "selection": "core"
       },
       {
         "id": "lute",
@@ -710,17 +1422,84 @@
         "lon": 114.2621,
         "lat": 30.5518,
         "tip": "Read the story of musician Boya and his listener Ziqi, then take a quiet walk along Moon Lake.",
-        "source": "https://hbwh.wenming.cn/zt2025/wcnrxwhdcs/whys/202509/t20250924_9034602.html"
+        "source": "https://hbwh.wenming.cn/zt2025/wcnrxwhdcs/whys/202509/t20250924_9034602.html",
+        "category": "Heritage",
+        "visitMinutes": 60,
+        "locality": "Wuhan",
+        "localityZh": "武汉",
+        "selection": "core"
+      },
+      {
+        "id": "east-lake",
+        "name": "East Lake · Tingtao",
+        "zh": "东湖听涛景区",
+        "locality": "Wuhan",
+        "localityZh": "武汉",
+        "address": "武汉市武昌区沿湖大道20号",
+        "addressEn": "20 Yanhu Avenue, Wuchang, Wuhan",
+        "pinyin": "wǔ hàn shì wǔ chāng qū yán hú dà dào 20 hào",
+        "lon": 114.373,
+        "lat": 30.562,
+        "category": "Nature",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Follow the lake paths toward the pavilion dedicated to the poet Qu Yuan. Pair this walk with the nearby provincial museum.",
+        "source": "https://www.whdonghu.gov.cn/ztzl_6323/wlzl/202601/t20260122_2716447.shtml"
+      },
+      {
+        "id": "jianghan",
+        "name": "Jianghan Road Pedestrian Street",
+        "zh": "江汉路步行街",
+        "locality": "Wuhan",
+        "localityZh": "武汉",
+        "address": "武汉市江汉路与沿江大道交叉口",
+        "addressEn": "Jianghan Road at Yanjiang Avenue, Hankou, Wuhan",
+        "pinyin": "wǔ hàn shì jiāng hàn lù yǔ yán jiāng dà dào jiāo chā kǒu",
+        "lon": 114.292,
+        "lat": 30.582,
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Start near the waterfront and look above the shop signs for stone balconies and the clock tower.",
+        "source": "https://3g.wuhan.gov.cn/zwgk/xxgk/zfgz_new/202504/t20250429_2575273.shtml"
+      },
+      {
+        "id": "wudang",
+        "name": "Wudang Mountains",
+        "zh": "武当山风景区",
+        "locality": "Danjiangkou",
+        "localityZh": "丹江口",
+        "address": "湖北省十堰市丹江口市武当路武当山风景区游客中心",
+        "addressEn": "Wudang Scenic Area Visitor Center, Wudang Road, Danjiangkou, Shiyan, Hubei",
+        "pinyin": "hú běi shěng shí yàn shì dān jiāng kǒu shì wǔ dāng lù wǔ dāng shān fēng jǐng qū yóu kè zhōng xīn",
+        "lon": 111.09,
+        "lat": 32.51,
+        "category": "Sacred sites",
+        "visitMinutes": 360,
+        "selection": "editorPick",
+        "tip": "Plan the shuttle legs at the visitor center. Allow a separate stretch of time for the stone stairways.",
+        "source": "https://ditu.amap.com/place/B02CF0136W",
+        "whyVisit": "Taoist halls and palaces fit into steep slopes and cliff ledges, making the landscape part of the architecture.",
+        "selectionSource": "https://whc.unesco.org/en/list/705"
       }
     ]
   },
   {
-    "name": "Kunming",
+    "id": "kunming",
     "region": "Yunnan",
+    "regionZh": "云南",
+    "name": "Kunming",
     "zh": "昆明",
     "lon": 102.7,
     "lat": 25.05,
     "outing": "Pair a lakeside walk with a visit to the old military academy. Look for a bowl of rice noodles near the park.",
+    "season": "March–May or November–February",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 80,
+      "max": 200
+    },
+    "transit": "Walk between Green Lake and the old academy. Set aside a separate half day to reach the provincial museum in Guandu.",
     "walk": [
       "昆明 翠湖 散步 路线",
       "A walk around Green Lake"
@@ -733,13 +1512,6 @@
       "昆明 市区 免费公园",
       "Free parks in the city"
     ],
-    "id": "kunming",
-    "costCny": [
-      80,
-      200
-    ],
-    "season": "March–May or November–February",
-    "transit": "Walk between Green Lake and the old academy. Set aside a separate half day to reach the provincial museum in Guandu.",
     "places": [
       {
         "id": "green",
@@ -751,7 +1523,12 @@
         "lon": 102.7004,
         "lat": 25.0499,
         "tip": "Walk the causeways between the ponds. In winter, listen for black-headed gulls above the water.",
-        "source": "https://ditu.amap.com/place/B0367065BF"
+        "source": "https://ditu.amap.com/place/B0367065BF",
+        "category": "Gardens",
+        "visitMinutes": 75,
+        "locality": "Kunming",
+        "localityZh": "昆明",
+        "selection": "core"
       },
       {
         "id": "yn-museum",
@@ -763,7 +1540,12 @@
         "lon": 102.756,
         "lat": 24.95,
         "tip": "Find the bronze vessels from the ancient Dian culture and look closely for animals and people on the lids.",
-        "source": "https://m.km.bendibao.com/tour/75999.shtm?src=amap"
+        "source": "https://m.km.bendibao.com/tour/75999.shtm?src=amap",
+        "category": "Museums",
+        "visitMinutes": 150,
+        "locality": "Kunming",
+        "localityZh": "昆明",
+        "selection": "core"
       },
       {
         "id": "academy",
@@ -775,17 +1557,84 @@
         "lon": 102.6961,
         "lat": 25.0499,
         "tip": "Walk around the yellow courtyard building and look at the archival photographs of early 20th-century Kunming.",
-        "source": "https://www.yunnanmilitaryacademymuseum.com/"
+        "source": "https://www.yunnanmilitaryacademymuseum.com/",
+        "category": "Museums",
+        "visitMinutes": 90,
+        "locality": "Kunming",
+        "localityZh": "昆明",
+        "selection": "core"
+      },
+      {
+        "id": "stone-forest",
+        "name": "Stone Forest",
+        "zh": "石林风景区",
+        "locality": "Shilin",
+        "localityZh": "石林",
+        "address": "昆明市石林彝族自治县石林风景区游客中心",
+        "addressEn": "Stone Forest Visitor Center, Shilin County, Kunming",
+        "pinyin": "kūn míng shì shí lín yí zú zì zhì xiàn shí lín fēng jǐng qū yóu kè zhōng xīn",
+        "lon": 103.326,
+        "lat": 24.82,
+        "category": "Nature",
+        "visitMinutes": 240,
+        "selection": "core",
+        "tip": "Walk between the limestone blades and then climb to a lookout to see the same formations spread across the valley.",
+        "source": "https://www.amap.com/place/B0FFG298BZ"
+      },
+      {
+        "id": "western-hills",
+        "name": "Western Hills · Tea Horse Flower Street",
+        "zh": "西山风景区茶马花街",
+        "locality": "Kunming",
+        "localityZh": "昆明",
+        "address": "昆明市西山区碧鸡街道茶马花街",
+        "addressEn": "Chama Flower Street, Biji, Xishan, Kunming",
+        "pinyin": "kūn míng shì xī shān qū bì jī jiē dào chá mǎ huā jiē",
+        "lon": 102.632,
+        "lat": 24.978,
+        "category": "Views",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Start at the foot of the hills and follow the visitor route toward Dragon Gate for views across Dianchi Lake.",
+        "source": "https://www.amap.com/place/B0FFGCQEOY"
+      },
+      {
+        "id": "lijiang",
+        "name": "Old Town of Lijiang",
+        "zh": "丽江古城大水车",
+        "locality": "Lijiang",
+        "localityZh": "丽江",
+        "address": "云南省丽江市古城区玉缘路玉河广场大水车",
+        "addressEn": "Waterwheels, Yuhe Square, Yuyuan Road, Gucheng, Lijiang, Yunnan",
+        "pinyin": "yún nán shěng lì jiāng shì gǔ chéng qū yù yuán lù yù hé guǎng chǎng dà shuǐ chē",
+        "lon": 100.234,
+        "lat": 26.877,
+        "category": "Neighborhoods",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Meet at the waterwheels in Yuhe Square and follow a canal into the smaller lanes. Mark your return point on a map.",
+        "source": "https://ditu.amap.com/place/B03780IGKV",
+        "whyVisit": "An intricate network of channels carries water past bridges, shopfronts and Naxi courtyard houses.",
+        "selectionSource": "https://whc.unesco.org/en/list/811"
       }
     ]
   },
   {
-    "name": "Qingdao",
+    "id": "qingdao",
     "region": "Shandong",
+    "regionZh": "山东",
+    "name": "Qingdao",
     "zh": "青岛",
     "lon": 120.33,
     "lat": 36.07,
     "outing": "Start at Zhanqiao Pier, follow the old seafront and head inland to see the historic brewery.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 110,
+      "max": 260
+    },
+    "transit": "Start near Qingdao Railway Station for the pier. Follow the coast east, then head inland to Dengzhou Road.",
     "walk": [
       "青岛 栈桥 海滨 步行",
       "A waterfront walk from Zhanqiao"
@@ -798,13 +1647,6 @@
       "青岛 海边 公交 路线",
       "Local buses to the shore"
     ],
-    "id": "qingdao",
-    "costCny": [
-      110,
-      260
-    ],
-    "season": "May–June or September",
-    "transit": "Start near Qingdao Railway Station for the pier. Follow the coast east, then head inland to Dengzhou Road.",
     "places": [
       {
         "id": "beer",
@@ -816,7 +1658,12 @@
         "lon": 120.3421,
         "lat": 36.0774,
         "tip": "Compare vintage labels and bottling equipment in the old brewery buildings. Look for the pier pavilion on the label.",
-        "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518467.shtml"
+        "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518467.shtml",
+        "category": "Museums",
+        "visitMinutes": 100,
+        "locality": "Qingdao",
+        "localityZh": "青岛",
+        "selection": "core"
       },
       {
         "id": "pier",
@@ -828,7 +1675,12 @@
         "lon": 120.3128,
         "lat": 36.0612,
         "tip": "Walk toward the octagonal pavilion when the pier is open. Turn back for a view of the old waterfront.",
-        "source": "https://www.inqingdao.com/zh/explore/attractions/zhanqiao-pier"
+        "source": "https://www.inqingdao.com/zh/explore/attractions/zhanqiao-pier",
+        "category": "Views",
+        "visitMinutes": 45,
+        "locality": "Qingdao",
+        "localityZh": "青岛",
+        "selection": "core"
       },
       {
         "id": "luxun",
@@ -840,17 +1692,84 @@
         "lon": 120.3243,
         "lat": 36.0525,
         "tip": "Follow the coastal path between pine trees and red rocks. Try clam dumplings at a nearby restaurant.",
-        "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520363.shtml"
+        "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520363.shtml",
+        "category": "Gardens",
+        "visitMinutes": 60,
+        "locality": "Qingdao",
+        "localityZh": "青岛",
+        "selection": "core"
+      },
+      {
+        "id": "badaguan",
+        "name": "Badaguan · Huashi Villa",
+        "zh": "八大关花石楼",
+        "locality": "Qingdao",
+        "localityZh": "青岛",
+        "address": "青岛市市南区黄海路18号",
+        "addressEn": "18 Huanghai Road, Shinan, Qingdao",
+        "pinyin": "qīng dǎo shì shì nán qū huáng hǎi lù 18 hào",
+        "lon": 120.351,
+        "lat": 36.051,
+        "category": "Heritage",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Start at the stone villa beside the sea and wander the tree-lined streets. Compare roof shapes and window details on neighboring houses.",
+        "source": "https://ditu.amap.com/place/B0214024B3"
+      },
+      {
+        "id": "laoshan",
+        "name": "Mount Lao · Dahedong visitor center",
+        "zh": "崂山风景区大河东游客服务中心",
+        "locality": "Qingdao",
+        "localityZh": "青岛",
+        "address": "青岛市崂山区大河东崂山风景区游客服务中心",
+        "addressEn": "Dahedong Visitor Center, Laoshan, Qingdao",
+        "pinyin": "qīng dǎo shì láo shān qū dà hé dōng láo shān fēng jǐng qū yóu kè fú wù zhōng xīn",
+        "lon": 120.563,
+        "lat": 36.128,
+        "category": "Nature",
+        "visitMinutes": 300,
+        "selection": "core",
+        "tip": "Ask about the coastal route toward Taiqing Palace. Look for the stretch where the granite slopes meet the sea.",
+        "source": "https://www.inqingdao.com/zh/explore/attractions/laoshan-dahedong-visitor-service-center"
+      },
+      {
+        "id": "taishan",
+        "name": "Mount Tai",
+        "zh": "泰山红门",
+        "locality": "Tai’an",
+        "localityZh": "泰安",
+        "address": "山东省泰安市泰山区红门路泰山红门游客中心",
+        "addressEn": "Hongmen Visitor Center, Hongmen Road, Taishan, Tai’an, Shandong",
+        "pinyin": "shān dōng shěng tài ān shì tài shān qū hóng mén lù tài shān hóng mén yóu kè zhōng xīn",
+        "lon": 117.12,
+        "lat": 36.21,
+        "category": "Heritage",
+        "visitMinutes": 420,
+        "selection": "editorPick",
+        "tip": "Begin at the Red Gate and set aside a full day for the traditional stair route. Stop to read the cliff inscriptions.",
+        "source": "https://tsgw.taian.gov.cn/art/2026/7/7/art_335172_10324145.html",
+        "whyVisit": "The ascent follows a ceremonial path associated with imperial rituals and centuries of pilgrimage.",
+        "selectionSource": "https://whc.unesco.org/en/list/437/"
       }
     ]
   },
   {
-    "name": "Harbin",
+    "id": "harbin",
     "region": "Heilongjiang",
+    "regionZh": "黑龙江",
+    "name": "Harbin",
     "zh": "哈尔滨",
     "lon": 126.62,
     "lat": 45.77,
     "outing": "Walk from Saint Sophia Cathedral to Central Street. Pick up fresh bread on the way to the Songhua River.",
+    "season": "January for ice sculptures or June for long walks",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 120,
+      "max": 300
+    },
+    "transit": "Follow Central Street toward the river on foot. In winter plan short outdoor sections with warm breaks in between.",
     "walk": [
       "哈尔滨 中央大街 建筑 漫步",
       "Architecture along Central Street"
@@ -863,13 +1782,6 @@
       "哈尔滨 冰灯 平价 攻略",
       "Seeing ice lanterns on a budget"
     ],
-    "id": "harbin",
-    "costCny": [
-      120,
-      300
-    ],
-    "season": "January for ice sculptures or June for long walks",
-    "transit": "Follow Central Street toward the river on foot. In winter plan short outdoor sections with warm breaks in between.",
     "places": [
       {
         "id": "sophia",
@@ -881,7 +1793,12 @@
         "lon": 126.626,
         "lat": 45.768,
         "tip": "Step back into the square to see the green domes against the brickwork. Look for a bakery selling round rye bread.",
-        "source": "https://visitharbin.ru/zh/places/saint-sophia-cathedral"
+        "source": "https://visitharbin.ru/zh/places/saint-sophia-cathedral",
+        "category": "Heritage",
+        "visitMinutes": 60,
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "selection": "core"
       },
       {
         "id": "flood",
@@ -893,7 +1810,12 @@
         "lon": 126.6157,
         "lat": 45.7797,
         "tip": "Stand beside the monument at the river end of Central Street, then follow the bank of the Songhua west.",
-        "source": "https://www.amap.com/place/B01C30I9EP"
+        "source": "https://www.amap.com/place/B01C30I9EP",
+        "category": "Heritage",
+        "visitMinutes": 40,
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "selection": "core"
       },
       {
         "id": "zhaolin",
@@ -905,17 +1827,84 @@
         "lon": 126.6246,
         "lat": 45.7756,
         "tip": "Walk the paths around the pond. In winter, check the park’s ice lantern schedule before planning an evening visit.",
-        "source": "https://www.amap.com/place/B01C302ABE"
+        "source": "https://www.amap.com/place/B01C302ABE",
+        "category": "Gardens",
+        "visitMinutes": 75,
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "selection": "core"
+      },
+      {
+        "id": "sun-island",
+        "name": "Sun Island Scenic Area",
+        "zh": "太阳岛风景区",
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "address": "哈尔滨市松北区太阳大道1号",
+        "addressEn": "1 Taiyang Avenue, Songbei, Harbin",
+        "pinyin": "hā ěr bīn shì sōng běi qū tài yáng dà dào 1 hào",
+        "lon": 126.595,
+        "lat": 45.792,
+        "category": "Gardens",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Follow the paths between ponds and birches. In winter check whether the snow sculpture exhibition is running.",
+        "source": "https://visitharbin.ru/zh/places/sun-island"
+      },
+      {
+        "id": "tiger-park",
+        "name": "Siberian Tiger Park",
+        "zh": "东北虎林园",
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "address": "哈尔滨市松北区松北街88号",
+        "addressEn": "88 Songbei Street, Songbei, Harbin",
+        "pinyin": "hā ěr bīn shì sōng běi qū sōng běi jiē 88 hào",
+        "lon": 126.591,
+        "lat": 45.82,
+        "category": "Wildlife",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Use the park’s viewing route to observe coat patterns and compare individual tigers’ stripes.",
+        "source": "https://visitharbin.ru/zh/places/siberian-tiger-park"
+      },
+      {
+        "id": "ice-world",
+        "name": "Harbin Ice and Snow World",
+        "zh": "哈尔滨冰雪大世界",
+        "locality": "Harbin",
+        "localityZh": "哈尔滨",
+        "address": "黑龙江省哈尔滨市松北区松北大道与冰景路交叉口西南侧",
+        "addressEn": "Southwest of Songbei Avenue and Bingjing Road, Songbei, Harbin, Heilongjiang",
+        "pinyin": "hēi lóng jiāng shěng hā ěr bīn shì sōng běi qū sōng běi dà dào yǔ bīng jǐng lù jiāo chā kǒu xī nán cè",
+        "lon": 126.55,
+        "lat": 45.77,
+        "category": "Art",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Check the outdoor park’s winter opening dates. Arrive before dusk to see the ice by daylight and under colored lights.",
+        "source": "https://heb.bendibao.com/tour/202012/53114.shtm",
+        "whyVisit": "Builders turn blocks cut from the frozen Songhua River into a temporary city of illuminated ice.",
+        "selectionSource": "https://english.news.cn/20261211/eebc2fa86b974f3fb8cecfe1af2b49f9/c.html"
       }
     ]
   },
   {
-    "name": "Lanzhou",
+    "id": "lanzhou",
     "region": "Gansu",
+    "regionZh": "甘肃",
+    "name": "Lanzhou",
     "zh": "兰州",
     "lon": 103.82,
     "lat": 36.06,
     "outing": "Start your day with hand-pulled beef noodles. Follow the Yellow River from the iron bridge toward the waterwheels.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 80,
+      "max": 190
+    },
+    "transit": "Start near Xizhanshizi station for the museum. Take a bus east to the south bank, then follow the river path.",
     "walk": [
       "兰州 黄河 中山桥 散步",
       "A river walk from Zhongshan Bridge"
@@ -928,13 +1917,6 @@
       "兰州 黄河风情线 公交",
       "Bus routes along the Yellow River"
     ],
-    "id": "lanzhou",
-    "costCny": [
-      80,
-      190
-    ],
-    "season": "May–June or September",
-    "transit": "Start near Xizhanshizi station for the museum. Take a bus east to the south bank, then follow the river path.",
     "places": [
       {
         "id": "gs-museum",
@@ -946,7 +1928,12 @@
         "lon": 103.7742,
         "lat": 36.0707,
         "tip": "Compare painted pottery patterns and look for the bronze galloping horse in the Silk Road collection.",
-        "source": "https://ditu.amap.com/place/B03A30AKRC"
+        "source": "https://ditu.amap.com/place/B03A30AKRC",
+        "category": "Museums",
+        "visitMinutes": 150,
+        "locality": "Lanzhou",
+        "localityZh": "兰州",
+        "selection": "core"
       },
       {
         "id": "zhongshan",
@@ -958,7 +1945,12 @@
         "lon": 103.8145,
         "lat": 36.0665,
         "tip": "Order beef noodles for breakfast and choose your noodle width. Walk to the bridge to watch the Yellow River below.",
-        "source": "https://www.amap.com/place/B03A30WY2W"
+        "source": "https://www.amap.com/place/B03A30WY2W",
+        "category": "Views",
+        "visitMinutes": 45,
+        "locality": "Lanzhou",
+        "localityZh": "兰州",
+        "selection": "core"
       },
       {
         "id": "wheel",
@@ -970,7 +1962,2554 @@
         "lon": 103.8396,
         "lat": 36.0654,
         "tip": "Trace the path of a bucket around a large wooden wheel to see how river water can reach a raised channel.",
-        "source": "https://www.amap.com/place/B03A30AQJT"
+        "source": "https://www.amap.com/place/B03A30AQJT",
+        "category": "Heritage",
+        "visitMinutes": 60,
+        "locality": "Lanzhou",
+        "localityZh": "兰州",
+        "selection": "core"
+      },
+      {
+        "id": "white-pagoda",
+        "name": "White Pagoda Mountain Park",
+        "zh": "白塔山公园",
+        "locality": "Lanzhou",
+        "localityZh": "兰州",
+        "address": "兰州市城关区北滨河中路白塔山1号",
+        "addressEn": "1 Baitashan, North Binhe Middle Road, Chengguan, Lanzhou",
+        "pinyin": "lán zhōu shì chéng guān qū běi bīn hé zhōng lù bái tǎ shān 1 hào",
+        "lon": 103.814,
+        "lat": 36.071,
+        "category": "Views",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Cross the iron bridge and climb above the north bank. Look back along the bends in the Yellow River.",
+        "source": "https://www.amap.com/place/B03A3093D2"
+      },
+      {
+        "id": "river-mother",
+        "name": "Yellow River Mother Sculpture",
+        "zh": "黄河母亲雕塑",
+        "locality": "Lanzhou",
+        "localityZh": "兰州",
+        "address": "兰州市七里河区南滨河中路小西湖公园北侧",
+        "addressEn": "North of Xiaoxihu Park, South Binhe Middle Road, Qilihe, Lanzhou",
+        "pinyin": "lán zhōu shì qī lǐ hé qū nán bīn hé zhōng lù xiǎo xī hú gōng yuán běi cè",
+        "lon": 103.795,
+        "lat": 36.071,
+        "category": "Art",
+        "visitMinutes": 30,
+        "selection": "core",
+        "tip": "Walk around the stone figures to see how the sculptor set the child against the curve of the riverbank.",
+        "source": "https://zouzou.app/en/cities/lanzhou/yellow-river-mother"
+      },
+      {
+        "id": "mogao",
+        "name": "Mogao Caves",
+        "zh": "莫高窟",
+        "locality": "Dunhuang",
+        "localityZh": "敦煌",
+        "address": "甘肃省敦煌市阳关东路8899号莫高窟数字展示中心",
+        "addressEn": "Mogao Digital Exhibition Center, 8899 Yangguan East Road, Dunhuang, Gansu",
+        "pinyin": "gān sù shěng dūn huáng shì yáng guān dōng lù 8899 hào mò gāo kū shù zì zhǎn shì zhōng xīn",
+        "lon": 94.793,
+        "lat": 40.116,
+        "category": "Art",
+        "visitMinutes": 240,
+        "selection": "editorPick",
+        "tip": "Plan a separate stay in Dunhuang. Check your ticket time and start at the digital exhibition center for the transfer to the caves.",
+        "source": "https://dhafund.cn/cms/whhy/352.html",
+        "whyVisit": "The painted caves tell stories of Buddhist worship and travel along the Silk Roads across a thousand years.",
+        "selectionSource": "https://whc.unesco.org/en/list/440"
+      }
+    ]
+  },
+  {
+    "id": "huangshan",
+    "region": "Anhui",
+    "regionZh": "安徽",
+    "name": "Huangshan",
+    "zh": "黄山",
+    "lon": 118.32,
+    "lat": 29.71,
+    "outing": "Begin at the foot of Huangshan. After a mountain day, slow down in the whitewashed villages of Huizhou and follow the water channels past family halls.",
+    "season": "April–May or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 150,
+      "max": 350
+    },
+    "transit": "Use Tunxi for the old street, Tangkou for the mountain shuttles and Yi County for the villages. Allow separate days.",
+    "walk": [
+      "黄山 汤口 登山路线",
+      "Mountain walks from Tangkou"
+    ],
+    "eat": [
+      "黄山 徽菜 毛豆腐",
+      "Huizhou dishes and fermented tofu"
+    ],
+    "budget": [
+      "黄山 宏村 西递 班车",
+      "Buses between the old villages"
+    ],
+    "places": [
+      {
+        "id": "yellow-mountain",
+        "name": "Mount Huangshan · South transfer center",
+        "zh": "黄山风景区南大门集散中心",
+        "locality": "Huangshan",
+        "localityZh": "黄山",
+        "address": "黄山市黄山区汤口镇新国线黄山风景区汽车站",
+        "addressEn": "Scenic bus station, Tangkou, Huangshan",
+        "pinyin": "huáng shān shì huáng shān qū tāng kǒu zhèn xīn guó xiàn huáng shān fēng jǐng qū qì chē zhàn",
+        "lon": 118.17,
+        "lat": 30.069,
+        "category": "Nature",
+        "visitMinutes": 420,
+        "selection": "core",
+        "tip": "Take a park bus toward the cableways. On the ridge, look for pines rooted in narrow cracks between granite slabs.",
+        "source": "https://www.xuancheng.gov.cn/Content/show/1219213.html"
+      },
+      {
+        "id": "hongcun",
+        "name": "Hongcun Village",
+        "zh": "宏村景区",
+        "locality": "Huangshan",
+        "localityZh": "黄山",
+        "address": "黄山市黟县宏村镇宏村",
+        "addressEn": "Hongcun, Yi County, Huangshan",
+        "pinyin": "huáng shān shì yī xiàn hóng cūn zhèn hóng cūn",
+        "lon": 117.987,
+        "lat": 30.002,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Start at South Lake and follow the narrow water channels toward Moon Pond. Notice how the walls frame each reflection.",
+        "source": "https://you.ctrip.com/sight/yicounty528/140895.html"
+      },
+      {
+        "id": "xidi",
+        "name": "Xidi Village",
+        "zh": "西递景区",
+        "locality": "Huangshan",
+        "localityZh": "黄山",
+        "address": "黄山市黟县西递镇西递村",
+        "addressEn": "Xidi, Yi County, Huangshan",
+        "pinyin": "huáng shān shì yī xiàn xī dì zhèn xī dì cūn",
+        "lon": 117.995,
+        "lat": 29.904,
+        "category": "Heritage",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Walk from the stone arch into the alleys. Compare the elaborate door lintels with the plain white exterior walls.",
+        "source": "https://you.ctrip.com/sight/yicounty528/18052.html"
+      },
+      {
+        "id": "tunxi",
+        "name": "Tunxi Old Street",
+        "zh": "屯溪老街",
+        "locality": "Huangshan",
+        "localityZh": "黄山",
+        "address": "黄山市屯溪区屯溪老街",
+        "addressEn": "Tunxi Old Street, Tunxi, Huangshan",
+        "pinyin": "huáng shān shì tún xī qū tún xī lǎo jiē",
+        "lon": 118.306,
+        "lat": 29.71,
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Browse brushes, ink sticks and tea shops. Try a small flaky Huangshan sesame pastry while it is warm.",
+        "source": "https://www.amap.com/place/B0FFFTTA22"
+      },
+      {
+        "id": "tangmo",
+        "name": "Tangmo Village",
+        "zh": "唐模景区",
+        "locality": "Huangshan",
+        "localityZh": "黄山",
+        "address": "黄山市徽州区潜口镇唐模村潜唐路1号",
+        "addressEn": "1 Qiantang Road, Tangmo, Qiankou, Huangshan",
+        "pinyin": "huáng shān shì huī zhōu qū qián kǒu zhèn táng mó cūn qián táng lù 1 hào",
+        "lon": 118.37,
+        "lat": 29.862,
+        "category": "Heritage",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Follow the stream beneath the covered walkway and look for mirrored rooflines in the garden ponds.",
+        "source": "https://www.amap.com/place/B022F0073T"
+      }
+    ]
+  },
+  {
+    "id": "guiyang",
+    "region": "Guizhou",
+    "regionZh": "贵州",
+    "name": "Guiyang",
+    "zh": "贵阳",
+    "lon": 106.71,
+    "lat": 26.58,
+    "outing": "Start beside the Nanming River, then compare the timber pavilion with the stone houses in Qingyan. Try a bowl of sour soup on the way back.",
+    "season": "April–June or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 80,
+      "max": 210
+    },
+    "transit": "Keep Jiaxiu Pavilion and the downtown lanes together. Plan a separate trip south for Qingyan and Flower Stream Park.",
+    "walk": [
+      "贵阳 甲秀楼 南明河 夜景",
+      "An evening walk along the Nanming River"
+    ],
+    "eat": [
+      "贵阳 酸汤鱼 丝娃娃",
+      "Sour soup fish and vegetable wraps"
+    ],
+    "budget": [
+      "贵阳 青岩古镇 公交",
+      "Buses to Qingyan"
+    ],
+    "places": [
+      {
+        "id": "jiaxiu",
+        "name": "Jiaxiu Pavilion",
+        "zh": "甲秀楼",
+        "locality": "Guiyang",
+        "localityZh": "贵阳",
+        "address": "贵阳市南明区翠微巷8号",
+        "addressEn": "8 Cuiwei Lane, Nanming, Guiyang",
+        "pinyin": "guì yáng shì nán míng qū cuì wēi xiàng 8 hào",
+        "lon": 106.711,
+        "lat": 26.572,
+        "category": "Heritage",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Walk across Fuyu Bridge and look back at the pavilion from the opposite bank as the lights come on.",
+        "source": "https://www.amap.com/place/B035301NFU"
+      },
+      {
+        "id": "qianling",
+        "name": "Qianling Mountain Park",
+        "zh": "黔灵山公园",
+        "locality": "Guiyang",
+        "localityZh": "贵阳",
+        "address": "贵阳市云岩区枣山路187号",
+        "addressEn": "187 Zaoshan Road, Yunyan, Guiyang",
+        "pinyin": "guì yáng shì yún yán qū zǎo shān lù 187 hào",
+        "lon": 106.684,
+        "lat": 26.597,
+        "category": "Nature",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Walk uphill toward Hongfu Temple, then follow the lakeside path for a quieter finish.",
+        "source": "https://www.amap.com/place/B03530P3K2"
+      },
+      {
+        "id": "qingyan",
+        "name": "Qingyan Ancient Town",
+        "zh": "青岩古镇",
+        "locality": "Guiyang",
+        "localityZh": "贵阳",
+        "address": "贵阳市花溪区青岩镇青岩古镇",
+        "addressEn": "Qingyan Town, Huaxi, Guiyang",
+        "pinyin": "guì yáng shì huā xī qū qīng yán zhèn qīng yán gǔ zhèn",
+        "lon": 106.684,
+        "lat": 26.331,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Look for the worn paving stones of Back Street and share a portion of the town’s braised pork trotters.",
+        "source": "https://ditu.amap.com/place/B035300ESE"
+      },
+      {
+        "id": "guizhou-museum",
+        "name": "Guizhou Provincial Museum",
+        "zh": "贵州省博物馆",
+        "locality": "Guiyang",
+        "localityZh": "贵阳",
+        "address": "贵阳市观山湖区林城东路107号",
+        "addressEn": "107 Lincheng East Road, Guanshanhu, Guiyang",
+        "pinyin": "guì yáng shì guān shān hú qū lín chéng dōng lù 107 hào",
+        "lon": 106.642,
+        "lat": 26.647,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Compare the patterns on embroidered jackets with the shapes of silver ornaments. Check the labels for the communities that made them.",
+        "source": "https://gzmuseum.com/zxyg/202502/965.html"
+      },
+      {
+        "id": "huaxi",
+        "name": "Flower Stream Park",
+        "zh": "花溪公园",
+        "locality": "Guiyang",
+        "localityZh": "贵阳",
+        "address": "贵阳市花溪区花溪大道南段3108号",
+        "addressEn": "3108 South Huaxi Avenue, Huaxi, Guiyang",
+        "pinyin": "guì yáng shì huā xī qū huā xī dà dào nán duàn 3108 hào",
+        "lon": 106.666,
+        "lat": 26.43,
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Trace the water channels between small islands and look for reflections from the low bridges.",
+        "source": "https://www.amap.com/place/B035300A51"
+      },
+      {
+        "id": "fanjingshan",
+        "name": "Mount Fanjing",
+        "zh": "梵净山东门",
+        "locality": "Jiangkou",
+        "localityZh": "江口",
+        "address": "贵州省铜仁市江口县黑湾河梵净山景区东门",
+        "addressEn": "East Gate, Heiwanhe, Jiangkou County, Tongren, Guizhou",
+        "pinyin": "guì zhōu shěng tóng rén shì jiāng kǒu xiàn hēi wān hé fàn jìng shān jǐng qū dōng mén",
+        "lon": 108.77,
+        "lat": 27.87,
+        "category": "Nature",
+        "visitMinutes": 360,
+        "selection": "editorPick",
+        "tip": "Book for the Jiangkou side if you plan to start here. Check whether summit access is open before climbing.",
+        "source": "https://www.amap.com/place/B0FFKFH5Y2",
+        "whyVisit": "Mountain forests shelter species found nowhere else, including the Guizhou snub-nosed monkey.",
+        "selectionSource": "https://whc.unesco.org/en/list/1559"
+      }
+    ]
+  },
+  {
+    "id": "sanya",
+    "region": "Hainan",
+    "regionZh": "海南",
+    "name": "Sanya",
+    "zh": "三亚",
+    "lon": 109.51,
+    "lat": 18.25,
+    "outing": "Look across the harbor from Luhuitou before picking a stretch of coast. Leave a full day for the island crossing or the trails above Yalong Bay.",
+    "season": "November–March",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 170,
+      "max": 410
+    },
+    "transit": "Group Nanshan and Tianya Haijiao on the western coast. Yalong and Haitang bays lie east of downtown.",
+    "walk": [
+      "三亚 亚龙湾 雨林 徒步",
+      "Rainforest trails above Yalong Bay"
+    ],
+    "eat": [
+      "三亚 椰子鸡 清补凉",
+      "Coconut chicken and chilled coconut dessert"
+    ],
+    "budget": [
+      "三亚 海湾 公交 路线",
+      "Local buses between bays"
+    ],
+    "places": [
+      {
+        "id": "yalong",
+        "name": "Yalong Bay Tropical Paradise Forest Park",
+        "zh": "亚龙湾热带天堂森林公园",
+        "locality": "Sanya",
+        "localityZh": "三亚",
+        "address": "三亚市吉阳区亚龙湾热带天堂森林公园",
+        "addressEn": "Yalong Bay, Jiyang, Sanya",
+        "pinyin": "sān yà shì jí yáng qū yà lóng wān rè dài tiān táng sēn lín gōng yuán",
+        "lon": 109.636,
+        "lat": 18.255,
+        "category": "Nature",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Follow the shaded forest paths and pause where the tree canopy opens onto the arc of Yalong Bay.",
+        "source": "https://www.visitsanya.com/zh/destination/%E4%BA%9A%E9%BE%99%E6%B9%BE%E7%83%AD%E5%B8%A6%E5%A4%A9%E5%A0%82%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD"
+      },
+      {
+        "id": "nanshan",
+        "name": "Nanshan Cultural Tourism Zone",
+        "zh": "南山文化旅游区",
+        "locality": "Sanya",
+        "localityZh": "三亚",
+        "address": "三亚市崖州区南山村",
+        "addressEn": "Nanshan Village, Yazhou, Sanya",
+        "pinyin": "sān yà shì yá zhōu qū nán shān cūn",
+        "lon": 109.208,
+        "lat": 18.298,
+        "category": "Sacred sites",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Walk the approach to the offshore Guanyin statue, then leave time for the quieter temple courtyards.",
+        "source": "https://ditu.amap.com/place/B03830047D"
+      },
+      {
+        "id": "luhuitou",
+        "name": "Luhuitou Park",
+        "zh": "鹿回头风景区",
+        "locality": "Sanya",
+        "localityZh": "三亚",
+        "address": "三亚市吉阳区鹿岭路",
+        "addressEn": "Luling Road, Jiyang, Sanya",
+        "pinyin": "sān yà shì jí yáng qū lù lǐng lù",
+        "lon": 109.494,
+        "lat": 18.227,
+        "category": "Views",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Read the deer legend at the hilltop statue. Pick out the fishing boats and both sides of the harbor below.",
+        "source": "https://www.visitsanya.com/zh/destination/%E9%B9%BF%E5%9B%9E%E5%A4%B4%E9%A3%8E%E6%99%AF%E5%8C%BA?language=chinese_simplified"
+      },
+      {
+        "id": "tianya",
+        "name": "Tianya Haijiao",
+        "zh": "天涯海角游览区",
+        "locality": "Sanya",
+        "localityZh": "三亚",
+        "address": "三亚市天涯区天涯海角游览区",
+        "addressEn": "Tianya Haijiao, Tianya District, Sanya",
+        "pinyin": "sān yà shì tiān yá qū tiān yá hǎi jiǎo yóu lǎn qū",
+        "lon": 109.344,
+        "lat": 18.293,
+        "category": "Nature",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for calligraphy cut into the coastal boulders. Ask a friend how they would translate the phrase meaning the ends of the earth.",
+        "source": "https://www.visitsanya.com/zh/destination/%E5%A4%A9%E6%B6%AF%E6%B5%B7%E8%A7%92"
+      },
+      {
+        "id": "wuzhizhou",
+        "name": "Wuzhizhou Island · Ferry pier",
+        "zh": "蜈支洲岛码头",
+        "locality": "Sanya",
+        "localityZh": "三亚",
+        "address": "三亚市海棠区后海村蜈支洲岛码头",
+        "addressEn": "Wuzhizhou ferry pier, Houhai Village, Haitang, Sanya",
+        "pinyin": "sān yà shì hǎi táng qū hòu hǎi cūn wú zhī zhōu dǎo mǎ tóu",
+        "lon": 109.724,
+        "lat": 18.27,
+        "category": "Nature",
+        "visitMinutes": 300,
+        "selection": "core",
+        "tip": "Start at the mainland pier and walk the island coast after the crossing. Check the return sailing time at the terminal.",
+        "source": "https://www.amap.com/place/B03830NBOA"
+      }
+    ]
+  },
+  {
+    "id": "chengde",
+    "region": "Hebei",
+    "regionZh": "河北",
+    "name": "Chengde",
+    "zh": "承德",
+    "lon": 117.94,
+    "lat": 40.98,
+    "outing": "Walk from palace halls to grassy open spaces at the Mountain Resort. Compare the temple roofs on the hillside with the museum’s models.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 260
+    },
+    "transit": "The resort covers a large area. Start at Lizheng Gate and give the temples north of the grounds their own half day.",
+    "walk": [
+      "承德 避暑山庄 步行 路线",
+      "Walking through the Mountain Resort"
+    ],
+    "eat": [
+      "承德 荞面饸饹 本地小吃",
+      "Local buckwheat noodles"
+    ],
+    "budget": [
+      "承德 外八庙 公交",
+      "Buses to the outlying temples"
+    ],
+    "places": [
+      {
+        "id": "mountain-resort",
+        "name": "Chengde Mountain Resort · Lizheng Gate",
+        "zh": "避暑山庄丽正门",
+        "locality": "Chengde",
+        "localityZh": "承德",
+        "address": "承德市双桥区丽正门大街",
+        "addressEn": "Lizhengmen Street, Shuangqiao, Chengde",
+        "pinyin": "chéng dé shì shuāng qiáo qū lì zhèng mén dà jiē",
+        "lon": 117.934,
+        "lat": 40.989,
+        "category": "Heritage",
+        "visitMinutes": 240,
+        "selection": "core",
+        "tip": "Walk from the timber halls to the lake islands to see how the Qing court combined northern grassland and southern garden scenery.",
+        "source": "https://ditu.amap.com/place/B013A007VK"
+      },
+      {
+        "id": "puning",
+        "name": "Puning Temple",
+        "zh": "普宁寺",
+        "locality": "Chengde",
+        "localityZh": "承德",
+        "address": "承德市双桥区普宁路1号",
+        "addressEn": "1 Puning Road, Shuangqiao, Chengde",
+        "pinyin": "chéng dé shì shuāng qiáo qū pǔ níng lù 1 hào",
+        "lon": 117.945,
+        "lat": 41.022,
+        "category": "Sacred sites",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Look up at the large wooden Guanyin figure and then compare the front halls with the terraces behind them.",
+        "source": "https://ditu.amap.com/place/B013A009N7"
+      },
+      {
+        "id": "putuo",
+        "name": "Putuo Zongcheng Temple",
+        "zh": "普陀宗乘之庙",
+        "locality": "Chengde",
+        "localityZh": "承德",
+        "address": "承德市双桥区狮子沟北侧北环路",
+        "addressEn": "North Ring Road, north of Shizigou, Shuangqiao, Chengde",
+        "pinyin": "chéng dé shì shuāng qiáo qū shī zi gōu běi cè běi huán lù",
+        "lon": 117.929,
+        "lat": 41.019,
+        "category": "Sacred sites",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Follow the terraces toward the red central building and compare the shapes of the windows at each level.",
+        "source": "https://s.visitbeijing.com.cn/attraction/119743"
+      },
+      {
+        "id": "chengde-museum",
+        "name": "Chengde Museum",
+        "zh": "承德博物馆",
+        "locality": "Chengde",
+        "localityZh": "承德",
+        "address": "承德市双桥区普宁路与环城北路交叉口东北侧",
+        "addressEn": "Northeast corner of Puning Road and North Ring Road, Chengde",
+        "pinyin": "chéng dé shì shuāng qiáo qū pǔ níng lù yǔ huán chéng běi lù jiāo chā kǒu dōng běi cè",
+        "lon": 117.944,
+        "lat": 41.016,
+        "category": "Museums",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Use the exhibits on the summer residence to match the names of the outlying temples with their locations.",
+        "source": "https://www.chengde.gov.cn/art/2019/11/13/art_362_154518.html"
+      },
+      {
+        "id": "hammer",
+        "name": "Sledgehammer Peak",
+        "zh": "磬锤峰景区",
+        "locality": "Chengde",
+        "localityZh": "承德",
+        "address": "承德市双桥区普乐路磬锤峰国家森林公园",
+        "addressEn": "Qingchuifeng National Forest Park, Pule Road, Shuangqiao, Chengde",
+        "pinyin": "chéng dé shì shuāng qiáo qū pǔ lè lù qìng chuí fēng guó jiā sēn lín gōng yuán",
+        "lon": 117.972,
+        "lat": 41.005,
+        "category": "Nature",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Compare the balancing rock’s silhouette from the foothills and from higher on the trail.",
+        "source": "https://www.amap.com/place/B013A017GU"
+      },
+      {
+        "id": "qing-tombs",
+        "name": "Eastern Qing Tombs",
+        "zh": "清东陵",
+        "locality": "Zunhua",
+        "localityZh": "遵化",
+        "address": "河北省唐山市遵化市清东陵游客服务中心",
+        "addressEn": "Eastern Qing Tombs Visitor Center, Zunhua, Tangshan, Hebei",
+        "pinyin": "hé běi shěng táng shān shì zūn huà shì qīng dōng líng yóu kè fú wù zhōng xīn",
+        "lon": 117.65,
+        "lat": 40.17,
+        "category": "Heritage",
+        "visitMinutes": 240,
+        "selection": "editorPick",
+        "tip": "Use the visitor center map to pick a procession route and one tomb complex before boarding a shuttle.",
+        "source": "https://www.amap.com/place/B0FFG1BU3M",
+        "whyVisit": "Avenues of stone figures lead toward imperial burial grounds set against the mountains, a lesson in how Qing rulers planned ceremonial landscapes.",
+        "selectionSource": "https://whc.unesco.org/en/list/1004/"
+      }
+    ]
+  },
+  {
+    "id": "luoyang",
+    "region": "Henan",
+    "regionZh": "河南",
+    "name": "Luoyang",
+    "zh": "洛阳",
+    "lon": 112.45,
+    "lat": 34.62,
+    "outing": "Trace the folds of carved robes at Longmen, then look for the same shapes in glazed figures at the museum. Leave the old town for dusk.",
+    "season": "April for peonies or October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 250
+    },
+    "transit": "The grottoes are south of the city and White Horse Temple is to the east. Group the old town and Yingtian Gate together.",
+    "walk": [
+      "洛阳 龙门石窟 游览路线",
+      "Walking the two banks at Longmen"
+    ],
+    "eat": [
+      "洛阳 水席 牛肉汤",
+      "Water banquet dishes and beef soup"
+    ],
+    "budget": [
+      "洛阳 龙门石窟 公交",
+      "Reaching the grottoes by bus"
+    ],
+    "places": [
+      {
+        "id": "longmen",
+        "name": "Longmen Grottoes",
+        "zh": "龙门石窟",
+        "locality": "Luoyang",
+        "localityZh": "洛阳",
+        "address": "洛阳市洛龙区龙门中街13号",
+        "addressEn": "13 Longmen Middle Street, Luolong, Luoyang",
+        "pinyin": "luò yáng shì luò lóng qū lóng mén zhōng jiē 13 hào",
+        "lon": 112.478,
+        "lat": 34.557,
+        "category": "Heritage",
+        "visitMinutes": 210,
+        "selection": "core",
+        "tip": "Follow the west bank to Fengxian Temple. Look back across the Yi River for the scale of the carvings against the cliffs.",
+        "source": "https://you.ctrip.com/sight/luoyang198/8865.html"
+      },
+      {
+        "id": "white-horse",
+        "name": "White Horse Temple",
+        "zh": "白马寺",
+        "locality": "Luoyang",
+        "localityZh": "洛阳",
+        "address": "洛阳市瀍河回族区白马寺镇洛白路6号",
+        "addressEn": "6 Luobai Road, Baima Town, Chanhe, Luoyang",
+        "pinyin": "luò yáng shì chán hé huí zú qū bái mǎ sì zhèn luò bái lù 6 hào",
+        "lon": 112.607,
+        "lat": 34.721,
+        "category": "Sacred sites",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Compare the roof profiles of the Chinese, Indian and Southeast Asian temple buildings within the grounds.",
+        "source": "https://www.amap.com/place/B017B00LMC"
+      },
+      {
+        "id": "luoyang-museum",
+        "name": "Luoyang Museum",
+        "zh": "洛阳博物馆",
+        "locality": "Luoyang",
+        "localityZh": "洛阳",
+        "address": "洛阳市洛龙区聂泰路6号",
+        "addressEn": "6 Nietai Road, Luolong, Luoyang",
+        "pinyin": "luò yáng shì luò lóng qū niè tài lù 6 hào",
+        "lon": 112.454,
+        "lat": 34.637,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for glazed Tang horses and camels. Notice where amber and green glazes run together.",
+        "source": "https://ditu.amap.com/place/B017B0PPZT"
+      },
+      {
+        "id": "yingtian",
+        "name": "Yingtian Gate",
+        "zh": "应天门遗址博物馆",
+        "locality": "Luoyang",
+        "localityZh": "洛阳",
+        "address": "洛阳市老城区定鼎南路23号",
+        "addressEn": "23 Dingding South Road, Laocheng, Luoyang",
+        "pinyin": "luò yáng shì lǎo chéng qū dìng dǐng nán lù 23 hào",
+        "lon": 112.462,
+        "lat": 34.678,
+        "category": "Heritage",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Compare the excavated foundations with the reconstructed gate. Cross the plaza to see the entire roofline.",
+        "source": "https://you.ctrip.com/sight/luoyang198/5253398.html"
+      },
+      {
+        "id": "luoyi",
+        "name": "Luoyi Old Town",
+        "zh": "洛邑古城",
+        "locality": "Luoyang",
+        "localityZh": "洛阳",
+        "address": "洛阳市老城区九都东路与柳林街交叉口北侧",
+        "addressEn": "North of Jiudu East Road and Liulin Street, Laocheng, Luoyang",
+        "pinyin": "luò yáng shì lǎo chéng qū jiǔ dū dōng lù yǔ liǔ lín jiē jiāo chā kǒu běi cè",
+        "lon": 112.49,
+        "lat": 34.678,
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Start by Wenfeng Pagoda and follow the water around the illuminated courtyards in the evening.",
+        "source": "https://you.ctrip.com/sight/luoyang198/2509137.html"
+      },
+      {
+        "id": "shaolin",
+        "name": "Shaolin Temple",
+        "zh": "少林寺",
+        "locality": "Dengfeng",
+        "localityZh": "登封",
+        "address": "河南省郑州市登封市嵩山少林景区少林寺",
+        "addressEn": "Shaolin Scenic Area, Mount Song, Dengfeng, Zhengzhou, Henan",
+        "pinyin": "hé nán shěng zhèng zhōu shì dēng fēng shì sōng shān shǎo lín jǐng qū shǎo lín sì",
+        "lon": 112.943,
+        "lat": 34.507,
+        "category": "Sacred sites",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Continue beyond the temple courtyards to the Pagoda Forest and compare the different silhouettes.",
+        "source": "https://www.zhengzhou.gov.cn/view42204/6498142.jhtml",
+        "whyVisit": "Generations of monks are commemorated here in brick and stone, adding a quieter chapter to Shaolin’s martial arts history.",
+        "selectionSource": "https://whc.unesco.org/en/list/1305/"
+      }
+    ]
+  },
+  {
+    "id": "hong-kong",
+    "region": "Hong Kong",
+    "regionZh": "香港",
+    "name": "Hong Kong",
+    "zh": "香港",
+    "lon": 114.169,
+    "lat": 22.32,
+    "outing": "Ride up to the Peak for the shape of the harbor. Cross by ferry to compare that view with paintings and photographs in the art museum.",
+    "season": "October–December",
+    "dailyBudget": {
+      "currency": "HKD",
+      "min": 250,
+      "max": 650
+    },
+    "transit": "Take the MTR to Diamond Hill for the garden. Use the Star Ferry to pair the Kowloon waterfront with Central.",
+    "walk": [
+      "香港 中環 上環 步行",
+      "Explore Central and Sheung Wan on foot"
+    ],
+    "eat": [
+      "香港 茶餐廳 菠蘿油",
+      "Hong Kong cafés and buttered pineapple buns"
+    ],
+    "budget": [
+      "香港 天星小輪 路線",
+      "Star Ferry routes"
+    ],
+    "places": [
+      {
+        "id": "peak-tram",
+        "name": "Peak Tram · Lower terminus",
+        "zh": "山頂纜車花園道總站",
+        "locality": "Hong Kong",
+        "localityZh": "香港",
+        "address": "香港中環花園道33號",
+        "addressEn": "33 Garden Road, Central, Hong Kong",
+        "pinyin": "xiāng gǎng zhōng huán huā yuán dào 33 hào",
+        "lon": 114.159,
+        "lat": 22.277,
+        "category": "Views",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Ride the steep line to the Peak and follow Lugard Road for changing views of Victoria Harbour.",
+        "source": "https://www.thepeak.com.hk/sites/peak/files/inline-files/Guide%20map%20to%20peak%20tram%20lower%20terminus_ENG_1.pdf#page=1"
+      },
+      {
+        "id": "hk-art",
+        "name": "Hong Kong Museum of Art",
+        "zh": "香港藝術館",
+        "locality": "Hong Kong",
+        "localityZh": "香港",
+        "address": "香港九龍尖沙咀梳士巴利道10號",
+        "addressEn": "10 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong",
+        "pinyin": "xiāng gǎng jiǔ lóng jiān shā jǔ shū shì bā lì dào 10 hào",
+        "lon": 114.172,
+        "lat": 22.293,
+        "category": "Art",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for paintings of the old harbor. Compare the coastline in the pictures with the skyline from the waterfront windows.",
+        "source": "https://www.museums.gov.hk/en/web/portal/plan-your-visit.html?museum=SpM"
+      },
+      {
+        "id": "man-mo",
+        "name": "Man Mo Temple",
+        "zh": "文武廟",
+        "locality": "Hong Kong",
+        "localityZh": "香港",
+        "address": "香港上環荷李活道124至126號",
+        "addressEn": "124–126 Hollywood Road, Sheung Wan, Hong Kong",
+        "pinyin": "xiāng gǎng shàng huán hé lǐ huó dào 124 zhì 126 hào",
+        "lon": 114.15,
+        "lat": 22.284,
+        "category": "Sacred sites",
+        "visitMinutes": 45,
+        "selection": "core",
+        "tip": "Look up at the hanging incense coils. Find the figures associated with literature and martial arts.",
+        "source": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-man-mo-temple.html"
+      },
+      {
+        "id": "wong-tai-sin",
+        "name": "Wong Tai Sin Temple",
+        "zh": "嗇色園黃大仙祠",
+        "locality": "Hong Kong",
+        "localityZh": "香港",
+        "address": "香港九龍黃大仙竹園村2號",
+        "addressEn": "2 Chuk Yuen Village, Wong Tai Sin, Kowloon, Hong Kong",
+        "pinyin": "xiāng gǎng jiǔ lóng huáng dà xiān zhú yuán cūn 2 hào",
+        "lon": 114.194,
+        "lat": 22.343,
+        "category": "Sacred sites",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Follow the courtyards toward the Good Wish Garden, paying attention to the colored tiles and animal carvings.",
+        "source": "https://www.ctc.org.hk/en/temple/%E5%97%87%E8%89%B2%E5%9C%92%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0/"
+      },
+      {
+        "id": "nan-lian",
+        "name": "Nan Lian Garden",
+        "zh": "南蓮園池",
+        "locality": "Hong Kong",
+        "localityZh": "香港",
+        "address": "香港九龍鑽石山鳳德道60號",
+        "addressEn": "60 Fung Tak Road, Diamond Hill, Kowloon, Hong Kong",
+        "pinyin": "xiāng gǎng jiǔ lóng zuàn shí shān fèng dé dào 60 hào",
+        "lon": 114.204,
+        "lat": 22.339,
+        "category": "Gardens",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Follow the one-way garden path around the golden pavilion. Look for the way rocks frame the water and distant high-rises.",
+        "source": "https://www.lcsd.gov.hk/en/parks/nlg/index.html"
+      },
+      {
+        "id": "tai-o",
+        "name": "Tai O Fishing Village",
+        "zh": "大澳漁村",
+        "locality": "Tai O",
+        "localityZh": "大澳",
+        "address": "香港大嶼山大澳巴士總站",
+        "addressEn": "Tai O Bus Terminus, Lantau Island, Hong Kong",
+        "pinyin": "xiāng gǎng dà yǔ shān dà ào bā shì zǒng zhàn",
+        "lon": 113.864,
+        "lat": 22.253,
+        "category": "Neighborhoods",
+        "visitMinutes": 150,
+        "selection": "editorPick",
+        "tip": "From the bus terminus follow the market streets to the pedestrian bridge for a view of the houses on stilts.",
+        "source": "https://www.discoverhongkong.com/eng/outdoors/a-unique-day-out-on-outlying-islands.html",
+        "whyVisit": "Dried seafood stalls and shrimp paste shops offer a taste of Lantau’s fishing traditions.",
+        "selectionSource": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-tai-o-local-specialty-market.html"
+      }
+    ]
+  },
+  {
+    "id": "zhangjiajie",
+    "region": "Hunan",
+    "regionZh": "湖南",
+    "name": "Zhangjiajie",
+    "zh": "张家界",
+    "lon": 110.48,
+    "lat": 29.12,
+    "outing": "Look down between sandstone pillars at Wulingyuan, then go underground at Yellow Dragon Cave. Give Tianmen Mountain a separate day.",
+    "season": "April–May or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 170,
+      "max": 420
+    },
+    "transit": "Tianmen Mountain starts downtown. Stay in Wulingyuan for the forest park, lake and caves, and check the exact gate on each ticket.",
+    "walk": [
+      "张家界 武陵源 徒步 线路",
+      "Footpaths among the sandstone pillars"
+    ],
+    "eat": [
+      "张家界 土家菜 三下锅",
+      "Tujia cooking and three-ingredient stew"
+    ],
+    "budget": [
+      "张家界 市区 武陵源 班车",
+      "Buses between downtown and Wulingyuan"
+    ],
+    "places": [
+      {
+        "id": "wulingyuan",
+        "name": "Zhangjiajie National Forest Park · East Gate",
+        "zh": "张家界国家森林公园东门",
+        "locality": "Zhangjiajie",
+        "localityZh": "张家界",
+        "address": "张家界市武陵源区吴家峪门票站",
+        "addressEn": "Wujiayu ticket station, Wulingyuan, Zhangjiajie",
+        "pinyin": "zhāng jiā jiè shì wǔ líng yuán qū wú jiā yù mén piào zhàn",
+        "lon": 110.536,
+        "lat": 29.35,
+        "category": "Nature",
+        "visitMinutes": 420,
+        "selection": "core",
+        "tip": "Use the east entrance for the park shuttle network. Choose one high viewpoint area and leave time to see the pillars from the valley.",
+        "source": "https://www.haoliday.com/zh/explore/zhangjiajie/p/wulingyuan-east-gate"
+      },
+      {
+        "id": "tianmen",
+        "name": "Tianmen Mountain · Lower cableway",
+        "zh": "天门山索道下站",
+        "locality": "Zhangjiajie",
+        "localityZh": "张家界",
+        "address": "张家界市永定区大庸路",
+        "addressEn": "Dayong Road, Yongding, Zhangjiajie",
+        "pinyin": "zhāng jiā jiè shì yǒng dìng qū dà yōng lù",
+        "lon": 110.479,
+        "lat": 29.107,
+        "category": "Nature",
+        "visitMinutes": 300,
+        "selection": "core",
+        "tip": "Look for the winding road below the cable car and the huge natural arch. Confirm which direction your ticket uses the cableway.",
+        "source": "https://www.amap.com/place/B0FFFPP8SU"
+      },
+      {
+        "id": "huanglong-cave",
+        "name": "Yellow Dragon Cave",
+        "zh": "黄龙洞景区",
+        "locality": "Zhangjiajie",
+        "localityZh": "张家界",
+        "address": "张家界市武陵源区索溪峪镇河口村",
+        "addressEn": "Hekou Village, Suoxiyu, Wulingyuan, Zhangjiajie",
+        "pinyin": "zhāng jiā jiè shì wǔ líng yuán qū suǒ xī yù zhèn hé kǒu cūn",
+        "lon": 110.617,
+        "lat": 29.358,
+        "category": "Nature",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Compare the underground river with the high dry chambers above it. Check whether the boat segment is operating.",
+        "source": "https://you.ctrip.com/sight/zhangjiajie23/2439.html"
+      },
+      {
+        "id": "baofeng",
+        "name": "Baofeng Lake",
+        "zh": "宝峰湖景区",
+        "locality": "Zhangjiajie",
+        "localityZh": "张家界",
+        "address": "张家界市武陵源区宝峰路",
+        "addressEn": "Baofeng Road, Wulingyuan, Zhangjiajie",
+        "pinyin": "zhāng jiā jiè shì wǔ líng yuán qū bǎo fēng lù",
+        "lon": 110.552,
+        "lat": 29.321,
+        "category": "Nature",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Take the lake cruise for a water-level view of the surrounding peaks. Pause by the waterfall on the return walk.",
+        "source": "https://you.ctrip.com/sight/zhangjiajie23/2440.html"
+      },
+      {
+        "id": "grand-canyon",
+        "name": "Zhangjiajie Grand Canyon",
+        "zh": "张家界大峡谷",
+        "locality": "Zhangjiajie",
+        "localityZh": "张家界",
+        "address": "张家界市慈利县三官寺土家族乡",
+        "addressEn": "Sanguansi Township, Cili County, Zhangjiajie",
+        "pinyin": "zhāng jiā jiè shì cí lì xiàn sān guān sì tǔ jiā zú xiāng",
+        "lon": 110.69,
+        "lat": 29.397,
+        "category": "Nature",
+        "visitMinutes": 210,
+        "selection": "core",
+        "tip": "Compare the glass bridge view with the canyon floor. Check which trails and bridge sections are included in your ticket.",
+        "source": "https://www.chinaglassbridge.com/tickets?lang=zh-CN"
+      },
+      {
+        "id": "fenghuang",
+        "name": "Fenghuang Ancient Town",
+        "zh": "凤凰古城虹桥",
+        "locality": "Fenghuang",
+        "localityZh": "凤凰",
+        "address": "湖南省湘西土家族苗族自治州凤凰县沱江镇虹桥",
+        "addressEn": "Hong Bridge, Tuojiang, Fenghuang County, Xiangxi, Hunan",
+        "pinyin": "hú nán shěng xiāng xī tǔ jiā zú miáo zú zì zhì zhōu fèng huáng xiàn tuó jiāng zhèn hóng qiáo",
+        "lon": 109.605,
+        "lat": 27.947,
+        "category": "Neighborhoods",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Start at Hong Bridge and walk both banks of the Tuo River. Return in the morning for a quieter look.",
+        "source": "https://ditu.amap.com/place/B02E700E5J",
+        "whyVisit": "The riverbank gives a close view of the timber supports that hold traditional riverside homes above the water.",
+        "selectionSource": "https://whc.unesco.org/en/tentativelists/5337"
+      }
+    ]
+  },
+  {
+    "id": "hohhot",
+    "region": "Inner Mongolia",
+    "regionZh": "内蒙古",
+    "name": "Hohhot",
+    "zh": "呼和浩特",
+    "lon": 111.67,
+    "lat": 40.82,
+    "outing": "Compare a silver Buddha, tiny carved figures and artifacts from the steppe. Order a pot of salty milk tea and share a steamer of lamb dumplings.",
+    "season": "June–September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 240
+    },
+    "transit": "Walk between Dazhao and Five Pagoda Temple. Check the museum location before leaving the old town and reserve time for the ride south to Zhaojun.",
+    "walk": [
+      "呼和浩特 大召 老街 步行",
+      "An old-town walk around Dazhao"
+    ],
+    "eat": [
+      "呼和浩特 烧麦 奶茶 老店",
+      "Lamb dumplings and salty milk tea"
+    ],
+    "budget": [
+      "呼和浩特 博物院 公交",
+      "Getting to the museum by bus"
+    ],
+    "places": [
+      {
+        "id": "dazhao",
+        "name": "Dazhao Temple",
+        "zh": "大召寺",
+        "locality": "Hohhot",
+        "localityZh": "呼和浩特",
+        "address": "呼和浩特市玉泉区大召前街",
+        "addressEn": "Dazhaoqian Street, Yuquan, Hohhot",
+        "pinyin": "hū hé hào tè shì yù quán qū dà zhào qián jiē",
+        "lon": 111.65,
+        "lat": 40.798,
+        "category": "Sacred sites",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Look for dragons wrapped around the pillars near the silver Buddha. Browse the old streets outside after your visit.",
+        "source": "https://you.ctrip.com/sight/hohhot156/8950.html"
+      },
+      {
+        "id": "inner-mongolia-museum",
+        "name": "Inner Mongolia Museum · New building",
+        "zh": "内蒙古博物院新馆",
+        "locality": "Hohhot",
+        "localityZh": "呼和浩特",
+        "address": "呼和浩特市赛罕区新华东街76号",
+        "addressEn": "76 Xinhua East Street, Saihan, Hohhot",
+        "pinyin": "hū hé hào tè shì sài hǎn qū xīn huá dōng jiē 76 hào",
+        "lon": 111.767,
+        "lat": 40.844,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Choose a gallery on the grasslands and trace how saddles, harnesses and ornaments changed with their owners’ journeys.",
+        "source": "https://inews.nmgnews.com.cn/system/2025/05/30/030161408.shtml"
+      },
+      {
+        "id": "five-pagodas",
+        "name": "Five Pagoda Temple",
+        "zh": "五塔寺",
+        "locality": "Hohhot",
+        "localityZh": "呼和浩特",
+        "address": "呼和浩特市玉泉区五塔寺后街48号",
+        "addressEn": "48 Wutasihou Street, Yuquan, Hohhot",
+        "pinyin": "hū hé hào tè shì yù quán qū wǔ tǎ sì hòu jiē 48 hào",
+        "lon": 111.66,
+        "lat": 40.798,
+        "category": "Heritage",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Look for the carved astronomical chart and see how many different scripts you can recognize on the monuments.",
+        "source": "https://www.amap.com/place/B0FFGMDTBH"
+      },
+      {
+        "id": "zhaojun",
+        "name": "Zhaojun Museum",
+        "zh": "昭君博物院",
+        "locality": "Hohhot",
+        "localityZh": "呼和浩特",
+        "address": "呼和浩特市玉泉区209国道",
+        "addressEn": "National Highway 209, Yuquan, Hohhot",
+        "pinyin": "hū hé hào tè shì yù quán qū 209 guó dào",
+        "lon": 111.673,
+        "lat": 40.711,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Follow the life of Wang Zhaojun through the galleries, then compare the historic account with the legends told around the burial mound.",
+        "source": "https://ditu.amap.com/place/B01D701IUD"
+      },
+      {
+        "id": "general",
+        "name": "General’s Office Museum",
+        "zh": "将军衙署博物院",
+        "locality": "Hohhot",
+        "localityZh": "呼和浩特",
+        "address": "呼和浩特市新城区新华大街137号",
+        "addressEn": "137 Xinhua Avenue, Xincheng, Hohhot",
+        "pinyin": "hū hé hào tè shì xīn chéng qū xīn huá dà jiē 137 hào",
+        "lon": 111.691,
+        "lat": 40.828,
+        "category": "Heritage",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Walk through the sequence of official courtyards and look at how the buildings separated public business from private life.",
+        "source": "https://hu.bendibao.com/tour/202585/65621.shtm"
+      },
+      {
+        "id": "xanadu",
+        "name": "Site of Xanadu",
+        "zh": "元上都遗址",
+        "locality": "Zhenglan Banner",
+        "localityZh": "正蓝旗",
+        "address": "内蒙古自治区锡林郭勒盟正蓝旗元上都遗址博物馆",
+        "addressEn": "Xanadu Site Museum, Zhenglan Banner, Xilingol, Inner Mongolia",
+        "pinyin": "nèi měng gǔ zì zhì qū xī lín guō lè méng zhèng lán qí yuán shàng dū yí zhǐ bó wù guǎn",
+        "lon": 116.18,
+        "lat": 42.316,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Study the city plan in the museum first. Arrange onward transport to the ruins about five kilometers north.",
+        "source": "https://wtlygdj.xlgl.gov.cn/wtlygdj/ywgz/wwbh/69eee708273b4a2e877fb32f68a09f8a/index.html",
+        "whyVisit": "The outlines of Kublai Khan’s summer capital show how a walled city and a nomadic court shared the grasslands.",
+        "selectionSource": "https://whc.unesco.org/en/list/1389/"
+      }
+    ]
+  },
+  {
+    "id": "nanchang",
+    "region": "Jiangxi",
+    "regionZh": "江西",
+    "name": "Nanchang",
+    "zh": "南昌",
+    "lon": 115.89,
+    "lat": 28.68,
+    "outing": "Read a few lines from Wang Bo’s preface to the pavilion. Cross the river to see the skyline from Qiushui Square as evening falls.",
+    "season": "March–May or October–November",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 80,
+      "max": 210
+    },
+    "transit": "Use the metro to cross the Gan River. Keep the pavilion and the uprising museum together on the east bank.",
+    "walk": [
+      "南昌 滕王阁 赣江 散步",
+      "A river walk near Tengwang Pavilion"
+    ],
+    "eat": [
+      "南昌 拌粉 瓦罐汤 早餐",
+      "Mixed rice noodles and clay-pot soup"
+    ],
+    "budget": [
+      "南昌 赣江 夜景 免费",
+      "Free riverside viewpoints"
+    ],
+    "places": [
+      {
+        "id": "tengwang",
+        "name": "Tengwang Pavilion",
+        "zh": "滕王阁",
+        "locality": "Nanchang",
+        "localityZh": "南昌",
+        "address": "南昌市东湖区仿古街58号",
+        "addressEn": "58 Fanggu Street, Donghu, Nanchang",
+        "pinyin": "nán chāng shì dōng hú qū fǎng gǔ jiē 58 hào",
+        "lon": 115.877,
+        "lat": 28.684,
+        "category": "Heritage",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Carry a translation of Wang Bo’s preface to the upper galleries and compare the river view with his description of autumn.",
+        "source": "https://you.ctrip.com/sight/nanchang175/9075.html"
+      },
+      {
+        "id": "jiangxi-museum",
+        "name": "Jiangxi Provincial Museum",
+        "zh": "江西省博物馆",
+        "locality": "Nanchang",
+        "localityZh": "南昌",
+        "address": "南昌市红谷滩区赣江北大道698号",
+        "addressEn": "698 Ganjiang North Avenue, Honggutan, Nanchang",
+        "pinyin": "nán chāng shì hóng gǔ tān qū gàn jiāng běi dà dào 698 hào",
+        "lon": 115.879,
+        "lat": 28.713,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Trace the development of Jiangxi ceramics through the shapes of bowls and the changing colors of their glazes.",
+        "source": "https://tt.jxnews.com.cn/news/2638556?app=nctt"
+      },
+      {
+        "id": "uprising",
+        "name": "August 1 Uprising Memorial",
+        "zh": "南昌八一起义纪念馆",
+        "locality": "Nanchang",
+        "localityZh": "南昌",
+        "address": "南昌市西湖区中山路380号",
+        "addressEn": "380 Zhongshan Road, Xihu, Nanchang",
+        "pinyin": "nán chāng shì xī hú qū zhōng shān lù 380 hào",
+        "lon": 115.887,
+        "lat": 28.677,
+        "category": "Museums",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Compare the period rooms of the former hotel with street photographs of Nanchang in 1927.",
+        "source": "https://www.minge.gov.cn/n1/2026/0416/c415172-40702909.html"
+      },
+      {
+        "id": "bada",
+        "name": "Bada Shanren Memorial Hall",
+        "zh": "八大山人纪念馆",
+        "locality": "Nanchang",
+        "localityZh": "南昌",
+        "address": "南昌市青云谱区青云谱路259号",
+        "addressEn": "259 Qingyunpu Road, Qingyunpu, Nanchang",
+        "pinyin": "nán chāng shì qīng yún pǔ qū qīng yún pǔ lù 259 hào",
+        "lon": 115.91,
+        "lat": 28.605,
+        "category": "Art",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Notice how the painter used empty space around a single bird or fish. Walk the garden to look for similar compositions.",
+        "source": "https://wgxj.nc.gov.cn/wgxlj/whcg/202204/c10e54cf79f44cd694469c865d13d7c5.shtml"
+      },
+      {
+        "id": "qiushui",
+        "name": "Qiushui Square",
+        "zh": "秋水广场",
+        "locality": "Nanchang",
+        "localityZh": "南昌",
+        "address": "南昌市红谷滩区赣江中大道",
+        "addressEn": "Ganjiang Middle Avenue, Honggutan, Nanchang",
+        "pinyin": "nán chāng shì hóng gǔ tān qū gàn jiāng zhōng dà dào",
+        "lon": 115.862,
+        "lat": 28.686,
+        "category": "Views",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Look across the river for Tengwang Pavilion. If the fountain is on your list, check the day’s schedule before heading over.",
+        "source": "https://hgt.nc.gov.cn/hgtqrmzf/hgtfm/202604/85e25dfb797d41b983f074d55fcdf92f.shtml"
+      },
+      {
+        "id": "lushan",
+        "name": "Mount Lu",
+        "zh": "庐山风景区",
+        "locality": "Lushan",
+        "localityZh": "庐山",
+        "address": "江西省九江市庐山市庐山南门游客换乘中心",
+        "addressEn": "Mount Lu South Gate Transfer Center, Lushan, Jiujiang, Jiangxi",
+        "pinyin": "jiāng xī shěng jiǔ jiāng shì lú shān shì lú shān nán mén yóu kè huàn chéng zhōng xīn",
+        "lon": 115.97,
+        "lat": 29.49,
+        "category": "Nature",
+        "visitMinutes": 360,
+        "selection": "editorPick",
+        "tip": "Start at the south transfer center. Check the last return bus before setting out for the ridge paths.",
+        "source": "https://www.lushan.gov.cn/zwgk_194695/zfxxgkzl_194696/fdzdgknr_194705/zdlyxx/shgysy/ggwhly/202403/t20240320_6458511.html",
+        "whyVisit": "For centuries these misty ridges and waterfalls have shaped how Chinese poets and painters imagined a mountain retreat.",
+        "selectionSource": "https://whc.unesco.org/en/list/778"
+      }
+    ]
+  },
+  {
+    "id": "changchun",
+    "region": "Jilin",
+    "regionZh": "吉林",
+    "name": "Changchun",
+    "zh": "长春",
+    "lon": 125.32,
+    "lat": 43.89,
+    "outing": "Start with the city’s 20th-century history, then compare the open-air sculptures with the silhouettes of trees beside South Lake.",
+    "season": "June–September or January for snow",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 230
+    },
+    "transit": "The palace is north of downtown. Pair Jingyuetan with a southeastern museum visit and leave time for the return ride.",
+    "walk": [
+      "长春 净月潭 森林 步道",
+      "Forest trails at Jingyuetan"
+    ],
+    "eat": [
+      "长春 东北菜 锅包肉",
+      "Northeastern cooking and crisp sweet-and-sour pork"
+    ],
+    "budget": [
+      "长春 南湖公园 公交",
+      "Buses to South Lake"
+    ],
+    "places": [
+      {
+        "id": "manchukuo",
+        "name": "Museum of the Imperial Palace of Manchukuo",
+        "zh": "伪满皇宫博物院",
+        "locality": "Changchun",
+        "localityZh": "长春",
+        "address": "长春市宽城区光复北路5号",
+        "addressEn": "5 Guangfu North Road, Kuancheng, Changchun",
+        "pinyin": "cháng chūn shì kuān chéng qū guāng fù běi lù 5 hào",
+        "lon": 125.352,
+        "lat": 43.904,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Use the maps and photographs to understand the Japanese occupation of Manchuria and Puyi’s role in the puppet state.",
+        "source": "https://you.ctrip.com/sight/changchun216/10531.html"
+      },
+      {
+        "id": "jingyuetan",
+        "name": "Jingyuetan National Forest Park",
+        "zh": "净月潭国家森林公园",
+        "locality": "Changchun",
+        "localityZh": "长春",
+        "address": "长春市南关区净月大街5840号",
+        "addressEn": "5840 Jingyue Avenue, Nanguan, Changchun",
+        "pinyin": "cháng chūn shì nán guān qū jìng yuè dà jiē 5840 hào",
+        "lon": 125.452,
+        "lat": 43.793,
+        "category": "Nature",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Pick one section of the reservoir shore and follow the path into the forest. The full circuit is much longer than it looks.",
+        "source": "https://www.amap.com/place/B01AF085RR"
+      },
+      {
+        "id": "jilin-museum",
+        "name": "Jilin Provincial Museum",
+        "zh": "吉林省博物院",
+        "locality": "Changchun",
+        "localityZh": "长春",
+        "address": "长春市净月高新区永顺路1666号",
+        "addressEn": "1666 Yongshun Road, Jingyue, Changchun",
+        "pinyin": "cháng chūn shì jìng yuè gāo xīn qū yǒng shùn lù 1666 hào",
+        "lon": 125.438,
+        "lat": 43.753,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for maps of early settlements in the Northeast and compare them with modern provincial boundaries.",
+        "source": "https://whhlyt.jl.gov.cn/ggfw/whcg/bwg/201602/t20160225_3107944.html"
+      },
+      {
+        "id": "sculpture",
+        "name": "World Sculpture Park",
+        "zh": "长春世界雕塑园",
+        "locality": "Changchun",
+        "localityZh": "长春",
+        "address": "长春市南关区人民大街9518号",
+        "addressEn": "9518 Renmin Avenue, Nanguan, Changchun",
+        "pinyin": "cháng chūn shì nán guān qū rén mín dà jiē 9518 hào",
+        "lon": 125.323,
+        "lat": 43.819,
+        "category": "Art",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Pick a theme such as movement and find three sculptors who approached it in different materials.",
+        "source": "https://www.amap.com/place/B01AF09Z8B"
+      },
+      {
+        "id": "south-lake",
+        "name": "South Lake Park",
+        "zh": "南湖公园",
+        "locality": "Changchun",
+        "localityZh": "长春",
+        "address": "长春市朝阳区工农大路2715号",
+        "addressEn": "2715 Gongnong Road, Chaoyang, Changchun",
+        "pinyin": "cháng chūn shì cháo yáng qū gōng nóng dà lù 2715 hào",
+        "lon": 125.299,
+        "lat": 43.86,
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Walk along the tree-lined shore and look for the connected pavilions reflected in the water.",
+        "source": "https://ditu.amap.com/place/B01AF07OT6"
+      },
+      {
+        "id": "changbai",
+        "name": "Changbai Mountain",
+        "zh": "长白山北景区",
+        "locality": "Antu",
+        "localityZh": "安图",
+        "address": "吉林省延边朝鲜族自治州安图县二道白河镇二道白河大街南端北景区游客集散中心",
+        "addressEn": "North Area Transfer Center, south end of Erdaobaihe Avenue, Erdaobaihe, Antu, Jilin",
+        "pinyin": "jí lín shěng yán biān cháo xiǎn zú zì zhì zhōu ān tú xiàn èr dào bái hé zhèn èr dào bái hé dà jiē nán duān běi jǐng qū yóu kè jí sàn zhōng xīn",
+        "lon": 128.12,
+        "lat": 42.41,
+        "category": "Nature",
+        "visitMinutes": 360,
+        "selection": "editorPick",
+        "tip": "Confirm your north route departure point and check summit visibility. Keep the waterfall walk as an option on cloudy days.",
+        "source": "https://cbs.cnjiwang.com/jlsjz_22865/jlsjnzgx/202107/3419508.html",
+        "whyVisit": "A deep lake fills the summit crater of a volcano, while hot springs reveal the heat still beneath the landscape.",
+        "selectionSource": "https://www.unesco.org/en/iggp/mount-changbaishan-unesco-global-geopark"
+      }
+    ]
+  },
+  {
+    "id": "shenyang",
+    "region": "Liaoning",
+    "regionZh": "辽宁",
+    "name": "Shenyang",
+    "zh": "沈阳",
+    "lon": 123.43,
+    "lat": 41.8,
+    "outing": "Compare the courtyards of the early Qing palace with the buildings of the Zhang residence. Leave a morning for the tree-lined approach to Zhaoling.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 240
+    },
+    "transit": "Walk between the palace and the Zhang residence. The provincial museum is farther south, while Beiling Park lies north of the center.",
+    "walk": [
+      "沈阳 故宫 中街 徒步",
+      "Walk from the palace to Middle Street"
+    ],
+    "eat": [
+      "沈阳 老边饺子 鸡架",
+      "Dumplings and seasoned chicken frames"
+    ],
+    "budget": [
+      "沈阳 北陵公园 地铁",
+      "Metro access to Beiling Park"
+    ],
+    "places": [
+      {
+        "id": "mukden",
+        "name": "Shenyang Imperial Palace",
+        "zh": "沈阳故宫博物院",
+        "locality": "Shenyang",
+        "localityZh": "沈阳",
+        "address": "沈阳市沈河区沈阳路171号",
+        "addressEn": "171 Shenyang Road, Shenhe, Shenyang",
+        "pinyin": "shěn yáng shì shěn hé qū shěn yáng lù 171 hào",
+        "lon": 123.449,
+        "lat": 41.797,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Find the octagonal hall and the two rows of pavilions. Compare their layout with the central courtyard buildings.",
+        "source": "https://www.sypm.org.cn/contact.html"
+      },
+      {
+        "id": "zhaoling",
+        "name": "Beiling Park · Zhaoling Tomb",
+        "zh": "北陵公园清昭陵",
+        "locality": "Shenyang",
+        "localityZh": "沈阳",
+        "address": "沈阳市皇姑区泰山路12号",
+        "addressEn": "12 Taishan Road, Huanggu, Shenyang",
+        "pinyin": "shěn yáng shì huáng gū qū tài shān lù 12 hào",
+        "lon": 123.422,
+        "lat": 41.846,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Follow the stone animals on the approach to the tomb and look for dragon patterns on the sculpture and tiles.",
+        "source": "https://www.amap.com/place/B00180J99V"
+      },
+      {
+        "id": "zhang-residence",
+        "name": "Former Residence of Zhang Xueliang",
+        "zh": "张学良旧居陈列馆",
+        "locality": "Shenyang",
+        "localityZh": "沈阳",
+        "address": "沈阳市沈河区朝阳街少帅府巷46号",
+        "addressEn": "46 Shaoshuaifu Lane, Chaoyang Street, Shenhe, Shenyang",
+        "pinyin": "shěn yáng shì shěn hé qū cháo yáng jiē shào shuài fǔ xiàng 46 hào",
+        "lon": 123.451,
+        "lat": 41.792,
+        "category": "Heritage",
+        "visitMinutes": 100,
+        "selection": "core",
+        "tip": "Compare the brick mansions and traditional courtyards to see how the family expanded its home over time.",
+        "source": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026031713582531639/index.shtml"
+      },
+      {
+        "id": "liaoning-museum",
+        "name": "Liaoning Provincial Museum",
+        "zh": "辽宁省博物馆",
+        "locality": "Shenyang",
+        "localityZh": "沈阳",
+        "address": "沈阳市浑南区智慧三街157号",
+        "addressEn": "157 Zhihui Third Street, Hunnan, Shenyang",
+        "pinyin": "shěn yáng shì hún nán qū zhì huì sān jiē 157 hào",
+        "lon": 123.464,
+        "lat": 41.683,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Check the current calligraphy and painting displays. Follow the seals and handwritten notes added to a scroll by later owners.",
+        "source": "https://art.idai.ly/museums/lqb7q09"
+      },
+      {
+        "id": "september-18",
+        "name": "September 18 History Museum",
+        "zh": "九一八历史博物馆",
+        "locality": "Shenyang",
+        "localityZh": "沈阳",
+        "address": "沈阳市大东区望花南街46号",
+        "addressEn": "46 Wanghua South Street, Dadong, Shenyang",
+        "pinyin": "shěn yáng shì dà dōng qū wàng huā nán jiē 46 hào",
+        "lon": 123.457,
+        "lat": 41.835,
+        "category": "Museums",
+        "visitMinutes": 100,
+        "selection": "core",
+        "tip": "Start at the monument shaped like a calendar page. Use the exhibit timeline to follow events after September 18, 1931.",
+        "source": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026032314000396035/index.shtml"
+      },
+      {
+        "id": "wunu",
+        "name": "Wunü Mountain City Museum",
+        "zh": "五女山博物馆",
+        "locality": "Huanren",
+        "localityZh": "桓仁",
+        "address": "辽宁省本溪市桓仁满族自治县桓仁镇泰山路33号",
+        "addressEn": "33 Taishan Road, Huanren, Benxi, Liaoning",
+        "pinyin": "liáo níng shěng běn xī shì huán rén mǎn zú zì zhì xiàn huán rén zhèn tài shān lù 33 hào",
+        "lon": 125.414,
+        "lat": 41.3,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "editorPick",
+        "tip": "Look for a model of the hilltop defenses before deciding whether to add the climb to the archaeological site.",
+        "source": "https://wlgdj.benxi.gov.cn/publicity/ywgz/zwgg/135589",
+        "whyVisit": "The museum helps you trace the early Koguryo capital whose builders used the mountain’s cliffs as fortifications.",
+        "selectionSource": "https://whc.unesco.org/en/list/1135/"
+      }
+    ]
+  },
+  {
+    "id": "macau",
+    "region": "Macau",
+    "regionZh": "澳门",
+    "name": "Macau",
+    "zh": "澳门",
+    "lon": 113.541,
+    "lat": 22.194,
+    "outing": "Follow the patterned paving to the ruins of St. Paul’s and look for Chinese motifs carved into the façade. Compare the city from the fortress above.",
+    "season": "October–December",
+    "dailyBudget": {
+      "currency": "MOP",
+      "min": 180,
+      "max": 450
+    },
+    "transit": "The historic center is compact. Walk between Senado Square and the ruins, then use a bus or taxi to the A-Ma Temple end of the peninsula.",
+    "walk": [
+      "澳門 歷史城區 散步",
+      "Walk the historic center"
+    ],
+    "eat": [
+      "澳門 葡撻 豬扒包",
+      "Egg tarts and pork chop buns"
+    ],
+    "budget": [
+      "澳門 半島 巴士 路線",
+      "Public buses on the peninsula"
+    ],
+    "places": [
+      {
+        "id": "st-pauls",
+        "name": "Ruins of St. Paul’s",
+        "zh": "大三巴牌坊",
+        "locality": "Macau",
+        "localityZh": "澳门",
+        "address": "澳門大三巴斜巷大三巴牌坊",
+        "addressEn": "Rua de São Paulo, Macau",
+        "pinyin": "ào mén dà sān bā xié xiàng dà sān bā pái fāng",
+        "lon": 113.541,
+        "lat": 22.1975,
+        "category": "Heritage",
+        "visitMinutes": 45,
+        "selection": "core",
+        "tip": "Climb the stone staircase and look for Chinese inscriptions among the carved religious figures on the surviving façade.",
+        "source": "https://content.macaotourism.gov.mo/uploads/mgto_brouchures/13630ce2713055a8003b4666ef9a4b705d679958.pdf#page=6"
+      },
+      {
+        "id": "senado",
+        "name": "Senado Square",
+        "zh": "議事亭前地",
+        "locality": "Macau",
+        "localityZh": "澳门",
+        "address": "澳門新馬路議事亭前地",
+        "addressEn": "Largo do Senado, Avenida de Almeida Ribeiro, Macau",
+        "pinyin": "ào mén xīn mǎ lù yì shì tíng qián dì",
+        "lon": 113.54,
+        "lat": 22.193,
+        "category": "Neighborhoods",
+        "visitMinutes": 45,
+        "selection": "core",
+        "tip": "Follow the wave pattern in the paving toward the pastel façades. Look back down the square from the church end.",
+        "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=7"
+      },
+      {
+        "id": "a-ma",
+        "name": "A-Ma Temple",
+        "zh": "媽閣廟",
+        "locality": "Macau",
+        "localityZh": "澳门",
+        "address": "澳門媽閣廟前地",
+        "addressEn": "Largo do Pagode da Barra, Macau",
+        "pinyin": "ào mén mā gé miào qián dì",
+        "lon": 113.532,
+        "lat": 22.187,
+        "category": "Sacred sites",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Walk uphill through the temple’s separate shrines and find the inscriptions carved into exposed boulders.",
+        "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=3"
+      },
+      {
+        "id": "mandarin-house",
+        "name": "Mandarin’s House",
+        "zh": "鄭家大屋",
+        "locality": "Macau",
+        "localityZh": "澳门",
+        "address": "澳門龍頭左巷10號",
+        "addressEn": "10 Travessa de António da Silva, Macau",
+        "pinyin": "ào mén lóng tóu zuǒ xiàng 10 hào",
+        "lon": 113.536,
+        "lat": 22.189,
+        "category": "Heritage",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Look at the window shutters and small courtyards to see how the house draws air and light into its rooms.",
+        "source": "https://www.gov.mo/zh-hant/apm-entity-page/gov-department-institutions-of-the-msar/apm-550/apm-644/instalacoes-culturais/apm-4813/"
+      },
+      {
+        "id": "mount-fort",
+        "name": "Mount Fortress",
+        "zh": "大炮台",
+        "locality": "Macau",
+        "localityZh": "澳门",
+        "address": "澳門博物館前地大炮台",
+        "addressEn": "Praceta do Museu de Macau, Macau",
+        "pinyin": "ào mén bó wù guǎn qián dì dà pào tái",
+        "lon": 113.543,
+        "lat": 22.197,
+        "category": "Views",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Follow the ramparts above the old city. Look west for the ruins and east for the dense pattern of apartment blocks.",
+        "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "yinchuan",
+    "region": "Ningxia",
+    "regionZh": "宁夏",
+    "name": "Yinchuan",
+    "zh": "银川",
+    "lon": 106.23,
+    "lat": 38.49,
+    "outing": "Use the museum to learn the shapes of Western Xia writing. Look for them again near the royal tombs below the Helan Mountains.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 110,
+      "max": 290
+    },
+    "transit": "The tombs, rock art and film sets lie west of the city. Check return transport before leaving downtown and avoid trying all three in one morning.",
+    "walk": [
+      "银川 西夏陵 游览路线",
+      "Visiting the Western Xia tombs"
+    ],
+    "eat": [
+      "银川 手抓羊肉 八宝茶",
+      "Hand-served lamb and eight-treasure tea"
+    ],
+    "budget": [
+      "银川 贺兰山 旅游专线",
+      "Visitor buses toward the Helan Mountains"
+    ],
+    "places": [
+      {
+        "id": "xia-tombs",
+        "name": "Western Xia Imperial Tombs",
+        "zh": "西夏陵景区",
+        "locality": "Yinchuan",
+        "localityZh": "银川",
+        "address": "银川市西夏区贺兰山东麓西夏陵景区",
+        "addressEn": "Eastern foothills of the Helan Mountains, Xixia, Yinchuan",
+        "pinyin": "yín chuān shì xī xià qū hè lán shān dōng lù xī xià líng jǐng qū",
+        "lon": 105.99,
+        "lat": 38.44,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Visit the museum before walking among the earthen remains. Use the reconstruction models to imagine the towers that once stood here.",
+        "source": "https://whhlyt.nx.gov.cn/zwgk/fdzdgknr/tzgg/202405/P020250609549636060930.pdf#page=11"
+      },
+      {
+        "id": "helan-art",
+        "name": "Helan Mountain Rock Art",
+        "zh": "贺兰山岩画",
+        "locality": "Yinchuan",
+        "localityZh": "银川",
+        "address": "银川市贺兰县贺兰口",
+        "addressEn": "Helankou, Helan County, Yinchuan",
+        "pinyin": "yín chuān shì hè lán xiàn hè lán kǒu",
+        "lon": 106.035,
+        "lat": 38.741,
+        "category": "Art",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Look for carved faces and animals along the ravine. Compare the shallow marks on the rock with the reproductions in the museum.",
+        "source": "https://yc.bendibao.com/jingdian/helanshanbihua/"
+      },
+      {
+        "id": "film-town",
+        "name": "Zhenbeibu Western Film Studio",
+        "zh": "镇北堡西部影城",
+        "locality": "Yinchuan",
+        "localityZh": "银川",
+        "address": "银川市西夏区镇北堡镇",
+        "addressEn": "Zhenbeibu Town, Xixia, Yinchuan",
+        "pinyin": "yín chuān shì xī xià qū zhèn běi bǎo zhèn",
+        "lon": 106.073,
+        "lat": 38.612,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Walk through the earthen gates and compare the film stills with the streets where scenes were shot.",
+        "source": "https://www.amap.com/place/B0FFJP12VE"
+      },
+      {
+        "id": "ningxia-museum",
+        "name": "Ningxia Museum",
+        "zh": "宁夏博物馆",
+        "locality": "Yinchuan",
+        "localityZh": "银川",
+        "address": "银川市金凤区人民广场东街6号",
+        "addressEn": "6 Renmin Square East Street, Jinfeng, Yinchuan",
+        "pinyin": "yín chuān shì jīn fèng qū rén mín guǎng chǎng dōng jiē 6 hào",
+        "lon": 106.23,
+        "lat": 38.486,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for Western Xia inscriptions and compare their dense square forms with familiar Chinese characters.",
+        "source": "https://www.ihg.com.cn/evenhotels/hotels/cn/zh/yinchuan/incyh/hoteldetail/local-area-guide"
+      },
+      {
+        "id": "yinchuan-drum",
+        "name": "Yinchuan Drum Tower",
+        "zh": "银川鼓楼",
+        "locality": "Yinchuan",
+        "localityZh": "银川",
+        "address": "银川市兴庆区解放东街与鼓楼南北街交叉口",
+        "addressEn": "Jiefang East Street at Gulou Street, Xingqing, Yinchuan",
+        "pinyin": "yín chuān shì xīng qìng qū jiě fàng dōng jiē yǔ gǔ lóu nán běi jiē jiāo chā kǒu",
+        "lon": 106.279,
+        "lat": 38.466,
+        "category": "Heritage",
+        "visitMinutes": 45,
+        "selection": "core",
+        "tip": "View the tower from the adjoining shopping lanes. Compare the openings in the brick base with the timber levels above.",
+        "source": "https://www.amap.com/place/B03B701435"
+      },
+      {
+        "id": "shapotou",
+        "name": "Shapotou",
+        "zh": "沙坡头旅游景区",
+        "locality": "Zhongwei",
+        "localityZh": "中卫",
+        "address": "宁夏回族自治区中卫市沙坡头区沙坡头旅游景区黄河区",
+        "addressEn": "Yellow River section, Shapotou Scenic Area, Zhongwei, Ningxia",
+        "pinyin": "níng xià huí zú zì zhì qū zhōng wèi shì shā pō tóu qū shā pō tóu lǚ yóu jǐng qū huáng hé qū",
+        "lon": 105.0,
+        "lat": 37.46,
+        "category": "Nature",
+        "visitMinutes": 210,
+        "selection": "editorPick",
+        "tip": "Begin on the river side and check the transfer route to the desert section before buying activity tickets.",
+        "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35116",
+        "whyVisit": "From the dunes you can see the Yellow River turn along the southern edge of the Tengger Desert.",
+        "selectionSource": "https://english.www.gov.cn/news/202411/26/content_WS67452b32c6d0868f4e8ed6c6.html"
+      }
+    ]
+  },
+  {
+    "id": "xining",
+    "region": "Qinghai",
+    "regionZh": "青海",
+    "name": "Xining",
+    "zh": "西宁",
+    "lon": 101.78,
+    "lat": 36.62,
+    "outing": "Begin with the painted pottery at the provincial museum. At Kumbum, look for fabric appliqué and painted details around the courtyards.",
+    "season": "June–September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 90,
+      "max": 240
+    },
+    "transit": "Visit the provincial museum and People’s Park on the west side. Allow a separate return journey to Kumbum Monastery in Huangzhong.",
+    "walk": [
+      "西宁 塔尔寺 参观 路线",
+      "Visiting Kumbum Monastery"
+    ],
+    "eat": [
+      "西宁 青海 酸奶 酿皮",
+      "Local yogurt and cold starch noodles"
+    ],
+    "budget": [
+      "西宁 市区 公交 线路",
+      "City bus routes"
+    ],
+    "places": [
+      {
+        "id": "kumbum",
+        "name": "Kumbum Monastery",
+        "zh": "塔尔寺",
+        "locality": "Xining",
+        "localityZh": "西宁",
+        "address": "西宁市湟中区鲁沙尔镇塔尔寺",
+        "addressEn": "Lushaer Town, Huangzhong, Xining",
+        "pinyin": "xī níng shì huáng zhōng qū lǔ shā ěr zhèn tǎ ěr sì",
+        "lon": 101.568,
+        "lat": 36.492,
+        "category": "Sacred sites",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Look for the contrast between painted murals, embroidered appliqué and sculpted butter decorations. Follow posted rules for photography.",
+        "source": "https://visitcn.com.cn/zh/attractions/xining-taersi"
+      },
+      {
+        "id": "qinghai-museum",
+        "name": "Qinghai Provincial Museum",
+        "zh": "青海省博物馆",
+        "locality": "Xining",
+        "localityZh": "西宁",
+        "address": "西宁市城西区西关大街58号",
+        "addressEn": "58 Xiguan Avenue, Chengxi, Xining",
+        "pinyin": "xī níng shì chéng xī qū xī guān dà jiē 58 hào",
+        "lon": 101.756,
+        "lat": 36.631,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Choose a painted pottery vessel and trace its repeating geometric pattern around the neck and body.",
+        "source": "https://ditu.amap.com/place/B03CB040C9"
+      },
+      {
+        "id": "dongguan",
+        "name": "Dongguan Grand Mosque",
+        "zh": "东关清真大寺",
+        "locality": "Xining",
+        "localityZh": "西宁",
+        "address": "西宁市城东区东关大街34号",
+        "addressEn": "34 Dongguan Avenue, Chengdong, Xining",
+        "pinyin": "xī níng shì chéng dōng qū dōng guān dà jiē 34 hào",
+        "lon": 101.797,
+        "lat": 36.617,
+        "category": "Sacred sites",
+        "visitMinutes": 45,
+        "selection": "core",
+        "tip": "Look at the rooflines and entrance from the street. Check visitor access before entering and leave the prayer areas to worshippers.",
+        "source": "https://www.amap.com/place/B03CB0SKT6"
+      },
+      {
+        "id": "tibetan-culture",
+        "name": "Qinghai Tibetan Culture Museum",
+        "zh": "青海藏文化博物院",
+        "locality": "Xining",
+        "localityZh": "西宁",
+        "address": "西宁市城北区经二路36号",
+        "addressEn": "36 Jing’er Road, Chengbei, Xining",
+        "pinyin": "xī níng shì chéng běi qū jīng èr lù 36 hào",
+        "lon": 101.746,
+        "lat": 36.688,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Check which building hosts the long painted scroll. Pick one small scene and study the clothing and landscape around it.",
+        "source": "https://www.museumschina.cn/museums/details?id=202208231356330308"
+      },
+      {
+        "id": "xining-park",
+        "name": "Xining People’s Park",
+        "zh": "西宁市人民公园",
+        "locality": "Xining",
+        "localityZh": "西宁",
+        "address": "西宁市城西区胜利路72号",
+        "addressEn": "72 Shengli Road, Chengxi, Xining",
+        "pinyin": "xī níng shì chéng xī qū shèng lì lù 72 hào",
+        "lon": 101.758,
+        "lat": 36.64,
+        "category": "Gardens",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Walk around the lake and through the flower beds for a quiet break after the museums.",
+        "source": "https://www.amap.com/place/B03CB03D01"
+      },
+      {
+        "id": "qinghai-lake",
+        "name": "Qinghai Lake at Erlangjian",
+        "zh": "青海湖二郎剑景区",
+        "locality": "Gonghe",
+        "localityZh": "共和",
+        "address": "青海省海南藏族自治州共和县109国道151号青海湖二郎剑景区",
+        "addressEn": "151 National Highway 109, Erlangjian, Gonghe County, Hainan Prefecture, Qinghai",
+        "pinyin": "qīng hǎi shěng hǎi nán zàng zú zì zhì zhōu gòng hé xiàn 109 guó dào 151 hào qīng hǎi hú èr láng jiàn jǐng qū",
+        "lon": 100.499,
+        "lat": 36.57,
+        "category": "Nature",
+        "visitMinutes": 150,
+        "selection": "editorPick",
+        "tip": "Use the designated lakeside paths at Erlangjian. Bring binoculars to watch the waterbirds from a distance.",
+        "source": "https://www.amap.com/place/B03CE0000D",
+        "whyVisit": "This vast salt lake on the plateau is an important resting place for migratory birds.",
+        "selectionSource": "https://whc.unesco.org/en/tentativelists/6186"
+      }
+    ]
+  },
+  {
+    "id": "datong",
+    "region": "Shanxi",
+    "regionZh": "山西",
+    "name": "Datong",
+    "zh": "大同",
+    "lon": 113.3,
+    "lat": 40.09,
+    "outing": "Start with the carved figures at Yungang, then compare how artists worked in clay, glazed tile and wood inside the city walls.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 260
+    },
+    "transit": "Group the temples and screen wall inside the old city. Plan a separate journey west to Yungang and east for the city museum.",
+    "walk": [
+      "大同 古城 寺庙 徒步",
+      "A temple walk in the walled city"
+    ],
+    "eat": [
+      "大同 刀削面 羊杂",
+      "Knife-cut noodles and lamb offal soup"
+    ],
+    "budget": [
+      "大同 云冈石窟 公交",
+      "Buses to Yungang"
+    ],
+    "places": [
+      {
+        "id": "yungang",
+        "name": "Yungang Grottoes",
+        "zh": "云冈石窟",
+        "locality": "Datong",
+        "localityZh": "大同",
+        "address": "大同市云冈区云冈镇云冈石窟",
+        "addressEn": "Yungang Town, Yungang District, Datong",
+        "pinyin": "dà tóng shì yún gāng qū yún gāng zhèn yún gāng shí kū",
+        "lon": 113.134,
+        "lat": 40.109,
+        "category": "Heritage",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Compare the large seated Buddha in Cave 20 with the densely carved walls of the smaller chambers. Check which caves are open on arrival.",
+        "source": "https://ditu.amap.com/place/B01600MGBM"
+      },
+      {
+        "id": "huayan",
+        "name": "Huayan Temple",
+        "zh": "华严寺",
+        "locality": "Datong",
+        "localityZh": "大同",
+        "address": "大同市平城区下寺坡街459号",
+        "addressEn": "459 Xiasipo Street, Pingcheng, Datong",
+        "pinyin": "dà tóng shì píng chéng qū xià sì pō jiē 459 hào",
+        "lon": 113.288,
+        "lat": 40.091,
+        "category": "Sacred sites",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look between the great timber columns for painted panels, then compare the figures and roof brackets in the lower complex.",
+        "source": "https://www.sxwlw.com/home/index/wendet/id/24.html"
+      },
+      {
+        "id": "shanhua",
+        "name": "Shanhua Temple",
+        "zh": "善化寺",
+        "locality": "Datong",
+        "localityZh": "大同",
+        "address": "大同市平城区南寺街9号",
+        "addressEn": "9 Nansi Street, Pingcheng, Datong",
+        "pinyin": "dà tóng shì píng chéng qū nán sì jiē 9 hào",
+        "lon": 113.294,
+        "lat": 40.085,
+        "category": "Sacred sites",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Study how the wooden brackets spread out above each column to support the eaves. Stand back in the courtyard to see the full roof.",
+        "source": "https://pingcheng.gov.cn/pcqrmzfz/wmdt/202009/914428d5ff3544d5b089166caa96ffd7.shtml"
+      },
+      {
+        "id": "nine-dragons",
+        "name": "Nine Dragon Screen",
+        "zh": "九龙壁",
+        "locality": "Datong",
+        "localityZh": "大同",
+        "address": "大同市平城区和阳街南侧",
+        "addressEn": "South side of Heyang Street, Pingcheng, Datong",
+        "pinyin": "dà tóng shì píng chéng qū hé yáng jiē nán cè",
+        "lon": 113.302,
+        "lat": 40.091,
+        "category": "Art",
+        "visitMinutes": 40,
+        "selection": "core",
+        "tip": "Count the nine dragons on the glazed screen and look at how the waves and clouds separate one figure from the next.",
+        "source": "https://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202007/8ead98266a404295ad1541e523d1a2d1.shtml"
+      },
+      {
+        "id": "datong-museum",
+        "name": "Datong Museum",
+        "zh": "大同市博物馆",
+        "locality": "Datong",
+        "localityZh": "大同",
+        "address": "大同市平城区太和路506号",
+        "addressEn": "506 Taihe Road, Pingcheng, Datong",
+        "pinyin": "dà tóng shì píng chéng qū tài hé lù 506 hào",
+        "lon": 113.354,
+        "lat": 40.098,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for Northern Wei objects and compare their clothing and faces with the sculptures at Yungang.",
+        "source": "https://www.dt.gov.cn/dtszf/bumdtku/202608/79a41d18c80c41f8ab978eddfc4b443d.shtml"
+      },
+      {
+        "id": "pingyao",
+        "name": "Pingyao Ancient City",
+        "zh": "平遥古城北门",
+        "locality": "Pingyao",
+        "localityZh": "平遥",
+        "address": "山西省晋中市平遥县照壁南街58号平遥古城北门",
+        "addressEn": "North Gate, 58 Zhaobi South Street, Pingyao County, Jinzhong, Shanxi",
+        "pinyin": "shān xī shěng jìn zhōng shì píng yáo xiàn zhào bì nán jiē 58 hào píng yáo gǔ chéng běi mén",
+        "lon": 112.18,
+        "lat": 37.21,
+        "category": "Neighborhoods",
+        "visitMinutes": 240,
+        "selection": "editorPick",
+        "tip": "Enter from the north and walk toward West Street. Look for the counters and courtyards of a former draft bank.",
+        "source": "https://www.amap.com/place/B01620MXWA",
+        "whyVisit": "Inside the city walls, surviving merchant houses and banking offices show how trade shaped the street plan.",
+        "selectionSource": "https://whc.unesco.org/en/list/812"
+      }
+    ]
+  },
+  {
+    "id": "taipei",
+    "region": "Taiwan",
+    "regionZh": "台湾",
+    "name": "Taipei",
+    "zh": "台北",
+    "lon": 121.53,
+    "lat": 25.045,
+    "outing": "Compare carved stone and painted ceilings in Wanhua with the small treasures in the palace museum. Browse tea and dried goods in Dadaocheng.",
+    "season": "March–April or October–December",
+    "dailyBudget": {
+      "currency": "TWD",
+      "min": 700,
+      "max": 1800
+    },
+    "transit": "Take the MRT between Longshan Temple and the memorial hall. For the palace museum, allow time for a bus or taxi from the station.",
+    "walk": [
+      "台北 大稻埕 迪化街 散步",
+      "A walk along Dihua Street"
+    ],
+    "eat": [
+      "台北 牛肉麵 豆花",
+      "Beef noodles and soft tofu pudding"
+    ],
+    "budget": [
+      "台北 捷運 公車 轉乘",
+      "MRT and bus connections"
+    ],
+    "places": [
+      {
+        "id": "taipei-palace",
+        "name": "National Palace Museum",
+        "zh": "國立故宮博物院",
+        "locality": "Taipei",
+        "localityZh": "台北",
+        "address": "臺北市士林區至善路二段221號",
+        "addressEn": "221 Zhishan Road, Section 2, Shilin, Taipei",
+        "pinyin": "tái běi shì shì lín qū zhì shàn lù èr duàn 221 hào",
+        "lon": 121.549,
+        "lat": 25.102,
+        "category": "Museums",
+        "visitMinutes": 180,
+        "selection": "core",
+        "tip": "Choose one gallery of ceramics or carved jade and look closely at the tools and techniques described on the labels.",
+        "source": "https://travel.taipei/ja/attraction/details/737"
+      },
+      {
+        "id": "longshan",
+        "name": "Longshan Temple",
+        "zh": "艋舺龍山寺",
+        "locality": "Taipei",
+        "localityZh": "台北",
+        "address": "臺北市萬華區廣州街211號",
+        "addressEn": "211 Guangzhou Street, Wanhua, Taipei",
+        "pinyin": "tái běi shì wàn huá qū guǎng zhōu jiē 211 hào",
+        "lon": 121.5,
+        "lat": 25.037,
+        "category": "Sacred sites",
+        "visitMinutes": 60,
+        "selection": "core",
+        "tip": "Look for dragons twisting up the columns and the colorful ceramic figures on the roof ridges. Keep the central worship space clear.",
+        "source": "https://www.lungshan.org.tw/zh-Hant/visit"
+      },
+      {
+        "id": "taipei-101",
+        "name": "Taipei 101",
+        "zh": "台北101",
+        "locality": "Taipei",
+        "localityZh": "台北",
+        "address": "臺北市信義區信義路五段7號",
+        "addressEn": "7 Xinyi Road, Section 5, Xinyi, Taipei",
+        "pinyin": "tái běi shì xìn yì qū xìn yì lù wǔ duàn 7 hào",
+        "lon": 121.565,
+        "lat": 25.034,
+        "category": "Views",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Choose a clear day for the observation decks. Look for the enormous suspended damper that helps steady the building.",
+        "source": "https://www.travel.taipei/zh-tw/attraction/details/217"
+      },
+      {
+        "id": "memorial",
+        "name": "Chiang Kai-shek Memorial Hall",
+        "zh": "中正紀念堂",
+        "locality": "Taipei",
+        "localityZh": "台北",
+        "address": "臺北市中正區中山南路21號",
+        "addressEn": "21 Zhongshan South Road, Zhongzheng, Taipei",
+        "pinyin": "tái běi shì zhōng zhèng qū zhōng shān nán lù 21 hào",
+        "lon": 121.522,
+        "lat": 25.035,
+        "category": "Heritage",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Cross Liberty Square between the concert hall and theater. Visit the exhibits for different perspectives on Taiwan’s recent history.",
+        "source": "https://www.travel.taipei/ja/attraction/details/741"
+      },
+      {
+        "id": "yongle",
+        "name": "Dadaocheng · Yongle Market",
+        "zh": "永樂市場",
+        "locality": "Taipei",
+        "localityZh": "台北",
+        "address": "臺北市大同區迪化街一段21號",
+        "addressEn": "21 Dihua Street, Section 1, Datong, Taipei",
+        "pinyin": "tái běi shì dà tóng qū dí huà jiē yī duàn 21 hào",
+        "lon": 121.51,
+        "lat": 25.055,
+        "category": "Neighborhoods",
+        "visitMinutes": 100,
+        "selection": "core",
+        "tip": "Browse the fabric stalls upstairs and walk north along Dihua Street for tea, dried mushrooms and traditional shopfronts.",
+        "source": "https://www.travel.taipei/zh-tw/pictorial/article/46646"
+      },
+      {
+        "id": "sun-moon-lake",
+        "name": "Sun Moon Lake",
+        "zh": "日月潭向山遊客中心",
+        "locality": "Yuchi",
+        "localityZh": "魚池",
+        "address": "南投縣魚池鄉水社村中山路599號向山遊客中心",
+        "addressEn": "Xiangshan Visitor Center, 599 Zhongshan Road, Shuishe, Yuchi, Nantou",
+        "pinyin": "nán tóu xiàn yú chí xiāng shuǐ shè cūn zhōng shān lù 599 hào xiàng shān yóu kè zhōng xīn",
+        "lon": 120.9,
+        "lat": 23.852,
+        "category": "Views",
+        "visitMinutes": 180,
+        "selection": "editorPick",
+        "tip": "Start at Xiangshan and follow the lakeside path toward Shuishe on foot or by bicycle. Check the return route before leaving.",
+        "source": "https://www.sunmoonlake.gov.tw/zh-TW/Explore/Articles?a=61",
+        "whyVisit": "The shoreline path crosses the water in places, giving cyclists a wide view of the mountains framing the lake.",
+        "selectionSource": "https://eng.taiwan.net.tw/m1.aspx?id=A12-00292&sno=0002016"
+      }
+    ]
+  },
+  {
+    "id": "tianjin",
+    "region": "Tianjin",
+    "regionZh": "天津",
+    "name": "Tianjin",
+    "zh": "天津",
+    "lon": 117.2,
+    "lat": 39.13,
+    "outing": "Look for boat motifs and clay figurines in the old shopping lanes. Compare the different façades along the Five Great Avenues on foot.",
+    "season": "April–May or September–October",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 250
+    },
+    "transit": "Follow the river between the old trading streets and the Italian Quarter. Use the metro for the Five Great Avenues and museum district.",
+    "walk": [
+      "天津 五大道 建筑 步行",
+      "A self-guided architecture walk"
+    ],
+    "eat": [
+      "天津 煎饼果子 锅巴菜",
+      "Breakfast crêpes and sliced mung-bean pancakes"
+    ],
+    "budget": [
+      "天津 海河 步行 路线",
+      "Free walks beside the Hai River"
+    ],
+    "places": [
+      {
+        "id": "culture-street",
+        "name": "Ancient Culture Street",
+        "zh": "古文化街",
+        "locality": "Tianjin",
+        "localityZh": "天津",
+        "address": "天津市南开区古文化街",
+        "addressEn": "Ancient Culture Street, Nankai, Tianjin",
+        "pinyin": "tiān jīn shì nán kāi qū gǔ wén huà jiē",
+        "lon": 117.187,
+        "lat": 39.143,
+        "category": "Neighborhoods",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Look for painted clay figurines and Yangliuqing New Year prints. Pick a print and ask the seller what its symbols mean.",
+        "source": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467997.html"
+      },
+      {
+        "id": "minyuan",
+        "name": "Five Great Avenues · Minyuan Square",
+        "zh": "五大道民园广场",
+        "locality": "Tianjin",
+        "localityZh": "天津",
+        "address": "天津市和平区重庆道83号",
+        "addressEn": "83 Chongqing Road, Heping, Tianjin",
+        "pinyin": "tiān jīn shì hé píng qū chóng qìng dào 83 hào",
+        "lon": 117.203,
+        "lat": 39.106,
+        "category": "Neighborhoods",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Begin beneath the colonnade, then walk the surrounding avenues to compare brick villas and elaborate garden walls.",
+        "source": "https://you.ctrip.com/sight/tianjin154/1513563.html"
+      },
+      {
+        "id": "tianjin-eye",
+        "name": "Tianjin Eye",
+        "zh": "天津之眼摩天轮",
+        "locality": "Tianjin",
+        "localityZh": "天津",
+        "address": "天津市红桥区永乐桥",
+        "addressEn": "Yongle Bridge, Hongqiao, Tianjin",
+        "pinyin": "tiān jīn shì hóng qiáo qū yǒng lè qiáo",
+        "lon": 117.18,
+        "lat": 39.154,
+        "category": "Views",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Walk along the river for a view of the wheel straddling the bridge. Check operations before planning a ride.",
+        "source": "https://www.tj.gov.cn/sq/yztj/jgtp/202005/t20200520_2468039.html"
+      },
+      {
+        "id": "tianjin-museum",
+        "name": "Tianjin Museum",
+        "zh": "天津博物馆",
+        "locality": "Tianjin",
+        "localityZh": "天津",
+        "address": "天津市河西区平江道62号",
+        "addressEn": "62 Pingjiang Road, Hexi, Tianjin",
+        "pinyin": "tiān jīn shì hé xī qū píng jiāng dào 62 hào",
+        "lon": 117.205,
+        "lat": 39.079,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Look for maps and objects from Tianjin’s trading past. Compare the old docks with the riverfront you can walk today.",
+        "source": "https://www.amap.com/place/B0016160NE"
+      },
+      {
+        "id": "marco-polo",
+        "name": "Italian Quarter · Marco Polo Square",
+        "zh": "意式风情区马可波罗广场",
+        "locality": "Tianjin",
+        "localityZh": "天津",
+        "address": "天津市河北区马可波罗广场",
+        "addressEn": "Marco Polo Square, Hebei District, Tianjin",
+        "pinyin": "tiān jīn shì hé běi qū mǎ kě bō luó guǎng chǎng",
+        "lon": 117.198,
+        "lat": 39.133,
+        "category": "Neighborhoods",
+        "visitMinutes": 75,
+        "selection": "core",
+        "tip": "Start by the fountain and follow the radiating streets. Look for balconies and arched windows on the former concession buildings.",
+        "source": "https://ditu.amap.com/place/B00160E50Q"
+      }
+    ]
+  },
+  {
+    "id": "lhasa",
+    "region": "Tibet",
+    "regionZh": "西藏",
+    "name": "Lhasa",
+    "zh": "拉萨",
+    "lon": 91.13,
+    "lat": 29.65,
+    "outing": "Leave time to observe the streets around the Jokhang. Compare the palace on the hill with the summer gardens and textile collections farther west.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 130,
+      "max": 320
+    },
+    "transit": "Group visits around Barkhor on foot. Confirm your itinerary, access requirements and return transport with your travel provider before booking.",
+    "walk": [
+      "拉萨 八廓街 徒步",
+      "Walking around Barkhor"
+    ],
+    "eat": [
+      "拉萨 甜茶 藏面",
+      "Sweet tea and Tibetan noodles"
+    ],
+    "budget": [
+      "拉萨 市区 交通 攻略",
+      "Getting around the city"
+    ],
+    "places": [
+      {
+        "id": "potala",
+        "name": "Potala Palace",
+        "zh": "布达拉宫",
+        "locality": "Lhasa",
+        "localityZh": "拉萨",
+        "address": "拉萨市城关区北京中路35号",
+        "addressEn": "35 Beijing Middle Road, Chengguan, Lhasa",
+        "pinyin": "lā sà shì chéng guān qū běi jīng zhōng lù 35 hào",
+        "lon": 91.117,
+        "lat": 29.658,
+        "category": "Heritage",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Compare the White and Red Palaces from the square. Confirm your admission slot and entrance before approaching the hill.",
+        "source": "https://you.ctrip.com/sight/lhasa36/3117.html"
+      },
+      {
+        "id": "jokhang",
+        "name": "Jokhang Temple",
+        "zh": "大昭寺",
+        "locality": "Lhasa",
+        "localityZh": "拉萨",
+        "address": "拉萨市城关区八廓西街2号",
+        "addressEn": "2 Barkhor West Street, Chengguan, Lhasa",
+        "pinyin": "lā sà shì chéng guān qū bā kuò xī jiē 2 hào",
+        "lon": 91.132,
+        "lat": 29.653,
+        "category": "Sacred sites",
+        "visitMinutes": 100,
+        "selection": "core",
+        "tip": "Notice how the surrounding lanes form a circuit around the temple. Give pilgrims space and follow local instructions inside.",
+        "source": "https://ditu.amap.com/place/B037B00F2D"
+      },
+      {
+        "id": "norbulingka",
+        "name": "Norbulingka",
+        "zh": "罗布林卡",
+        "locality": "Lhasa",
+        "localityZh": "拉萨",
+        "address": "拉萨市城关区罗布林卡路21号",
+        "addressEn": "21 Norbulingka Road, Chengguan, Lhasa",
+        "pinyin": "lā sà shì chéng guān qū luó bù lín kǎ lù 21 hào",
+        "lon": 91.091,
+        "lat": 29.652,
+        "category": "Gardens",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Walk between the summer residences and shaded garden paths. Compare their scale with the palace on the hill.",
+        "source": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202111/t20211111_269582.html"
+      },
+      {
+        "id": "tibet-museum",
+        "name": "Tibet Museum",
+        "zh": "西藏博物馆",
+        "locality": "Lhasa",
+        "localityZh": "拉萨",
+        "address": "拉萨市城关区罗布林卡路19号",
+        "addressEn": "19 Norbulingka Road, Chengguan, Lhasa",
+        "pinyin": "lā sà shì chéng guān qū luó bù lín kǎ lù 19 hào",
+        "lon": 91.097,
+        "lat": 29.65,
+        "category": "Museums",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Choose a textile or painted work and look at the materials used to make its colors and patterns.",
+        "source": "https://www.lasa.gov.cn/lasa/jdjs/202609/c0bbd0a3788e41b49ace859d6d933b61.shtml"
+      },
+      {
+        "id": "sera",
+        "name": "Sera Monastery",
+        "zh": "色拉寺",
+        "locality": "Lhasa",
+        "localityZh": "拉萨",
+        "address": "拉萨市城关区色拉路1号",
+        "addressEn": "1 Sera Road, Chengguan, Lhasa",
+        "pinyin": "lā sà shì chéng guān qū sè lā lù 1 hào",
+        "lon": 91.133,
+        "lat": 29.695,
+        "category": "Sacred sites",
+        "visitMinutes": 100,
+        "selection": "core",
+        "tip": "Walk the courtyards and ask whether visitors may observe a debate that day. Watch how gestures mark a question and response.",
+        "source": "https://ditu.amap.com/place/B037B00980"
+      },
+      {
+        "id": "tashilhunpo",
+        "name": "Tashilhunpo Monastery",
+        "zh": "扎什伦布寺",
+        "locality": "Shigatse",
+        "localityZh": "日喀则",
+        "address": "西藏自治区日喀则市桑珠孜区几吉朗卡路1号",
+        "addressEn": "1 Jijilangka Road, Sangzhuzi, Shigatse, Tibet",
+        "pinyin": "xī zàng zì zhì qū rì kā zé shì sāng zhū zī qū jǐ jí lǎng kǎ lù 1 hào",
+        "lon": 88.867,
+        "lat": 29.267,
+        "category": "Sacred sites",
+        "visitMinutes": 150,
+        "selection": "editorPick",
+        "tip": "Leave time for the main assembly hall and the Maitreya chapel. Follow the posted rules for photographs.",
+        "source": "https://you.ctrip.com/sight/shigatse100/4271.html",
+        "whyVisit": "A monumental figure of the future Buddha rises through several stories of the monastery’s hillside complex.",
+        "selectionSource": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35087"
+      }
+    ]
+  },
+  {
+    "id": "urumqi",
+    "region": "Xinjiang",
+    "regionZh": "新疆",
+    "name": "Ürümqi",
+    "zh": "乌鲁木齐",
+    "lon": 87.62,
+    "lat": 43.82,
+    "outing": "Compare the textiles and instruments in the museum with the stalls at the bazaar. Look south from Red Hill toward the mountains.",
+    "season": "May–June or September",
+    "dailyBudget": {
+      "currency": "CNY",
+      "min": 100,
+      "max": 260
+    },
+    "transit": "Keep the bazaar and city parks on an urban day. Arrange a round trip for the southern pastures and confirm the meeting time with your driver.",
+    "walk": [
+      "乌鲁木齐 红山公园 城市 景观",
+      "City views from Red Hill"
+    ],
+    "eat": [
+      "乌鲁木齐 烤包子 抓饭",
+      "Baked lamb pockets and rice pilaf"
+    ],
+    "budget": [
+      "乌鲁木齐 大巴扎 地铁",
+      "Taking the metro to the bazaar"
+    ],
+    "places": [
+      {
+        "id": "xinjiang-museum",
+        "name": "Xinjiang Regional Museum",
+        "zh": "新疆维吾尔自治区博物馆",
+        "locality": "Ürümqi",
+        "localityZh": "乌鲁木齐",
+        "address": "乌鲁木齐市沙依巴克区西北路581号",
+        "addressEn": "581 Xibei Road, Saybag, Ürümqi",
+        "pinyin": "wū lǔ mù qí shì shā yī bā kè qū xī běi lù 581 hào",
+        "lon": 87.585,
+        "lat": 43.826,
+        "category": "Museums",
+        "visitMinutes": 150,
+        "selection": "core",
+        "tip": "Compare woven patterns from different oasis towns. Use the route maps to follow the objects across the region.",
+        "source": "https://wlt.xinjiang.gov.cn/wlt/jgzn/202412/5dde59aa445a4fc0937af923da432b5b.shtml"
+      },
+      {
+        "id": "grand-bazaar",
+        "name": "Xinjiang International Grand Bazaar",
+        "zh": "新疆国际大巴扎",
+        "locality": "Ürümqi",
+        "localityZh": "乌鲁木齐",
+        "address": "乌鲁木齐市天山区解放南路510号",
+        "addressEn": "510 Jiefang South Road, Tianshan, Ürümqi",
+        "pinyin": "wū lǔ mù qí shì tiān shān qū jiě fàng nán lù 510 hào",
+        "lon": 87.615,
+        "lat": 43.778,
+        "category": "Neighborhoods",
+        "visitMinutes": 120,
+        "selection": "core",
+        "tip": "Compare the shapes of traditional string instruments and sample freshly baked flatbread from a bakery nearby.",
+        "source": "https://you.ctrip.com/sight/urumqi117/133968.html"
+      },
+      {
+        "id": "red-hill",
+        "name": "Red Hill Park",
+        "zh": "红山公园",
+        "locality": "Ürümqi",
+        "localityZh": "乌鲁木齐",
+        "address": "乌鲁木齐市水磨沟区红山路北一巷40号",
+        "addressEn": "40 North First Lane, Hongshan Road, Shuimogou, Ürümqi",
+        "pinyin": "wū lǔ mù qí shì shuǐ mó gōu qū hóng shān lù běi yī xiàng 40 hào",
+        "lon": 87.599,
+        "lat": 43.811,
+        "category": "Views",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Climb to the pagoda and look for the mountains beyond the city. Follow the lower garden paths on the way down.",
+        "source": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml"
+      },
+      {
+        "id": "shuimogou",
+        "name": "Shuimogou Park",
+        "zh": "水磨沟公园",
+        "locality": "Ürümqi",
+        "localityZh": "乌鲁木齐",
+        "address": "乌鲁木齐市水磨沟区水磨沟路472号",
+        "addressEn": "472 Shuimogou Road, Shuimogou, Ürümqi",
+        "pinyin": "wū lǔ mù qí shì shuǐ mó gōu qū shuǐ mó gōu lù 472 hào",
+        "lon": 87.662,
+        "lat": 43.836,
+        "category": "Gardens",
+        "visitMinutes": 90,
+        "selection": "core",
+        "tip": "Follow the stream across the footbridges, looking for the springs and shaded banks beyond the main paths.",
+        "source": "https://www.xinjiangnet.com.cn/yclm/202511/t20251107_31447720.html"
+      },
+      {
+        "id": "baiyang",
+        "name": "Southern Pastures · West Baiyang Valley",
+        "zh": "南山牧场西白杨沟",
+        "locality": "Ürümqi",
+        "localityZh": "乌鲁木齐",
+        "address": "乌鲁木齐县甘沟乡西白杨沟村",
+        "addressEn": "West Baiyang Village, Gangou Township, Ürümqi County",
+        "pinyin": "wū lǔ mù qí xiàn gān gōu xiāng xī bái yáng gōu cūn",
+        "lon": 87.182,
+        "lat": 43.42,
+        "category": "Nature",
+        "visitMinutes": 270,
+        "selection": "core",
+        "tip": "Follow the valley trail through spruce and open pasture toward the waterfall. Agree on the return pickup before leaving the city.",
+        "source": "https://you.ctrip.com/sight/urumqicounty2489/4435.html"
+      },
+      {
+        "id": "jiaohe",
+        "name": "Jiaohe Ancient City",
+        "zh": "交河故城",
+        "locality": "Turpan",
+        "localityZh": "吐鲁番",
+        "address": "新疆维吾尔自治区吐鲁番市高昌区亚尔镇交河故城",
+        "addressEn": "Jiaohe Ruins, Yar, Gaochang, Turpan, Xinjiang",
+        "pinyin": "xīn jiāng wéi wú ěr zì zhì qū tǔ lǔ fān shì gāo chāng qū yà ěr zhèn jiāo hé gù chéng",
+        "lon": 89.066,
+        "lat": 42.95,
+        "category": "Heritage",
+        "visitMinutes": 120,
+        "selection": "editorPick",
+        "tip": "Take the main path early in the day and look down into the rooms cut below street level. There is little shade.",
+        "source": "https://ditu.amap.com/place/B03E3001NS",
+        "whyVisit": "Much of this Silk Roads city was carved directly into an earthen plateau between two river channels.",
+        "selectionSource": "https://whc.unesco.org/en/list/1442"
       }
     ]
   }

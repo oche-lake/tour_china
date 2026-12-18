@@ -1,7 +1,7 @@
 /* Map controls and collapsible province index */
 .planner { border-top: 1px solid var(--rule); }
 .map-layout {
-    background: #fffcf4;
+    background: var(--panel);
     border: 1px solid #bc874a80;
     border-radius: 1rem;
     overflow: hidden;
@@ -10,13 +10,13 @@
 .map-layout button:where(:not(#copy)) {
     font: 600 .95rem/1.3 system-ui, sans-serif;
     background: none;
-    color: var(--red);
+    color: var(--accent);
     padding: 0;
     border: 0;
     cursor: pointer;
     min-height: 44px;
 }
-.map-layout button:where(:not(#copy)):hover { background-color: #f7e6c4; }
+.map-layout button:where(:not(#copy)):hover { background-color: var(--tint); }
 .map-toolbar {
     display: flex;
     align-items: center;
@@ -34,7 +34,7 @@
 .map-toolbar svg { width: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 #toggle-regions { border: 1px solid var(--rule); }
 #toggle-regions[aria-expanded="true"] { color: white; background: var(--red); border-color: var(--red); }
-#region-name { font: bold 1.25rem Georgia, serif; color: var(--red); text-align: center; }
+#region-name { font: bold 1.25rem var(--serif); color: var(--accent); text-align: center; }
 .map-body {
     display: flex;
     position: relative;
@@ -59,7 +59,7 @@
     font: inherit;
     border: 1px solid var(--rule);
     border-radius: .5rem;
-    background-color: white;
+    background-color: var(--panel);
     min-width: 0;
 }
 #region-list { overflow-y: auto; overscroll-behavior: contain; scrollbar-color: #c69961 transparent; }
@@ -76,8 +76,8 @@
     text-align: left;
     color: var(--ink);
 }
-#region-list button[aria-pressed="true"] { background: #f3d499; box-shadow: inset 4px 0 var(--red); }
-#region-list span { color: #874a1f; white-space: nowrap; font-size: .9rem; }
+#region-list button[aria-pressed="true"] { background: var(--tint); box-shadow: inset 4px 0 var(--red); }
+#region-list span { color: var(--subheading); white-space: nowrap; font-size: .9rem; }
 #no-regions { padding: .25rem 1rem; }
 
 /* The geography moves under fixed-size pins, place names and controls. */
@@ -186,7 +186,7 @@
 .map-zoom button { display: block; font-size: 1.55rem; width: 44px; outline-offset: -3px; }
 .map-zoom button + button { border-top: 1px solid #bc874a80; }
 .map-zoom button:disabled { opacity: .46; cursor: default; }
-#zoom-level { bottom: .85rem; font-size: .8rem; padding: .25rem .5rem; pointer-events: none; }
+#zoom-level { color: var(--ink); bottom: .85rem; font-size: .8rem; padding: .25rem .5rem; pointer-events: none; }
 
 .city-guide {
     display: grid;
@@ -244,7 +244,7 @@
 .travel .hero .button + .button:hover { background: var(--red); }
 #guide-view, .day-plan, .stop {
     border-radius: 1rem;
-    background: #fffcf4;
+    background: var(--panel);
     border: 1px solid #bc874a80;
     min-width: 0;
 }
@@ -256,21 +256,30 @@
 }
 .guide-actions {
     padding: 1rem clamp(1rem, 3vw, 2.5rem);
-    background: #faeac8;
+    background: var(--tint);
     border-radius: 1rem 1rem 0 0;
     border-bottom: 1px solid #bc874a80;
 }
 .guide-actions label { font-weight: 600; }
-.guide-actions select { background: white; color: var(--ink); }
+.guide-actions select { background: var(--panel); color: var(--ink); }
 .guide-actions .text-link { margin: 0 0 0 auto; padding-block: .5rem; }
 #facts { margin: 1.2rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.1rem; }
-#facts dt { font-weight: 600; color: var(--red); }
+#facts dt { font-weight: 600; color: var(--accent); }
 #facts dd { margin: 0; }
 .stops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .stops:empty { margin: 0; }
 .stop { display: flex; flex-direction: column; padding: clamp(1.1rem, 2vw, 1.75rem); }
-.stop b { margin-top: .3rem; color: #87501c; font-size: 1.15rem; }
+.stop b { margin-top: .3rem; color: var(--subheading); font-size: 1.15rem; }
+.stop-meta { margin-top: .5rem; font-size: .9rem; color: var(--muted); }
 .stop p { margin-bottom: 1.3rem; }
+.stop .pick-reason {
+    background: var(--tint);
+    padding: .7rem .9rem;
+    margin-bottom: 0;
+    border-radius: .55rem;
+    font-size: .93rem;
+}
+.pick-reason a { margin: 0 .25rem 0 0; }
 .stop address { margin-top: auto; font-style: normal; border-top: 1px solid #bc874a55; padding-top: .85rem; }
 .references { display: flex; flex-wrap: wrap; gap: .9rem; padding-block: .4rem 1rem; font-size: .9rem; }
 .references a { margin: 0; }
@@ -281,7 +290,7 @@
 #itinerary { margin: 0; padding-left: 1.4rem; }
 #itinerary li { border-bottom: 1px solid #bc874a55; padding-bottom: 1rem; }
 #itinerary li > div { margin-top: .75rem; }
-#itinerary li::marker { font-weight: 700; color: var(--red); }
+#itinerary li::marker { font-weight: 700; color: var(--accent); }
 #driver {
     inset: 0;
     margin: 0;
@@ -343,4 +352,127 @@ body:has(#driver[open]) { overflow: hidden; }
 .city-map button:focus-visible { z-index: 1; }
 @media (max-width: 490px) {
     .travel .hero .button { padding-inline: .7rem; margin-right: .16rem; }
+}
+
+/* The narrow layout keeps the guide, searches and stops in normal document flow. */
+.wide-only, .local-ideas summary { display: none; }
+#guides { padding-bottom: 0; }
+.stop-list { margin-inline: var(--gutter); padding-bottom: var(--section-pad); }
+.stop-list .note { margin-bottom: 0; }
+#stops { scroll-margin-top: 1rem; }
+#city span { font-family: var(--zh-heading); font-size: .76em; }
+#driver-address, #region-list span, #choose-city {
+    font-family: system-ui, var(--zh-body);
+}
+#driver h2 { font-family: var(--zh-heading); }
+#region-name { font-family: var(--serif), var(--zh-heading); }
+@media (min-width: 1100px) {
+    .narrow-only { display: none; }
+    .wide-only { display: inline; }
+    .travel .hero { min-height: clamp(16rem, 20vw, 21rem); }
+    .travel .intro h1 { font-size: clamp(3.85rem, 5vw, 5.35rem); }
+    .travel .intro p { margin-top: .75rem; }
+    .travel .hero .button { margin-top: 1.25rem; }
+    .explorer:has(#guide-view:not([hidden])) {
+        --map-height: clamp(29rem, 63vh, 48rem);
+        --bar-height: 4.15rem;
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(21.5rem, 1fr);
+        column-gap: var(--space);
+        margin-inline: max(4vw, (100vw - 1440px) / 2);
+        padding-block: clamp(1.6rem, 2.25vw, 2.5rem) var(--section-pad);
+        align-items: start;
+    }
+    .explorer:has(#guide-view:not([hidden])) :is(#map, #guides) {
+        min-width: 0;
+        padding: 0;
+        margin-inline: 0;
+        border: none;
+    }
+    .explorer .section-title, .explorer #map-heading {
+        font-size: clamp(1.8rem, 2.4vw, 2.45rem);
+        font-weight: 550;
+        margin-bottom: 1.1rem;
+        line-height: 1.2;
+        letter-spacing: -.025em;
+    }
+    .explorer #map-content { display: flex; flex-direction: column; }
+    .explorer #map-content > .lead { order: 1; text-align: left; max-width: none; margin: .8rem 0 0; font-size: var(--small); }
+    #map-content > .note { order: 2; margin-top: .25rem; }
+    .map-layout, #guide-view, .stop, .day-plan { border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); }
+    .map-load {
+        min-height: calc(var(--map-height) + var(--bar-height));
+        display: grid;
+        place-content: center;
+        border-radius: var(--radius);
+        background: var(--tint);
+        box-shadow: var(--shadow);
+    }
+    .map-load .action { justify-self: center; }
+    .map-toolbar { height: var(--bar-height); }
+    .map-body { height: var(--map-height); }
+    #region-panel { flex-basis: clamp(12.5rem, 15.5vw, 15rem); }
+    #region-search { margin-inline: .65rem; font-size: .92rem; }
+    #region-list button { min-height: 2.8rem; padding: .6rem .85rem; font-size: .92rem; }
+    #region-list span { font-size: .85rem; }
+    .map-guide-link { display: none; }
+    #guide-view {
+        height: calc(var(--map-height) + var(--bar-height) + 2px);
+        overflow: auto;
+        display: flex;
+        flex-direction: column;
+        scrollbar-width: thin;
+        scrollbar-color: var(--rule) transparent;
+    }
+    #guide-view .guide-actions {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        min-height: var(--bar-height);
+        padding: .55rem 1rem;
+        border-radius: 0;
+        justify-content: space-between;
+        gap: .7rem;
+    }
+    #guide-view .guide-actions label, .local-ideas label {
+        position: absolute;
+        clip-path: inset(50%);
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+    .guide-actions #choose-city { flex: 1; min-width: 0; }
+    #guide-view #locate-city { display: none; }
+    .city-guide { font-size: clamp(.95rem, 1.06vw, 1.05rem); display: flex; flex: 1; flex-direction: column; gap: var(--space); padding: var(--space); }
+    .city-guide h3 { font-size: clamp(1.65rem, 2.1vw, 2.2rem); }
+    #outing, #facts { margin-top: .8rem; }
+    #facts {
+        grid-template-columns: 1fr;
+        gap: .2rem;
+        padding-top: .9rem;
+        border-top: 1px solid #bc874a55;
+    }
+    #facts dt { font-size: .83rem; font-weight: 700; letter-spacing: .035em; }
+    #facts dd + dt { margin-top: .45rem; }
+    #estimate-note { font-size: .82rem; }
+    .local-ideas { margin-top: auto; border-top: 1px solid #bc874a55; }
+    .local-ideas summary { display: block; padding-top: .8rem; color: var(--accent); font-weight: 600; }
+    .local-ideas[open] summary { margin-bottom: .85rem; }
+    #open-stops { display: inline-block; }
+    #guide-view :is(select, button, a, summary) { scroll-margin-top: var(--bar-height); }
+    .explorer:has(#guide-view:not([hidden])) .stop-list { grid-column: 1 / -1; margin: 0; padding: 0; }
+    .stops { gap: var(--space); margin-top: var(--space); }
+    #destinations { background: #f7e6bf66; border-block: 1px solid #bc874a55; }
+    #trip { border-top: 0; }
+    @media (max-height: 850px) {
+        #facts { grid-template-columns: auto 1fr; gap: .35rem .7rem; padding-top: .6rem; margin-top: .6rem; }
+        #facts :last-of-type { grid-column: 1 / -1; }
+        #facts dd:last-of-type { margin-top: -.2rem; }
+        #estimate-note, #open-stops { margin-top: .6rem; }
+        #outing { margin-top: .55rem; }
+        #facts dd + dt { margin: 0; }
+        .city-guide { padding: .9rem 1rem; gap: .6rem; font-size: .94rem; line-height: 1.45; }
+        .local-ideas summary { padding-top: .6rem; }
+        #outing { line-height: 1.5; }
+    }
 }

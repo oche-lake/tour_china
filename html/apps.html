@@ -4,6 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js" defer></script>
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <title>Apps | Roots &amp; Routes</title>
@@ -37,7 +39,15 @@
                 <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
-                <li><a href="history.html">History</a></li>
+                <li>
+                    <details class="history-menu">
+                        <summary>History</summary>
+                        <div class="history-links">
+                            <a href="history.html">Ancient History</a>
+                            <a href="../modern-history.html">Modern History</a>
+                        </div>
+                    </details>
+                </li>
                 <li><a href="apps.html" aria-current="page">Apps</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
@@ -51,442 +61,457 @@
                 <p>Get connected in China and find the apps for payments, rides, trains, local food and shopping.</p>
             </div>
         </header>
-        <section class="guide">
-            <h2 class="section-title">Before you leave</h2>
-            <p class="lead">Install and sign in while you can still receive verification texts on your U.S. number. Save a screenshot of your hotel’s Chinese name and address for arrival.</p>
-            <div class="preflight" id="checklist">
-                <h3>Departure checklist</h3>
-                <p><progress value="0" max="6" aria-label="Departure progress"></progress> <span id="progress" role="status"></span></p>
-                <label><input type="checkbox" value="service"> Check roaming or choose a SIM and test verification texts.</label>
-                <label><input type="checkbox" value="accounts"> Install the official apps and sign in.</label>
-                <label><input type="checkbox" value="pay"> Set up a payment app and a backup way to pay.</label>
-                <label><input type="checkbox" value="hotel"> Save the hotel’s Chinese address and phone number.</label>
-                <label><input type="checkbox" value="travel"> Save train bookings and plan the first ride from the airport.</label>
-                <label><input type="checkbox" value="offline"> Save the guide and play a phrase in airplane mode.</label>
-                <p class="note" id="check-storage"></p>
-                <button type="button" class="action offline-save" hidden>Save offline</button>
-                <a href="#phrases" class="text-link">Mandarin phrasebook ↓</a>
-            </div>
-            <div class="app-group setup">
-                <details id="carriers">
-                    <summary>
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M5 8l5-5h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/>
-                            <rect x="8" y="10" width="8" height="8" rx="1.5"/>
-                            <path d="M12 10v8m-4-4h8"/>
-                        </svg>
-                        <b>Mobile service in China</b>
-                        <span>Local SIMs and travel eSIMs if your U.S. plan has no coverage</span>
-                    </summary>
-                    <div class="setup-guide">
-                        <h3>Check your phone first</h3>
-                        <p>Ask your U.S. carrier if your phone is unlocked for another network and whether you can receive texts in mainland China. On iPhone, look under Settings → General → About → Carrier Lock for “No SIM restrictions.” If your phone is locked, ask your carrier about unlocking it before you travel.</p>
-                        <h3>Need a Chinese phone number?</h3>
-                        <p>If your phone has a SIM tray, bring your passport and phone to an official carrier shop. Beijing Capital and Daxing airports also have <a href="https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/">Beijing Service counters</a>. Ask for a short-term plan with a local number, calls, texts and data.</p>
-                        <table class="carriers">
-                            <thead><tr><th scope="col">Carrier</th><th scope="col">Help in China</th></tr></thead>
-                            <tbody>
-                                <tr><th scope="row">China Mobile <span lang="zh">中国移动</span></th><td><a href="tel:10086">10086</a></td></tr>
-                                <tr><th scope="row">China Unicom <span lang="zh">中国联通</span></th><td><a href="tel:10010">10010</a></td></tr>
-                                <tr><th scope="row">China Telecom <span lang="zh">中国电信</span></th><td><a href="tel:10000">10000</a></td></tr>
-                            </tbody>
-                        </table>
-                        <p>Show the clerk <strong lang="zh">我想办一张短期手机卡，能收短信吗？</strong> (“I’d like a short-term SIM. Can it receive texts?”)</p>
-                        <p>Check the total cost, data allowance, expiration and cancellation rules. Ask someone to text your new number and open a map with Wi-Fi off before you leave.</p>
-                        <h3>Only need data or have no SIM tray?</h3>
-                        <p>For an unlocked, compatible phone, compare <a href="https://support.apple.com/en-us/118227">travel eSIMs</a> that explicitly cover mainland China. Check when the plan starts. A data-only plan won’t give you a local number for texts. Apple says <a href="https://support.apple.com/en-us/123879">iPhones purchased outside mainland China</a> can’t install a mainland carrier’s own eSIM.</p>
-                        <h3>Set your data line on arrival</h3>
-                        <p>Choose the travel SIM under <a href="https://support.apple.com/en-us/109317">iPhone Settings → Cellular → Cellular Data</a> or <a href="https://support.google.com/pixelphone/answer/9449293?hl=en">Pixel Settings → Network &amp; internet → SIMs → Mobile data</a>. Other Android menus vary. Turn off data roaming on your U.S. line and follow the travel provider’s instructions for its line. Calls and texts on your U.S. line may still cost extra.</p>
-                    </div>
-                </details>
-                <details id="store-settings">
-                    <summary>
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 3v11m-5-5 5 5 5-5M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
-                        </svg>
-                        <b>App store settings</b>
-                        <span>Check or change your store region on iPhone or Android</span>
-                    </summary>
-                    <div class="setup-guide">
-                        <p>Try the links below with your U.S. account first. For a short trip, keep your current store if you can. Changing regions can affect purchases and subscriptions, and some apps may still be unavailable.</p>
-                        <h3>iPhone or iPad · App Store</h3>
-                        <ol>
-                            <li>Open <strong>Settings → your name → Media &amp; Purchases</strong>. Tap <strong>View Account</strong> if prompted, sign in and choose <strong>Country/Region</strong>.</li>
-                            <li>Check <a href="https://support.apple.com/en-us/118283">Apple’s requirements</a>. Spend any remaining balance. You may need to cancel certain subscriptions and wait until they expire. Family Sharing can also prevent a change.</li>
-                            <li>Choose your new region, tap Continue and review the terms. Enter valid billing details and a local payment method if required. Reopen the App Store link.</li>
-                        </ol>
-                        <h3>Android · Google Play</h3>
-                        <ol>
-                            <li>Open <strong>Play Store → profile picture → Settings → General → Account and device preferences → Country and profiles</strong>.</li>
-                            <li>To add a country you must be there, have a local payment method and be outside a Google family group. <a href="https://support.google.com/googleplay/answer/7431675?hl=en">Google requires at least 90 days</a> between changes.</li>
-                            <li>If your destination is offered and you qualify, select it and follow the payment prompts. Updates can take 48 hours. If it’s missing, use the publisher’s website or another available app. Avoid unofficial download sites.</li>
-                        </ol>
-                    </div>
-                </details>
-            </div>
-            <h2 class="section-title" id="downloads">Official apps</h2>
-            <p class="lead">Expand an app to find its download links. Check the company under <strong>Information → Seller</strong> in the App Store. On Google Play, look below the app title or under <strong>About the developer</strong>. Look-alikes can copy an icon.</p>
-            <div class="jump-links">
+        <div class="app-layout">
+            <nav class="section-nav" aria-label="On this page">
+                <h2>On this page</h2>
+                <a href="#before">Before you leave</a>
+                <a href="#downloads">Official apps</a>
                 <a href="#pay">Pay &amp; connect</a>
                 <a href="#directions">Get around</a>
                 <a href="#meituan">Food &amp; bikes</a>
-                <a href="#reviews">Local favorites</a>
+                <a href="#reviews">Find local favorites</a>
                 <a href="#shopping">Shopping</a>
+                <a href="#phrases">Mandarin phrasebook</a>
+            </nav>
+            <div class="app-chapters">
+                <section class="guide">
+                    <h2 class="section-title" id="before">Before you leave</h2>
+                    <p class="lead">Install and sign in while you can still receive verification texts on your U.S. number. Save a screenshot of your hotel’s Chinese name and address for arrival.</p>
+                    <div class="preflight" id="checklist">
+                        <h3>Departure checklist</h3>
+                        <p><progress value="0" max="6" aria-label="Departure progress"></progress> <span id="progress" role="status"></span></p>
+                        <label><input type="checkbox" value="service"> Check roaming or choose a SIM and test verification texts.</label>
+                        <label><input type="checkbox" value="accounts"> Install the official apps and sign in.</label>
+                        <label><input type="checkbox" value="pay"> Set up a payment app and a backup way to pay.</label>
+                        <label><input type="checkbox" value="hotel"> Save the hotel’s Chinese address and phone number.</label>
+                        <label><input type="checkbox" value="travel"> Save train bookings and plan the first ride from the airport.</label>
+                        <label><input type="checkbox" value="offline"> Save the guide and play a phrase in airplane mode.</label>
+                        <p class="note" id="check-storage"></p>
+                        <button type="button" class="action offline-save" hidden>Save offline</button>
+                        <a href="#phrases" class="text-link">Mandarin phrasebook ↓</a>
+                    </div>
+                    <div class="app-group">
+                        <details id="carriers">
+                            <summary>
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 8l5-5h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/>
+                                    <rect x="8" y="10" width="8" height="8" rx="1.5"/>
+                                    <path d="M12 10v8m-4-4h8"/>
+                                </svg>
+                                <b>Mobile service in China</b>
+                                <span>Local SIMs and travel eSIMs if your U.S. plan has no coverage</span>
+                            </summary>
+                            <div class="setup-guide">
+                                <h3>Check your phone first</h3>
+                                <p>Ask your U.S. carrier if your phone is unlocked for another network and whether you can receive texts in mainland China. On iPhone, look under Settings → General → About → Carrier Lock for “No SIM restrictions.” If your phone is locked, ask your carrier about unlocking it before you travel.</p>
+                                <h3>Need a Chinese phone number?</h3>
+                                <p>If your phone has a SIM tray, bring your passport and phone to an official carrier shop. Beijing Capital and Daxing airports also have <a href="https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/">Beijing Service counters</a>. Ask for a short-term plan with a local number, calls, texts and data.</p>
+                                <table class="carriers">
+                                    <thead><tr><th scope="col">Carrier</th><th scope="col">Help in China</th></tr></thead>
+                                    <tbody>
+                                        <tr><th scope="row">China Mobile <span lang="zh">中国移动</span></th><td><a href="tel:10086">10086</a></td></tr>
+                                        <tr><th scope="row">China Unicom <span lang="zh">中国联通</span></th><td><a href="tel:10010">10010</a></td></tr>
+                                        <tr><th scope="row">China Telecom <span lang="zh">中国电信</span></th><td><a href="tel:10000">10000</a></td></tr>
+                                    </tbody>
+                                </table>
+                                <p>Show the clerk <strong lang="zh">我想办一张短期手机卡，能收短信吗？</strong> (“I’d like a short-term SIM. Can it receive texts?”)</p>
+                                <p>Check the total cost, data allowance, expiration and cancellation rules. Ask someone to text your new number and open a map with Wi-Fi off before you leave.</p>
+                                <h3>Only need data or have no SIM tray?</h3>
+                                <p>For an unlocked, compatible phone, compare <a href="https://support.apple.com/en-us/118227">travel eSIMs</a> that explicitly cover mainland China. Check when the plan starts. A data-only plan won’t give you a local number for texts. Apple says <a href="https://support.apple.com/en-us/123879">iPhones purchased outside mainland China</a> can’t install a mainland carrier’s own eSIM.</p>
+                                <h3>Set your data line on arrival</h3>
+                                <p>Choose the travel SIM under <a href="https://support.apple.com/en-us/109317">iPhone Settings → Cellular → Cellular Data</a> or <a href="https://support.google.com/pixelphone/answer/9449293?hl=en">Pixel Settings → Network &amp; internet → SIMs → Mobile data</a>. Other Android menus vary. Turn off data roaming on your U.S. line and follow the travel provider’s instructions for its line. Calls and texts on your U.S. line may still cost extra.</p>
+                            </div>
+                        </details>
+                        <details id="store-settings">
+                            <summary>
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 3v11m-5-5 5 5 5-5M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+                                </svg>
+                                <b>App store settings</b>
+                                <span>Check or change your store region on iPhone or Android</span>
+                            </summary>
+                            <div class="setup-guide">
+                                <p>Try the links below with your U.S. account first. For a short trip, keep your current store if you can. Changing regions can affect purchases and subscriptions, and some apps may still be unavailable.</p>
+                                <h3>iPhone or iPad · App Store</h3>
+                                <ol>
+                                    <li>Open <strong>Settings → your name → Media &amp; Purchases</strong>. Tap <strong>View Account</strong> if prompted, sign in and choose <strong>Country/Region</strong>.</li>
+                                    <li>Check <a href="https://support.apple.com/en-us/118283">Apple’s requirements</a>. Spend any remaining balance. You may need to cancel certain subscriptions and wait until they expire. Family Sharing can also prevent a change.</li>
+                                    <li>Choose your new region, tap Continue and review the terms. Enter valid billing details and a local payment method if required. Reopen the App Store link.</li>
+                                </ol>
+                                <h3>Android · Google Play</h3>
+                                <ol>
+                                    <li>Open <strong>Play Store → profile picture → Settings → General → Account and device preferences → Country and profiles</strong>.</li>
+                                    <li>To add a country you must be there, have a local payment method and be outside a Google family group. <a href="https://support.google.com/googleplay/answer/7431675?hl=en">Google requires at least 90 days</a> between changes.</li>
+                                    <li>If your destination is offered and you qualify, select it and follow the payment prompts. Updates can take 48 hours. If it’s missing, use the publisher’s website or another available app. Avoid unofficial download sites.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </div>
+                    <h2 class="section-title" id="downloads">Official apps</h2>
+                    <p class="lead">Expand an app to find its download links. Check the company under <strong>Information → Seller</strong> in the App Store. On Google Play, look below the app title or under <strong>About the developer</strong>. Look-alikes can copy an icon.</p>
+                    <div class="jump-links">
+                        <a href="#pay">Pay &amp; connect</a>
+                        <a href="#directions">Get around</a>
+                        <a href="#meituan">Food &amp; bikes</a>
+                        <a href="#reviews">Local favorites</a>
+                        <a href="#shopping">Shopping</a>
+                    </div>
+                    <section id="pay" class="app-group">
+                        <h3>Pay &amp; connect</h3>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/wechat.jpg" width="56" height="56" alt="" />
+                                <b>WeChat <span lang="zh">微信</span></b>
+                                <span>Message friends and pay in stores</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/wechat/id414478124">
+                                    <strong>App Store ↗</strong>
+                                    <span>Tencent Technology (Shenzhen) Company Limited</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.tencent.mm&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span>WECHAT INTERNATIONAL PTE. LTD.</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Sign in with your phone number. Ask your travel companion to share their personal QR code so you can add each other.</li>
+                                <li>For payments, look under Me → Services → Wallet → Bank Cards. Follow the verification steps for an eligible card.</li>
+                                <li>At the counter, use Scan to read a merchant’s code or display your payment code for the cashier. Check the merchant and amount before approving.</li>
+                            </ol>
+                            <a href="https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html" class="text-link">Payment walkthrough ↗</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/alipay.jpg" width="56" height="56" alt="" />
+                                <b>Alipay <span lang="zh">支付宝</span></b>
+                                <span>Set up a second way to pay</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289">
+                                    <strong>App Store ↗</strong>
+                                    <span>Alipay (Hangzhou) Technology Co., Ltd.</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">支付宝（杭州）数字服务技术有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Register with your mobile number and open Me → Bank Cards. Follow the prompts to link an eligible card. Your issuer may require verification.</li>
+                                <li>Look for Scan (扫一扫) when the shop displays a QR code. If the cashier has a scanner, open your payment code instead.</li>
+                                <li>Keep a backup payment method, such as cash in local currency, in case a card or connection fails.</li>
+                            </ol>
+                            <a href="https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html" class="text-link">International card guide ↗</a>
+                        </details>
+                    </section>
+                    <section id="directions" class="app-group">
+                        <h3>Get around</h3>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/amap.jpg" width="56" height="56" alt="" />
+                                <b>AMap Global <span lang="zh">高德地图</span></b>
+                                <span>Plan a route to the right entrance</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/amap-global/id461703208">
+                                    <strong>App Store ↗</strong>
+                                    <span>AutoNavi Information Technology Co. Ltd.</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.autonavi.minimap&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">北京高德图强科技有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Choose a language you read comfortably. Search the Chinese name of the place, such as 天坛公园 for Beijing’s Temple of Heaven Park.</li>
+                                <li>Compare the city, district and entrance with your booking. Choose directions, then compare transit (公交) and walking (步行).</li>
+                                <li>Check the station exit and the walk from there. Save a screenshot of the last few turns before leaving Wi-Fi.</li>
+                            </ol>
+                            <a href="https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html" class="text-link">Amap visitor guide ↗</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/didi.jpg" width="56" height="56" alt="" />
+                                <b>DiDi China <span lang="zh">滴滴出行</span></b>
+                                <span>Call a car</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054">
+                                    <strong>App Store ↗</strong>
+                                    <span>Didi Chuxing (Beijing) Network Platform Technology Co., Ltd</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.sdu.didi.psnger&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">滴滴出行（北京）网络平台技术有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Find DiDi’s China ride service. Sign in, set up payment and enter your destination. The Chinese hotel address from your booking is useful here.</li>
+                                <li>Check the pickup pin against the entrance where you are standing. At a station, follow the signs for the ride-hailing pickup area (网约车上车点).</li>
+                                <li>Review the fare and car type, then confirm. Match the license plate to the one in the app before you get in.</li>
+                            </ol>
+                            <a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html" class="text-link">Beijing’s illustrated ride guide ↗</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/railway.jpg" width="56" height="56" alt="" />
+                                <b>Railway 12306 <span lang="zh">铁路12306</span></b>
+                                <span>Book a train between cities</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/id564818797">
+                                    <strong>App Store ↗</strong>
+                                    <span>ACADEMY OF RAILWAY SCIENCES CO., ltd.</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.chinarailway.globalticketing&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">中国铁道科学研究院集团有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Open the English version, register and complete passenger verification. If you travel on a foreign passport, use the details exactly as shown on that document.</li>
+                                <li>Search by city and date. Compare departure and arrival stations before picking a train. Shanghai and Shanghai Hongqiao are different stations.</li>
+                                <li>Choose a seat class and passenger, then review and pay. Bring the original document used to book and use the staffed gate if needed.</li>
+                            </ol>
+                            <a href="https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260825/463ac3099fa344f39182e623f83943f7.html" class="text-link">Train ticket walkthrough ↗</a>
+                        </details>
+                        <details id="meituan">
+                            <summary>
+                                <img loading="lazy" src="../img/apps/meituan.jpg" width="56" height="56" alt="" />
+                                <b>Meituan <span lang="zh">美团</span></b>
+                                <span>Order food or rent a yellow bike</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029">
+                                    <strong>App Store ↗</strong>
+                                    <span>Sankuai Technology Co., Ltd.</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.sankuai.meituan&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span><span lang="zh">厦门三快在线科技有限公司</span> (below the app title)</span>
+                                </a>
+                            </div>
+                            <div class="setup-guide">
+                                <h4>Order food · <span lang="zh">外卖</span></h4>
+                                <ol>
+                                    <li>Sign in with your phone number and the code sent by text. Tap <span lang="zh">外卖</span> (food delivery) and enter your address. At a hotel, ask the front desk where to meet the courier.</li>
+                                    <li>Choose a restaurant, add dishes and check the delivery fee, arrival time and phone number. Tap <span lang="zh">提交订单</span> (submit order), choose a payment method and track the courier in the app.</li>
+                                </ol>
+                                <h4>Rent a bike · <span lang="zh">美团单车</span></h4>
+                                <ol>
+                                    <li>Look for a yellow bike marked <span lang="zh">美团</span>. Open the bike service in Meituan, complete any verification and check the rate. Scan the bike’s QR code in the app to unlock it.</li>
+                                    <li>Park in a designated area shown on the map. Follow the return instructions, check that the bike locks and confirm the ride has ended in the app before walking away.</li>
+                                </ol>
+                            </div>
+                            <a href="https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html" class="text-link">Food delivery guide ↗</a>
+                            <a href="https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html" class="text-link">Bike sharing guide ↗</a>
+                        </details>
+                    </section>
+                    <section id="reviews" class="app-group">
+                        <h3>Find local favorites</h3>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/rednote.jpg" width="56" height="56" alt="" />
+                                <b>RedNote <span lang="zh">小红书</span></b>
+                                <span>Find an itinerary you can follow</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/rednote/id741292507">
+                                    <strong>App Store ↗</strong>
+                                    <span>Xingin Information Technology (Shanghai) Co., Ltd</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.xingin.xhs&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">行吟信息科技（上海）有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Choose a city on the Travel map and copy a search phrase. Paste it into RedNote. Look for posts with a route, dates and specific stops.</li>
+                                <li>Save the Chinese names of two places close together. Check for sponsorship and compare several recent posts before planning around a recommendation.</li>
+                            </ol>
+                            <a href="travel.html#map" class="text-link">Choose a city →</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/douyin.jpg" width="56" height="56" alt="" />
+                                <b>Douyin <span lang="zh">抖音</span></b>
+                                <span>Preview the walk before you go</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895">
+                                    <strong>App Store (China) ↗</strong>
+                                    <span>Beijing Douyin Technology Co., Ltd. <span lang="zh">北京抖音科技有限公司</span></span>
+                                </a>
+                                <a href="https://www.douyin.com/">
+                                    <strong>Douyin website ↗</strong>
+                                    <span>Try the web version if your store doesn’t offer Douyin.</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Douyin is the mainland Chinese app. Its content and accounts are separate from TikTok. Access can vary outside China.</li>
+                                <li>Search a place name with 实拍 for on-location footage or 地铁出口 for a metro exit. Compare signs in the video with a current map.</li>
+                                <li>If you cannot open the clip, paste the place name into Amap. Video likes measure attention, not the quality of a visit.</li>
+                            </ol>
+                            <a href="travel.html#map" class="text-link">Find Chinese search terms →</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/dianping.jpg" width="56" height="56" alt="" />
+                                <b>Dianping <span lang="zh">大众点评</span></b>
+                                <span>Check a restaurant and its reviews</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/dianping-discover-good-places/id351091731">
+                                    <strong>App Store ↗</strong>
+                                    <span>Hanhai Information Technology (Shanghai) Co.Ltd</span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.dianping.v1&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span lang="zh">汉海信息技术(上海)有限公司</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Set the city and search the exact restaurant name. Check the street and branch (分店) against the place you saved.</li>
+                                <li>Read recent reviews (评价) and look at menu photos. Compare the number of reviews and estimated cost per person (人均) alongside the rating.</li>
+                                <li>Check the opening hours with the restaurant, especially on holidays. A popular video may show a different branch or an older menu.</li>
+                            </ol>
+                            <a href="https://www.dianping.com/" class="text-link">Open Dianping ↗</a>
+                        </details>
+                    </section>
+                    <section id="shopping" class="app-group">
+                        <h3>Shopping</h3>
+                        <p>Staying at a hotel? Ask the front desk whether it accepts packages and how to write the address. Check the expected arrival date against your checkout date. Store availability varies by region.</p>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/tmall.jpg" width="56" height="56" alt="" />
+                                <b>Tmall <span lang="zh">天猫</span></b>
+                                <span>Shop for gifts from a favorite brand</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/cn/app/id518966501">
+                                    <strong>App Store (China) ↗</strong>
+                                    <span>Zhejiang tmall Network Co., Ltd <span lang="zh">浙江天猫网络有限公司</span></span>
+                                </a>
+                                <a href="https://www.tmall.com/">
+                                    <strong>Tmall website ↗</strong>
+                                    <span>Browse the marketplace in your browser.</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Search for a brand and look for <span lang="zh">官方旗舰店</span> (official flagship store). Check the seller against the brand’s own website before you buy.</li>
+                                <li>For a tea gift, try <span lang="zh">茶叶礼盒</span> (tea gift box). Check the weight, what’s included and the return policy before choosing a set.</li>
+                            </ol>
+                            <a class="text-link" href="https://english.shanghai.gov.cn/en-UsefulApps/20250812/33d8d144810244319bea02bc6141d49d.html">Online shopping guide ↗</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/pinduoduo.jpg" width="56" height="56" alt="" />
+                                <b>Pinduoduo <span lang="zh">拼多多</span></b>
+                                <span>Compare group and individual prices</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/us/app/pinduoduo/id1044283059">
+                                    <strong>App Store ↗</strong>
+                                    <span>Shanghai Xunmeng Information Technology Co., Ltd.</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Choose a size and quantity first. Compare <span lang="zh">拼单</span> (join a group order) with <span lang="zh">单独购买</span> (buy individually) for the same item.</li>
+                                <li>Check whether the group needs more buyers. If you’re leaving soon, factor in the wait and verify the delivery estimate before paying.</li>
+                            </ol>
+                            <a class="text-link" href="https://english.shanghai.gov.cn/en-ShopOnline-ShopinShanghai/20250819/0f9fb35a644b48f8addac75728fe13de.html">Pinduoduo shopping walkthrough ↗</a>
+                        </details>
+                        <details>
+                            <summary>
+                                <img loading="lazy" src="../img/apps/taobao.jpg" width="56" height="56" alt="" />
+                                <b>Taobao <span lang="zh">淘宝</span></b>
+                                <span>Find everyday items and souvenirs</span>
+                            </summary>
+                            <div class="app-stores">
+                                <a href="https://apps.apple.com/cn/app/id387682726">
+                                    <strong>App Store (China) ↗</strong>
+                                    <span>Zhejiang Taobao Network Co.,Ltd <span lang="zh">浙江淘宝网络有限公司</span></span>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.taobao.taobao&amp;hl=en_US">
+                                    <strong>Google Play ↗</strong>
+                                    <span>TAOBAO (SINGAPORE) E-COMMERCE PTE. LTD.</span>
+                                </a>
+                            </div>
+                            <ol>
+                                <li>Try a city and an item together. For example, <span lang="zh">成都 冰箱贴</span> finds Chengdu fridge magnets. Compare customer photos and measurements across sellers.</li>
+                                <li>Check your <span lang="zh">收货地址</span> (delivery address) and a phone number the courier can reach. After ordering, look for <span lang="zh">查看物流</span> (track shipment).</li>
+                            </ol>
+                            <a class="text-link" href="https://english.shanghai.gov.cn/en-UsefulApps/20250812/33d8d144810244319bea02bc6141d49d.html">Online shopping guide ↗</a>
+                        </details>
+                    </section>
+                </section>
+                <section class="guide" id="phrases">
+                    <h2 class="section-title">Mandarin phrasebook</h2>
+                    <p class="lead">Play a phrase or show the Chinese text. Choose “Save offline” while connected to keep all 12 audio clips on this device.</p>
+                    <div class="phrase-list">
+                        <details>
+                            <summary>Getting around</summary>
+                            <div class="phrase">
+                                <p><b lang="zh">请带我去这个地址。</b>Please take me to this address.</p>
+                                <audio controls preload="none" src="../audio/address.wav" aria-label="Listen in Mandarin · Please take me to this address."></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">最近的地铁站在哪里？</b>Where is the nearest subway station?</p>
+                                <audio controls preload="none" src="../audio/station.wav" aria-label="Listen in Mandarin · Where is the nearest subway station?"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">到那里多少钱？</b>How much does it cost to get there?</p>
+                                <audio controls preload="none" src="../audio/fare.wav" aria-label="Listen in Mandarin · How much does it cost to get there?"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">请在这里停车。</b>Please stop here.</p>
+                                <audio controls preload="none" src="../audio/stop.wav" aria-label="Listen in Mandarin · Please stop here."></audio>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>At the table</summary>
+                            <div class="phrase">
+                                <p><b lang="zh">请给我看一下菜单。</b>May I see the menu?</p>
+                                <audio controls preload="none" src="../audio/menu.wav" aria-label="Listen in Mandarin · May I see the menu?"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">请不要放辣椒。</b>Please leave out the chili peppers.</p>
+                                <audio controls preload="none" src="../audio/chili.wav" aria-label="Listen in Mandarin · Please leave out the chili peppers."></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">我对花生过敏。</b>I’m allergic to peanuts.</p>
+                                <audio controls preload="none" src="../audio/peanut.wav" aria-label="Listen in Mandarin · I’m allergic to peanuts."></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">请结账。</b>The bill, please.</p>
+                                <audio controls preload="none" src="../audio/bill.wav" aria-label="Listen in Mandarin · The bill, please."></audio>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>In an emergency</summary>
+                            <div class="phrase">
+                                <p><b lang="zh">请帮帮我！</b>Please help me!</p>
+                                <audio controls preload="none" src="../audio/help.wav" aria-label="Listen in Mandarin · Please help me!"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">请帮我叫救护车！</b>Please call an ambulance for me!</p>
+                                <audio controls preload="none" src="../audio/ambulance.wav" aria-label="Listen in Mandarin · Please call an ambulance for me!"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">请帮我报警！</b>Please call the police for me!</p>
+                                <audio controls preload="none" src="../audio/police.wav" aria-label="Listen in Mandarin · Please call the police for me!"></audio>
+                            </div>
+                            <div class="phrase">
+                                <p><b lang="zh">我迷路了。</b>I’m lost.</p>
+                                <audio controls preload="none" src="../audio/lost.wav" aria-label="Listen in Mandarin · I’m lost."></audio>
+                            </div>
+                        </details>
+                    </div>
+                    <button type="button" class="action offline-save" hidden>Save offline</button>
+                </section>
             </div>
-            <section id="pay" class="app-group">
-                <h3>Pay &amp; connect</h3>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/wechat.jpg" width="56" height="56" alt="" />
-                        <b>WeChat <span lang="zh">微信</span></b>
-                        <span>Message friends and pay in stores</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/wechat/id414478124">
-                            <strong>App Store ↗</strong>
-                            <span>Tencent Technology (Shenzhen) Company Limited</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.tencent.mm&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span>WECHAT INTERNATIONAL PTE. LTD.</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Sign in with your phone number. Ask your travel companion to share their personal QR code so you can add each other.</li>
-                        <li>For payments, look under Me → Services → Wallet → Bank Cards. Follow the verification steps for an eligible card.</li>
-                        <li>At the counter, use Scan to read a merchant’s code or display your payment code for the cashier. Check the merchant and amount before approving.</li>
-                    </ol>
-                    <a href="https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html" class="text-link">Payment walkthrough ↗</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/alipay.jpg" width="56" height="56" alt="" />
-                        <b>Alipay <span lang="zh">支付宝</span></b>
-                        <span>Set up a second way to pay</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289">
-                            <strong>App Store ↗</strong>
-                            <span>Alipay (Hangzhou) Technology Co., Ltd.</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">支付宝（杭州）数字服务技术有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Register with your mobile number and open Me → Bank Cards. Follow the prompts to link an eligible card. Your issuer may require verification.</li>
-                        <li>Look for Scan (扫一扫) when the shop displays a QR code. If the cashier has a scanner, open your payment code instead.</li>
-                        <li>Keep a backup payment method, such as cash in local currency, in case a card or connection fails.</li>
-                    </ol>
-                    <a href="https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html" class="text-link">International card guide ↗</a>
-                </details>
-            </section>
-            <section id="directions" class="app-group">
-                <h3>Get around</h3>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/amap.jpg" width="56" height="56" alt="" />
-                        <b>AMap Global <span lang="zh">高德地图</span></b>
-                        <span>Plan a route to the right entrance</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/amap-global/id461703208">
-                            <strong>App Store ↗</strong>
-                            <span>AutoNavi Information Technology Co. Ltd.</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.autonavi.minimap&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">北京高德图强科技有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Choose a language you read comfortably. Search the Chinese name of the place, such as 天坛公园 for Beijing’s Temple of Heaven Park.</li>
-                        <li>Compare the city, district and entrance with your booking. Choose directions, then compare transit (公交) and walking (步行).</li>
-                        <li>Check the station exit and the walk from there. Save a screenshot of the last few turns before leaving Wi-Fi.</li>
-                    </ol>
-                    <a href="https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html" class="text-link">Amap visitor guide ↗</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/didi.jpg" width="56" height="56" alt="" />
-                        <b>DiDi China <span lang="zh">滴滴出行</span></b>
-                        <span>Call a car</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054">
-                            <strong>App Store ↗</strong>
-                            <span>Didi Chuxing (Beijing) Network Platform Technology Co., Ltd</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.sdu.didi.psnger&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">滴滴出行（北京）网络平台技术有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Find DiDi’s China ride service. Sign in, set up payment and enter your destination. The Chinese hotel address from your booking is useful here.</li>
-                        <li>Check the pickup pin against the entrance where you are standing. At a station, follow the signs for the ride-hailing pickup area (网约车上车点).</li>
-                        <li>Review the fare and car type, then confirm. Match the license plate to the one in the app before you get in.</li>
-                    </ol>
-                    <a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html" class="text-link">Beijing’s illustrated ride guide ↗</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/railway.jpg" width="56" height="56" alt="" />
-                        <b>Railway 12306 <span lang="zh">铁路12306</span></b>
-                        <span>Book a train between cities</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/id564818797">
-                            <strong>App Store ↗</strong>
-                            <span>ACADEMY OF RAILWAY SCIENCES CO., ltd.</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.chinarailway.globalticketing&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">中国铁道科学研究院集团有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Open the English version, register and complete passenger verification. If you travel on a foreign passport, use the details exactly as shown on that document.</li>
-                        <li>Search by city and date. Compare departure and arrival stations before picking a train. Shanghai and Shanghai Hongqiao are different stations.</li>
-                        <li>Choose a seat class and passenger, then review and pay. Bring the original document used to book and use the staffed gate if needed.</li>
-                    </ol>
-                    <a href="https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260825/463ac3099fa344f39182e623f83943f7.html" class="text-link">Train ticket walkthrough ↗</a>
-                </details>
-                <details id="meituan">
-                    <summary>
-                        <img loading="lazy" src="../img/apps/meituan.jpg" width="56" height="56" alt="" />
-                        <b>Meituan <span lang="zh">美团</span></b>
-                        <span>Order food or rent a yellow bike</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029">
-                            <strong>App Store ↗</strong>
-                            <span>Sankuai Technology Co., Ltd.</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.sankuai.meituan&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span><span lang="zh">厦门三快在线科技有限公司</span> (below the app title)</span>
-                        </a>
-                    </div>
-                    <div class="setup-guide">
-                        <h4>Order food · <span lang="zh">外卖</span></h4>
-                        <ol>
-                            <li>Sign in with your phone number and the code sent by text. Tap <span lang="zh">外卖</span> (food delivery) and enter your address. At a hotel, ask the front desk where to meet the courier.</li>
-                            <li>Choose a restaurant, add dishes and check the delivery fee, arrival time and phone number. Tap <span lang="zh">提交订单</span> (submit order), choose a payment method and track the courier in the app.</li>
-                        </ol>
-                        <h4>Rent a bike · <span lang="zh">美团单车</span></h4>
-                        <ol>
-                            <li>Look for a yellow bike marked <span lang="zh">美团</span>. Open the bike service in Meituan, complete any verification and check the rate. Scan the bike’s QR code in the app to unlock it.</li>
-                            <li>Park in a designated area shown on the map. Follow the return instructions, check that the bike locks and confirm the ride has ended in the app before walking away.</li>
-                        </ol>
-                    </div>
-                    <a href="https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html" class="text-link">Food delivery guide ↗</a>
-                    <a href="https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html" class="text-link">Bike sharing guide ↗</a>
-                </details>
-            </section>
-            <section id="reviews" class="app-group">
-                <h3>Find local favorites</h3>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/rednote.jpg" width="56" height="56" alt="" />
-                        <b>RedNote <span lang="zh">小红书</span></b>
-                        <span>Find an itinerary you can follow</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/rednote/id741292507">
-                            <strong>App Store ↗</strong>
-                            <span>Xingin Information Technology (Shanghai) Co., Ltd</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.xingin.xhs&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">行吟信息科技（上海）有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Choose a city on the Travel map and copy a search phrase. Paste it into RedNote. Look for posts with a route, dates and specific stops.</li>
-                        <li>Save the Chinese names of two places close together. Check for sponsorship and compare several recent posts before planning around a recommendation.</li>
-                    </ol>
-                    <a href="travel.html#map" class="text-link">Choose a city →</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/douyin.jpg" width="56" height="56" alt="" />
-                        <b>Douyin <span lang="zh">抖音</span></b>
-                        <span>Preview the walk before you go</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895">
-                            <strong>App Store (China) ↗</strong>
-                            <span>Beijing Douyin Technology Co., Ltd. <span lang="zh">北京抖音科技有限公司</span></span>
-                        </a>
-                        <a href="https://www.douyin.com/">
-                            <strong>Douyin website ↗</strong>
-                            <span>Try the web version if your store doesn’t offer Douyin.</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Douyin is the mainland Chinese app. Its content and accounts are separate from TikTok. Access can vary outside China.</li>
-                        <li>Search a place name with 实拍 for on-location footage or 地铁出口 for a metro exit. Compare signs in the video with a current map.</li>
-                        <li>If you cannot open the clip, paste the place name into Amap. Video likes measure attention, not the quality of a visit.</li>
-                    </ol>
-                    <a href="travel.html#map" class="text-link">Find Chinese search terms →</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/dianping.jpg" width="56" height="56" alt="" />
-                        <b>Dianping <span lang="zh">大众点评</span></b>
-                        <span>Check a restaurant and its reviews</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/dianping-discover-good-places/id351091731">
-                            <strong>App Store ↗</strong>
-                            <span>Hanhai Information Technology (Shanghai) Co.Ltd</span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.dianping.v1&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span lang="zh">汉海信息技术(上海)有限公司</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Set the city and search the exact restaurant name. Check the street and branch (分店) against the place you saved.</li>
-                        <li>Read recent reviews (评价) and look at menu photos. Compare the number of reviews and estimated cost per person (人均) alongside the rating.</li>
-                        <li>Check the opening hours with the restaurant, especially on holidays. A popular video may show a different branch or an older menu.</li>
-                    </ol>
-                    <a href="https://www.dianping.com/" class="text-link">Open Dianping ↗</a>
-                </details>
-            </section>
-            <section id="shopping" class="app-group">
-                <h3>Shopping</h3>
-                <p>Staying at a hotel? Ask the front desk whether it accepts packages and how to write the address. Check the expected arrival date against your checkout date. Store availability varies by region.</p>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/tmall.jpg" width="56" height="56" alt="" />
-                        <b>Tmall <span lang="zh">天猫</span></b>
-                        <span>Shop for gifts from a favorite brand</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/cn/app/id518966501">
-                            <strong>App Store (China) ↗</strong>
-                            <span>Zhejiang tmall Network Co., Ltd <span lang="zh">浙江天猫网络有限公司</span></span>
-                        </a>
-                        <a href="https://www.tmall.com/">
-                            <strong>Tmall website ↗</strong>
-                            <span>Browse the marketplace in your browser.</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Search for a brand and look for <span lang="zh">官方旗舰店</span> (official flagship store). Check the seller against the brand’s own website before you buy.</li>
-                        <li>For a tea gift, try <span lang="zh">茶叶礼盒</span> (tea gift box). Check the weight, what’s included and the return policy before choosing a set.</li>
-                    </ol>
-                    <a class="text-link" href="https://english.shanghai.gov.cn/en-UsefulApps/20250812/33d8d144810244319bea02bc6141d49d.html">Online shopping guide ↗</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/pinduoduo.jpg" width="56" height="56" alt="" />
-                        <b>Pinduoduo <span lang="zh">拼多多</span></b>
-                        <span>Compare group and individual prices</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/us/app/pinduoduo/id1044283059">
-                            <strong>App Store ↗</strong>
-                            <span>Shanghai Xunmeng Information Technology Co., Ltd.</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Choose a size and quantity first. Compare <span lang="zh">拼单</span> (join a group order) with <span lang="zh">单独购买</span> (buy individually) for the same item.</li>
-                        <li>Check whether the group needs more buyers. If you’re leaving soon, factor in the wait and verify the delivery estimate before paying.</li>
-                    </ol>
-                    <a class="text-link" href="https://english.shanghai.gov.cn/en-ShopOnline-ShopinShanghai/20250819/0f9fb35a644b48f8addac75728fe13de.html">Pinduoduo shopping walkthrough ↗</a>
-                </details>
-                <details>
-                    <summary>
-                        <img loading="lazy" src="../img/apps/taobao.jpg" width="56" height="56" alt="" />
-                        <b>Taobao <span lang="zh">淘宝</span></b>
-                        <span>Find everyday items and souvenirs</span>
-                    </summary>
-                    <div class="app-stores">
-                        <a href="https://apps.apple.com/cn/app/id387682726">
-                            <strong>App Store (China) ↗</strong>
-                            <span>Zhejiang Taobao Network Co.,Ltd <span lang="zh">浙江淘宝网络有限公司</span></span>
-                        </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.taobao.taobao&amp;hl=en_US">
-                            <strong>Google Play ↗</strong>
-                            <span>TAOBAO (SINGAPORE) E-COMMERCE PTE. LTD.</span>
-                        </a>
-                    </div>
-                    <ol>
-                        <li>Try a city and an item together. For example, <span lang="zh">成都 冰箱贴</span> finds Chengdu fridge magnets. Compare customer photos and measurements across sellers.</li>
-                        <li>Check your <span lang="zh">收货地址</span> (delivery address) and a phone number the courier can reach. After ordering, look for <span lang="zh">查看物流</span> (track shipment).</li>
-                    </ol>
-                    <a class="text-link" href="https://english.shanghai.gov.cn/en-UsefulApps/20250812/33d8d144810244319bea02bc6141d49d.html">Online shopping guide ↗</a>
-                </details>
-            </section>
-        </section>
-        <section class="guide" id="phrases">
-            <h2 class="section-title">Mandarin phrasebook</h2>
-            <p class="lead">Play a phrase or show the Chinese text. Choose “Save offline” while connected to keep all 12 audio clips on this device.</p>
-            <div class="phrase-list">
-                <details>
-                    <summary>Getting around</summary>
-                    <div class="phrase">
-                        <p><b lang="zh">请带我去这个地址。</b>Please take me to this address.</p>
-                        <audio controls preload="none" src="../audio/address.wav" aria-label="Listen in Mandarin · Please take me to this address."></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">最近的地铁站在哪里？</b>Where is the nearest subway station?</p>
-                        <audio controls preload="none" src="../audio/station.wav" aria-label="Listen in Mandarin · Where is the nearest subway station?"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">到那里多少钱？</b>How much does it cost to get there?</p>
-                        <audio controls preload="none" src="../audio/fare.wav" aria-label="Listen in Mandarin · How much does it cost to get there?"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">请在这里停车。</b>Please stop here.</p>
-                        <audio controls preload="none" src="../audio/stop.wav" aria-label="Listen in Mandarin · Please stop here."></audio>
-                    </div>
-                </details>
-                <details>
-                    <summary>At the table</summary>
-                    <div class="phrase">
-                        <p><b lang="zh">请给我看一下菜单。</b>May I see the menu?</p>
-                        <audio controls preload="none" src="../audio/menu.wav" aria-label="Listen in Mandarin · May I see the menu?"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">请不要放辣椒。</b>Please leave out the chili peppers.</p>
-                        <audio controls preload="none" src="../audio/chili.wav" aria-label="Listen in Mandarin · Please leave out the chili peppers."></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">我对花生过敏。</b>I’m allergic to peanuts.</p>
-                        <audio controls preload="none" src="../audio/peanut.wav" aria-label="Listen in Mandarin · I’m allergic to peanuts."></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">请结账。</b>The bill, please.</p>
-                        <audio controls preload="none" src="../audio/bill.wav" aria-label="Listen in Mandarin · The bill, please."></audio>
-                    </div>
-                </details>
-                <details>
-                    <summary>In an emergency</summary>
-                    <div class="phrase">
-                        <p><b lang="zh">请帮帮我！</b>Please help me!</p>
-                        <audio controls preload="none" src="../audio/help.wav" aria-label="Listen in Mandarin · Please help me!"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">请帮我叫救护车！</b>Please call an ambulance for me!</p>
-                        <audio controls preload="none" src="../audio/ambulance.wav" aria-label="Listen in Mandarin · Please call an ambulance for me!"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">请帮我报警！</b>Please call the police for me!</p>
-                        <audio controls preload="none" src="../audio/police.wav" aria-label="Listen in Mandarin · Please call the police for me!"></audio>
-                    </div>
-                    <div class="phrase">
-                        <p><b lang="zh">我迷路了。</b>I’m lost.</p>
-                        <audio controls preload="none" src="../audio/lost.wav" aria-label="Listen in Mandarin · I’m lost."></audio>
-                    </div>
-                </details>
-            </div>
-            <button type="button" class="action offline-save" hidden>Save offline</button>
-        </section>
+        </div>
         <section class="closing">
             <h2>Try it before your flight</h2>
             <p class="reading">Imagine arriving at Shanghai Hongqiao Railway Station. Look up <span lang="zh">上海虹桥站</span> in Amap and plan a route to <span lang="zh">外滩</span> (the Bund). Which station would you exit at? What would you enter in DiDi if it started raining?</p>

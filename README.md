@@ -6,9 +6,19 @@ A cultural discovery and trip planning website for Chinese Americans, families e
 
 ![China travel map with a searchable list of provinces and city pins](docs/map-overview.jpg)
 
+On screens at least 1100px wide, the map and guide appear side by side above the destination cards. Select a pin to change the guide without moving the page. The Apps sidebar highlights the section you’re reading. Use the moon button in the desktop header to switch themes. The browser remembers the choice.
+
+[Desktop home](docs/desktop-preview.jpg) · [Apps sidebar](docs/apps-desktop-preview.jpg) · [Dark theme](docs/night-preview.jpg)
+
+## Explore a period
+
+[History](html/history.html) covers about 5,000 years in 12 chapters, 94 selectable entries and 300 events. Open [Three Kingdoms](html/history.html#era-three-kingdoms) to compare Wei, Shu Han and Wu, or use the bilingual search to find a period or ruler. The maps show broad areas of rule across time. They are original schematics, and the accompanying text explains which campaigns led to lasting changes.
+
+[Desktop preview](docs/history-desktop.jpg) · [Mobile preview](docs/history-mobile.jpg) · [History data notes](docs/history-data.md)
+
 ## Plan a day
 
-1. Open **Travel → City guides**. Choose from 15 cities and 45 stops with Chinese addresses, local tips and links to the address listings.
+1. Open **Travel → City guides**. Explore 200 attractions across all 34 mapped regions. Each region has five core stops. Another 30 editor’s picks include the reasons for choosing them and links to the research. Use **Provinces** to search by region, city or attraction in English or Chinese.
 2. Save a few stops to a day. In **My trip**, reorder stops, move them to another day, or choose **Map this day**. The numbered lines show visit order. Use the Amap links for directions.
 3. Tap **Show driver** for the Chinese destination and address, pinyin and English. The card also works from the saved itinerary.
 4. Use **Apps** to check off preparations and listen to 12 Mandarin phrases for transit, meals and emergencies.
@@ -17,7 +27,7 @@ A cultural discovery and trip planning website for Chinese Americans, families e
 
 ## Take the guide offline
 
-On HTTPS or localhost, choose **Save offline** in the footer, checklist or trip planner. Wait for **Saved offline ✓** before disconnecting. The download is about 3.6 MB and includes all eight pages, the map, illustrations, app icons and audio. The browser can install the site from its menu or add it to the Home Screen. External searches, app stores and linked sources still need a connection.
+On HTTPS or localhost, choose **Save offline** in the footer, checklist or trip planner. Wait for **Saved offline ✓** before disconnecting. The download is about 5.9 MB and includes all eight pages, the map, illustrations, app icons, fonts and audio. The browser can install the site from its menu or add it to the Home Screen. External searches, app stores and linked sources still need a connection.
 
 Trips and checklist progress stay in the current browser’s local storage. Offline files live in Cache Storage. Clearing site data removes both. There is no account, analytics service, API key or server database.
 
@@ -29,13 +39,14 @@ The checked-in site uses plain HTML, CSS and JavaScript. From the repository roo
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit [localhost](http://127.0.0.1:8000/). Opening `index.html` directly also supports reading guides and exploring the map. Service workers need HTTPS or localhost. Without JavaScript, all 15 guides are available as expandable sections.
+Visit [localhost](http://127.0.0.1:8000/). Opening `index.html` directly also supports reading guides and exploring the map. Service workers need HTTPS or localhost. Without JavaScript, all 34 guides are available as expandable sections and the full history timeline remains readable.
 
-![City guide showing Beijing travel tips and place cards](docs/city-guides.jpg)
+![Chengdu city guide with Sichuan on the map and six place cards](docs/city-guides.jpg)
 
 ## Edit and publish
 
-Edit [data/cities.json](data/cities.json) to change outings, costs, search phrases, addresses or coordinates. Keep each ID stable so saved trips survive updates. See [the guide data notes](docs/travel-data.md) for fields, sources and editorial checks.
+- [data/cities.json](data/cities.json) contains the array of city guides and attractions. Keep IDs stable so saved trips survive updates. See the [travel editing notes](docs/travel-data.md).
+- [data/history.json](data/history.json) contains the chronology, historical map data and sources. Periods link to travel guides by city ID. See the [history editing notes](docs/history-data.md).
 
 After editing site files, run the standard-library Python build and checks from the project root.
 
@@ -44,11 +55,17 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-The build refreshes the embedded data and no-JavaScript sections in `html/travel.html`, compresses the two local map datasets into `data/map.json.gz` and versions the service worker’s file list in `offline-assets.js`. Keep the generated files with the website when publishing. Pages load the boundaries only when someone opens the map or saves the site offline. Older browsers and file previews use the original scripts.
+The build generates the linked periods and maps in `html/history.html`, refreshes the embedded data and no-JavaScript sections in `html/travel.html`, compresses the two local map datasets into `data/map.json.gz` and versions the service worker’s file list in `offline-assets.js`. Keep the generated files with the website when publishing. The wide layout loads the boundaries as the map comes into view. Smaller screens load them on demand. Saving offline also downloads them. Older browsers and file previews use the original scripts.
 
 Serve the repository root as a static site. Page links, the manifest and service worker use relative paths. Canonical and social preview URLs assume [the project’s GitHub Pages address](https://oche-lake.github.io/tour_china/). Change those URLs in the eight HTML files if hosting elsewhere.
 
 To check a release, open Travel in a fresh browser profile, select a region by name, plan two days and reload. Save offline, turn off networking and reopen a city link such as `html/travel.html?city=chengdu#map`. Confirm the route, driver card, checklist and audio still work.
+
+## Fonts and responsive images
+
+The site serves local Noto Sans SC and Noto Serif SC subsets for Chinese, and a subset of Playfair Display named Routes Display for desktop headings. The [font directory](fonts/) includes each license. If you add characters outside the current subsets, the browser uses local fallbacks. To refresh the subsets, put the variable fonts from [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc), [Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc) and [Playfair Display](https://github.com/google/fonts/tree/main/ofl/playfairdisplay) in one directory. Include the Playfair italic. Name each file after its family without spaces, such as `NotoSerifSC.ttf`, `PlayfairDisplay-Italic.ttf` and `PlayfairDisplay-OFL.txt`. With FontTools and Brotli installed, run `python3 scripts/fonts.py /path/to/fonts` before the normal build.
+
+Card images use a 1× WebP and an 828 × 616 WebP selected through `srcset`. The larger files were exported from the original lossless illustration sheet. Each source tile has 414 × 308 pixels of detail.
 
 ## Credits and limits
 

@@ -1,12 +1,11 @@
-"""Run from the repository root after scripts/build.py. No external dependencies."""
+"""Read-only checks for the published pages, data, and offline inventory."""
 import gzip
 from html.parser import HTMLParser
 import json
-from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from build import ROOT, boundaries
+from build import ROOT, boundaries, history_page, load_json, offline_assets, travel_page
 
 
 class Page(HTMLParser):
@@ -32,22 +31,62 @@ class Page(HTMLParser):
         for name in ('href', 'src', 'data-src'):
             if name in attrs:
                 self.links.append(attrs[name])
+        if 'srcset' in attrs:
+            self.links.extend(item.split()[0] for item in attrs['srcset'].split(','))
         if 'data-map-city' in attrs:
             self.cities.add(attrs['data-map-city'])
 
 
+def check_history():
+    dynasties = load_json('history.json')['dynasties']
+    atlas = load_json('history-maps.json')['dynasties']
+    periods = {(d['dynasty'], d['period']) for d in dynasties}
+    assert len(periods) == len(dynasties) == len(atlas), 'Check missing or duplicate history entries'
+    assert periods == {(d['dynasty'], d['period']) for d in atlas}, 'Map and timeline periods differ'
+    for entry in atlas:
+        chart = entry['map']
+        assert re.fullmatch(r'[a-z-]+\.svg', chart['image']) and chart['labels'], entry['dynasty']
+        assert (ROOT / 'img/history' / chart['image']).is_file(), chart['image']
+        if chart.get('snapshot'):
+            assert isinstance(chart.get('year'), int), entry['dynasty']
+        if 'area_km2' in entry:
+            assert entry['area_km2']['value'] > 0 and chart.get('year'), entry['dynasty']
+    assert (ROOT / 'html/history.html').read_text(encoding='utf-8') == history_page(), 'Rebuild Ancient History'
+
+    modern = load_json('modern_history.json')
+    for period in modern['periods']:
+        assert isinstance(period['period_years'], str) and period['overview'], period['period']
+        for section in ('wars', 'treaties', 'uprisings', 'leaders', 'key_events'):
+            assert isinstance(period[section], list), (period['period'], section)
+    for group, field in [('figures', 'category'), ('scientists', 'field')]:
+        people = modern[group]
+        assert len({p['name'] for p in people}) == len(people), f'Duplicate name in {group}'
+        assert all(p[field] for p in people), f'Missing {field} in {group}'
+    assert all(isinstance(g['parties'], list) for g in modern['relationship_network'])
+    print(f"History checked {len(dynasties)} dynasties, {len(modern['periods'])} modern periods, "
+          f"{len(modern['figures'])} figures and {len(modern['scientists'])} scientists.")
+
+
 def check():
-    pages = {p: Page(p) for p in [ROOT / 'index.html', *ROOT.glob('html/*.html')]}
-    cities = json.loads((ROOT / 'data/cities.json').read_text(encoding='utf-8'))
+    pages = {p: Page(p) for p in [*ROOT.glob('*.html'), *ROOT.glob('html/*.html')]}
+    check_history()
+    cities = load_json('cities.json')
+    regions = boundaries('regions')
+    places = [p for c in cities for p in c['places']]
+    picks = sum(p['selection'] == 'editorPick' for p in places)
+    assert len(places) >= 200 and picks >= 30, 'Missing attractions or editorial picks'
     travel = (ROOT / 'html/travel.html').read_text(encoding='utf-8')
-    embedded = travel.split('id="city-data">')[1].split('</script>')[0]
-    assert json.loads(embedded) == cities, 'Rebuild the embedded guides'
+    assert travel == travel_page(cities, regions), 'Rebuild the embedded and static travel guides'
     assert travel.count('class="static-guide"') == len(cities)
+    static = travel.split('<!-- static-guides:start -->')[1].split('<!-- static-guides:end -->')[0]
+    assert static.count('Place source ↗') == len(places) and static.count('Editor’s pick ↗') == picks
+    assert travel.count(f'{len(places)} attractions across {len(regions)} regions') == 3
     assert all(p.cities <= {c['name'] for c in cities} for p in pages.values())
-    for key, value in json.loads(gzip.decompress((ROOT / 'data/map.json.gz').read_bytes())).items():
-        assert value == boundaries(key), f'Rebuild {key} boundaries'
-    inventory = (ROOT / 'offline-assets.js').read_text().split('const files = ')[1]
-    offline = {ROOT / path for path in json.loads(inventory.strip().rstrip(';'))}
+    geometry = json.loads(gzip.decompress((ROOT / 'data/map.json.gz').read_bytes()))
+    assert geometry == {'regions': regions, 'subdivisions': boundaries('subdivisions')}, 'Rebuild map data'
+    inventory = (ROOT / 'offline-assets.js').read_text(encoding='utf-8')
+    assert inventory == offline_assets(), 'Rebuild the offline asset list and version'
+    offline = {ROOT / path for path in json.loads(inventory.split('const files = ')[1].strip().rstrip(';'))}
     assert all(path.is_file() for path in offline)
     assert ROOT / 'data/map.json.gz' in offline
     for path, page in pages.items():

@@ -52,8 +52,8 @@ const trip = (() => {
             const row = document.createElement('li');
             const title = document.createElement('a');
             title.className = 'text-link';
-            title.textContent = place.name + ' · ' + place.city.name + ' ↗';
-            title.href = amapLink(place.city, place);
+            title.textContent = place.name + ' · ' + place.locality + ' ↗';
+            title.href = amapLink(place);
             row.append(title);
             const controls = document.createElement('div');
             row.append(controls);

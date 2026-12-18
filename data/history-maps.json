@@ -1,0 +1,327 @@
+{
+  "dynasties": [
+    {
+      "dynasty": "文明起源与早期国家",
+      "period": "c. 3000—2070 BCE",
+      "map": {
+        "image": "origins.svg",
+        "labels": [
+          "良渚",
+          "陶寺",
+          "牛河梁"
+        ]
+      }
+    },
+    {
+      "dynasty": "夏",
+      "period": "约前2070—约前1600",
+      "map": {
+        "image": "xia.svg",
+        "labels": [
+          "二里头"
+        ]
+      }
+    },
+    {
+      "dynasty": "商",
+      "period": "约前1600—前1046",
+      "map": {
+        "image": "shang.svg",
+        "labels": [
+          "安阳",
+          "郑州"
+        ]
+      }
+    },
+    {
+      "dynasty": "西周",
+      "period": "前1046—前771",
+      "map": {
+        "image": "western-zhou.svg",
+        "labels": [
+          "镐京",
+          "洛邑"
+        ]
+      }
+    },
+    {
+      "dynasty": "春秋",
+      "period": "前770—前476",
+      "map": {
+        "image": "spring-autumn.svg",
+        "labels": [
+          "齐",
+          "晋",
+          "楚",
+          "秦",
+          "周"
+        ]
+      }
+    },
+    {
+      "dynasty": "战国",
+      "period": "前475—前221",
+      "map": {
+        "image": "warring.svg",
+        "year": -300,
+        "snapshot": "s_zhanguo_b",
+        "geojson_url": "https://github.com/DeanChensj/jiangshan-map",
+        "labels": [
+          "秦",
+          "魏",
+          "赵",
+          "韩",
+          "齐",
+          "楚",
+          "燕"
+        ]
+      }
+    },
+    {
+      "dynasty": "秦",
+      "period": "前221—前207",
+      "area_km2": {
+        "value": 3500000,
+        "display": "约 350 万 km²",
+        "note": "极盛约在前214年（北击匈奴、南平百越后）。另有340万、360万等估算，口径差异主要来自对岭南、河套控制范围的判断。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "从该项目导出 Qin 对应年份的 snapshot GeoJSON，或使用其在线时间轴直接嵌入 iframe。",
+        "caveat": "该项目的几何来自谭其骧《中国历史地图集》体系的数字化，适合教学示意，不宜作为精确边界论证。",
+        "image": "qin.svg",
+        "year": -214,
+        "snapshot": "s_qin",
+        "labels": [
+          "秦"
+        ]
+      },
+      "territory": {
+        "summary": "东至海暨朝鲜，西至临洮、羌中，南至北向户，北据河为塞，并阴山至辽东。"
+      }
+    },
+    {
+      "dynasty": "西汉",
+      "period": "前202—公元9",
+      "area_km2": {
+        "value": 6090000,
+        "display": "约 609 万 km²",
+        "note": "极盛约在前60年西域都护府设立后。另有1020万等更高估算，可能将西域羁縻范围计入；609万指较稳定的直接控制区。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "选择西汉对应年份的 snapshot。",
+        "image": "western-han.svg",
+        "year": -60,
+        "snapshot": "s_xihan_c",
+        "labels": [
+          "汉",
+          "西域都护府"
+        ],
+        "has_overlays": true
+      }
+    },
+    {
+      "dynasty": "东汉",
+      "period": "25—220",
+      "map": {
+        "image": "eastern-han.svg",
+        "year": 105,
+        "snapshot": "s_donghan",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "东汉",
+          "西域都护府"
+        ],
+        "has_overlays": true
+      }
+    },
+    {
+      "dynasty": "三国",
+      "period": "220—280",
+      "map": {
+        "image": "three-kingdoms.svg",
+        "year": 250,
+        "snapshot": "s_sanguo",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "魏",
+          "蜀汉",
+          "吴"
+        ]
+      }
+    },
+    {
+      "dynasty": "西晋",
+      "period": "266—316",
+      "map": {
+        "image": "western-jin.svg",
+        "year": 300,
+        "snapshot": "s_xijin_a",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "晋"
+        ]
+      }
+    },
+    {
+      "dynasty": "东晋",
+      "period": "317—420",
+      "map": {
+        "image": "eastern-jin.svg",
+        "year": 383,
+        "snapshot": "s_dongjin_c",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "东晋",
+          "前秦（苻坚一统北方）"
+        ]
+      }
+    },
+    {
+      "dynasty": "南北朝",
+      "period": "420—589",
+      "map": {
+        "image": "north-south.svg",
+        "year": 500,
+        "snapshot": "s_nanbei_b",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "北魏",
+          "齐"
+        ]
+      }
+    },
+    {
+      "dynasty": "隋",
+      "period": "581—618",
+      "map": {
+        "image": "sui.svg",
+        "year": 609,
+        "snapshot": "s_sui_c",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "隋",
+          "西海·鄯善等四郡"
+        ],
+        "has_overlays": true
+      }
+    },
+    {
+      "dynasty": "唐",
+      "period": "618—907",
+      "area_km2": {
+        "value": 12370000,
+        "display": "约 1237 万 km²",
+        "note": "极盛约在661—663年（高宗龙朔年间）。另有1240万、1251万、1076万等说，差异来自对都护府、羁縻州和朝贡体系是否计入面积的不同处理。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "选择唐高宗时期或开元时期的 snapshot；注意不同年份面积差异显著。",
+        "image": "tang.svg",
+        "year": 662,
+        "snapshot": "s_tang_a3",
+        "labels": [
+          "唐",
+          "安西都护府",
+          "昆陵 · 濛池都护府",
+          "安北都护府",
+          "吐谷浑（唐册封诺曷钵）"
+        ],
+        "has_overlays": true
+      }
+    },
+    {
+      "dynasty": "北宋",
+      "period": "960—1127",
+      "map": {
+        "image": "northern-song.svg",
+        "year": 1080,
+        "snapshot": "s_beisong_b1",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "宋",
+          "辽",
+          "西夏",
+          "大理"
+        ]
+      }
+    },
+    {
+      "dynasty": "南宋",
+      "period": "1127—1279",
+      "map": {
+        "image": "southern-song.svg",
+        "year": 1200,
+        "snapshot": "s_nansong_a",
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "labels": [
+          "南宋",
+          "金",
+          "西夏",
+          "大理"
+        ]
+      }
+    },
+    {
+      "dynasty": "元",
+      "period": "1271—1368",
+      "area_km2": {
+        "value": 13720000,
+        "display": "约 1372 万 km²",
+        "note": "极盛约在1310年（武宗时期，取得窝阔台汗国漠西领土后）。另有1500万、1680万等说；若计入蒙古其他汗国，面积会显著更高，但那些汗国并非元朝直接管辖。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "选择元朝对应年份的 snapshot。",
+        "image": "yuan.svg",
+        "year": 1310,
+        "snapshot": "s_yuan",
+        "labels": [
+          "元"
+        ]
+      }
+    },
+    {
+      "dynasty": "明",
+      "period": "1368—1644",
+      "area_km2": {
+        "value": 9970000,
+        "display": "约 997 万 km²",
+        "note": "极盛在永乐年间（1403—1424），包括奴儿干都司、哈密卫及短暂设置的交趾布政使司。另有710万、1000万、1233万等说，差异主要来自对东北、安南控制是否计入的判断。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "选择永乐时期 snapshot；需注意奴儿干都司和交趾在后期收缩。",
+        "image": "ming.svg",
+        "year": 1415,
+        "snapshot": "s_ming_a",
+        "labels": [
+          "明",
+          "交趾布政司（1407—1427）",
+          "哈密卫（关西七卫）"
+        ],
+        "has_overlays": true
+      }
+    },
+    {
+      "dynasty": "清（1840年前）",
+      "period": "1636—1840",
+      "area_km2": {
+        "value": 13100000,
+        "display": "约 1310 万 km²",
+        "note": "极盛约在嘉庆二十五年（1820）前后；另有1333万（学术论文）、1380万、1470万等说。清朝面积口径相对统一，但不同来源对藩部、朝贡国的处理仍有差异。"
+      },
+      "map": {
+        "geojson_url": "https://github.com/Guo-astro/jiangshan-map",
+        "usage": "选择嘉庆/道光时期 snapshot；这是与今中国版图关系最直接的时期。",
+        "image": "qing.svg",
+        "year": 1820,
+        "snapshot": "s_qing_e",
+        "labels": [
+          "清"
+        ]
+      }
+    }
+  ]
+}

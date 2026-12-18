@@ -4,6 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js" defer></script>
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
     <title>Culture | Roots &amp; Routes</title>
@@ -37,7 +39,15 @@
                 <li><a href="culture.html" aria-current="page">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
-                <li><a href="history.html">History</a></li>
+                <li>
+                    <details class="history-menu">
+                        <summary>History</summary>
+                        <div class="history-links">
+                            <a href="history.html">Ancient History</a>
+                            <a href="../modern-history.html">Modern History</a>
+                        </div>
+                    </details>
+                </li>
                 <li><a href="apps.html">Apps</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
@@ -54,7 +64,7 @@
         <section class="features">
             <h2 class="section-title">Traditions in everyday life</h2>
             <article class="feature" id="new-year">
-                <img loading="lazy" src="../img/desktop/dumplings.webp" alt="" />
+                <img loading="lazy" src="../img/desktop/dumplings.webp" srcset="../img/desktop/dumplings@2x.webp 2x" alt="" />
                 <div>
                     <h3>A seat at the New Year table <span lang="zh">春节</span></h3>
                     <p>The Spring Festival starts on the first day of the traditional Chinese calendar, but the work begins earlier. Families sweep, shop and prepare for a reunion dinner on New Year’s Eve. Dumplings might be the centerpiece in one home and absent in another.</p>
@@ -74,7 +84,7 @@
                 </div>
             </article>
             <article class="feature" id="craft">
-                <img loading="lazy" src="../img/desktop/palace.webp" alt="" />
+                <img loading="lazy" src="../img/desktop/palace.webp" srcset="../img/desktop/palace@2x.webp 2x" alt="" />
                 <div>
                     <h3>Look beneath the roof <span lang="zh">木作</span></h3>
                     <p>At a traditional timber hall, look for layers of wooden brackets between the columns and the roof. Carpenters shape the ends of wooden pieces so they fit into matching openings. The painted patterns follow a structure that carries real weight.</p>

@@ -4,16 +4,20 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1, shrink-to-fit=no" />
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js" defer></script>
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/desktop.css" media="(min-width: 851px)" />
-    <title>History | Roots &amp; Routes</title>
-    <meta name="description" content="Follow Chinese history from ancient bronzes through imperial cities to modern Shanghai. Find museums and landmarks on an interactive map." />
+    <link rel="stylesheet" href="../css/history.css" />
+    <script src="../js/history.js" defer></script>
+    <title>Ancient History | Roots &amp; Routes</title>
+    <meta name="description" content="Browse an interactive Chinese-language timeline of dynasties, territories, rulers and key events." />
     <meta name="theme-color" content="#761e1d" />
     <link rel="canonical" href="https://oche-lake.github.io/tour_china/html/history.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Roots &amp; Routes" />
-    <meta property="og:title" content="History | Roots &amp; Routes" />
-    <meta property="og:description" content="Follow Chinese history from ancient bronzes through imperial cities to modern Shanghai. Find museums and landmarks on an interactive map." />
+    <meta property="og:title" content="Ancient History | Roots &amp; Routes" />
+    <meta property="og:description" content="Browse an interactive Chinese-language timeline of dynasties, territories, rulers and key events." />
     <meta property="og:url" content="https://oche-lake.github.io/tour_china/html/history.html" />
     <meta property="og:image" content="https://oche-lake.github.io/tour_china/img/desktop/forbidden-city.jpg" />
     <meta property="og:image:alt" content="The Forbidden City in Beijing" />
@@ -37,7 +41,15 @@
                 <li><a href="culture.html">Culture</a></li>
                 <li><a href="travel.html">Travel</a></li>
                 <li><a href="food.html">Food</a></li>
-                <li><a href="history.html" aria-current="page">History</a></li>
+                <li>
+                    <details class="history-menu">
+                        <summary>History</summary>
+                        <div class="history-links">
+                            <a href="history.html" aria-current="page">Ancient History</a>
+                            <a href="../modern-history.html">Modern History</a>
+                        </div>
+                    </details>
+                </li>
                 <li><a href="apps.html">Apps</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
@@ -47,45 +59,1578 @@
         <header class="hero">
             <img src="../img/desktop/forbidden-city.webp" alt="">
             <div class="intro">
-                <h1>History <span lang="zh">历史</span></h1>
-                <p>Explore the dynasties and events that shaped China.</p>
+                <h1>Ancient History <span lang="zh">古代史</span></h1>
+                <p>Choose a period to explore its territory, rulers and key events in Chinese.</p>
+                <a class="button" href="#timeline">Browse the timeline ↓</a>
+                <a class="button" href="../modern-history.html">Modern History →</a>
             </div>
         </header>
+        <p id="history-status" role="status" hidden>Couldn’t load the history file. Showing the copy saved with this page.</p>
         <section class="wrap" id="timeline">
-            <h2 class="sr">Timeline</h2>
-            <div class="cards">
-                <article>
-                    <div>
-                        <h3>Ancient China <span lang="zh">古代中国</span></h3>
-                        <strong>Before 221 BCE</strong>
-                        <p>Early states formed along major rivers. Bronze vessels offer clues to ritual life in the Shang and Zhou periods. <a class="text-link" href="travel.html?city=wuhan#map">See bronze bells in Wuhan →</a></p>
-                    </div>
-                    <span class="picture"></span>
-                </article>
-                <article>
-                    <div>
-                        <h3>Imperial China <span lang="zh">帝制中国</span></h3>
-                        <strong>221 BCE – 1912</strong>
-                        <p>Qin unification began centuries of dynastic rule. Trade, poetry and new technologies connected distant regions. <a class="text-link" href="travel.html?city=xian#map">Read stone inscriptions in Xi’an →</a></p>
-                    </div>
-                    <span class="picture"></span>
-                </article>
-                <article>
-                    <div>
-                        <h3>Modern China <span lang="zh">近现代中国</span></h3>
-                        <strong>1912 – present</strong>
-                        <p>From the founding of the Republic to the growth of cities like Shanghai, change reshaped everyday life. <a class="text-link" href="travel.html?city=shanghai#map">Walk the Bund in Shanghai →</a></p>
-                    </div>
-                    <span class="picture"></span>
-                </article>
+            <!-- history:start -->
+<h2 lang="zh">中国历史概览（教材主流叙事）</h2>
+<p class="timeline-intro" lang="zh">从文明起源到清朝（1840年前）</p>
+<p id="history-missing" role="status" hidden>This period has no separate entry in the current timeline. Choose a period below.</p>
+<div class="chronicle" id="chronicle">
+    <details class="dynasty-menu" open>
+        <summary>Timeline</summary>
+        <div class="dynasty-search" hidden>
+            <label for="find-era">Find a dynasty, ruler, region or event</label>
+            <input id="find-era" type="search" autocomplete="off" aria-controls="era-links">
+            <p id="era-count" role="status"></p>
+        </div>
+        <nav class="dynasties" id="era-links" aria-label="Periods">
+<a lang="zh" href="#era-origins">文明起源与早期国家<small>c. 3000—2070 BCE</small></a>
+<a lang="zh" href="#era-xia">夏<small>约前2070—约前1600</small></a>
+<a lang="zh" href="#era-shang">商<small>约前1600—前1046</small></a>
+<a lang="zh" href="#era-western-zhou">西周<small>前1046—前771</small></a>
+<a lang="zh" href="#era-spring-autumn">春秋<small>前770—前476</small></a>
+<a lang="zh" href="#era-warring">战国<small>前475—前221</small></a>
+<a lang="zh" href="#era-qin">秦<small>前221—前207</small></a>
+<a lang="zh" href="#era-western-han">西汉<small>前202—公元9</small></a>
+<a lang="zh" href="#era-eastern-han">东汉<small>25—220</small></a>
+<a lang="zh" href="#era-three-kingdoms">三国<small>220—280</small></a>
+<a lang="zh" href="#era-western-jin">西晋<small>266—316</small></a>
+<a lang="zh" href="#era-eastern-jin">东晋<small>317—420</small></a>
+<a lang="zh" href="#era-north-south">南北朝<small>420—589</small></a>
+<a lang="zh" href="#era-sui">隋<small>581—618</small></a>
+<a lang="zh" href="#era-tang">唐<small>618—907</small></a>
+<a lang="zh" href="#era-northern-song">北宋<small>960—1127</small></a>
+<a lang="zh" href="#era-southern-song">南宋<small>1127—1279</small></a>
+<a lang="zh" href="#era-yuan">元<small>1271—1368</small></a>
+<a lang="zh" href="#era-ming">明<small>1368—1644</small></a>
+<a lang="zh" href="#era-qing">清（1840年前）<small>1636—1840</small></a>
+        </nav>
+    </details>
+    <div class="periods">
+<article class="period" id="era-origins" aria-labelledby="era-origins-name">
+    <h3 id="era-origins-name" tabindex="-1" lang="zh">文明起源与早期国家</h3>
+    <p class="dynasty-date" lang="zh">c. 3000—2070 BCE</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/origins.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/origins.svg" alt="良渚、陶寺、牛河梁。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>Sites and regional centers</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Early sites and regional centers are approximate.
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">并非单一国家疆域。教材以良渚、陶寺、牛河梁等考古文化呈现“多元一体”的文明起源格局，强调长江、黄河、西辽河等多个区域同时出现早期城市、礼仪建筑和社会分化。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>长江下游</li><li>黄河中游</li><li>西辽河流域</li></ul>
+                <p class="territory-notes" lang="zh">此阶段不宜用“疆域”描述；教材的表述重点是“满天星斗”式的文明起源，而非统一政权。</p>
+
             </div>
-            <details class="more">
-                <summary>Timeline highlights</summary>
-                <div><ol><li>221 BCE · Qin unification</li><li>618 · The Tang dynasty begins</li><li>1368 · The Ming dynasty begins</li><li>1912 · The Republic of China is founded</li><li>1949 · The People’s Republic of China is founded</li><li>1978 · Economic reforms begin</li></ol></div>
-            </details>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>尧、舜、禹（传说人物）</strong>
+    <span class="reign">传说时代，无确切在位年份</span>
+    <p>教材以禅让传说引出早期国家的形成，禹被视为夏的奠基者。年份存疑，不作精确纪年。</p>
+</li></ul>
         </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>良渚古城与水利系统</strong>
+    <span class="event-date">c. 3300—2300 BCE</span>
+    <p>长江下游出现大规模古城和水利工程，显示复杂社会组织和稻作农业的发达，是中华五千年文明的实证之一。</p>
+</li>
+<li>
+    <strong>陶寺遗址的社会分化</strong>
+    <span class="event-date">c. 2300—1900 BCE</span>
+    <p>黄河中游出现大型城址和等级化墓葬，教材用以说明早期社会分层和权力集中的出现。</p>
+</li>
+<li>
+    <strong>“万邦”时代</strong>
+    <span class="event-date">c. 3000—2070 BCE</span>
+    <p>多个区域文化并行发展、相互交流，教材借此强调中华文明起源的多元性，而非单一中心向外扩张。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-xia" aria-labelledby="era-xia-name">
+    <h3 id="era-xia-name" tabindex="-1" lang="zh">夏</h3>
+    <p class="dynasty-date" lang="zh">约前2070—约前1600</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/xia.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/xia.svg" alt="二里头。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>Sites and regional centers</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Early sites and regional centers are approximate.
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述为“夏朝统治的中心区域在今河南中西部和山西南部”，以二里头遗址为重要考古对应。疆域范围不宜精确划定，属于早期国家的“核心区”而非后世意义上的领土。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>河南中西部</li><li>山西南部</li></ul>
+                <p class="territory-notes" lang="zh">二里头文化与夏的对应关系存在学术讨论，教材措辞为“一般认为是夏朝都城遗址”，年份和边界均标注“约”。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>禹</strong>
+    <span class="reign">约前2070—？</span>
+    <p>传统记载中的夏朝建立者，以治水闻名。在位年份存疑。</p>
+</li>
+<li>
+    <strong>启</strong>
+    <span class="reign">？</span>
+    <p>禹之子，传统叙述中“家天下”代替禅让的开端。年份存疑。</p>
+</li>
+<li>
+    <strong>桀</strong>
+    <span class="reign">？—约前1600</span>
+    <p>夏朝末代君主，传统叙事中的暴君典型，被商汤所灭。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>禹建立夏朝</strong>
+    <span class="event-date">约前2070</span>
+    <p>教材以“禹建立夏朝”作为中国历史上第一个王朝出现的标志，原始社会结束、奴隶社会开始。年份标注“约”。</p>
+</li>
+<li>
+    <strong>世袭制代替禅让制</strong>
+    <span class="event-date">约前2070年后</span>
+    <p>启继禹位，教材将这一转变概括为“公天下”变为“家天下”，是早期国家制度的重要变化。</p>
+</li>
+<li>
+    <strong>商汤灭夏</strong>
+    <span class="event-date">约前1600</span>
+    <p>汤推翻夏桀统治，建立商朝，教材将其作为夏商更替的关键节点。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-shang" aria-labelledby="era-shang-name">
+    <h3 id="era-shang-name" tabindex="-1" lang="zh">商</h3>
+    <p class="dynasty-date" lang="zh">约前1600—前1046</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/shang.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/shang.svg" alt="安阳、郑州。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>Sites and regional centers</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Early sites and regional centers are approximate.
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述为“商朝的统治区域以河南中东部和河北南部为中心，势力东到大海，西达陕西西部，北至河北北部，南抵长江流域”，但强调其控制方式以都城和军事据点为核心，并非均匀的行政管辖。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>河南中东部</li><li>河北南部</li><li>长江流域（势力所及）</li></ul>
+                <p class="territory-notes" lang="zh">商朝多次迁都，盘庚迁殷后稳定于安阳。疆域描述为“势力范围”，不是精确边界。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>汤</strong>
+    <span class="reign">约前1600—？</span>
+    <p>商朝建立者，教材重点人物。</p>
+</li>
+<li>
+    <strong>盘庚</strong>
+    <span class="reign">约前1300</span>
+    <p>迁都于殷（今河南安阳），商朝统治中心由此稳定。年份为教材通行说法。</p>
+</li>
+<li>
+    <strong>纣（帝辛）</strong>
+    <span class="reign">？—前1046</span>
+    <p>商朝末代君主，教材以“纣王暴政”解释商亡。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>盘庚迁殷</strong>
+    <span class="event-date">约前1300</span>
+    <p>商朝迁都至殷，此后国势稳定，青铜文化和甲骨文高度发展，教材将此作为商朝历史的重要转折。</p>
+</li>
+<li>
+    <strong>甲骨文的成熟</strong>
+    <span class="event-date">商朝后期</span>
+    <p>殷墟出土的甲骨文是中国已知最早的成熟文字系统，教材强调其对中国文字发展和商朝历史研究的意义。</p>
+</li>
+<li>
+    <strong>青铜器的鼎盛</strong>
+    <span class="event-date">商朝</span>
+    <p>司母戊鼎、四羊方尊等代表商代青铜铸造的最高水平，教材将其作为商代手工业和王权礼仪的象征。</p>
+</li>
+<li>
+    <strong>武王伐纣（牧野之战）</strong>
+    <span class="event-date">前1046</span>
+    <p>周武王在牧野击败商军，商朝灭亡，西周建立。年份为教材通行的前1046年。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-western-zhou" aria-labelledby="era-western-zhou-name">
+    <h3 id="era-western-zhou-name" tabindex="-1" lang="zh">西周</h3>
+    <p class="dynasty-date" lang="zh">前1046—前771</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/western-zhou.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/western-zhou.svg" alt="镐京、洛邑。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>Sites and regional centers</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Early sites and regional centers are approximate.
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述为“西周疆域东到大海，南跨长江，东北到辽宁，西到甘肃东部”，通过分封制将王畿以外的土地和人民授予诸侯，形成“封建亲戚，以藩屏周”的政治地理格局。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>镐京（宗周）</li><li>洛邑（成周）</li><li>分封诸侯国</li></ul>
+                <p class="territory-notes" lang="zh">西周没有郡县制下的精确边界；教材强调的是分封制下的间接统治，而非直接行政管辖。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>周武王（姬发）</strong>
+    <span class="reign">前1046—前1043</span>
+    <p>西周建立者，牧野之战灭商。</p>
+</li>
+<li>
+    <strong>周成王（姬诵）</strong>
+    <span class="reign">前1042—前1021</span>
+    <p>周公辅政，营建洛邑，巩固分封制度。</p>
+</li>
+<li>
+    <strong>周幽王（姬宫湦）</strong>
+    <span class="reign">前781—前771</span>
+    <p>西周末代君主，犬戎攻破镐京，西周灭亡。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>分封制的推行</strong>
+    <span class="event-date">西周初年</span>
+    <p>周王将土地和人民分封给王族、功臣和先代贵族，建立诸侯国，教材将其作为西周国家结构的基本制度。</p>
+</li>
+<li>
+    <strong>周公制礼作乐</strong>
+    <span class="event-date">西周初年</span>
+    <p>教材叙述周公完善礼乐制度，以宗法制和礼乐秩序维护等级关系，是西周政治文化的重要内容。</p>
+</li>
+<li>
+    <strong>国人暴动</strong>
+    <span class="event-date">前841</span>
+    <p>镐京国人驱逐周厉王，教材将其作为西周由盛转衰的标志性事件，也是中国历史上有确切纪年的开始。</p>
+</li>
+<li>
+    <strong>犬戎攻破镐京</strong>
+    <span class="event-date">前771</span>
+    <p>周幽王被杀，西周灭亡，次年周平王东迁洛邑，东周开始。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-spring-autumn" aria-labelledby="era-spring-autumn-name">
+    <h3 id="era-spring-autumn-name" tabindex="-1" lang="zh">春秋</h3>
+    <p class="dynasty-date" lang="zh">前770—前476</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/spring-autumn.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/spring-autumn.svg" alt="齐、晋、楚、秦、周。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>Sites and regional centers</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Early sites and regional centers are approximate.
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材不给出统一的“春秋疆域”，而是描述为“王室衰微，诸侯争霸”的政治格局：齐、晋、楚、秦等大国在各自区域扩张，周王仅保留名义上的天下共主地位。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>中原</li><li>东方（齐）</li><li>北方（晋）</li><li>南方（楚）</li><li>西方（秦）</li></ul>
+                <p class="territory-notes" lang="zh">春秋时期的“疆域”应理解为各诸侯国的势力范围，而非一个统一国家的边界。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>周平王</strong>
+    <span class="reign">前770—前720</span>
+    <p>东迁洛邑，东周开始。</p>
+</li>
+<li>
+    <strong>齐桓公</strong>
+    <span class="reign">前685—前643</span>
+    <p>春秋首霸，“尊王攘夷”，教材重点人物。</p>
+</li>
+<li>
+    <strong>晋文公</strong>
+    <span class="reign">前636—前628</span>
+    <p>城濮之战败楚，成为中原霸主。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>周平王东迁</strong>
+    <span class="event-date">前770</span>
+    <p>周王室东迁洛邑，标志着东周开始，也是春秋时期“王室衰微”的起点。</p>
+</li>
+<li>
+    <strong>齐桓公首霸</strong>
+    <span class="event-date">前7世纪</span>
+    <p>齐桓公任用管仲改革，以“尊王攘夷”号令诸侯，教材将其作为春秋争霸的开端。</p>
+</li>
+<li>
+    <strong>城濮之战</strong>
+    <span class="event-date">前632</span>
+    <p>晋文公率军大败楚军，确立晋国中原霸主地位，是教材中春秋争霸的关键战役。</p>
+</li>
+<li>
+    <strong>铁农具和牛耕的出现</strong>
+    <span class="event-date">春秋后期</span>
+    <p>教材将铁制农具和牛耕的使用视为生产力显著提高的标志，是春秋战国社会变革的经济基础。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-warring" aria-labelledby="era-warring-name">
+    <h3 id="era-warring-name" tabindex="-1" lang="zh">战国</h3>
+    <p class="dynasty-date" lang="zh">前475—前221</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/warring.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/warring.svg" alt="秦、魏、赵、韩、齐、楚、燕。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>300 BCE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材以“战国七雄”为基本格局：齐、楚、燕、韩、赵、魏、秦各据一方，兼并战争持续，最终由秦完成统一。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>齐（东方）</li><li>楚（南方）</li><li>秦（西方）</li><li>燕（北方）</li><li>韩、赵、魏（中原）</li></ul>
+                <p class="territory-notes" lang="zh">战国时期的“疆域”是七雄各自的领土范围，不是统一王朝的疆域。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>秦孝公</strong>
+    <span class="reign">前361—前338</span>
+    <p>任用商鞅变法，秦国崛起的关键君主。</p>
+</li>
+<li>
+    <strong>赵武灵王</strong>
+    <span class="reign">前325—前299</span>
+    <p>推行“胡服骑射”，教材中民族交融与军事改革的典型。</p>
+</li>
+<li>
+    <strong>秦王政（秦始皇）</strong>
+    <span class="reign">前246—前210（秦王在位至前221，后为皇帝）</span>
+    <p>完成统一，建立秦朝。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>商鞅变法</strong>
+    <span class="event-date">前356、前350</span>
+    <p>秦国推行奖励耕战、废除井田、建立县制等改革，教材将其视为秦国富国强兵、最终统一的基础。</p>
+</li>
+<li>
+    <strong>都江堰的修建</strong>
+    <span class="event-date">约前256</span>
+    <p>秦国蜀郡太守李冰主持修建都江堰，使成都平原成为“天府之国”，教材作为战国水利工程的代表。</p>
+</li>
+<li>
+    <strong>长平之战</strong>
+    <span class="event-date">前260</span>
+    <p>秦大败赵，东方六国从此无力单独抗秦，教材将其作为战国兼并战争的决定性战役之一。</p>
+</li>
+<li>
+    <strong>胡服骑射</strong>
+    <span class="event-date">前307</span>
+    <p>赵武灵王学习北方民族服饰和骑兵战术，教材用以说明战国时期的民族交融和军事变革。</p>
+</li>
+<li>
+    <strong>百家争鸣</strong>
+    <span class="event-date">春秋战国时期</span>
+    <p>儒、道、墨、法等学派著书立说、相互辩难，教材将其视为中国思想文化史上第一次高峰。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-qin" aria-labelledby="era-qin-name">
+    <h3 id="era-qin-name" tabindex="-1" lang="zh">秦</h3>
+    <p class="dynasty-date" lang="zh">前221—前207</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/qin.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/qin.svg" alt="秦。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>214 BCE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材经典表述：“东至海暨朝鲜，西至临洮、羌中，南至北向户，北据河为塞，并阴山至辽东。”这是中国历史上第一个统一多民族国家的疆域，首次将岭南、河套等地区纳入中央政权直接管辖。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>东海</li><li>陇西</li><li>岭南</li><li>河套</li><li>辽东</li></ul>
+                <p class="territory-notes" lang="zh">秦朝在北击匈奴、南征百越后疆域大幅扩展；教材强调其“奠定后世疆域基础”的开创性意义。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 350 万 km²</b></summary>
+    <p lang="zh">极盛约在前214年（北击匈奴、南平百越后）。另有340万、360万等估算，口径差异主要来自对岭南、河套控制范围的判断。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>秦始皇（嬴政）</strong>
+    <span class="reign">前221—前210</span>
+    <p>完成统一，称“始皇帝”，推行郡县制、统一文字货币度量衡。</p>
+</li>
+<li>
+    <strong>秦二世（胡亥）</strong>
+    <span class="reign">前210—前207</span>
+    <p>秦朝第二位皇帝，在位期间爆发大规模农民起义，秦朝迅速崩溃。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>秦灭六国</strong>
+    <span class="event-date">前230—前221</span>
+    <p>秦先后灭韩、赵、魏、楚、燕、齐，结束春秋战国五百余年的分裂局面。</p>
+</li>
+<li>
+    <strong>秦朝建立与皇帝制度</strong>
+    <span class="event-date">前221</span>
+    <p>嬴政称“始皇帝”，定都咸阳，建立中国历史上第一个统一的多民族的中央集权国家。</p>
+</li>
+<li>
+    <strong>郡县制全面推行</strong>
+    <span class="event-date">前221年后</span>
+    <p>废除分封制，地方设郡县，长官由中央任免，教材将其作为中央集权制度的核心内容。</p>
+</li>
+<li>
+    <strong>统一文字、货币、度量衡</strong>
+    <span class="event-date">前221年后</span>
+    <p>以小篆为通用文字，统一货币和度量衡，教材强调其对经济文化交流和统一国家认同的作用。</p>
+</li>
+<li>
+    <strong>北击匈奴、修筑长城</strong>
+    <span class="event-date">前214</span>
+    <p>蒙恬北击匈奴，连接和修筑西起临洮、东到辽东的万里长城，教材作为秦朝巩固北部边疆的重大工程。</p>
+</li>
+<li>
+    <strong>陈胜吴广起义</strong>
+    <span class="event-date">前209</span>
+    <p>中国历史上第一次大规模农民起义，教材将其作为秦朝暴政导致灭亡的直接导火线。</p>
+</li>
+<li>
+    <strong>巨鹿之战</strong>
+    <span class="event-date">前207</span>
+    <p>项羽以少胜多歼灭秦军主力，加速秦朝灭亡。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-western-han" aria-labelledby="era-western-han-name">
+    <h3 id="era-western-han-name" tabindex="-1" lang="zh">西汉</h3>
+    <p class="dynasty-date" lang="zh">前202—公元9</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/western-han.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/western-han.svg" alt="汉、西域都护府。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>60 BCE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+<span class="map-key">Stripes distinguish outlying jurisdictions from the core territory.</span>
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：西汉疆域在秦朝基础上进一步拓展，东到大海，西到西域，南到越南中部，北到蒙古高原南缘。汉武帝时期通过河西四郡、西域都护府的设置，将西域纳入版图。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>长安</li><li>河西走廊</li><li>西域</li><li>朝鲜半岛北部</li><li>越南北部</li></ul>
+                <p class="territory-notes" lang="zh">西汉极盛疆域“东并朝鲜、南据交趾、西逾葱岭、北抵大漠”；西域都护府的设立（前60）是教材强调的新疆正式归属中央政权的标志。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 609 万 km²</b></summary>
+    <p lang="zh">极盛约在前60年西域都护府设立后。另有1020万等更高估算，可能将西域羁縻范围计入；609万指较稳定的直接控制区。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>汉高祖（刘邦）</strong>
+    <span class="reign">前202—前195</span>
+    <p>西汉建立者，定都长安。</p>
+</li>
+<li>
+    <strong>汉文帝（刘恒）</strong>
+    <span class="reign">前180—前157</span>
+    <p>与景帝并称“文景之治”，休养生息。</p>
+</li>
+<li>
+    <strong>汉武帝（刘彻）</strong>
+    <span class="reign">前141—前87</span>
+    <p>西汉鼎盛时期君主，教材核心人物：推恩令、罢黜百家、张骞通西域、北击匈奴。</p>
+</li>
+<li>
+    <strong>汉宣帝（刘询）</strong>
+    <span class="reign">前74—前49</span>
+    <p>设立西域都护（前60），西汉疆域与治理达到极盛。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>文景之治</strong>
+    <span class="event-date">前180—前141</span>
+    <p>文帝、景帝推行休养生息、轻徭薄赋，教材作为中国历史上第一个治世典范。</p>
+</li>
+<li>
+    <strong>汉武帝大一统</strong>
+    <span class="event-date">前141—前87</span>
+    <p>推恩令削弱诸侯、盐铁官营、罢黜百家尊崇儒术，教材将其概括为政治、经济、思想上的全面大一统。</p>
+</li>
+<li>
+    <strong>张骞通西域</strong>
+    <span class="event-date">前138、前119</span>
+    <p>张骞两次出使西域，开辟丝绸之路，教材作为中西交通和汉朝经略西域的开端。</p>
+</li>
+<li>
+    <strong>西域都护府设立</strong>
+    <span class="event-date">前60</span>
+    <p>西汉政府设置西域都护，教材明确表述“标志着西域开始正式归属中央政权”。</p>
+</li>
+<li>
+    <strong>漠北之战</strong>
+    <span class="event-date">前119</span>
+    <p>卫青、霍去病大败匈奴，教材作为汉匈关系的重要转折，此后匈奴远遁。</p>
+</li>
+<li>
+    <strong>丝绸之路的开通</strong>
+    <span class="event-date">前2世纪后期起</span>
+    <p>以长安为起点，经河西走廊、西域通往中亚和欧洲的贸易与文化通道，教材强调其东西方交流意义。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-eastern-han" aria-labelledby="era-eastern-han-name">
+    <h3 id="era-eastern-han-name" tabindex="-1" lang="zh">东汉</h3>
+    <p class="dynasty-date" lang="zh">25—220</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/eastern-han.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/eastern-han.svg" alt="东汉、西域都护府。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>105 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+<span class="map-key">Stripes distinguish outlying jurisdictions from the core territory.</span>
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：东汉疆域“大致与西汉相当”，但西域的管辖有所收缩和反复。班超经营西域后，东汉重新设立西域都护。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>洛阳</li><li>西域</li><li>河西走廊</li></ul>
+                <p class="territory-notes" lang="zh">东汉对西域的控制不如西汉稳定；教材重点讲班超经营西域和东汉中后期豪强割据对疆域的实际影响。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>汉光武帝（刘秀）</strong>
+    <span class="reign">25—57</span>
+    <p>东汉建立者，定都洛阳，教材称“光武中兴”。</p>
+</li>
+<li>
+    <strong>汉明帝（刘庄）</strong>
+    <span class="reign">57—75</span>
+    <p>派遣班超出使西域，佛教传入中原。</p>
+</li>
+<li>
+    <strong>汉献帝（刘协）</strong>
+    <span class="reign">189—220</span>
+    <p>东汉末代皇帝，220年曹丕逼禅，东汉灭亡。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>光武中兴</strong>
+    <span class="event-date">25—57</span>
+    <p>刘秀建立东汉，释放奴婢、整顿吏治、恢复生产，教材作为东汉初年的治世。</p>
+</li>
+<li>
+    <strong>班超经营西域</strong>
+    <span class="event-date">73—102</span>
+    <p>班超长期在西域活动，重新打通丝绸之路，教材将其与西汉张骞并列为经略西域的代表人物。</p>
+</li>
+<li>
+    <strong>蔡伦改进造纸术</strong>
+    <span class="event-date">105</span>
+    <p>蔡伦改进造纸工艺，使纸张得以广泛使用，教材将其列为中国“四大发明”之一的关键节点。</p>
+</li>
+<li>
+    <strong>黄巾起义</strong>
+    <span class="event-date">184</span>
+    <p>张角领导的农民起义，教材作为东汉统治崩溃、军阀割据局面形成的直接原因。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-three-kingdoms" aria-labelledby="era-three-kingdoms-name">
+    <h3 id="era-three-kingdoms-name" tabindex="-1" lang="zh">三国</h3>
+    <p class="dynasty-date" lang="zh">220—280</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/three-kingdoms.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/three-kingdoms.svg" alt="魏、蜀汉、吴。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>250 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材以“三国鼎立”为基本格局：魏据北方，蜀据西南，吴据江东。三国各自在其控制区内建立政权，没有统一的国家疆域。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>魏（北方）</li><li>蜀（四川、汉中）</li><li>吴（江东、岭南）</li></ul>
+                <p class="territory-notes" lang="zh">三国时期是分裂时期，教材的叙事重点是“鼎立”格局的形成和各自区域的开发，而非统一疆域。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>曹丕（魏文帝）</strong>
+    <span class="reign">220—226</span>
+    <p>代汉建魏，定都洛阳，三国鼎立开始。</p>
+</li>
+<li>
+    <strong>刘备（蜀汉昭烈帝）</strong>
+    <span class="reign">221—223</span>
+    <p>称帝于成都，国号汉，教材称“蜀汉”。</p>
+</li>
+<li>
+    <strong>孙权（吴大帝）</strong>
+    <span class="reign">229—252</span>
+    <p>称帝于建业（今南京），吴国建立。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>曹丕代汉</strong>
+    <span class="event-date">220</span>
+    <p>曹丕废汉献帝，建立魏国，东汉灭亡，三国时代开始。</p>
+</li>
+<li>
+    <strong>刘备称帝</strong>
+    <span class="event-date">221</span>
+    <p>刘备在成都称帝，国号汉，史称蜀汉。</p>
+</li>
+<li>
+    <strong>孙权称帝</strong>
+    <span class="event-date">229</span>
+    <p>孙权在建业称帝，吴国正式建立，三国鼎立格局完全形成。</p>
+</li>
+<li>
+    <strong>赤壁之战</strong>
+    <span class="event-date">208</span>
+    <p>孙刘联军大败曹操，教材作为三国鼎立局面形成的关键战役（发生于东汉末年，但直接导向三国格局）。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-western-jin" aria-labelledby="era-western-jin-name">
+    <h3 id="era-western-jin-name" tabindex="-1" lang="zh">西晋</h3>
+    <p class="dynasty-date" lang="zh">266—316</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/western-jin.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/western-jin.svg" alt="晋。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>300 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：西晋短暂统一全国，疆域“东到大海，西到葱岭，南到南海，北到蒙古高原”，基本继承曹魏的北方版图并灭吴统一南方。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>洛阳</li><li>北方</li><li>江南</li></ul>
+                <p class="territory-notes" lang="zh">西晋的统一仅维持了很短时间，教材强调其“短暂统一”和随后迅速崩溃的特点。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>晋武帝（司马炎）</strong>
+    <span class="reign">266—290</span>
+    <p>代魏建晋，280年灭吴统一全国。</p>
+</li>
+<li>
+    <strong>晋惠帝（司马衷）</strong>
+    <span class="reign">290—307</span>
+    <p>“八王之乱”在此期间爆发，西晋走向崩溃。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>西晋建立</strong>
+    <span class="event-date">266</span>
+    <p>司马炎代魏称帝，建立西晋，定都洛阳。</p>
+</li>
+<li>
+    <strong>西晋灭吴，统一全国</strong>
+    <span class="event-date">280</span>
+    <p>西晋灭吴，结束三国分裂局面，教材作为中国历史上又一次短暂统一的标志。</p>
+</li>
+<li>
+    <strong>八王之乱</strong>
+    <span class="event-date">291—306</span>
+    <p>西晋皇族内乱，教材作为西晋国力耗尽、北方少数民族内迁并建立政权的重要背景。</p>
+</li>
+<li>
+    <strong>永嘉之乱与西晋灭亡</strong>
+    <span class="event-date">311、316</span>
+    <p>匈奴攻陷洛阳、长安，西晋灭亡，教材作为中原人口南迁和东晋建立的开端。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-eastern-jin" aria-labelledby="era-eastern-jin-name">
+    <h3 id="era-eastern-jin-name" tabindex="-1" lang="zh">东晋</h3>
+    <p class="dynasty-date" lang="zh">317—420</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/eastern-jin.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/eastern-jin.svg" alt="东晋、前秦（苻坚一统北方）。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>383 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：东晋偏安江南，疆域大致为“淮河以南、长江流域至岭南”，北方则处于“十六国”分裂局面。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>建康（今南京）</li><li>江南</li><li>岭南</li></ul>
+                <p class="territory-notes" lang="zh">东晋是南方政权，教材强调“偏安”与“北伐”的张力，以及江南地区的进一步开发。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>晋元帝（司马睿）</strong>
+    <span class="reign">317—323</span>
+    <p>东晋建立者，定都建康，依靠王导等士族支持。</p>
+</li>
+<li>
+    <strong>晋孝武帝（司马曜）</strong>
+    <span class="reign">372—396</span>
+    <p>淝水之战时在位的皇帝。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>东晋建立</strong>
+    <span class="event-date">317</span>
+    <p>司马睿在建康称晋王，次年称帝，东晋开始，北方进入十六国时期。</p>
+</li>
+<li>
+    <strong>淝水之战</strong>
+    <span class="event-date">383</span>
+    <p>东晋以少胜多击败前秦，教材作为南北对峙格局得以延续的关键战役。</p>
+</li>
+<li>
+    <strong>江南地区的开发</strong>
+    <span class="event-date">东晋南朝</span>
+    <p>北方人口大量南迁，带来劳动力和先进技术，教材将其作为江南经济开发的重要阶段。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-north-south" aria-labelledby="era-north-south-name">
+    <h3 id="era-north-south-name" tabindex="-1" lang="zh">南北朝</h3>
+    <p class="dynasty-date" lang="zh">420—589</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/north-south.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/north-south.svg" alt="北魏、齐。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>500 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述为“南北对峙”：南朝（宋、齐、梁、陈）据江南，北朝（北魏及后来的东魏、西魏、北齐、北周）据黄河流域。北魏曾统一北方，但南北始终未合。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>南朝：建康</li><li>北朝：洛阳、平城</li><li>淮河—秦岭一线</li></ul>
+                <p class="territory-notes" lang="zh">南北朝是分裂时期；教材的叙事重点是北魏孝文帝改革所体现的民族交融，以及它为隋唐统一奠定基础。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>北魏孝文帝（拓跋宏/元宏）</strong>
+    <span class="reign">471—499</span>
+    <p>迁都洛阳，推行汉化改革，教材中民族交融的核心人物。</p>
+</li>
+<li>
+    <strong>宋武帝（刘裕）</strong>
+    <span class="reign">420—422</span>
+    <p>南朝宋建立者，南朝的开始。</p>
+</li>
+<li>
+    <strong>陈后主（陈叔宝）</strong>
+    <span class="reign">582—589</span>
+    <p>南朝陈末代君主，589年隋灭陈，南北朝结束。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>北魏统一北方</strong>
+    <span class="event-date">439</span>
+    <p>北魏太武帝统一黄河流域，结束十六国分裂，教材作为北朝的开始。</p>
+</li>
+<li>
+    <strong>北魏孝文帝改革</strong>
+    <span class="event-date">471—499</span>
+    <p>迁都洛阳、说汉语、穿汉服、改汉姓、通婚姻，教材将其作为民族交融的典范，并强调其“为隋唐盛世奠定基础”。</p>
+</li>
+<li>
+    <strong>江南经济持续开发</strong>
+    <span class="event-date">南朝</span>
+    <p>南方社会相对安定，农业、手工业和商业发展，教材作为中国经济重心南移的重要阶段。</p>
+</li>
+<li>
+    <strong>隋灭陈，统一南北</strong>
+    <span class="event-date">589</span>
+    <p>隋文帝灭陈，结束南北朝分裂，教材作为中国历史上第二次大统一的完成。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-sui" aria-labelledby="era-sui-name">
+    <h3 id="era-sui-name" tabindex="-1" lang="zh">隋</h3>
+    <p class="dynasty-date" lang="zh">581—618</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/sui.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/sui.svg" alt="隋、西海·鄯善等四郡。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>609 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+<span class="map-key">Stripes distinguish outlying jurisdictions from the core territory.</span>
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：隋朝统一南北后，疆域“东到大海，西到西域，南到南海，北到蒙古高原”，重新奠定了统一多民族国家的版图。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>长安</li><li>洛阳</li><li>江南</li><li>河西走廊</li></ul>
+                <p class="territory-notes" lang="zh">隋朝虽短，但重新统一并开凿大运河，教材强调其“承前启后”的制度贡献。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>隋文帝（杨坚）</strong>
+    <span class="reign">581—604</span>
+    <p>建立隋朝，589年统一全国，开创“开皇之治”。</p>
+</li>
+<li>
+    <strong>隋炀帝（杨广）</strong>
+    <span class="reign">604—618</span>
+    <p>开凿大运河、创设进士科，但暴政导致隋亡。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>隋朝建立</strong>
+    <span class="event-date">581</span>
+    <p>杨坚代北周称帝，建立隋朝，定都长安。</p>
+</li>
+<li>
+    <strong>隋统一全国</strong>
+    <span class="event-date">589</span>
+    <p>隋灭陈，结束南北朝分裂，教材作为继秦汉之后又一次大一统。</p>
+</li>
+<li>
+    <strong>开凿大运河</strong>
+    <span class="event-date">605年起</span>
+    <p>以洛阳为中心，北通涿郡、南达余杭，教材强调其对南北经济交流和巩固统一的作用。</p>
+</li>
+<li>
+    <strong>科举制的创立</strong>
+    <span class="event-date">隋文帝、隋炀帝时期</span>
+    <p>隋文帝开始分科考试，隋炀帝设进士科，教材将科举制的正式创立作为隋朝最重要的制度贡献之一。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-tang" aria-labelledby="era-tang-name">
+    <h3 id="era-tang-name" tabindex="-1" lang="zh">唐</h3>
+    <p class="dynasty-date" lang="zh">618—907</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/tang.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/tang.svg" alt="唐、安西都护府、昆陵 · 濛池都护府、安北都护府、吐谷浑（唐册封诺曷钵）。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>662 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+<span class="map-key">Stripes distinguish outlying jurisdictions from the core territory.</span>
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：唐朝极盛时期疆域“东至大海，西达咸海，东北至外兴安岭、库页岛一带，南及南海”，是当时世界上疆域最辽阔、国力最强盛的国家之一。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>长安</li><li>洛阳</li><li>安西都护府</li><li>北庭都护府</li><li>南海</li></ul>
+                <p class="territory-notes" lang="zh">唐朝通过都护府、羁縻州等制度管理边疆；教材强调唐朝“开放包容”的民族政策和对外交流。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 1237 万 km²</b></summary>
+    <p lang="zh">极盛约在661—663年（高宗龙朔年间）。另有1240万、1251万、1076万等说，差异来自对都护府、羁縻州和朝贡体系是否计入面积的不同处理。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>唐高祖（李渊）</strong>
+    <span class="reign">618—626</span>
+    <p>唐朝建立者，定都长安。</p>
+</li>
+<li>
+    <strong>唐太宗（李世民）</strong>
+    <span class="reign">626—649</span>
+    <p>“贞观之治”，教材核心人物：虚心纳谏、完善三省六部制、被尊为“天可汗”。</p>
+</li>
+<li>
+    <strong>武则天</strong>
+    <span class="reign">690—705（称帝；实际掌权自655年起）</span>
+    <p>中国历史上唯一的女皇帝，教材强调其“政启开元，治宏贞观”。</p>
+</li>
+<li>
+    <strong>唐玄宗（李隆基）</strong>
+    <span class="reign">712—756</span>
+    <p>“开元盛世”，唐朝鼎盛时期；后期爆发安史之乱。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>贞观之治</strong>
+    <span class="event-date">626—649</span>
+    <p>唐太宗推行轻徭薄赋、虚心纳谏、完善制度，教材作为中国古代治世的典范。</p>
+</li>
+<li>
+    <strong>完善三省六部制</strong>
+    <span class="event-date">唐朝</span>
+    <p>中书决策、门下审议、尚书执行，教材将其作为中国古代中央官制成熟的重要标志。</p>
+</li>
+<li>
+    <strong>科举制的发展</strong>
+    <span class="event-date">唐朝</span>
+    <p>唐太宗增加考试科目，武则天首创殿试和武举，教材将唐朝作为科举制走向完备的关键时期。</p>
+</li>
+<li>
+    <strong>文成公主入藏</strong>
+    <span class="event-date">641</span>
+    <p>唐太宗以文成公主嫁吐蕃赞普松赞干布，教材作为汉藏民族交融和唐朝开明民族政策的典型事件。</p>
+</li>
+<li>
+    <strong>开元盛世</strong>
+    <span class="event-date">713—741</span>
+    <p>唐玄宗前期政治稳定、经济繁荣，教材作为唐朝国力鼎盛的标志。</p>
+</li>
+<li>
+    <strong>安史之乱</strong>
+    <span class="event-date">755—763</span>
+    <p>安禄山、史思明叛乱，教材作为唐朝由盛转衰的转折点。</p>
+</li>
+<li>
+    <strong>玄奘西行与鉴真东渡</strong>
+    <span class="event-date">7世纪</span>
+    <p>玄奘赴天竺取经，鉴真东渡日本传播佛法，教材作为唐朝对外开放和文化交流的代表。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-northern-song" aria-labelledby="era-northern-song-name">
+    <h3 id="era-northern-song-name" tabindex="-1" lang="zh">北宋</h3>
+    <p class="dynasty-date" lang="zh">960—1127</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/northern-song.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/northern-song.svg" alt="宋、辽、西夏、大理。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>1080 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：北宋结束五代十国分裂，但并未完全统一中国。其疆域“东到大海，南到南海，西到陕西、甘肃一带，北到河北中部”，与辽、西夏等政权并立。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>东京（开封）</li><li>中原</li><li>江南</li><li>四川</li></ul>
+                <p class="territory-notes" lang="zh">北宋是“局部统一”的王朝；教材强调其“重文轻武”和与辽、西夏的并立格局。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>宋太祖（赵匡胤）</strong>
+    <span class="reign">960—976</span>
+    <p>陈桥兵变建立北宋，结束五代十国分裂。</p>
+</li>
+<li>
+    <strong>宋神宗（赵顼）</strong>
+    <span class="reign">1067—1085</span>
+    <p>支持王安石变法。</p>
+</li>
+<li>
+    <strong>宋徽宗（赵佶）</strong>
+    <span class="reign">1100—1126</span>
+    <p>北宋末代皇帝之一，靖康之变中被金俘虏。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>陈桥兵变与北宋建立</strong>
+    <span class="event-date">960</span>
+    <p>赵匡胤代后周称帝，建立北宋，定都东京（开封）。</p>
+</li>
+<li>
+    <strong>杯酒释兵权</strong>
+    <span class="event-date">961</span>
+    <p>宋太祖解除禁军将领兵权，教材作为北宋“重文轻武”、加强中央集权的标志性事件。</p>
+</li>
+<li>
+    <strong>澶渊之盟</strong>
+    <span class="event-date">1005</span>
+    <p>北宋与辽订立和约，教材作为宋辽长期并立格局形成的标志，此后双方保持百余年和平。</p>
+</li>
+<li>
+    <strong>王安石变法</strong>
+    <span class="event-date">1069—1085</span>
+    <p>宋神宗时期推行青苗法、募役法、方田均税法等，教材作为北宋富国强兵的重要改革尝试。</p>
+</li>
+<li>
+    <strong>活字印刷术的发明</strong>
+    <span class="event-date">北宋（11世纪）</span>
+    <p>毕昇发明泥活字印刷术，教材将其列为“四大发明”之一，强调其降低书籍成本、推动文化传播的意义。</p>
+</li>
+<li>
+    <strong>靖康之变</strong>
+    <span class="event-date">1127</span>
+    <p>金军攻陷东京，俘虏徽、钦二帝，北宋灭亡，教材作为宋金关系的重要转折。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-southern-song" aria-labelledby="era-southern-song-name">
+    <h3 id="era-southern-song-name" tabindex="-1" lang="zh">南宋</h3>
+    <p class="dynasty-date" lang="zh">1127—1279</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/southern-song.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/southern-song.svg" alt="南宋、金、西夏、大理。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>1200 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：南宋偏安江南，疆域“淮河—秦岭以南”，与金、蒙古先后对峙。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>临安（今杭州）</li><li>江南</li><li>岭南</li><li>四川</li></ul>
+                <p class="territory-notes" lang="zh">南宋是南方政权；教材强调其经济重心南移的完成和海外贸易的繁荣。</p>
+
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>宋高宗（赵构）</strong>
+    <span class="reign">1127—1162</span>
+    <p>南宋建立者，定都临安。</p>
+</li>
+<li>
+    <strong>宋孝宗（赵昚）</strong>
+    <span class="reign">1162—1189</span>
+    <p>南宋最有作为的皇帝之一，为岳飞平反。</p>
+</li>
+<li>
+    <strong>宋末帝（赵昺）</strong>
+    <span class="reign">1278—1279</span>
+    <p>南宋末代皇帝，崖山海战后南宋灭亡。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>南宋建立</strong>
+    <span class="event-date">1127</span>
+    <p>赵构在应天府称帝，后定都临安，南宋开始。</p>
+</li>
+<li>
+    <strong>岳飞抗金</strong>
+    <span class="event-date">12世纪</span>
+    <p>岳飞率军北伐，教材作为南宋军民抗金斗争的代表，强调其“精忠报国”的精神象征。</p>
+</li>
+<li>
+    <strong>经济重心南移的完成</strong>
+    <span class="event-date">南宋</span>
+    <p>“苏湖熟，天下足”，教材将南宋作为中国古代经济重心南移最终完成的时期。</p>
+</li>
+<li>
+    <strong>海外贸易的繁荣</strong>
+    <span class="event-date">南宋</span>
+    <p>泉州、广州等港口兴盛，指南针应用于航海，教材作为南宋对外开放和经济活力的体现。</p>
+</li>
+<li>
+    <strong>崖山海战</strong>
+    <span class="event-date">1279</span>
+    <p>元军击败南宋最后抵抗力量，南宋灭亡，元朝统一全国。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-yuan" aria-labelledby="era-yuan-name">
+    <h3 id="era-yuan-name" tabindex="-1" lang="zh">元</h3>
+    <p class="dynasty-date" lang="zh">1271—1368</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/yuan.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/yuan.svg" alt="元。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>1310 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材经典表述：“北逾阴山，西极流沙，东尽辽左，南越海表。”元朝疆域空前辽阔，“今天的新疆、西藏、云南、东北广大地区，台湾及南海诸岛，都在元朝的统治范围之内”。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>大都（今北京）</li><li>岭北行省</li><li>辽阳行省</li><li>云南行省</li><li>宣政院辖地（西藏）</li></ul>
+                <p class="territory-notes" lang="zh">元朝首次将西藏纳入中央政权直接管辖（宣政院），并设澎湖巡检司管辖台湾。教材强调行省制度对后世省级行政区划的开创性意义。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 1372 万 km²</b></summary>
+    <p lang="zh">极盛约在1310年（武宗时期，取得窝阔台汗国漠西领土后）。另有1500万、1680万等说；若计入蒙古其他汗国，面积会显著更高，但那些汗国并非元朝直接管辖。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>元世祖（忽必烈）</strong>
+    <span class="reign">1260—1294（1271年定国号为元）</span>
+    <p>元朝建立者，定都大都，灭南宋统一全国。</p>
+</li>
+<li>
+    <strong>元成宗（铁穆耳）</strong>
+    <span class="reign">1294—1307</span>
+    <p>元朝第二位皇帝，维持了元初的稳定局面。</p>
+</li>
+<li>
+    <strong>元顺帝（妥懽帖睦尔）</strong>
+    <span class="reign">1333—1368</span>
+    <p>元朝末代皇帝，红巾军起义后退出中原。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>忽必烈建立元朝</strong>
+    <span class="event-date">1271</span>
+    <p>忽必烈定国号为“元”，次年定都大都，教材作为元朝正式建立的标志。</p>
+</li>
+<li>
+    <strong>元灭南宋，统一全国</strong>
+    <span class="event-date">1279</span>
+    <p>崖山海战后南宋灭亡，元朝完成对全国的统一，教材作为中国历史上第一次由少数民族完成的大一统。</p>
+</li>
+<li>
+    <strong>行省制度的推行</strong>
+    <span class="event-date">元朝</span>
+    <p>地方设行中书省，教材将其作为中国古代地方行政制度的重大变革，并强调“省级行政区的设立始于元代”。</p>
+</li>
+<li>
+    <strong>宣政院管辖西藏</strong>
+    <span class="event-date">元朝</span>
+    <p>中央设宣政院管理佛教事务和西藏地区，教材明确表述“西藏正式成为中央政府直接管辖的行政区域”。</p>
+</li>
+<li>
+    <strong>澎湖巡检司的设置</strong>
+    <span class="event-date">元朝</span>
+    <p>元朝在澎湖设巡检司，管辖澎湖和琉球（台湾），教材作为台湾自古以来是中国领土的重要历史依据。</p>
+</li>
+<li>
+    <strong>红巾军起义</strong>
+    <span class="event-date">1351年起</span>
+    <p>元末大规模农民起义，教材作为元朝统治崩溃、明朝建立的前奏。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-ming" aria-labelledby="era-ming-name">
+    <h3 id="era-ming-name" tabindex="-1" lang="zh">明</h3>
+    <p class="dynasty-date" lang="zh">1368—1644</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/ming.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/ming.svg" alt="明、交趾布政司（1407—1427）、哈密卫（关西七卫）。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>1415 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+<span class="map-key">Stripes distinguish outlying jurisdictions from the core territory.</span>
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材表述：明朝疆域“东到大海，西到西藏，南到南海，北到长城一带”，前期通过郑和下西洋展示海上影响力，但北部始终面临蒙古势力的压力。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>北京</li><li>南京</li><li>长城沿线</li><li>西藏（乌思藏都司）</li><li>南海</li></ul>
+                <p class="territory-notes" lang="zh">明朝的北部边界大致以长城为界；教材强调其“重修长城”和“郑和下西洋”所体现的国力与对外交往。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 997 万 km²</b></summary>
+    <p lang="zh">极盛在永乐年间（1403—1424），包括奴儿干都司、哈密卫及短暂设置的交趾布政使司。另有710万、1000万、1233万等说，差异主要来自对东北、安南控制是否计入的判断。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>明太祖（朱元璋）</strong>
+    <span class="reign">1368—1398</span>
+    <p>明朝建立者，定都南京，废除丞相制度。</p>
+</li>
+<li>
+    <strong>明成祖（朱棣）</strong>
+    <span class="reign">1402—1424</span>
+    <p>迁都北京，派郑和下西洋，编纂《永乐大典》。</p>
+</li>
+<li>
+    <strong>明神宗（朱翊钧）</strong>
+    <span class="reign">1572—1620</span>
+    <p>万历年间，张居正改革；后期明朝走向衰落。</p>
+</li>
+<li>
+    <strong>明思宗（朱由检）</strong>
+    <span class="reign">1627—1644</span>
+    <p>明朝末代皇帝，李自成攻入北京后自缢。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>明朝建立</strong>
+    <span class="event-date">1368</span>
+    <p>朱元璋在应天府称帝，建立明朝，同年攻占大都，元朝在中原的统治结束。</p>
+</li>
+<li>
+    <strong>废除丞相制度</strong>
+    <span class="event-date">1380</span>
+    <p>朱元璋废除中书省和丞相，权分六部，教材作为明朝君主专制空前加强的标志。</p>
+</li>
+<li>
+    <strong>郑和下西洋</strong>
+    <span class="event-date">1405—1433</span>
+    <p>郑和七次远航，最远到达非洲东海岸和红海沿岸，教材作为中国古代规模最大的海上对外交往活动。</p>
+</li>
+<li>
+    <strong>迁都北京</strong>
+    <span class="event-date">1421</span>
+    <p>明成祖正式迁都北京，教材作为明朝政治中心北移和北京作为全国性都城地位确立的标志。</p>
+</li>
+<li>
+    <strong>重修长城</strong>
+    <span class="event-date">明朝</span>
+    <p>明朝大规模修筑长城，东起鸭绿江、西至嘉峪关，教材作为明朝北部防御体系的核心工程。</p>
+</li>
+<li>
+    <strong>张居正改革</strong>
+    <span class="event-date">1572—1582</span>
+    <p>推行一条鞭法，教材作为明朝中后期最重要的赋税改革，简化税制、增加财政收入。</p>
+</li>
+<li>
+    <strong>李自成起义与明朝灭亡</strong>
+    <span class="event-date">1644</span>
+    <p>李自成攻入北京，崇祯帝自缢，明朝灭亡，教材作为明末社会矛盾和农民战争的总爆发。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+<article class="period" id="era-qing" aria-labelledby="era-qing-name">
+    <h3 id="era-qing-name" tabindex="-1" lang="zh">清（1840年前）</h3>
+    <p class="dynasty-date" lang="zh">1636—1840</p>
+    <section class="territory">
+        <h4>Territory</h4>
+        <div class="territory-view">
+<figure class="territory-map">
+    <a class="map-open" href="../img/history/qing.svg">
+        <img width="1520" height="1000" loading="lazy" src="../img/history/qing.svg" alt="清。蓝色虚线为现代中国轮廓，含台湾。" lang="zh">
+        <span class="map-caption"><b>1820 CE</b><span>Enlarge ↗</span></span>
+    </a>
+    <figcaption>
+        <span class="map-key present-day-key">Present-day China, including Taiwan</span>
+
+        Approximate boundaries · <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+    </figcaption>
+</figure>
+            <div class="territory-copy">
+                <p lang="zh">教材经典表述：“西跨葱岭，西北达巴尔喀什湖，北接西伯利亚，东北至黑龙江以北的外兴安岭和库页岛，东临太平洋，东南到台湾及其附属岛屿钓鱼岛、赤尾屿，南至南海诸岛。”这是清朝全盛时期的疆域，奠定了现代中国版图的基础。</p>
+                <ul class="regions" lang="zh" aria-label="主要地区"><li>北京</li><li>新疆（伊犁将军）</li><li>西藏（驻藏大臣）</li><li>台湾（台湾府）</li><li>南海诸岛</li></ul>
+                <p class="territory-notes" lang="zh">清朝通过平定准噶尔、设驻藏大臣、设台湾府、册封达赖班禅等制度，将边疆地区纳入中央有效管辖。教材强调清朝“统一多民族国家巩固和发展”的集大成意义。</p>
+<details class="area-estimate">
+    <summary>Estimated peak area <b lang="zh">约 1310 万 km²</b></summary>
+    <p lang="zh">极盛约在嘉庆二十五年（1820）前后；另有1333万（学术论文）、1380万、1470万等说。清朝面积口径相对统一，但不同来源对藩部、朝贡国的处理仍有差异。</p>
+</details>
+            </div>
+        </div>
+    </section>
+    <div class="story-grid">
+        <section>
+            <h4>Rulers</h4>
+            <ul class="rulers" lang="zh"><li>
+    <strong>清太祖（努尔哈赤）</strong>
+    <span class="reign">1616—1626（后金大汗）</span>
+    <p>建立后金，清朝的奠基者。</p>
+</li>
+<li>
+    <strong>清太宗（皇太极）</strong>
+    <span class="reign">1626—1643</span>
+    <p>1636年改国号为清，清朝正式建立。</p>
+</li>
+<li>
+    <strong>清世祖（顺治）</strong>
+    <span class="reign">1643—1661（1644年入关）</span>
+    <p>清军入关后第一位皇帝，定都北京。</p>
+</li>
+<li>
+    <strong>清圣祖（康熙）</strong>
+    <span class="reign">1661—1722</span>
+    <p>平三藩、收台湾、抗击沙俄、三征噶尔丹，教材核心人物。</p>
+</li>
+<li>
+    <strong>清世宗（雍正）</strong>
+    <span class="reign">1722—1735</span>
+    <p>设军机处、推行摊丁入亩、设立驻藏大臣。</p>
+</li>
+<li>
+    <strong>清高宗（乾隆）</strong>
+    <span class="reign">1735—1796</span>
+    <p>平定大小和卓、设伊犁将军，清朝疆域达到极盛，“康乾盛世”的完成者。</p>
+</li></ul>
+        </section>
+        <section>
+            <h4>Key events</h4>
+            <ol class="events" lang="zh"><li>
+    <strong>清朝建立与入关</strong>
+    <span class="event-date">1636、1644</span>
+    <p>皇太极改国号为清；1644年清军入关，定都北京，逐步统一全国。</p>
+</li>
+<li>
+    <strong>郑成功收复台湾</strong>
+    <span class="event-date">1662</span>
+    <p>郑成功驱逐荷兰殖民者，收复台湾，教材作为维护国家领土主权的重大事件。</p>
+</li>
+<li>
+    <strong>设置台湾府</strong>
+    <span class="event-date">1684</span>
+    <p>清朝在台湾设府，隶属福建省，教材作为台湾正式纳入清朝行政管辖的标志。</p>
+</li>
+<li>
+    <strong>雅克萨之战与《尼布楚条约》</strong>
+    <span class="event-date">1685—1689</span>
+    <p>清朝抗击沙俄侵略，签订《尼布楚条约》，教材作为划定中俄东段边界的第一个平等条约。</p>
+</li>
+<li>
+    <strong>平定准噶尔与设伊犁将军</strong>
+    <span class="event-date">1755—1759、1762</span>
+    <p>清朝平定准噶尔部和大、小和卓叛乱，设伊犁将军管辖新疆，教材作为巩固西北边疆的关键举措。</p>
+</li>
+<li>
+    <strong>设立驻藏大臣</strong>
+    <span class="event-date">1727</span>
+    <p>清朝在西藏设驻藏大臣，与达赖、班禅共同管理西藏事务，教材作为中央政府对西藏行使主权的制度保障。</p>
+</li>
+<li>
+    <strong>军机处的设立</strong>
+    <span class="event-date">雍正时期</span>
+    <p>雍正帝设军机处，教材作为清朝君主专制达到顶峰的标志。</p>
+</li>
+<li>
+    <strong>闭关锁国政策</strong>
+    <span class="event-date">清朝前期</span>
+    <p>严格限制对外贸易，教材作为清朝逐渐落后于世界潮流的重要原因，并以此引出鸦片战争。</p>
+</li></ol>
+        </section>
+    </div>
+</article>
+        <div class="pager" hidden>
+            <a id="earlier" lang="zh" rel="prev"></a>
+            <a id="later" lang="zh" rel="next"></a>
+        </div>
+    </div>
+</div>
+            <!-- history:end -->
+        </section>
+        <aside id="history-sources" aria-label="History data and map credits">
+            <h2>Reading the maps</h2>
+            <p>All maps use the same scale. The dashed blue line outlines present-day China, including Taiwan,
+            so you can compare it with the historical areas in color. Boundaries are approximate.
+            Modern coastlines and rivers help orient the reader. Peak area estimates use different definitions
+            of control and are independent of the shaded areas.</p>
+            <p>Territory outlines from <a href="https://github.com/DeanChensj/jiangshan-map">江山时序 Jiangshan Atlas</a>
+            by DeanChensj, via <a href="https://github.com/Guo-astro/jiangshan-map">Guo-astro</a> and the original project,
+            based on <a href="https://github.com/aourednik/historical-basemaps">Historical Basemaps</a>.
+            Geography by <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
+            <div class="history-downloads">
+                <a href="../data/history.json" download>History JSON</a>
+                <a href="../data/history-maps.json" download>Map data and estimates</a>
+                <a href="../img/history/sources.zip" download>Map sources ↓</a>
+                <a href="../img/history/LICENSE.txt">Map license (GPL-3.0)</a>
+            </div>
+        </aside>
+        <dialog id="atlas-viewer" aria-labelledby="atlas-title" aria-describedby="atlas-date">
+            <div class="atlas-controls">
+                <h2 id="atlas-title" lang="zh"></h2>
+                <span class="atlas-date" id="atlas-date"></span>
+                <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+                <button type="button" data-zoom="reset">Fit</button>
+                <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+                <form method="dialog"><button aria-label="Close map" autofocus>×</button></form>
+            </div>
+            <div class="atlas-viewport" tabindex="0" role="region" aria-label="Map. Zoom in to scroll or drag.">
+                <img alt="" lang="zh" width="1520" height="1000" draggable="false">
+            </div>
+        </dialog>
         <section class="closing story">
-            <img loading="lazy" src="../img/desktop/album.webp" alt="" />
+            <img loading="lazy" src="../img/desktop/album.webp" srcset="../img/desktop/album@2x.webp 2x" alt="" />
             <div>
                 <h2>Culture across generations</h2>
                 <p>A museum might tell the story of a dynasty through a bronze vessel. A family can tell its own history through an everyday object. Ask who brought a favorite bowl, book or photograph into your home and where it came from.</p>

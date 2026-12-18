@@ -1,2 +1,24 @@
+# Operating system files
 .DS_Store
+Thumbs.db
+._*
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and Python caches
+node_modules/
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor settings and temporary files
+.vscode/
+.idea/
+*.log
+*.swp
+*.swo
+*~

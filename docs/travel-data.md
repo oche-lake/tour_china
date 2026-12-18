@@ -4,21 +4,27 @@ Start with one outing that a visitor can follow using only English and a few Chi
 
 ## Edit the city directory
 
-The source of truth is [data/cities.json](../data/cities.json). Run `python3 scripts/build.py` after changing it. The generated copy in Travel supports file previews and contains a readable fallback for visitors with JavaScript disabled.
+Edit the array of city guides in [data/cities.json](../data/cities.json). It contains 200 attractions across 34 mapped regions. Each guide starts in a city and can include trips elsewhere in the same region. Run `python3 scripts/build.py` after changing it. The generated copy in Travel supports file previews and contains a readable fallback for visitors with JavaScript disabled.
 
 | Field | Meaning |
 | --- | --- |
 | `id` | Stable, unique lowercase slug for each city and stop. Trip storage refers to place IDs. A link like `travel.html?city=xian#map` uses the city ID. |
-| `region`, `name`, `zh`, `lon`, `lat` | Exact region name from the map, display names and approximate geographic coordinates in decimal degrees. |
-| `costCny`, `season`, `transit`, `outing` | Estimated daily minimum and maximum in yuan, suggested season, local travel advice and an original overview. Exclude hotels and intercity fares. |
+| `region`, `regionZh`, `name`, `zh`, `lon`, `lat` | English and Chinese region names from the map, city names and approximate coordinates in decimal degrees. |
+| `dailyBudget` | Estimated `min` and `max` per person for meals, local rides and admissions in the guide city. Use `currency` in CNY, HKD, MOP or TWD. Exclude hotels and intercity fares. |
+| `season`, `transit`, `outing` | Suggested season, local travel advice and an original overview. |
 | `walk`, `eat`, `budget` | Each pair contains a Chinese search phrase and its English meaning. |
 | `places` | Stops with IDs, names, coordinates, `address`, `addressEn`, address `pinyin`, a practical `tip` and a `source` URL. Verify pronunciation and the exact branch or entrance. |
+| `places[].locality`, `localityZh` | The stop’s actual city, county or district in English and Chinese. Use the locality when linking to maps. |
+| `places[].category`, `visitMinutes` | The primary activity and estimated time at the site, excluding travel. The accepted categories are in [the build script](../scripts/build.py). |
+| `places[].selection` | Each region needs five distinct `core` stops. Each additional `editorPick` includes `whyVisit` and a separate `selectionSource` link for the recommendation. |
 
-The map displays stop order using straight lines between approximate coordinates. Amap receives names and cities for search. The site does not send saved itineraries to a server.
+The 30 extra selections emphasize cultural significance, distinctive landscapes and opportunities to explore beyond the guide city. These are editorial judgments. The source links explain what makes a place worth visiting. For current ratings, consult the venue’s own listing in a review app.
+
+The map displays stop order using straight lines between approximate coordinates. Some stops use a visitor center, pier or other access point for the driver address. Amap receives the Chinese place name and locality for search. The site does not send saved itineraries to a server.
 
 ## Free · Use the current site
 
-The map uses [local region outlines](../js/regions.js), a [coastal backdrop](../img/city-map.svg) and 15 city guides in [cities.json](../data/cities.json). [Map controls](../js/map.js) work offline. Each pin opens a city guide with three Chinese searches and English explanations. Selecting a region without a featured city gives travelers broader searches for that area. Each place opens an [Amap search](https://lbs.amap.com/api/uri-api/guide/search/search). External links need a connection. No API key or paid data feed is required.
+The map uses [local region outlines](../js/regions.js), a [coastal backdrop](../img/city-map.svg) and 34 city guides in [cities.json](../data/cities.json). [Map controls](../js/map.js) work offline. Each pin opens a city guide with three Chinese searches and English explanations. The Provinces search accepts English and Chinese names for regions, cities, localities and attractions. A matching attraction appears first in its guide. Each place opens an [Amap search](https://lbs.amap.com/api/uri-api/guide/search/search). External links need a connection. No API key or paid data feed is required.
 
 The map uses simplified Natural Earth 1:10m [administrative subdivisions](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/) and [outlines](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/). The index includes 31 mainland divisions, Hong Kong, Macau and Taiwan. Treat these as travel destinations. The artwork uses an Albers equal-area projection with standard parallels at 25° and 47° N. Enter city coordinates in longitude and latitude and match the English region name in the index to position a pin.
 

@@ -1,0 +1,1818 @@
+{
+  "title": "中国近现代史（1840—今）",
+  "scope": "从1840年鸦片战争到1949年新中国成立，并延伸到中华人民共和国时期的“两弹一星”等科技成就；以中国主流教材叙事为主线，覆盖重要战争、起义、条约、领导人、关键事件、重要人物与科学家，并贯穿家国情怀。",
+  "reference_date": "2026-12-17",
+  "alive_rule": "人物是否在世由 death 字段判断：death 为 null 表示截至 reference_date 仍健在（以最新公开资料为准）；不要另设冗余的 alive 字段。",
+  "timeline_note": "periods 按主题分期而非严格时序排列；“土地革命与长征”（1927—1937）与“抗日战争”（1931—1945）在1931—1937年间时间重叠，二者均带 overlaps:true，建议时间轴以重叠区间而非顺序展示。",
+  "territory_note": "台湾、香港、澳门及南海诸岛自古以来都是中国领土不可分割的一部分；本数据中《马关条约》割台、台湾人民反割台斗争、1945年台湾光复等均为真实历史记录。",
+  "periods": [
+    {
+      "period": "列强入侵与民族危机",
+      "period_years": "1840—1901",
+      "overview": "从鸦片战争到八国联军侵华，列强发动五次大规模侵华战争，逼迫清政府签订一系列不平等条约，中国一步步沦为半殖民地半封建社会。",
+      "wars": [
+        {
+          "name": "第一次鸦片战争",
+          "years": "1840—1842",
+          "parties": "英国 vs 清王朝",
+          "result": "清政府战败，签订《南京条约》",
+          "description": "英国为打开中国市场、扭转贸易逆差，以虎门销烟为借口发动侵略战争，用炮火轰开中国大门，标志中国近代史开端。"
+        },
+        {
+          "name": "第二次鸦片战争",
+          "years": "1856—1860",
+          "parties": "英法联军 vs 清王朝（美、俄为帮凶）",
+          "result": "签订《天津条约》《北京条约》，火烧圆明园",
+          "description": "列强为进一步打开中国市场、扩大侵略权益而发动的侵略战争，英法联军劫掠并焚毁圆明园，沙俄趁机割占东北、西北150多万平方公里领土。"
+        },
+        {
+          "name": "中法战争",
+          "years": "1883—1885",
+          "parties": "法国 vs 清王朝",
+          "result": "清军取得镇南关大捷，却“乘胜即收”签订《中法新约》",
+          "description": "法国侵略越南进而入侵中国西南边疆，老将冯子材取得镇南关大捷，但清政府在胜利形势下与法国议和，“中国不败而败，法国不胜而胜”。"
+        },
+        {
+          "name": "甲午中日战争",
+          "years": "1894—1895",
+          "parties": "日本 vs 清王朝",
+          "result": "清政府战败，签订《马关条约》，北洋舰队全军覆没",
+          "description": "日本明治维新后蓄意侵华，黄海海战中邓世昌率致远舰壮烈殉国，威海卫战役后北洋舰队全军覆没，标志洋务运动破产，大大加深了中国的半殖民地化程度。"
+        },
+        {
+          "name": "八国联军侵华战争",
+          "years": "1900—1901",
+          "parties": "英、美、俄、日、法、德、意、奥八国 vs 清王朝",
+          "result": "八国联军攻陷北京，签订《辛丑条约》",
+          "description": "列强以镇压义和团为名联合侵华，攻占北京，迫使清政府签订《辛丑条约》，中国完全沦为半殖民地半封建社会。"
+        }
+      ],
+      "treaties": [
+        {
+          "name": "《南京条约》",
+          "date": "1842年8月",
+          "content": [
+            "割让香港岛",
+            "赔款2100万银元",
+            "开放广州、厦门、福州、宁波、上海五口通商",
+            "协定关税"
+          ],
+          "impact": "中国近代第一个不平等条约，中国开始沦为半殖民地半封建社会"
+        },
+        {
+          "name": "《天津条约》",
+          "date": "1858年",
+          "content": [
+            "增开十处通商口岸",
+            "外国公使进驻北京",
+            "外国军舰可在长江口岸自由航行"
+          ],
+          "impact": "进一步破坏中国主权"
+        },
+        {
+          "name": "《北京条约》",
+          "date": "1860年",
+          "content": [
+            "增开天津为商埠",
+            "割九龙司地方一区给英国",
+            "大幅增加赔款"
+          ],
+          "impact": "中国半殖民地化程度进一步加深"
+        },
+        {
+          "name": "《瑷珲条约》《北京条约》（中俄）",
+          "date": "1858—1860年",
+          "content": [
+            "沙俄割占中国东北、西北共150多万平方公里领土"
+          ],
+          "impact": "沙俄成为近代侵占中国领土最多的国家"
+        },
+        {
+          "name": "《马关条约》",
+          "date": "1895年4月",
+          "content": [
+            "割辽东半岛、台湾全岛及澎湖列岛",
+            "赔款2亿两白银",
+            "增开沙市、重庆、苏州、杭州",
+            "允许日本在通商口岸开设工厂"
+          ],
+          "impact": "大大加深了中国的半殖民地化程度，引发列强瓜分中国狂潮"
+        },
+        {
+          "name": "《辛丑条约》",
+          "date": "1901年9月",
+          "content": [
+            "赔款4.5亿两白银，本息合计9.8亿两",
+            "划定北京东交民巷为使馆界",
+            "拆毁大沽炮台",
+            "严禁中国人民参加反帝活动"
+          ],
+          "impact": "中国完全沦为半殖民地半封建社会，清政府成为“洋人的朝廷”"
+        }
+      ],
+      "uprisings": [
+        {
+          "name": "台湾人民反割台斗争",
+          "years": "1895年",
+          "leader": "刘永福、徐骧等",
+          "result": "失败",
+          "description": "台湾自古以来就是中国领土不可分割的一部分。《马关条约》割台后，台湾人民奋起反抗，“愿人人战死而失台，决不愿拱手而让台”，以血肉之躯保卫祖国疆土。"
+        }
+      ],
+      "leaders": [
+        {
+          "name": "林则徐",
+          "role": "禁烟钦差大臣",
+          "years": "1785—1850",
+          "note": "虎门销烟，近代中国睁眼看世界的第一人"
+        },
+        {
+          "name": "关天培",
+          "role": "广东水师提督",
+          "years": "1781—1841",
+          "note": "虎门之战壮烈殉国"
+        },
+        {
+          "name": "陈化成",
+          "role": "江南提督",
+          "years": "1776—1842",
+          "note": "吴淞之战壮烈殉国"
+        },
+        {
+          "name": "邓世昌",
+          "role": "致远舰管带",
+          "years": "1849—1894",
+          "note": "黄海海战中与舰同沉，以身殉国"
+        },
+        {
+          "name": "冯子材",
+          "role": "清军老将",
+          "years": "1818—1903",
+          "note": "镇南关大捷，扭转中法战局"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "虎门销烟",
+          "date": "1839年6月",
+          "description": "林则徐在虎门海滩销毁鸦片2万多箱，显示中国人民反抗外来侵略的坚强意志，成为鸦片战争的导火线"
+        },
+        {
+          "event": "《海国图志》与“师夷长技以制夷”",
+          "date": "1843年",
+          "description": "魏源编写《海国图志》，提出学习外国先进技术以抵御侵略，是近代最早向西方学习的呼声"
+        },
+        {
+          "event": "火烧圆明园",
+          "date": "1860年10月",
+          "description": "英法联军劫掠并焚毁“万园之园”圆明园，是列强破坏人类文明的暴行，深刻教训是“落后就要挨打”"
+        },
+        {
+          "event": "瓜分中国的狂潮",
+          "date": "19世纪末",
+          "description": "甲午战后列强强租港湾、划分势力范围，民族危机空前加深，激起救亡图存的强烈要求"
+        }
+      ]
+    },
+    {
+      "period": "抗争与探索：旧民主主义革命",
+      "period_years": "1851—1911",
+      "overview": "从农民阶级、地主阶级洋务派到资产阶级维新派、革命派，各阶级轮番探索救亡之路，一路失败一路奋起，最终由辛亥革命推翻两千多年君主专制。",
+      "wars": [
+        {
+          "name": "护国战争",
+          "years": "1915—1916",
+          "parties": "护国军 vs 袁世凯北洋军",
+          "result": "袁世凯复辟帝制失败",
+          "description": "袁世凯称帝遭全国反对，蔡锷、李烈钧等组织护国军讨袁，袁世凯被迫取消帝制，忧惧而死。"
+        }
+      ],
+      "treaties": [],
+      "uprisings": [
+        {
+          "name": "太平天国运动",
+          "years": "1851—1864",
+          "leader": "洪秀全",
+          "result": "天京陷落，失败",
+          "description": "中国历史上规模最大的农民起义，沉重打击清王朝和外国侵略势力，但农民阶级的局限性决定其不能领导革命胜利。"
+        },
+        {
+          "name": "捻军起义",
+          "years": "1850s—1860s",
+          "leader": "张乐行等",
+          "result": "失败",
+          "description": "北方最重要的农民武装，长期转战河南、安徽、山东等地，后与太平军余部结合。"
+        },
+        {
+          "name": "上海小刀会起义",
+          "years": "1853—1855",
+          "leader": "刘丽川",
+          "result": "失败",
+          "description": "响应太平天国，坚守上海县城一年半，被中外反动势力联合镇压。"
+        },
+        {
+          "name": "义和团运动",
+          "years": "1899—1901",
+          "leader": "各地首领",
+          "result": "被中外反动势力联合绞杀",
+          "description": "农民阶级反帝爱国运动，口号“扶清灭洋”，沉重打击帝国主义，粉碎了列强瓜分中国的企图。"
+        },
+        {
+          "name": "萍浏醴起义",
+          "years": "1906年",
+          "leader": "同盟会领导",
+          "result": "失败",
+          "description": "同盟会成立后领导的第一次较大规模武装起义。"
+        },
+        {
+          "name": "黄花岗起义",
+          "years": "1911年4月",
+          "leader": "黄兴",
+          "result": "失败，七十二烈士",
+          "description": "革命党人在广州的武装起义，七十二烈士壮烈牺牲，沉重打击了清王朝统治。"
+        },
+        {
+          "name": "武昌起义",
+          "years": "1911年10月10日",
+          "leader": "革命党人",
+          "result": "成功，辛亥革命爆发",
+          "description": "打响了辛亥革命的第一枪，此后各省纷纷响应独立，清朝统治土崩瓦解。"
+        }
+      ],
+      "leaders": [
+        {
+          "name": "洪秀全",
+          "role": "太平天国天王",
+          "years": "1814—1864",
+          "note": "创立拜上帝会，领导金田起义，1853年定都天京"
+        },
+        {
+          "name": "曾国藩",
+          "role": "湘军统帅、洋务派",
+          "years": "1811—1872",
+          "note": "创办安庆内军械所，镇压太平天国"
+        },
+        {
+          "name": "李鸿章",
+          "role": "洋务派核心",
+          "years": "1823—1901",
+          "note": "创办江南制造总局、轮船招商局，组建北洋海军"
+        },
+        {
+          "name": "左宗棠",
+          "role": "洋务派、民族英雄",
+          "years": "1812—1885",
+          "note": "创办福州船政局，率军收复新疆"
+        },
+        {
+          "name": "张之洞",
+          "role": "洋务派",
+          "years": "1837—1909",
+          "note": "创办汉阳铁厂、湖北织布局"
+        },
+        {
+          "name": "康有为",
+          "role": "维新派领袖",
+          "years": "1858—1927",
+          "note": "发起公车上书，推动百日维新"
+        },
+        {
+          "name": "梁启超",
+          "role": "维新派宣传家",
+          "years": "1873—1929",
+          "note": "康有为的学生，维新宣传的健将"
+        },
+        {
+          "name": "谭嗣同",
+          "role": "戊戌六君子之首",
+          "years": "1865—1898",
+          "note": "甘为变法流血，“我自横刀向天笑，去留肝胆两昆仑”"
+        },
+        {
+          "name": "孙中山",
+          "role": "民主革命先行者",
+          "years": "1866—1925",
+          "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "金田起义",
+          "date": "1851年1月",
+          "description": "洪秀全在广西金田村起义，建号太平天国，揭开太平天国运动序幕"
+        },
+        {
+          "event": "天京事变",
+          "date": "1856年",
+          "description": "太平天国领导集团内讧，杨秀清被杀、石达开出走，太平天国由盛转衰"
+        },
+        {
+          "event": "洋务运动",
+          "date": "19世纪60—90年代",
+          "description": "以“自强”“求富”为口号创办军事、民用工业，是中国近代化的开端，但甲午战败宣告其破产"
+        },
+        {
+          "event": "公车上书",
+          "date": "1895年",
+          "description": "康有为、梁启超联合举人上书反对议和、请求变法，揭开维新变法运动序幕"
+        },
+        {
+          "event": "戊戌变法（百日维新）",
+          "date": "1898年6—9月",
+          "description": "光绪帝颁布变法诏令，历时103天被慈禧太后发动政变扼杀，戊戌六君子遇害"
+        },
+        {
+          "event": "中国同盟会成立",
+          "date": "1905年8月",
+          "description": "孙中山在日本东京创立中国第一个全国性资产阶级革命政党，提出三民主义"
+        },
+        {
+          "event": "武昌起义与中华民国成立",
+          "date": "1911—1912年",
+          "description": "辛亥革命推翻清王朝，1912年1月1日中华民国成立，孙中山就任临时大总统，清帝2月12日退位"
+        }
+      ]
+    },
+    {
+      "period": "新民主主义革命的兴起",
+      "period_years": "1915—1927",
+      "overview": "新文化运动开启思想启蒙，五四运动标志新民主主义革命开端，中国共产党诞生，国共合作掀起国民革命与北伐高潮，最终因国民党右派背叛而失败。",
+      "wars": [
+        {
+          "name": "北伐战争",
+          "years": "1926—1928",
+          "parties": "国民革命军 vs 北洋军阀",
+          "result": "基本消灭吴佩孚、孙传芳势力，后因国民党背叛而中断",
+          "description": "国共合作进行的大革命，叶挺独立团赢得“铁军”称号，革命势力从珠江流域发展到长江流域。"
+        }
+      ],
+      "treaties": [],
+      "uprisings": [
+        {
+          "name": "五四运动",
+          "years": "1919年5月4日",
+          "leader": "青年学生、工人阶级",
+          "result": "取得初步胜利",
+          "description": "巴黎和会外交失败引发，口号“外争主权，内惩国贼”，标志新民主主义革命的开端。"
+        }
+      ],
+      "leaders": [
+        {
+          "name": "陈独秀",
+          "role": "新文化运动主将、中共创始人",
+          "years": "1879—1942",
+          "note": "创办《新青年》，中共一大当选为中央局书记"
+        },
+        {
+          "name": "李大钊",
+          "role": "马克思主义先驱、中共创始人",
+          "years": "1889—1927",
+          "note": "最早在中国传播马克思主义，1927年英勇就义"
+        },
+        {
+          "name": "鲁迅",
+          "role": "文学家、思想家",
+          "years": "1881—1936",
+          "note": "以笔为武器批判封建礼教，新文化运动的主将"
+        },
+        {
+          "name": "毛泽东",
+          "role": "中共一大代表",
+          "years": "1893—1976",
+          "note": "出席中共一大，此后逐步成为党的核心领导人"
+        },
+        {
+          "name": "周恩来",
+          "role": "黄埔军校政治部主任",
+          "years": "1898—1976",
+          "note": "国民革命时期任黄埔军校政治部主任，南昌起义领导人"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "新文化运动兴起",
+          "date": "1915年",
+          "description": "陈独秀创办《青年杂志》，高举“民主”“科学”旗帜，是一次伟大的思想解放运动"
+        },
+        {
+          "event": "鲁迅发表《狂人日记》",
+          "date": "1918年",
+          "description": "中国现代文学史上第一篇白话小说，发表于《新青年》，以“吃人”的隐喻深刻揭露封建礼教“吃人”的本质，真实反映旧中国社会黑暗，是新文化运动思想启蒙的重要成果。"
+        },
+        {
+          "event": "五四运动",
+          "date": "1919年5月4日",
+          "description": "中国新民主主义革命的开端，工人阶级登上政治舞台，促进了马克思主义传播"
+        },
+        {
+          "event": "中共一大",
+          "date": "1921年7月",
+          "description": "中国共产党在上海（后转嘉兴南湖）诞生，是中国历史上开天辟地的大事"
+        },
+        {
+          "event": "中共二大",
+          "date": "1922年",
+          "description": "第一次提出彻底的反帝反封建的民主革命纲领"
+        },
+        {
+          "event": "国民党一大",
+          "date": "1924年1月",
+          "description": "重新解释三民主义，确立联俄、联共、扶助农工三大政策，第一次国共合作形成"
+        },
+        {
+          "event": "黄埔军校建立",
+          "date": "1924年5月",
+          "description": "孙中山创办，蒋介石任校长，周恩来任政治部主任"
+        },
+        {
+          "event": "四一二反革命政变",
+          "date": "1927年4月12日",
+          "description": "蒋介石在上海发动政变，大肆屠杀共产党人和革命群众，国民革命失败"
+        }
+      ]
+    },
+    {
+      "period": "土地革命与长征",
+      "period_years": "1927—1937",
+      "overlaps": true,
+      "overview": "中国共产党独立领导武装斗争，开辟“农村包围城市”道路，历经反“围剿”与长征的生死考验，遵义会议实现伟大转折。",
+      "wars": [
+        {
+          "name": "土地革命战争（反“围剿”）",
+          "years": "1927—1936",
+          "parties": "红军 vs 国民党军队",
+          "result": "前四次反“围剿”胜利，第五次失败后被迫长征",
+          "description": "红军在根据地粉碎国民党多次“围剿”，后因“左”倾错误指挥第五次反“围剿”失败，被迫战略转移。"
+        }
+      ],
+      "treaties": [],
+      "uprisings": [
+        {
+          "name": "南昌起义",
+          "years": "1927年8月1日",
+          "leader": "周恩来、贺龙、叶挺、朱德、刘伯承",
+          "result": "打响武装反抗国民党反动派第一枪",
+          "description": "中国共产党独立领导武装斗争、创建人民军队的开始，8月1日定为建军节。"
+        },
+        {
+          "name": "秋收起义",
+          "years": "1927年9月",
+          "leader": "毛泽东",
+          "result": "转向农村，创建井冈山根据地",
+          "description": "进攻长沙受挫后转向敌人力量薄弱的农村，三湾改编确立党对军队的绝对领导。"
+        },
+        {
+          "name": "广州起义",
+          "years": "1927年12月",
+          "leader": "张太雷、叶挺、叶剑英",
+          "result": "失败",
+          "description": "与南昌起义、秋收起义合称“三大起义”，标志中共创建人民军队、武装夺取政权的开始。"
+        }
+      ],
+      "leaders": [
+        {
+          "name": "毛泽东",
+          "role": "红四军党代表、中央革命根据地创建者",
+          "years": "1893—1976",
+          "note": "开辟“农村包围城市”道路，遵义会议后确立领导地位"
+        },
+        {
+          "name": "周恩来",
+          "role": "南昌起义领导人",
+          "years": "1898—1976",
+          "note": "领导南昌起义，遵义会议上支持毛泽东"
+        },
+        {
+          "name": "朱德",
+          "role": "红军总司令",
+          "years": "1886—1976",
+          "note": "井冈山会师，被誉为“红军之父”"
+        },
+        {
+          "name": "彭德怀",
+          "role": "红军高级将领",
+          "years": "1898—1974",
+          "note": "率红三军团参加反“围剿”和长征"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "八七会议",
+          "date": "1927年8月7日",
+          "description": "纠正陈独秀右倾错误，毛泽东提出“政权是由枪杆子中取得的”"
+        },
+        {
+          "event": "井冈山革命根据地建立",
+          "date": "1927年10月",
+          "description": "中国第一个农村革命根据地，开辟了农村包围城市、武装夺取政权的道路"
+        },
+        {
+          "event": "井冈山会师",
+          "date": "1928年4月",
+          "description": "朱德、陈毅与毛泽东会师，合编为中国工农红军第四军"
+        },
+        {
+          "event": "中华苏维埃共和国成立",
+          "date": "1931年",
+          "description": "在江西瑞金成立临时中央政府，毛泽东任主席"
+        },
+        {
+          "event": "红军长征",
+          "date": "1934年10月—1936年10月",
+          "description": "中央红军从瑞金出发，历经湘江战役、四渡赤水、巧渡金沙江、强渡大渡河、爬雪山过草地，三大主力会宁会师"
+        },
+        {
+          "event": "遵义会议",
+          "date": "1935年1月",
+          "description": "确立毛泽东在中共中央和红军的领导地位，是党的历史上生死攸关的转折点"
+        }
+      ]
+    },
+    {
+      "period": "抗日战争",
+      "period_years": "1931—1945",
+      "overlaps": true,
+      "overview": "从九一八事变局部抗战到七七事变全民族抗战，国共合作建立抗日民族统一战线，正面战场与敌后战场相互配合，取得近代以来反侵略战争的第一次完全胜利。",
+      "wars": [
+        {
+          "name": "抗日战争",
+          "years": "1931—1945",
+          "parties": "中国（国共合作、全民族） vs 日本侵略者",
+          "result": "1945年8月15日日本无条件投降，中国抗战胜利",
+          "description": "近代以来中国反抗外敌入侵第一次取得完全胜利的民族解放战争，是中华民族由衰败走向振兴的转折点。"
+        }
+      ],
+      "treaties": [],
+      "uprisings": [
+        {
+          "name": "东北抗日联军斗争",
+          "years": "1931年后",
+          "leader": "杨靖宇、赵尚志、赵一曼等",
+          "result": "在白山黑水间坚持艰苦抗战",
+          "description": "东北人民和东北抗联在极其艰苦的条件下坚持抗战，杨靖宇、赵一曼等英勇殉国。"
+        },
+        {
+          "name": "一二·九运动",
+          "years": "1935年12月9日",
+          "leader": "北平学生",
+          "result": "促进抗日救亡高潮",
+          "description": "华北危机中北平学生抗日救亡示威，高呼“停止内战，一致抗日”，促进全国抗日救亡运动新高潮。"
+        }
+      ],
+      "leaders": [
+        {
+          "name": "毛泽东",
+          "role": "中共中央领导人",
+          "years": "1893—1976",
+          "note": "提出持久战方针，领导敌后抗战"
+        },
+        {
+          "name": "朱德",
+          "role": "八路军总指挥",
+          "years": "1886—1976",
+          "note": "率八路军开赴华北抗日前线"
+        },
+        {
+          "name": "彭德怀",
+          "role": "八路军副总指挥",
+          "years": "1898—1974",
+          "note": "指挥百团大战"
+        },
+        {
+          "name": "蒋介石",
+          "role": "国民政府军事委员会委员长",
+          "years": "1887—1975",
+          "note": "领导正面战场，但后期消极抗日、积极反共"
+        },
+        {
+          "name": "李宗仁",
+          "role": "第五战区司令长官",
+          "years": "1891—1969",
+          "note": "指挥台儿庄战役，取得正面战场最大胜利"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "九一八事变",
+          "date": "1931年9月18日",
+          "description": "日本关东军炸毁柳条湖铁路并炮轰沈阳，东北沦陷，中国局部抗战开始"
+        },
+        {
+          "event": "西安事变",
+          "date": "1936年12月12日",
+          "description": "张学良、杨虎城发动“兵谏”逼蒋抗日，和平解决后十年内战基本结束，抗日民族统一战线初步形成"
+        },
+        {
+          "event": "七七事变（卢沟桥事变）",
+          "date": "1937年7月7日",
+          "description": "日军炮轰宛平城，中国军队奋起抵抗，全民族抗战爆发"
+        },
+        {
+          "event": "南京大屠杀",
+          "date": "1937年12月13日起",
+          "description": "日军攻陷南京后屠杀中国军民30万人以上，是日本侵略者对中华民族犯下的滔天罪行"
+        },
+        {
+          "event": "台儿庄战役",
+          "date": "1938年3—4月",
+          "description": "李宗仁指挥，正面战场抗战以来最大胜利"
+        },
+        {
+          "event": "百团大战",
+          "date": "1940年8—12月",
+          "description": "彭德怀指挥八路军在华北发动大规模进攻，毙伤日伪军4万余人，提高了共产党和八路军的威望"
+        },
+        {
+          "event": "中共七大",
+          "date": "1945年4月",
+          "description": "把毛泽东思想确立为党的指导思想并写入党章"
+        },
+        {
+          "event": "台湾光复",
+          "date": "1945年10月",
+          "description": "抗战胜利后，被日本殖民统治50年的台湾重新回到祖国怀抱，台湾是中国领土不可分割的一部分。"
+        },
+        {
+          "event": "日本投降",
+          "date": "1945年8月15日",
+          "description": "日本宣布无条件投降，9月2日签署投降书，抗战取得完全胜利"
+        }
+      ]
+    },
+    {
+      "period": "解放战争与新中国成立",
+      "period_years": "1945—1949",
+      "overview": "重庆谈判争取和平未果，全面内战爆发，人民解放军经过战略反攻与三大战役决战，渡江战役解放南京，最终建立中华人民共和国。",
+      "wars": [
+        {
+          "name": "解放战争",
+          "years": "1946—1949",
+          "parties": "人民解放军 vs 国民党军队",
+          "result": "推翻国民党反动统治，建立新中国",
+          "description": "中国共产党领导人民推翻帝国主义、封建主义、官僚资本主义“三座大山”的人民革命战争。"
+        }
+      ],
+      "treaties": [
+        {
+          "name": "《双十协定》",
+          "date": "1945年10月10日",
+          "content": [
+            "国共双方同意和平建国的基本方针"
+          ],
+          "impact": "表明中共和平诚意，在政治上赢得主动"
+        }
+      ],
+      "uprisings": [],
+      "leaders": [
+        {
+          "name": "毛泽东",
+          "role": "中共中央主席、中央军委主席",
+          "years": "1893—1976",
+          "note": "指挥三大战役和渡江战役，领导建立新中国"
+        },
+        {
+          "name": "周恩来",
+          "role": "中共中央领导核心",
+          "years": "1898—1976",
+          "note": "参与指挥解放战争，新中国首任总理"
+        },
+        {
+          "name": "朱德",
+          "role": "中国人民解放军总司令",
+          "years": "1886—1976",
+          "note": "发布向全国进军的命令"
+        },
+        {
+          "name": "林彪",
+          "role": "第四野战军司令员",
+          "years": "1907—1971",
+          "note": "指挥辽沈、平津战役"
+        },
+        {
+          "name": "陈毅",
+          "role": "第三野战军司令员",
+          "years": "1901—1972",
+          "note": "指挥淮海战役、渡江战役，新中国十大元帅之一"
+        },
+        {
+          "name": "粟裕",
+          "role": "第三野战军副司令员",
+          "years": "1907—1984",
+          "note": "淮海战役主要指挥者之一，新中国十大大将之首"
+        },
+        {
+          "name": "邓小平",
+          "role": "第二野战军政委",
+          "years": "1904—1997",
+          "note": "与刘伯承率军挺进大别山"
+        }
+      ],
+      "key_events": [
+        {
+          "event": "重庆谈判",
+          "date": "1945年8—10月",
+          "description": "毛泽东赴重庆与蒋介石谈判，签订《双十协定》，表明中共和平诚意"
+        },
+        {
+          "event": "全面内战爆发",
+          "date": "1946年6月",
+          "description": "国民党军队进攻中原解放区，人民解放军粉碎其全面进攻和重点进攻"
+        },
+        {
+          "event": "挺进大别山",
+          "date": "1947年6月",
+          "description": "刘伯承、邓小平率军千里跃进大别山，揭开战略反攻序幕"
+        },
+        {
+          "event": "三大战役",
+          "date": "1948年9月—1949年1月",
+          "description": "辽沈、淮海、平津三大战役歼灭和改编国民党军队150多万人，国民党军队主力基本被消灭"
+        },
+        {
+          "event": "渡江战役与南京解放",
+          "date": "1949年4月",
+          "description": "百万雄师过大江，4月23日解放南京，国民党政权覆灭"
+        },
+        {
+          "event": "开国大典",
+          "date": "1949年10月1日",
+          "description": "中华人民共和国成立，结束半殖民地半封建社会历史，中国人民从此站起来了"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "name": "林则徐",
+      "birth": "1785",
+      "death": "1850",
+      "category": "开眼看世界/民族英雄",
+      "role": "禁烟名臣",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin_Zexu.jpg?width=600",
+      "famous_quote": "苟利国家生死以，岂因祸福避趋之",
+      "note": "虎门销烟，被誉为“近代中国睁眼看世界的第一人”。"
+    },
+    {
+      "name": "魏源",
+      "birth": "1794",
+      "death": "1857",
+      "category": "开眼看世界",
+      "role": "思想家",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wei_Yuan.png?width=600",
+      "famous_quote": "师夷长技以制夷",
+      "note": "编《海国图志》，提出学习西方先进技术抵御侵略。"
+    },
+    {
+      "name": "关天培",
+      "birth": "1781",
+      "death": "1841",
+      "category": "爱国将领",
+      "role": "广东水师提督",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guan_Tianpei.jpg?width=600",
+      "note": "虎门之战中壮烈殉国。"
+    },
+    {
+      "name": "陈化成",
+      "birth": "1776",
+      "death": "1842",
+      "category": "爱国将领",
+      "role": "江南提督",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Huacheng.jpg?width=600",
+      "note": "吴淞之战中壮烈殉国。"
+    },
+    {
+      "name": "洪秀全",
+      "birth": "1814",
+      "death": "1864",
+      "category": "农民起义领袖",
+      "role": "太平天国天王",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Xiuquan.jpg?width=600",
+      "note": "创立拜上帝会，领导金田起义，1853年定都天京。"
+    },
+    {
+      "name": "杨秀清",
+      "birth": "1823",
+      "death": "1856",
+      "category": "农民起义领袖",
+      "role": "太平天国东王",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%A8%E7%A7%80%E6%B8%85.jpg?width=600",
+      "note": "太平天国实际军政首脑之一，天京事变中被杀。"
+    },
+    {
+      "name": "石达开",
+      "birth": "1831",
+      "death": "1863",
+      "category": "农民起义领袖",
+      "role": "太平天国翼王",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%9F%B3%E8%BE%BE%E5%BC%80.png?width=600",
+      "note": "屡建战功，天京事变后负气出走，后在四川兵败就义。"
+    },
+    {
+      "name": "李秀成",
+      "birth": "1823",
+      "death": "1864",
+      "category": "农民起义领袖",
+      "role": "太平天国忠王",
+      "image": null,
+      "note": "太平天国后期支柱将领，苦撑危局。"
+    },
+    {
+      "name": "陈玉成",
+      "birth": "1837",
+      "death": "1862",
+      "category": "农民起义领袖",
+      "role": "太平天国英王",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%99%88%E7%8E%89%E6%88%90.png?width=600",
+      "note": "太平天国后期青年名将，兵败被俘就义。"
+    },
+    {
+      "name": "洪仁玕",
+      "birth": "1822",
+      "death": "1864",
+      "category": "农民起义领袖",
+      "role": "太平天国干王",
+      "image": null,
+      "note": "著《资政新篇》，提出向西方学习、发展资本主义的方案。"
+    },
+    {
+      "name": "曾国藩",
+      "birth": "1811",
+      "death": "1872",
+      "category": "洋务派",
+      "role": "湘军统帅",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zeng_Guofan.jpg?width=600",
+      "note": "创办安庆内军械所，洋务运动重要代表人物。"
+    },
+    {
+      "name": "李鸿章",
+      "birth": "1823",
+      "death": "1901",
+      "category": "洋务派",
+      "role": "直隶总督、北洋大臣",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Hongzhang.jpg?width=600",
+      "note": "创办江南制造总局、轮船招商局，组建北洋海军，是洋务运动核心人物。"
+    },
+    {
+      "name": "左宗棠",
+      "birth": "1812",
+      "death": "1885",
+      "category": "洋务派/民族英雄",
+      "role": "陕甘总督",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuo_Zongtang.jpg?width=600",
+      "note": "创办福州船政局，率军收复新疆，维护祖国统一。"
+    },
+    {
+      "name": "张之洞",
+      "birth": "1837",
+      "death": "1909",
+      "category": "洋务派",
+      "role": "湖广总督",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhang_Zhidong.jpg?width=600",
+      "note": "创办汉阳铁厂、湖北织布局，洋务运动后期代表。"
+    },
+    {
+      "name": "奕䜣",
+      "birth": "1833",
+      "death": "1898",
+      "category": "洋务派",
+      "role": "恭亲王",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Felice_Beato_%28British%2C_born_Italy_-_Portrait_of_Prince_Kung%2C_Brother_of_the_Emperor_of_China%2C_Who_Signed_the_Treaty_-_Google_Art_Project.jpg?width=600",
+      "note": "中央洋务派代表，主持总理衙门，支持洋务运动。"
+    },
+    {
+      "name": "邓世昌",
+      "birth": "1849",
+      "death": "1894",
+      "category": "爱国将领/民族英雄",
+      "role": "致远舰管带",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DengXiChang_CHN.png?width=600",
+      "famous_quote": "吾辈从军卫国，早置生死于度外",
+      "note": "黄海海战中下令撞向敌舰，与全舰将士壮烈殉国。"
+    },
+    {
+      "name": "冯子材",
+      "birth": "1818",
+      "death": "1903",
+      "category": "爱国将领",
+      "role": "清军老将",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Feng_Zicai.jpg?width=600",
+      "note": "中法战争中指挥镇南关大捷，扭转战局。"
+    },
+    {
+      "name": "刘永福",
+      "birth": "1837",
+      "death": "1917",
+      "category": "爱国将领",
+      "role": "黑旗军首领",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Yongfu_2.jpg?width=600",
+      "note": "领导台湾人民反割台斗争，誓死保卫祖国疆土。"
+    },
+    {
+      "name": "康有为",
+      "birth": "1858",
+      "death": "1927",
+      "category": "资产阶级维新派",
+      "role": "维新派领袖",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kang_Youwei.jpg?width=600",
+      "note": "发起公车上书，推动百日维新。"
+    },
+    {
+      "name": "梁启超",
+      "birth": "1873",
+      "death": "1929",
+      "category": "资产阶级维新派",
+      "role": "维新派宣传家",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liang_Qichao_portrait.jpg?width=600",
+      "note": "康有为的学生，维新宣传健将，后亦为著名学者。"
+    },
+    {
+      "name": "谭嗣同",
+      "birth": "1865",
+      "death": "1898",
+      "category": "资产阶级维新派",
+      "role": "戊戌六君子之首",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tansitong.jpg?width=600",
+      "famous_quote": "我自横刀向天笑，去留肝胆两昆仑",
+      "note": "甘为变法流血，临刑从容就义。"
+    },
+    {
+      "name": "严复",
+      "birth": "1854",
+      "death": "1921",
+      "category": "资产阶级维新派",
+      "role": "启蒙思想家",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yan_fu.jpg?width=600",
+      "note": "翻译《天演论》，宣传“物竞天择，适者生存”。"
+    },
+    {
+      "name": "光绪帝（载湉）",
+      "birth": "1871",
+      "death": "1908",
+      "category": "晚清皇帝",
+      "role": "清德宗",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%85%89%E7%BB%AA%E5%B8%9D.jpg?width=600",
+      "note": "支持戊戌变法，被慈禧太后幽禁。"
+    },
+    {
+      "name": "慈禧太后",
+      "birth": "1835",
+      "death": "1908",
+      "category": "晚清统治者",
+      "role": "清末实际统治者",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Ci-Xi_Imperial_Dowager_Empress_%289.2%29.PNG?width=600",
+      "note": "发动戊戌政变，镇压义和团，签订《辛丑条约》。"
+    },
+    {
+      "name": "孙中山",
+      "birth": "1866",
+      "death": "1925",
+      "category": "资产阶级革命派",
+      "role": "民主革命先行者",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun_Yat-sen_2.jpg?width=600",
+      "famous_quote": "振兴中华",
+      "note": "创立兴中会、同盟会，提出三民主义，领导辛亥革命推翻帝制，被尊为“国父”。"
+    },
+    {
+      "name": "黄兴",
+      "birth": "1874",
+      "death": "1916",
+      "category": "资产阶级革命派",
+      "role": "革命党军事领袖",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang_Xing.jpg?width=600",
+      "note": "黄花岗起义、武昌起义的重要组织者。"
+    },
+    {
+      "name": "宋教仁",
+      "birth": "1882",
+      "death": "1913",
+      "category": "资产阶级革命派",
+      "role": "国民党骨干",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song_Jiaoren.jpg?width=600",
+      "note": "力主责任内阁制，后被刺杀。"
+    },
+    {
+      "name": "秋瑾",
+      "birth": "1875",
+      "death": "1907",
+      "category": "资产阶级革命派",
+      "role": "女革命家",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Qiu_Jin.jpg?width=600",
+      "famous_quote": "身不得，男儿列；心却比，男儿烈",
+      "note": "“鉴湖女侠”，为革命英勇就义。"
+    },
+    {
+      "name": "陈独秀",
+      "birth": "1879",
+      "death": "1942",
+      "category": "新文化运动/建党先驱",
+      "role": "中共主要创始人",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Duxiu.jpg?width=600",
+      "note": "创办《新青年》，领导新文化运动，中共一大当选中央局书记。"
+    },
+    {
+      "name": "李大钊",
+      "birth": "1889",
+      "death": "1927",
+      "category": "新文化运动/建党先驱",
+      "role": "马克思主义先驱",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Dazhao.jpg?width=600",
+      "note": "最早在中国传播马克思主义，中共主要创始人，1927年英勇就义。"
+    },
+    {
+      "name": "鲁迅",
+      "birth": "1881",
+      "death": "1936",
+      "category": "文学家、思想家",
+      "role": "新文化运动主将",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LuXun1930.jpg?width=600",
+      "famous_quote": "我以我血荐轩辕",
+      "note": "以笔为武器批判封建礼教，中国现代文学奠基人。"
+    },
+    {
+      "name": "胡适",
+      "birth": "1891",
+      "death": "1962",
+      "category": "新文化运动",
+      "role": "学者",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hu_Shi.jpg?width=600",
+      "note": "提倡白话文，新文化运动代表人物。"
+    },
+    {
+      "name": "毛泽东",
+      "birth": "1893",
+      "death": "1976",
+      "category": "中国共产党领导人",
+      "role": "党和国家主要缔造者",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg?width=600",
+      "famous_quote": "红军不怕远征难，万水千山只等闲",
+      "note": "开辟“农村包围城市”道路，领导新民主主义革命取得胜利，是中华人民共和国的主要缔造者。"
+    },
+    {
+      "name": "周恩来",
+      "birth": "1898",
+      "death": "1976",
+      "category": "中国共产党领导人",
+      "role": "国务院总理",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People%27s_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg?width=600",
+      "famous_quote": "为中华之崛起而读书",
+      "note": "南昌起义、遵义会议重要领导人，新中国首任总理。"
+    },
+    {
+      "name": "朱德",
+      "birth": "1886",
+      "death": "1976",
+      "category": "中国共产党领导人",
+      "role": "中国人民解放军总司令",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhu_De.jpg?width=600",
+      "note": "人民军队创建者之一，被誉为“红军之父”。"
+    },
+    {
+      "name": "刘少奇",
+      "birth": "1898",
+      "death": "1969",
+      "category": "中国共产党领导人",
+      "role": "国家主席",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Shaoqi.jpg?width=600",
+      "note": "中共重要领导人，新中国国家主席。"
+    },
+    {
+      "name": "邓小平",
+      "birth": "1904",
+      "death": "1997",
+      "category": "中国共产党领导人",
+      "role": "改革开放总设计师",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deng_Xiaoping_1979.jpg?width=600",
+      "note": "解放战争中与刘伯承挺进大别山，后为改革开放总设计师。"
+    },
+    {
+      "name": "蒋介石",
+      "birth": "1887",
+      "death": "1975",
+      "category": "国民党",
+      "role": "国民政府主要领导人",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang_Kai-shek.jpg?width=600",
+      "note": "黄埔军校校长。1927年发动四一二反革命政变背叛革命、大肆屠杀共产党人和革命群众；抗战后期消极抗日、积极反共；1946年发动全面内战，最终败退台湾。"
+    },
+    {
+      "name": "汪精卫",
+      "birth": "1883",
+      "death": "1944",
+      "category": "国民党（汉奸）",
+      "role": "亲日派",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg?width=600",
+      "note": "抗战中投靠日本，沦为汉奸。"
+    },
+    {
+      "name": "张学良",
+      "birth": "1901",
+      "death": "2001",
+      "category": "国民党将领",
+      "role": "东北军统帅",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chang_Shueliang.jpg?width=600",
+      "note": "发动西安事变，逼蒋抗日，是中华民族的功臣。"
+    },
+    {
+      "name": "杨虎城",
+      "birth": "1893",
+      "death": "1949",
+      "category": "国民党将领",
+      "role": "西北军将领",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yang_Hucheng_1937_%28cropped%29.jpg?width=600",
+      "note": "与张学良发动西安事变，后被杀害。"
+    },
+    {
+      "name": "李宗仁",
+      "birth": "1891",
+      "death": "1969",
+      "category": "国民党将领",
+      "role": "第五战区司令长官",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Zongren.jpg?width=600",
+      "note": "指挥台儿庄战役，取得正面战场最大胜利。"
+    },
+    {
+      "name": "傅作义",
+      "birth": "1895",
+      "death": "1974",
+      "category": "国民党将领",
+      "role": "华北“剿总”司令",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fu_Zuoyi3.jpg?width=600",
+      "note": "平津战役中率部接受和平改编，使北平和平解放。"
+    },
+    {
+      "name": "彭德怀",
+      "birth": "1898",
+      "death": "1974",
+      "category": "中国共产党军事家",
+      "role": "八路军副总指挥",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peng_Dehuai.jpg?width=600",
+      "note": "指挥百团大战，解放战争中任第一野战军司令员。"
+    },
+    {
+      "name": "贺龙",
+      "birth": "1896",
+      "death": "1969",
+      "category": "中国共产党军事家",
+      "role": "南昌起义领导人",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/He_Long.jpg?width=600",
+      "note": "南昌起义主要领导人，新中国十大元帅之一。"
+    },
+    {
+      "name": "叶挺",
+      "birth": "1896",
+      "death": "1946",
+      "category": "中国共产党军事家",
+      "role": "新四军军长",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ye_Ting.jpg?width=600",
+      "note": "北伐“铁军”名将，南昌起义、广州起义领导人，新四军军长。"
+    },
+    {
+      "name": "陈毅",
+      "birth": "1901",
+      "death": "1972",
+      "category": "中国共产党军事家",
+      "role": "第三野战军司令员",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Yi.jpg?width=600",
+      "note": "指挥淮海战役、渡江战役，新中国十大元帅之一。"
+    },
+    {
+      "name": "粟裕",
+      "birth": "1907",
+      "death": "1984",
+      "category": "中国共产党军事家",
+      "role": "第三野战军副司令员",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Suyu1955.jpg?width=600",
+      "note": "淮海战役主要指挥者之一，新中国十大大将之首。"
+    },
+    {
+      "name": "刘伯承",
+      "birth": "1892",
+      "death": "1986",
+      "category": "中国共产党军事家",
+      "role": "第二野战军司令员",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liu_Bocheng.jpg?width=600",
+      "note": "与邓小平率军挺进大别山，新中国十大元帅之一。"
+    },
+    {
+      "name": "聂荣臻",
+      "birth": "1899",
+      "death": "1992",
+      "category": "中国共产党军事家",
+      "role": "华北军区司令员",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marshal_Nie_Rongzhen.jpg?width=600",
+      "note": "指挥平津战役，新中国十大元帅之一。"
+    },
+    {
+      "name": "罗荣桓",
+      "birth": "1902",
+      "death": "1963",
+      "category": "中国共产党军事家",
+      "role": "第四野战军政委",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Luo_Ronghuan.jpg?width=600",
+      "note": "参与指挥辽沈、平津战役，新中国十大元帅之一。"
+    },
+    {
+      "name": "林彪",
+      "birth": "1907",
+      "death": "1971",
+      "category": "中国共产党军事家",
+      "role": "第四野战军司令员",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Linbiao2.jpg?width=600",
+      "note": "指挥辽沈、平津战役，新中国十大元帅之一。"
+    },
+    {
+      "name": "杨靖宇",
+      "birth": "1905",
+      "death": "1940",
+      "category": "抗日英雄",
+      "role": "东北抗日联军领导人",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yang_jingyu.jpg?width=600",
+      "note": "孤身与日寇周旋数日壮烈殉国，胃里只有树皮、草根和棉絮。"
+    },
+    {
+      "name": "赵一曼",
+      "birth": "1905",
+      "death": "1936",
+      "category": "抗日英雄",
+      "role": "东北抗联女英雄",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhao_Yiman.jpg?width=600",
+      "note": "被俘后坚贞不屈，写下给幼子的遗书从容就义。"
+    },
+    {
+      "name": "张自忠",
+      "birth": "1891",
+      "death": "1940",
+      "category": "抗日英烈",
+      "role": "第33集团军总司令",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chang_Tzu-Chung.jpg?width=600",
+      "note": "抗战中牺牲的国民党最高级别将领，壮烈殉国。"
+    },
+    {
+      "name": "左权",
+      "birth": "1905",
+      "death": "1942",
+      "category": "抗日英烈",
+      "role": "八路军副总参谋长",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuo_Quan.jpg?width=600",
+      "note": "抗战中牺牲的八路军最高级别将领。"
+    }
+  ],
+  "scientists": [
+    {
+      "name": "于敏",
+      "title": "中国氢弹之父",
+      "birth": "1926",
+      "death": "2019",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋",
+        "共和国勋章",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "中国氢弹理论设计的主要完成者，实现氢弹原理重大突破。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%8E%E6%95%8F%E5%A4%AB%E5%A9%A6%E8%88%8A%E7%85%A7%E7%89%87_%28cropped%29.png?width=600"
+    },
+    {
+      "name": "王大珩",
+      "title": "中国光学之父",
+      "birth": "1915",
+      "death": "2011",
+      "field": "应用光学",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国光学事业奠基人，领导研制多种光学与卫星设备。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E5%B9%B4%E7%8E%8B%E5%A4%A7%E7%8F%A9.jpg?width=600"
+    },
+    {
+      "name": "王希季",
+      "title": "中国探空火箭/卫星技术专家",
+      "birth": "1921",
+      "death": "2026",
+      "field": "航天技术",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国卫星与运载火箭技术主要奠基人之一，2026年8月12日逝世，享年105岁。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Xiji.jpg?width=600"
+    },
+    {
+      "name": "王淦昌",
+      "title": "中国核科学奠基人之一",
+      "birth": "1907",
+      "death": "1998",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国核武器研制的主要科学技术领导人之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Ganchang_early_1950s.jpg?width=600"
+    },
+    {
+      "name": "邓稼先",
+      "title": "两弹元勋（原子弹之父）",
+      "birth": "1924",
+      "death": "1986",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋",
+        "两弹元勋"
+      ],
+      "contribution": "中国核武器理论研究工作的奠基者和开拓者之一，为原子弹、氢弹研制作出重大贡献。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deng_Jiaxian_1949.jpg?width=600"
+    },
+    {
+      "name": "朱光亚",
+      "title": "两弹元勋",
+      "birth": "1924",
+      "death": "2011",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国核武器研制的重要组织者与领导者之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%B1%E5%85%89%E4%BA%9E%E5%BC%B5%E6%96%87%E8%A3%95%E6%A5%8A%E6%8C%AF%E5%AF%A7%E6%9D%8E%E6%94%BF%E9%81%93.jpg?width=600"
+    },
+    {
+      "name": "孙家栋",
+      "title": "中国卫星之父",
+      "birth": "1929",
+      "death": null,
+      "field": "航天技术",
+      "honors": [
+        "两弹一星元勋",
+        "共和国勋章",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "中国第一颗人造卫星“东方红一号”总体设计负责人，主持多型卫星研制。截至2026-12-17健在，为23位元勋中唯一在世者。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%AD%99%E5%AE%B6%E6%A0%8B%E9%99%A2%E5%A3%AB.jpg?width=600"
+    },
+    {
+      "name": "任新民",
+      "title": "中国航天推进技术奠基人",
+      "birth": "1915",
+      "death": "2017",
+      "field": "航天推进",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国液体火箭发动机与运载火箭技术的主要开拓者。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E4%BB%BB%E6%96%B0%E6%B0%91.jpg?width=600"
+    },
+    {
+      "name": "吴自良",
+      "title": "材料科学家",
+      "birth": "1917",
+      "death": "2008",
+      "field": "材料科学",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "攻克铀同位素分离膜技术，为核武器研制提供关键材料。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wu_Ziliang_and_Xu_Ren.jpg?width=600"
+    },
+    {
+      "name": "陈芳允",
+      "title": "电子学家",
+      "birth": "1916",
+      "death": "2000",
+      "field": "无线电电子学",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国卫星测控与无线电跟踪技术的奠基人之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E9%99%88%E8%8A%B3%E5%85%81.jpg?width=600"
+    },
+    {
+      "name": "陈能宽",
+      "title": "核武器科学家",
+      "birth": "1923",
+      "death": "2016",
+      "field": "爆轰物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国核武器爆轰物理与装药设计的重要开拓者。",
+      "image": null
+    },
+    {
+      "name": "杨嘉墀",
+      "title": "航天与自动控制专家",
+      "birth": "1919",
+      "death": "2006",
+      "field": "自动控制",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国卫星与自动控制技术的重要奠基人。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%A8%E5%98%89%E5%A2%80%E6%AF%95%E4%B8%9A%E7%85%A7.png?width=600"
+    },
+    {
+      "name": "周光召",
+      "title": "理论物理学家",
+      "birth": "1929",
+      "death": "2024",
+      "field": "理论物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "在核武器理论研究中作出重要贡献，曾任中国科协主席。",
+      "image": null
+    },
+    {
+      "name": "钱学森",
+      "title": "中国航天之父、中国导弹之父",
+      "birth": "1911",
+      "death": "2009",
+      "field": "航天/力学",
+      "honors": [
+        "两弹一星元勋",
+        "国家杰出贡献科学家"
+      ],
+      "contribution": "中国航天事业和导弹事业的奠基人，主持“两弹一星”总体技术。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%AD%B8%E5%9C%8B%E5%BE%8C%E7%9A%84%E9%8C%A2%E5%AD%B8%E6%A3%AE.png?width=600"
+    },
+    {
+      "name": "屠守锷",
+      "title": "中国洲际导弹之父",
+      "birth": "1917",
+      "death": "2012",
+      "field": "导弹总体设计",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国洲际导弹与运载火箭总体设计的主要负责人。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B1%A0%E5%AE%88%E9%94%B7%E9%99%A2%E5%A3%AB.jpg?width=600"
+    },
+    {
+      "name": "黄纬禄",
+      "title": "中国固体导弹之父",
+      "birth": "1916",
+      "death": "2011",
+      "field": "导弹技术",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国固体战略导弹技术的开拓者。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E9%BB%84%E7%BA%AC%E7%A6%84.jpg?width=600"
+    },
+    {
+      "name": "程开甲",
+      "title": "中国核试验基地奠基人",
+      "birth": "1918",
+      "death": "2018",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "中国核试验总体设计与现场指挥的开拓者，被称为“核试验司令”。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%A8%8B%E5%BC%80%E7%94%B2.jpg?width=600"
+    },
+    {
+      "name": "彭桓武",
+      "title": "理论物理学家",
+      "birth": "1915",
+      "death": "2007",
+      "field": "理论物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国核武器理论研究的开拓者之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%BD%AD%E6%A1%93%E6%AD%A6%E5%AD%A6%E5%A3%AB.jpg?width=600"
+    },
+    {
+      "name": "姚桐斌",
+      "title": "冶金材料学家",
+      "birth": "1922",
+      "death": "1968",
+      "field": "冶金材料",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国航天材料与工艺技术的重要开拓者。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yao_Tongbin.jpg?width=600"
+    },
+    {
+      "name": "钱骥",
+      "title": "空间技术专家",
+      "birth": "1917",
+      "death": "1983",
+      "field": "空间技术",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国卫星研制与空间探测技术的重要奠基人。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B4%E8%BD%BB%E7%9A%84%E9%92%B1%E9%AA%A5.jpg?width=600"
+    },
+    {
+      "name": "钱三强",
+      "title": "中国原子能科学之父",
+      "birth": "1913",
+      "death": "1992",
+      "field": "核物理",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国原子能事业的奠基人，被誉为“中国原子弹之父”。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%92%B1%E4%B8%89%E5%BC%BA%E4%BD%95%E6%B3%BD%E6%85%A7.jpg?width=600"
+    },
+    {
+      "name": "郭永怀",
+      "title": "空气动力学家",
+      "birth": "1909",
+      "death": "1968",
+      "field": "空气动力学",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国力学与空气动力学、核武器研制的重要开拓者，因飞机失事牺牲。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%83%AD%E6%B0%B8%E6%87%B7.jpg?width=600"
+    },
+    {
+      "name": "赵九章",
+      "title": "中国人造卫星之父",
+      "birth": "1907",
+      "death": "1968",
+      "field": "地球物理/空间科学",
+      "honors": [
+        "两弹一星元勋"
+      ],
+      "contribution": "中国卫星事业的主要倡导者和奠基人之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhao_jiu_zhang_in_1933.jpg?width=600"
+    },
+    {
+      "name": "詹天佑",
+      "title": "中国铁路之父",
+      "birth": "1861",
+      "death": "1919",
+      "field": "铁路工程",
+      "honors": [],
+      "contribution": "主持修建中国人自行设计施工的第一条铁路干线——京张铁路。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1918%E5%B9%B4%E8%A9%B9%E5%A4%A9%E4%BD%91.jpg?width=600"
+    },
+    {
+      "name": "李四光",
+      "title": "中国地质力学奠基人",
+      "birth": "1889",
+      "death": "1971",
+      "field": "地质学",
+      "honors": [],
+      "contribution": "创立地质力学，为中国石油勘探和地震预报作出重大贡献。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Siguang.jpg?width=600"
+    },
+    {
+      "name": "竺可桢",
+      "title": "中国气象学/物候学奠基人",
+      "birth": "1890",
+      "death": "1974",
+      "field": "气象学",
+      "honors": [],
+      "contribution": "中国近代气象学和地理学的奠基人，浙江大学校长。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhu_Kezhen.jpg?width=600"
+    },
+    {
+      "name": "侯德榜",
+      "title": "侯氏制碱法创始人",
+      "birth": "1890",
+      "death": "1974",
+      "field": "化学工程",
+      "honors": [],
+      "contribution": "发明“侯氏制碱法”，中国近代化学工业奠基人之一。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BE%AF%E5%BE%B7%E6%A6%9C%E9%99%A2%E5%A3%AB.jpg?width=600"
+    },
+    {
+      "name": "茅以升",
+      "title": "中国桥梁工程奠基人",
+      "birth": "1896",
+      "death": "1989",
+      "field": "桥梁工程",
+      "honors": [],
+      "contribution": "主持修建中国人自行设计建造的第一座公路铁路两用桥——钱塘江大桥。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Yisheng.jpg?width=600"
+    },
+    {
+      "name": "华罗庚",
+      "title": "著名数学家",
+      "birth": "1910",
+      "death": "1985",
+      "field": "数学",
+      "honors": [],
+      "contribution": "解析数论等领域的国际著名数学家，提出“华氏定理”。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hua_Luogeng_1956.jpg?width=600"
+    },
+    {
+      "name": "钱伟长",
+      "title": "中国近代力学奠基人",
+      "birth": "1912",
+      "death": "2010",
+      "field": "力学/应用数学",
+      "honors": [],
+      "contribution": "中国近代力学与应用数学的奠基人之一，提出“钱伟长方程”。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Weichang_1937.jpg?width=600"
+    },
+    {
+      "name": "袁隆平",
+      "title": "世界杂交水稻之父",
+      "birth": "1930",
+      "death": "2021",
+      "field": "农业科学",
+      "honors": [
+        "共和国勋章",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "成功培育杂交水稻，为解决中国和世界粮食安全作出重大贡献。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuan_Longping_at_news_conference_%28cropped%29.png?width=600"
+    },
+    {
+      "name": "屠呦呦",
+      "title": "中国首位诺贝尔科学奖得主",
+      "birth": "1930",
+      "death": null,
+      "field": "药学",
+      "honors": [
+        "诺贝尔生理学或医学奖",
+        "共和国勋章",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "发现青蒿素，为全球疟疾防治作出重大贡献，2015年获诺贝尔奖。截至2026-12-17健在。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg?width=600"
+    },
+    {
+      "name": "陈景润",
+      "title": "著名数学家",
+      "birth": "1933",
+      "death": "1996",
+      "field": "数学",
+      "honors": [],
+      "contribution": "在哥德巴赫猜想研究上取得“1+2”的重大成果，被称为“陈氏定理”。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chen_Jingrun.jpg?width=600"
+    },
+    {
+      "name": "黄旭华",
+      "title": "中国核潜艇之父",
+      "birth": "1926",
+      "death": "2025",
+      "field": "船舶工程",
+      "honors": [
+        "共和国勋章",
+        "国家最高科学技术奖"
+      ],
+      "contribution": "中国第一代核潜艇总设计师，2025年2月6日逝世，享年99岁。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huang_Xuhua_in_1952_%28image_only%29.jpg?width=600"
+    },
+    {
+      "name": "钟南山",
+      "title": "著名呼吸病学专家",
+      "birth": "1936",
+      "death": null,
+      "field": "呼吸病学",
+      "honors": [
+        "共和国勋章"
+      ],
+      "contribution": "中国抗击非典和新冠疫情的重要领军人物。截至2026-12-17健在。",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhong_Nanshan.jpg?width=600"
+    }
+  ],
+  "relationship_network": [
+    {
+      "relation": "睁眼看世界的思想传承",
+      "parties": [
+        "林则徐",
+        "魏源"
+      ],
+      "note": "林则徐编译《四洲志》，魏源受其启发编《海国图志》，提出“师夷长技以制夷”，洋务派继承并实践。"
+    },
+    {
+      "relation": "湘淮军与洋务派同僚",
+      "parties": [
+        "曾国藩",
+        "李鸿章"
+      ],
+      "note": "曾国藩创建湘军，李鸿章创建淮军，师生/上下级关系，同为洋务运动核心人物。"
+    },
+    {
+      "relation": "洋务派地方实力派",
+      "parties": [
+        "奕䜣",
+        "曾国藩",
+        "李鸿章",
+        "左宗棠",
+        "张之洞"
+      ],
+      "note": "中央（奕䜣）支持、地方（曾李左张）实践，共同推动“自强求富”。"
+    },
+    {
+      "relation": "维新派师友",
+      "parties": [
+        "康有为",
+        "梁启超",
+        "谭嗣同",
+        "严复"
+      ],
+      "note": "康梁为师生，谭嗣同激进实践，严复思想启蒙；背后是光绪帝支持与慈禧太后反对的对立。"
+    },
+    {
+      "relation": "革命派战友",
+      "parties": [
+        "孙中山",
+        "黄兴",
+        "宋教仁",
+        "秋瑾"
+      ],
+      "note": "孙中山为领袖提出三民主义，黄兴主军事，宋教仁主宪政，秋瑾为女革命家，共同推动辛亥革命。"
+    },
+    {
+      "relation": "“南陈北李”相约建党",
+      "parties": [
+        "陈独秀",
+        "李大钊"
+      ],
+      "note": "陈独秀在上海、李大钊在北京共同创建中国共产党，毛泽东、董必武等13人出席中共一大。"
+    },
+    {
+      "relation": "黄埔军校搭档",
+      "parties": [
+        "孙中山",
+        "蒋介石",
+        "周恩来"
+      ],
+      "note": "孙中山创办黄埔军校，蒋介石任校长，周恩来任政治部主任，黄埔师生后分化为国共两党将领。"
+    },
+    {
+      "relation": "井冈山会师",
+      "parties": [
+        "毛泽东",
+        "朱德",
+        "陈毅"
+      ],
+      "note": "朱德、陈毅率南昌起义余部与毛泽东秋收起义部队会师，合编红四军，形成“朱毛红军”。"
+    },
+    {
+      "relation": "西安事变",
+      "parties": [
+        "张学良",
+        "杨虎城",
+        "蒋介石",
+        "周恩来"
+      ],
+      "note": "张学良、杨虎城“兵谏”扣蒋，周恩来代表中共促成和平解决，抗日民族统一战线初步形成。"
+    },
+    {
+      "relation": "抗战两个战场",
+      "parties": [
+        "李宗仁",
+        "彭德怀",
+        "张自忠",
+        "左权",
+        "杨靖宇",
+        "赵一曼"
+      ],
+      "note": "正面战场李宗仁（台儿庄）、张自忠（殉国），敌后战场彭德怀（百团大战）、左权（殉国），东北抗联杨靖宇、赵一曼。"
+    },
+    {
+      "relation": "解放战争指挥",
+      "parties": [
+        "毛泽东",
+        "朱德",
+        "林彪",
+        "陈毅",
+        "粟裕",
+        "刘伯承",
+        "邓小平",
+        "聂荣臻",
+        "罗荣桓"
+      ],
+      "note": "毛泽东、朱德发布向全国进军命令，林彪、罗荣桓、聂荣臻指挥辽沈/平津，陈毅、粟裕、刘伯承、邓小平指挥淮海/渡江。"
+    },
+    {
+      "relation": "“两弹一星”元勋群体",
+      "parties": [
+        "钱学森",
+        "邓稼先",
+        "钱三强",
+        "于敏",
+        "孙家栋",
+        "郭永怀"
+      ],
+      "note": "23位元勋在“两弹一星”工程中协同攻关：钱学森总技术、钱三强原子能、邓稼先/于敏核武理论、孙家栋卫星、郭永怀空气动力学。"
+    },
+    {
+      "relation": "近代科学报国群体",
+      "parties": [
+        "李四光",
+        "华罗庚",
+        "竺可桢",
+        "钱伟长",
+        "茅以升",
+        "詹天佑"
+      ],
+      "note": "近代以来一批科学家学成归国、报效国家，奠定中国现代科学事业基础。"
+    }
+  ],
+  "image_notes": {
+    "source": "肖像图引用维基百科/维基共享资源（Wikimedia）条目主图，均为权威的正式肖像或历史照片（公有领域/自由许可），不使用丑化、讽刺或虚构图片。",
+    "verified": "所有非 null 的 image 均已于 2026-12-17 通过维基百科 pageimages API 或 HTTP 200 校验为真实文件；image 为 null 表示无可用正式肖像（如李秀成仅有雕像、洪仁玕/陈能宽/周光召维基无主图）。",
+    "portrait_note": "太平天国人物（杨秀清、石达开、陈玉成等）无真实照片传世，所用为其通行画像；其余均为本人正式照片或画像。",
+    "offline": "如需离线使用，可将图片下载到 img/history/people/<拼音>.jpg，并把 image 字段替换为本地相对路径（如 ../img/history/people/lin-zexu.jpg）。"
+  }
+}

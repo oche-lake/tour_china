@@ -10,7 +10,7 @@ function createMap({regions, subdivisions}) {
     const boundaries = get('boundaries');
     const maxZoom = () => route ? 10000 : 400; // Small areas such as Macau need a much closer view.
     const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
-    const normalize = text => text.toLowerCase().replace(/[’'\s-]/g, '');
+    const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'\s-]/g, '');
 
     // Albers equal-area, 25° and 47° standard parallels, centered at 105°E, 36°N.
     function projectCity({ lon, lat }) {
@@ -59,9 +59,16 @@ function createMap({regions, subdivisions}) {
         translation.lang = 'zh';
         translation.textContent = zh;
         row.append(translation);
-        const terms = [name, zh, ...guides.flatMap(guide => [guide.name, guide.zh])].map(normalize);
+        const terms = [name, zh].map(normalize);
         if (name === 'Macau') terms.push('macao');
-        const area = { ...region, path, row, label, city, guides, terms, box: path.getBBox() };
+        const index = [
+            { terms, guide: city },
+            ...guides.map(guide => ({ guide, terms: [guide.name, guide.zh].map(normalize) })),
+            ...guides.flatMap(guide => guide.places.map(place => ({
+                guide, place, terms: [place.name, place.zh, place.locality, place.localityZh].map(normalize)
+            })))
+        ];
+        const area = { ...region, path, row, label, city, guides, index, box: path.getBBox() };
         path.addEventListener('click', () => selectArea(area));
         return area;
     });
@@ -132,7 +139,7 @@ function createMap({regions, subdivisions}) {
                 taken.push({ x:a, y:b, right:a+w, bottom:b+28 });
             }
         }
-        const radius = phone.matches && view.zoom < 2 ? 8 : 11;
+        const radius = view.zoom < 2 ? 8 : 11;
         surface.classList.toggle('small-pins', radius === 8);
         for (const item of destinations) {
             const x = toX(item), y = toY(item);
@@ -245,7 +252,11 @@ function createMap({regions, subdivisions}) {
     }
     function filter() {
         const query = normalize(search.value);
-        for (const area of areas) area.row.hidden = !area.terms.some(term => term.includes(query));
+        for (const area of areas) {
+            area.exact = area.index.find(item => item.terms.includes(query));
+            area.match = area.exact || area.index.find(item => item.terms.some(term => term.includes(query)));
+            area.row.hidden = !area.match;
+        }
         get('no-regions').hidden = areas.some(area => !area.row.hidden);
         get('region-list').scrollTop = 0;
     }
@@ -271,7 +282,7 @@ function createMap({regions, subdivisions}) {
         for (const place of localNames) place.labelWidth = place.label.offsetWidth + 5;
     }
 
-    function focusRegion(area, city = area ? area.city : cities[0]) {
+    function focusRegion(area, city = area ? area.city : cities[0], match) {
         active = area;
         setDivisions(area);
         for (const item of areas) {
@@ -279,12 +290,14 @@ function createMap({regions, subdivisions}) {
             item.row.setAttribute('aria-pressed', String(item === area));
         }
         if (area && !panel.hidden) revealRow(area);
-        get('read-guide').textContent = area ? 'Explore ' + (city || area).name + ' ↓' : 'Browse city guides ↓';
+        get('read-guide').textContent = match ? 'See ' + match.name + ' ↓' :
+            area ? 'Explore ' + city.name + ' ↓' : 'Browse city guides ↓';
+        get('read-guide').href = match ? '#stops' : '#guides';
         get('region-name').textContent = area ? area.name + ' · ' + area.zh : 'All regions';
         for (const item of destinations) {
             item.pin.setAttribute('aria-pressed', String(item.city === city));
         }
-        if (selected !== city) showGuide(area, city);
+        showGuide(city, match);
     }
     function clearRoute() {
         if (!route) return;
@@ -328,7 +341,7 @@ function createMap({regions, subdivisions}) {
         route = { points, line, box };
         surface.classList.add('routing');
         get('read-guide').parentElement.hidden = true;
-        get('region-name').textContent = 'Day ' + day + (singleCity ? ' · ' + city.name : ' · Trip overview');
+        get('region-name').textContent = 'Day ' + day + (singleCity ? ' · ' + city.region : ' · Trip overview');
         get('route-key').hidden = false;
         get('route-key').querySelector('strong').textContent = 'Day ' + day + ' · ' +
             stops.map((place, index) => (index + 1) + '. ' + place.name).join(' → ');
@@ -339,23 +352,22 @@ function createMap({regions, subdivisions}) {
     });
     function selectArea(area, city) {
         clearRoute();
-        if (area && !city && search.value) {
-            const query = normalize(search.value);
-            city = area.guides.find(guide => [guide.name, guide.zh].some(name => normalize(name).includes(query)));
-        }
+        const match = !city && search.value ? area?.match : null;
         if (compact.matches) setPanel(false);
         if (!area || search.value) {
             search.value = '';
             filter();
         }
-        focusRegion(area, city);
+        focusRegion(area, city || match?.guide, match?.place);
         flyTo(fit(area));
     }
     toggle.addEventListener('click', () => setPanel(panel.hidden));
     search.addEventListener('input', filter);
     search.addEventListener('keydown', event => {
-        const match = areas.find(item => !item.row.hidden);
-        if (event.key === 'Enter' && match) selectArea(match);
+        if (event.key !== 'Enter' || event.isComposing) return;
+        // An exact query like “Mount Hua” should win over “Mount Huangshan”.
+        const match = areas.find(item => item.exact) || areas.find(item => !item.row.hidden);
+        if (match) selectArea(match);
     });
     get('map').addEventListener('keydown', event => {
         if (event.key === 'Escape' && !panel.hidden) {
@@ -478,11 +490,41 @@ async function loadGeometry() {
     let map, loading;
     const requested = new URLSearchParams(location.search).get('city');
     const initial = cities.find(city => city.id === requested);
-    showGuide(null, initial || cities[0]);
+    showGuide(initial || cities[0]);
     get('map-content').hidden = get('map-link').hidden = false;
 
-    async function openMap(city, plan = false) {
-        get('map').scrollIntoView();
+    const wide = matchMedia('(min-width: 1100px)');
+    const explorer = document.querySelector('.explorer');
+    const destinations = get('destinations');
+    const ideas = document.querySelector('.local-ideas');
+
+    // Keep reading and keyboard order aligned with the visible order at each width.
+    function layout() {
+        if (wide.matches) destinations.before(explorer);
+        else destinations.after(explorer);
+        ideas.open = !wide.matches;
+        if (wide.matches && !loading) observer?.observe(get('map'));
+        else observer?.disconnect();
+    }
+
+    // Only the wide layout displays the map inline. A manual jump should scroll,
+    // but arriving at the map while reading should leave the viewport alone.
+    const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+        if (wide.matches && !loading && entries.some(entry => entry.intersectionRatio >= .4)) {
+            openMap(initial, false, false);
+        }
+    }, {threshold: .4}) : null;
+    ideas.addEventListener('toggle', () => {
+        if (!wide.matches) return;
+        const panel = get('guide-view');
+        panel.scrollTop = ideas.open ? panel.scrollHeight : 0;
+    });
+    wide.addEventListener('change', layout);
+    layout();
+
+    async function openMap(city, plan = false, jump = true) {
+        observer?.disconnect();
+        if (jump) get('map').scrollIntoView();
         get('open-map').disabled = true;
         get('map-message').textContent = 'Loading map…';
         try {
@@ -496,14 +538,17 @@ async function loadGeometry() {
             return;
         }
         if (plan) map.showRoute(trip.route());
-        else map.locate(city);
-        get('map').scrollIntoView();
+        else if (jump || city) map.locate(city);
+        if (jump) get('map').scrollIntoView();
     }
 
     cityPicker.onchange = () => {
         const city = cities.find(item => item.id === cityPicker.value);
         if (map) map.locate(city);
-        else showGuide(null, city);
+        else {
+            showGuide(city);
+            if (wide.matches) openMap(city, false, false);
+        }
     };
     get('map-link').onclick = get('open-map').onclick = () => openMap();
     get('show-route').onclick = () => openMap(null, true);
