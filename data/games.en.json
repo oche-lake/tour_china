@@ -1,0 +1,653 @@
+{
+  "meta": {
+    "title": "Video Game Culture in China",
+    "description": "An introduction to the history of gaming in China, from arcades and internet cafés to mobile games and professional esports. Explore the genres, studios and games that shaped the industry and the rules that govern it.",
+    "updatedAt": "2026-12",
+    "note": "Market figures come from the 2025 China Game Industry Report. Sales and review scores reflect public reports at the dates given. Studio and game profiles draw on publicly available information.",
+    "reviewed": false
+  },
+  "overview": {
+    "summary": "China is one of the world’s largest gaming markets. In 2025, domestic game sales rose 7.68% to 350.789 billion yuan, and the number of players grew 1.35% to 683 million. Both figures set records. Mobile games accounted for 73.29% of revenue.",
+    "reviewed": false
+  },
+  "history": [
+    {
+      "era": "The early years",
+      "description": "As China opened its economy, arcades, Nintendo’s red-and-white Famicom console and personal computers introduced more people to video games. Local developers began making games of their own.",
+      "milestones": [
+        "Arcades opened in cities across China.",
+        "The Famicom and other home consoles gained a following.",
+        "Many accounts date the birth of China’s game industry to 1994."
+      ],
+      "reviewed": false
+    },
+    {
+      "era": "The rise of single-player games",
+      "description": "Chinese-language role-playing games drew on wuxia, stories of martial heroes, and xianxia, tales of immortals. Fans later dubbed The Legend of Sword and Fairy, Xuan-Yuan Sword and GuJian the “Three Swords” of Chinese gaming.",
+      "milestones": [
+        "In 1995, The Legend of Sword and Fairy set a new standard for Chinese-language role-playing games.",
+        "The Xuan-Yuan Sword series brought Chinese history and mythology together.",
+        "Other favorites included Heroes of Jin Yong and Richman."
+      ],
+      "reviewed": false
+    },
+    {
+      "era": "The internet café era",
+      "description": "Internet cafés and broadband made it easier for players to explore online worlds together. The Legend of Mir 2 and Fantasy Westward Journey drew huge audiences as more overseas titles reached China.",
+      "milestones": [
+        "King of Kings helped launch online gaming in mainland China in 2000.",
+        "In 2001, Shanda brought the Korean game The Legend of Mir 2 to China.",
+        "NetEase released A Chinese Odyssey in 2002 and Fantasy Westward Journey in 2003.",
+        "Imports included World of Warcraft, CrossFire, Dungeon & Fighter and, later, League of Legends."
+      ],
+      "reviewed": false
+    },
+    {
+      "era": "Mobile games take the lead",
+      "description": "As smartphones became commonplace, mobile games reached players across China. Most were free to download and offered in-game purchases.",
+      "milestones": [
+        "The match-three game Anipop debuted in 2013.",
+        "Honor of Kings launched in 2015 and became a household name.",
+        "Onmyoji arrived in 2016.",
+        "Game for Peace launched in 2019.",
+        "Genshin Impact became a worldwide hit in 2020."
+      ],
+      "reviewed": false
+    },
+    {
+      "era": "Chinese games reach a global audience",
+      "description": "More studios found players abroad. Big-budget single-player games brought stories rooted in Chinese culture to audiences around the world.",
+      "milestones": [
+        "Genshin Impact and Wuthering Waves built large followings overseas.",
+        "In 2024, Game Science scored a global hit with its big-budget adventure Black Myth: Wukong.",
+        "In October 2026, Phantom Blade Zero earned a Metacritic score of 88, a reported record for a Chinese game at the time."
+      ],
+      "reviewed": false
+    }
+  ],
+  "genres": {
+    "moba": {
+      "representative": [
+        "Honor of Kings",
+        "League of Legends"
+      ],
+      "note": "Multiplayer online battle arenas pit two teams against each other. The genre is a player favorite and a mainstay of Chinese esports.",
+      "reviewed": false
+    },
+    "battle-royale": {
+      "representative": [
+        "Game for Peace",
+        "Naraka: Bladepoint"
+      ],
+      "note": "Players compete to be the last one standing. Chinese hits range from mobile shooters to battles fought with martial arts and swords.",
+      "reviewed": false
+    },
+    "mmorpg": {
+      "representative": [
+        "Fantasy Westward Journey",
+        "JX3 Online",
+        "Justice Online"
+      ],
+      "note": "Massively multiplayer online role-playing games defined the internet café era. Many still have active communities decades later.",
+      "reviewed": false
+    },
+    "anime-gacha": {
+      "representative": [
+        "Genshin Impact",
+        "Honkai: Star Rail",
+        "Arknights",
+        "Zenless Zone Zero",
+        "Wuthering Waves"
+      ],
+      "note": "Detailed artwork and collectible characters have helped Chinese mobile games attract players worldwide. In gacha games, players spend in-game currency on random draws for characters or items.",
+      "reviewed": false
+    },
+    "board-card": {
+      "representative": [
+        "Happy Dou Dizhu",
+        "Tiantian Xiangqi (Chinese chess)"
+      ],
+      "note": "Digital versions of familiar games like mahjong and Dou Dizhu, a card game also known as Fight the Landlord, draw a huge audience.",
+      "reviewed": false
+    },
+    "wuxia-rpg": {
+      "representative": [
+        "The Legend of Sword and Fairy",
+        "Xuan-Yuan Sword",
+        "GuJian",
+        "Black Myth: Wukong",
+        "Phantom Blade Zero"
+      ],
+      "note": "These games tell stories of martial heroes and quests for immortality. A new generation of big-budget productions has revived interest in the genre.",
+      "reviewed": false
+    },
+    "casual": {
+      "representative": [
+        "Anipop",
+        "Eggy Party"
+      ],
+      "note": "Tile-matching puzzles and party games attract players of all ages and draw some of the largest monthly audiences.",
+      "reviewed": false
+    },
+    "slg": {
+      "representative": [
+        "Rise of Kingdoms",
+        "AFK Arena",
+        "Infinite Borders"
+      ],
+      "note": "Building cities and leading armies are central to many Chinese strategy games, a major source of revenue abroad.",
+      "reviewed": false
+    },
+    "female-oriented": {
+      "representative": [
+        "Love and Producer",
+        "Shining Nikki",
+        "Love and Deepspace"
+      ],
+      "note": "Studios such as Papergames have built a following among women with romance stories and games about fashion and styling.",
+      "reviewed": false
+    },
+    "indie": {
+      "representative": [
+        "The Scroll of Taiwu",
+        "Tale of Immortal",
+        "Dyson Sphere Program",
+        "Chinese Parents"
+      ],
+      "note": "Small studios have earned attention in recent years with subjects as varied as Taoist legends, interstellar engineering and family life.",
+      "reviewed": false
+    }
+  },
+  "companies": {
+    "腾讯": {
+      "headquarters": "Shenzhen",
+      "type": "Games and social platforms",
+      "representative": [
+        "Honor of Kings",
+        "Game for Peace",
+        "Teamfight Tactics Mobile",
+        "Valorant Mobile"
+      ],
+      "note": "One of the world’s largest game companies by revenue, Tencent runs League of Legends in China and develops some of the country’s most popular mobile games.",
+      "reviewed": false
+    },
+    "网易": {
+      "headquarters": "Hangzhou and Guangzhou",
+      "type": "Multi-genre game developer",
+      "representative": [
+        "Fantasy Westward Journey",
+        "A Chinese Odyssey",
+        "Onmyoji",
+        "Eggy Party",
+        "Naraka: Bladepoint",
+        "Where Winds Meet"
+      ],
+      "note": "NetEase is a leading Chinese developer of online role-playing games, some of which have kept players coming back for decades.",
+      "reviewed": false
+    },
+    "米哈游": {
+      "headquarters": "Shanghai",
+      "type": "Anime-style game developer",
+      "representative": [
+        "Genshin Impact",
+        "Honkai Impact 3rd",
+        "Honkai: Star Rail",
+        "Zenless Zone Zero"
+      ],
+      "note": "Genshin Impact made the studio a household name worldwide. Its teams create original worlds and build their own game technology.",
+      "reviewed": false
+    },
+    "游戏科学": {
+      "headquarters": "Shenzhen and Hangzhou",
+      "type": "Single-player game developer",
+      "representative": [
+        "Black Myth: Wukong"
+      ],
+      "note": "Black Myth: Wukong brought international attention to big-budget Chinese single-player games, with reported sales of more than 30 million copies.",
+      "reviewed": false
+    },
+    "库洛游戏": {
+      "headquarters": "Guangzhou",
+      "type": "Anime-style game developer",
+      "representative": [
+        "Punishing: Gray Raven",
+        "Wuthering Waves"
+      ],
+      "note": "The open-world action game Wuthering Waves brought Kuro Games a large international following.",
+      "reviewed": false
+    },
+    "鹰角网络": {
+      "headquarters": "Shanghai",
+      "type": "Anime-style game developer",
+      "representative": [
+        "Arknights"
+      ],
+      "note": "Hypergryph stands out among anime-style game studios for its visual design and the depth of its fictional worlds.",
+      "reviewed": false
+    },
+    "叠纸游戏": {
+      "headquarters": "Shanghai",
+      "type": "Games for women",
+      "representative": [
+        "Love and Producer",
+        "Shining Nikki",
+        "Love and Deepspace"
+      ],
+      "note": "Papergames is a leading developer of games for women, known for the technical skill behind its character art and animation.",
+      "reviewed": false
+    },
+    "莉莉丝": {
+      "headquarters": "Shanghai",
+      "type": "Strategy games for international audiences",
+      "representative": [
+        "AFK Arena",
+        "Rise of Kingdoms",
+        "Art of Conquest"
+      ],
+      "note": "Lilith Games has found success abroad with both strategy games and idle games, where players can make progress while away.",
+      "reviewed": false
+    },
+    "完美世界": {
+      "headquarters": "Beijing",
+      "type": "Multi-genre game developer",
+      "representative": [
+        "Perfect World",
+        "Jade Dynasty",
+        "Tower of Fantasy"
+      ],
+      "note": "This longtime developer makes everything from online multiplayer games for PC to open-world adventures for phones.",
+      "reviewed": false
+    },
+    "西山居": {
+      "headquarters": "Zhuhai",
+      "type": "Martial arts game developer",
+      "representative": [
+        "JX3 Online",
+        "Jian Xia Qing Yuan"
+      ],
+      "note": "JX3 Online, a classic martial arts role-playing game, has kept a community of players together for well over a decade.",
+      "reviewed": false
+    },
+    "灵游坊": {
+      "headquarters": "Beijing",
+      "type": "Single-player action games",
+      "representative": [
+        "Phantom Blade",
+        "Phantom Blade Zero"
+      ],
+      "note": "In October 2026, Phantom Blade Zero earned a Metacritic score of 88, among the highest for a Chinese game at the time.",
+      "reviewed": false
+    },
+    "铃空游戏": {
+      "headquarters": "Wuhan",
+      "type": "Single-player game developer",
+      "representative": [
+        "Showa American Story"
+      ],
+      "note": "NEKCOM has attracted attention for its unusual settings and retro art direction.",
+      "reviewed": false
+    }
+  },
+  "games": {
+    "仙剑奇侠传": {
+      "developer": "Softstar",
+      "genre": "Role-playing",
+      "significance": "A landmark single-player game that helped establish martial arts and tales of immortals as central themes in Chinese role-playing games.",
+      "reviewed": false
+    },
+    "轩辕剑": {
+      "developer": "Softstar (DOMO Team)",
+      "genre": "Role-playing",
+      "significance": "This classic series weaves Chinese myths into stories set in the country’s past.",
+      "reviewed": false
+    },
+    "古剑奇谭": {
+      "developer": "Aurogon Shanghai",
+      "genre": "Role-playing",
+      "significance": "Fans count GuJian alongside The Legend of Sword and Fairy and Xuan-Yuan Sword as one of the “Three Swords” of Chinese gaming.",
+      "reviewed": false
+    },
+    "金庸群侠传": {
+      "developer": "Soft-World International",
+      "genre": "Role-playing",
+      "significance": "The freedom to explore the world of novelist Jin Yong’s martial heroes influenced later open-world games.",
+      "reviewed": false
+    },
+    "大富翁": {
+      "developer": "Softstar",
+      "genre": "Puzzle and board game",
+      "significance": "A generation of players grew up with this casual board game on their home computers.",
+      "reviewed": false
+    },
+    "传奇": {
+      "developer": "Shanda Games (now Shengqu Games), Chinese publisher",
+      "genre": "MMORPG",
+      "significance": "A defining game of China’s online gaming boom, still fondly associated with playing in internet cafés.",
+      "reviewed": false
+    },
+    "大话西游": {
+      "developer": "NetEase",
+      "genre": "MMORPG",
+      "significance": "One of the first online games NetEase developed in-house.",
+      "reviewed": false
+    },
+    "梦幻西游": {
+      "developer": "NetEase",
+      "genre": "MMORPG",
+      "significance": "A distinctive in-game economy and a close community have kept this online world active for decades.",
+      "reviewed": false
+    },
+    "剑网3": {
+      "developer": "Seasun",
+      "genre": "MMORPG",
+      "significance": "This online martial arts adventure has drawn loyal players for more than a decade.",
+      "reviewed": false
+    },
+    "英雄联盟": {
+      "developer": "Riot Games, operated in China by Tencent",
+      "genre": "MOBA",
+      "significance": "A cornerstone of Chinese esports and the game behind the League of Legends Pro League (LPL).",
+      "reviewed": false
+    },
+    "穿越火线": {
+      "developer": "Tencent (China operator)",
+      "genre": "First-person shooter",
+      "significance": "At its peak, this online shooter was one of China’s most popular games.",
+      "reviewed": false
+    },
+    "地下城与勇士": {
+      "developer": "Tencent (China operator)",
+      "genre": "Side-scrolling action",
+      "significance": "This online brawler brought side-scrolling combat to a mass audience in China.",
+      "reviewed": false
+    },
+    "开心消消乐": {
+      "title": "Anipop",
+      "developer": "Happy Elements",
+      "genre": "Match-three puzzle",
+      "significance": "This puzzle game has long attracted one of China’s largest monthly audiences for a casual mobile game.",
+      "reviewed": false
+    },
+    "王者荣耀": {
+      "developer": "TiMi Studio Group (Tencent)",
+      "genre": "MOBA",
+      "significance": "One of China’s most popular mobile games, Honor of Kings became a major esports title and inspired several spin-offs.",
+      "reviewed": false
+    },
+    "阴阳师": {
+      "developer": "NetEase",
+      "genre": "Turn-based role-playing",
+      "significance": "Its Japanese folklore setting helped spark a wave of mobile games about collecting and developing characters.",
+      "reviewed": false
+    },
+    "和平精英": {
+      "developer": "LIGHTSPEED STUDIOS (Tencent)",
+      "genre": "Battle royale",
+      "significance": "A leading mobile battle royale in China, with a consistently large monthly audience.",
+      "reviewed": false
+    },
+    "原神": {
+      "developer": "miHoYo (HoYoverse)",
+      "genre": "Open-world role-playing",
+      "significance": "Its worldwide success introduced many players to Chinese games and the cultural traditions that inspire them.",
+      "reviewed": false
+    },
+    "崩坏：星穹铁道": {
+      "developer": "miHoYo (HoYoverse)",
+      "genre": "Turn-based role-playing",
+      "significance": "Another international bestseller for the studio behind Genshin Impact.",
+      "reviewed": false
+    },
+    "绝区零": {
+      "developer": "miHoYo (HoYoverse)",
+      "genre": "Action",
+      "significance": "This urban action game expanded miHoYo’s international following.",
+      "reviewed": false
+    },
+    "明日方舟": {
+      "developer": "Hypergryph",
+      "genre": "Tower defense",
+      "significance": "This anime-style tower defense game launched a series that has surpassed 100 million downloads worldwide.",
+      "reviewed": false
+    },
+    "恋与制作人": {
+      "developer": "Papergames",
+      "genre": "Romance",
+      "significance": "This early hit helped establish mobile romance games for women in China. English-speaking players may know it as Mr Love: Queen’s Choice.",
+      "reviewed": false
+    },
+    "闪耀暖暖": {
+      "developer": "Papergames",
+      "genre": "Dress-up",
+      "significance": "This 3D fashion game is known for the artistry and technical detail of its clothing.",
+      "reviewed": false
+    },
+    "恋与深空": {
+      "developer": "Papergames",
+      "genre": "3D romance",
+      "significance": "Papergames brought its romance storytelling for women into a fully 3D world.",
+      "reviewed": false
+    },
+    "鸣潮": {
+      "developer": "Kuro Games",
+      "genre": "Open-world action",
+      "significance": "This Chinese action adventure found a large audience overseas.",
+      "reviewed": false
+    },
+    "战双帕弥什": {
+      "developer": "Kuro Games",
+      "genre": "Action",
+      "significance": "The fluid combat in this action game helped make a name for Kuro Games.",
+      "reviewed": false
+    },
+    "剑与远征": {
+      "developer": "Lilith Games",
+      "genre": "Idle game",
+      "significance": "An early international success for Chinese games that let characters progress while players are away.",
+      "reviewed": false
+    },
+    "万国觉醒": {
+      "developer": "Lilith Games",
+      "genre": "Strategy",
+      "significance": "This mobile strategy game became a bestseller worldwide.",
+      "reviewed": false
+    },
+    "幻塔": {
+      "developer": "Perfect World",
+      "genre": "Open world",
+      "significance": "This game brought the experience of exploring a vast online world with other players to mobile devices.",
+      "reviewed": false
+    },
+    "永劫无间": {
+      "developer": "24 Entertainment (NetEase)",
+      "genre": "Martial arts battle royale",
+      "significance": "Its blend of martial arts and last-player-standing combat caught on worldwide.",
+      "reviewed": false
+    },
+    "逆水寒": {
+      "developer": "NetEase",
+      "genre": "MMORPG",
+      "significance": "One of NetEase’s flagship martial arts games, available on both PC and mobile.",
+      "reviewed": false
+    },
+    "燕云十六声": {
+      "developer": "Everstone Studio (NetEase)",
+      "genre": "Open-world martial arts",
+      "significance": "Players can explore its world of martial heroes alone or join others online.",
+      "reviewed": false
+    },
+    "蛋仔派对": {
+      "developer": "NetEase",
+      "genre": "Casual party game",
+      "significance": "This party game has consistently drawn one of China’s largest monthly player bases.",
+      "reviewed": false
+    },
+    "金铲铲之战": {
+      "developer": "Tencent",
+      "genre": "Auto battler",
+      "significance": "Players assemble a team and watch it battle automatically. This game helped popularize the format on phones.",
+      "reviewed": false
+    },
+    "无畏契约：源能行动": {
+      "developer": "Tencent and Riot Games",
+      "genre": "First-person shooter",
+      "significance": "The mobile version of the popular PC shooter quickly attracted a large monthly audience.",
+      "reviewed": false
+    },
+    "黑神话：悟空": {
+      "developer": "Game Science",
+      "genre": "Action role-playing",
+      "significance": "This single-player hit won Best Action Game and Players’ Voice at The Game Awards 2024. By June 2026, reported sales exceeded 30 million copies, more than half outside China.",
+      "reviewed": false
+    },
+    "影之刃零": {
+      "developer": "S-Game",
+      "genre": "Dark martial arts action",
+      "significance": "At its October 2026 release, Phantom Blade Zero earned a Metacritic score of 88, among the highest for a Chinese game at the time.",
+      "reviewed": false
+    },
+    "昭和米国物语": {
+      "developer": "NEKCOM",
+      "genre": "Role-playing",
+      "significance": "This single-player game drew attention for imagining an alternate United States shaped by Japan’s Shōwa era.",
+      "reviewed": false
+    },
+    "太吾绘卷": {
+      "developer": "ConchShip Games",
+      "genre": "Sandbox role-playing",
+      "significance": "This open-ended martial arts adventure became a breakout hit for a Chinese indie studio.",
+      "reviewed": false
+    },
+    "鬼谷八荒": {
+      "developer": "Guigu Studio",
+      "genre": "Fantasy role-playing",
+      "significance": "Players pursue immortality in this popular indie take on Chinese cultivation fantasy.",
+      "reviewed": false
+    },
+    "戴森球计划": {
+      "developer": "Youthcat Studio",
+      "genre": "Construction simulation",
+      "significance": "This Chinese science fiction game earned praise abroad for its approach to building on an interstellar scale.",
+      "reviewed": false
+    },
+    "中国式家长": {
+      "developer": "Moyuwan Games",
+      "genre": "Simulation",
+      "significance": "This indie game explores growing up in a Chinese family and navigating parental expectations about education.",
+      "reviewed": false
+    },
+    "波西亚时光": {
+      "developer": "Pathea Games",
+      "genre": "Management simulation",
+      "significance": "This workshop management game helped Chinese simulation games find an audience abroad.",
+      "reviewed": false
+    },
+    "暖雪": {
+      "developer": "BadMudStudio",
+      "genre": "Action roguelike",
+      "significance": "A standout indie roguelike that pairs fast combat with art inspired by Chinese traditions.",
+      "reviewed": false
+    },
+    "了不起的修仙模拟器": {
+      "developer": "GSQ Games",
+      "genre": "Simulation",
+      "significance": "A sandbox simulation built around the quest for immortality through spiritual training.",
+      "reviewed": false
+    }
+  },
+  "platforms": {
+    "PC": {
+      "name": "PC",
+      "reviewed": false
+    },
+    "移动": {
+      "name": "Mobile",
+      "reviewed": false
+    },
+    "PS4": {
+      "name": "PS4",
+      "reviewed": false
+    },
+    "PS5": {
+      "name": "PS5",
+      "reviewed": false
+    }
+  },
+  "esports": {
+    "summary": "Esports in China has grown into a major industry with professional leagues. Players now compete for medals at international sporting events.",
+    "leagues": [
+      {
+        "name": "League of Legends Pro League (LPL)",
+        "game": "League of Legends",
+        "host": "Tencent",
+        "note": "Mainland China’s top League of Legends competition has a following around the world.",
+        "reviewed": false
+      },
+      {
+        "name": "King Pro League (KPL)",
+        "game": "Honor of Kings",
+        "host": "Tencent",
+        "note": "One of the most prestigious competitions in mobile esports.",
+        "reviewed": false
+      },
+      {
+        "name": "Peacekeeper Elite League (PEL)",
+        "game": "Game for Peace",
+        "host": "Tencent",
+        "note": "A leading professional league for mobile battle royale players.",
+        "reviewed": false
+      },
+      {
+        "name": "CrossFire Pro League (CFPL)",
+        "game": "CrossFire",
+        "host": "Tencent",
+        "note": "A long-running professional league for first-person shooter teams.",
+        "reviewed": false
+      }
+    ],
+    "milestones": [
+      "Esports made its debut as a medal sport at the Asian Games in Hangzhou in 2023. China won several gold medals, including in the Asian Games versions of Arena of Valor and Peace Elite."
+    ],
+    "reviewed": false
+  },
+  "regulation": {
+    "summary": "Mainland China requires approval for online game releases and sets rules to limit excessive play by minors.",
+    "gameApproval": {
+      "name": "Publication approval",
+      "note": "Before releasing an online game in mainland China, publishers must obtain approval and a publication number from the National Press and Publication Administration.",
+      "reviewed": false
+    },
+    "antiAddiction": {
+      "name": "Limits on play and spending for minors",
+      "note": "Online games must use the national identity verification system. Operators must verify players’ real names and apply the current limits on when minors may play and how much they may spend.",
+      "reviewed": false
+    },
+    "reviewed": false
+  },
+  "culturalTraits": [
+    {
+      "text": "Two distinctively Chinese traditions shape many of these games. Wuxia follows martial heroes, while xianxia tells of mortals pursuing immortality.",
+      "reviewed": false
+    },
+    {
+      "text": "More games reaching players abroad feature guofeng, an art style inspired by traditional Chinese aesthetics.",
+      "reviewed": false
+    },
+    {
+      "text": "Mobile games account for more than 70% of domestic game revenue.",
+      "reviewed": false
+    },
+    {
+      "text": "Playing on a team makes games a place to socialize as well as compete.",
+      "reviewed": false
+    },
+    {
+      "text": "Most games are free to download and offer in-game purchases. Single-player games sold for a one-time price have made a comeback.",
+      "reviewed": false
+    },
+    {
+      "text": "Publication approvals and rules to curb excessive gaming among minors shape how online games reach players in China.",
+      "reviewed": false
+    }
+  ]
+}

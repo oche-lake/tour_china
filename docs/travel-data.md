@@ -11,12 +11,14 @@ Edit the array of city guides in [data/cities.json](../data/cities.json). It con
 | `id` | Stable, unique lowercase slug for each city and stop. Trip storage refers to place IDs. A link like `travel.html?city=xian#map` uses the city ID. |
 | `region`, `regionZh`, `name`, `zh`, `lon`, `lat` | English and Chinese region names from the map, city names and approximate coordinates in decimal degrees. |
 | `dailyBudget` | Estimated `min` and `max` per person for meals, local rides and admissions in the guide city. Use `currency` in CNY, HKD, MOP or TWD. Exclude hotels and intercity fares. |
-| `season`, `transit`, `outing` | Suggested season, local travel advice and an original overview. |
+| `season` / `seasonZh`, `transit` / `transitZh`, `outing` / `outingZh` | Suggested season, local travel advice and an overview. Each pair has an English and a Chinese version. |
 | `walk`, `eat`, `budget` | Each pair contains a Chinese search phrase and its English meaning. |
-| `places` | Stops with IDs, names, coordinates, `address`, `addressEn`, address `pinyin`, a practical `tip` and a `source` URL. Verify pronunciation and the exact branch or entrance. |
+| `places` | Each stop has an ID, coordinates, English and Chinese names (`name`, `zh`), addresses (`addressEn`, `address`), address `pinyin`, practical advice (`tip`, `tipZh`) and a `source` URL. Verify pronunciation and the exact branch or entrance. |
 | `places[].locality`, `localityZh` | The stop’s actual city, county or district in English and Chinese. Use the locality when linking to maps. |
 | `places[].category`, `visitMinutes` | The primary activity and estimated time at the site, excluding travel. The accepted categories are in [the build script](../scripts/build.py). |
-| `places[].selection` | Each region needs five distinct `core` stops. Each additional `editorPick` includes `whyVisit` and a separate `selectionSource` link for the recommendation. |
+| `places[].selection` | Each region needs five distinct `core` stops. Each additional `editorPick` includes `whyVisit`, `whyVisitZh` and a separate `selectionSource` link for the recommendation. |
+
+Keep category keys in English and add their `category.` labels to both dictionaries in [js/i18n.js](../js/i18n.js). The driver card and map searches always use the original Chinese place names. The zoomed map reads each local label as `[x, y, English name, Chinese name]` from [js/subdivisions.js](../js/subdivisions.js). Run `python3 scripts/check.py` after rebuilding to check the translations and map labels.
 
 The 30 extra selections emphasize cultural significance, distinctive landscapes and opportunities to explore beyond the guide city. These are editorial judgments. The source links explain what makes a place worth visiting. For current ratings, consult the venue’s own listing in a review app.
 

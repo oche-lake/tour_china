@@ -145,24 +145,47 @@ def boundaries(name):
     return json.loads(source.split(f'const {name} = ', 1)[1].strip().rstrip(';'))
 
 
-def static_guide(city):
+def ui_strings():
+    source = (ROOT / 'js/i18n.js').read_text(encoding='utf-8')
+    return json.JSONDecoder().raw_decode(source.split('const STRINGS =', 1)[1].lstrip())[0]
+
+
+def static_guide(city, strings):
+    """Use the same translations in the native, script-free disclosure panels."""
+    def pair(en, zh):
+        return (f'<span class="tr" lang="en">{escape(en)}</span>'
+                f'<span class="tr" lang="zh">{escape(zh)}</span>')
+
+    def label(key):
+        return pair(strings['en'][key], strings['zh'][key])
+
+    def info(place, language, locality):
+        labels = strings[language]
+        duration = labels['travel.minutes'].format(count=place['visitMinutes'])
+        return ' · '.join((locality, labels['category.' + place['category']], duration))
+
     budget = city['dailyBudget']
     amount = f'{CURRENCIES[budget["currency"]]}{budget["min"]}–{budget["max"]}'
-    region = '' if city['name'] == city['region'] else ' · ' + escape(city['region'])
+    name, zh = city['name'], city['zh']
+    if name != city['region']:
+        name += ' · ' + city['region']
+        zh += ' · ' + city['regionZh']
+    estimate = pair(f'{city["season"]} · {amount} per person per day for food, local transport and entry fees.',
+                    f'{city["seasonZh"]} · 每人每天约{amount}，含餐饮、市内交通和门票。')
     guide = ['<details class="static-guide">',
-             f'<summary>{escape(city["name"])} · <span lang="zh">{escape(city["zh"])}</span>{region}</summary>',
-             f'<p>{escape(city["outing"])}</p>',
-             f'<p>{escape(city["season"])} · {amount} per person per day for food, local transport and entry fees.</p>',
-             f'<p>{escape(city["transit"])}</p>']
+             f'<summary>{pair(name, zh)}</summary>',
+             f'<p>{pair(city["outing"], city["outingZh"])}</p>',
+             f'<p>{estimate}</p>',
+             f'<p>{pair(city["transit"], city["transitZh"])}</p>']
     for place in city['places']:
+        meta = pair(info(place, 'en', place['locality']), info(place, 'zh', place['localityZh']))
         pick = ''
         if place['selection'] == 'editorPick':
-            pick = (f'<a class="text-link" href="{escape(place["selectionSource"])}">Editor’s pick ↗</a> '
-                    f'{escape(place["whyVisit"])}<br>')
-        guide.append(f'<p><strong>{escape(place["name"])} · <span lang="zh">{escape(place["zh"])}</span></strong><br>'
-                     f'{escape(place["locality"])} · {escape(place["category"])} · About {place["visitMinutes"]} min<br>'
-                     f'{pick}{escape(place["tip"])}<br><span lang="zh">{escape(place["address"])}</span> '
-                     f'<a class="text-link" href="{escape(place["source"])}">Place source ↗</a></p>')
+            pick = (f'<a class="text-link" href="{escape(place["selectionSource"])}">{label("travel.pick")}</a> '
+                    f'{pair(place["whyVisit"], place["whyVisitZh"])}<br>')
+        guide.append(f'<p><strong>{pair(place["name"], place["zh"])}</strong><br>{meta}<br>'
+                     f'{pick}{pair(place["tip"], place["tipZh"])}<br>{pair(place["addressEn"], place["address"])} '
+                     f'<a class="text-link" href="{escape(place["source"])}">{label("travel.source")}</a></p>')
     return '\n                    '.join(guide) + '\n                </details>'
 
 
@@ -175,7 +198,8 @@ def validate_guides(cities, regions):
         if city['region'] not in names or city['regionZh'] != names[city['region']]:
             raise ValueError(f"Unknown map region for {city['id']}")
         if not city['places'] or any(not city.get(needed) for needed in (
-            'name', 'zh', 'season', 'transit', 'dailyBudget', 'outing', 'walk', 'eat', 'budget'
+            'name', 'zh', 'season', 'seasonZh', 'transit', 'transitZh', 'dailyBudget',
+            'outing', 'outingZh', 'walk', 'eat', 'budget'
         )):
             raise ValueError(f"Incomplete guide: {city['id']}")
         budget = city['dailyBudget']
@@ -189,7 +213,8 @@ def validate_guides(cities, regions):
                 raise ValueError(f"Unexpected coordinates for {item['id']}")
         for stop in city['places']:
             if not stop['source'].startswith('https://') or not all(
-                stop.get(field) for field in ('name', 'zh', 'locality', 'localityZh', 'address', 'addressEn', 'pinyin', 'tip')
+                stop.get(field) for field in ('name', 'zh', 'locality', 'localityZh', 'address', 'addressEn',
+                                              'pinyin', 'tip', 'tipZh')
             ):
                 raise ValueError(f"Incomplete stop: {stop['id']}")
             identity = (city['region'], stop['localityZh'], stop['zh'])
@@ -200,7 +225,7 @@ def validate_guides(cities, regions):
                 raise ValueError(f"Invalid category or duration for {stop['id']}")
             if stop['selection'] == 'core':
                 coverage[city['region']] += 1
-            elif (stop['selection'] != 'editorPick' or not stop.get('whyVisit')
+            elif (stop['selection'] != 'editorPick' or not stop.get('whyVisit') or not stop.get('whyVisitZh')
                   or not stop.get('selectionSource', '').startswith('https://')):
                 raise ValueError(f"Missing recommendation or source for {stop['id']}")
     for region, total in coverage.items():
@@ -212,12 +237,15 @@ def travel_page(cities, regions):
     validate_guides(cities, regions)
     page = ROOT / 'html/travel.html'
     html = page.read_text(encoding='utf-8')
-    counts = f"{sum(len(c['places']) for c in cities)} attractions across {len(regions)} regions"
+    total = sum(len(c['places']) for c in cities)
+    counts = f"{total} attractions across {len(regions)} regions"
     html = re.sub(r'\d+ attractions across \d+ regions', counts, html)
+    html = re.sub(r'探索\d+个地区的\d+处景点', f'探索{len(regions)}个地区的{total}处景点', html)
+    strings = ui_strings()
     # Escape '<' so text in the JSON cannot terminate the inert script element.
     data = compact(cities).replace('<', r'\u003c')
     blocks = {
-        'static-guides': '\n                '.join(map(static_guide, cities)),
+        'static-guides': '\n                '.join(static_guide(city, strings) for city in cities),
         'city-data': f'<script type="application/json" id="city-data">{data}</script>'
     }
     return replace_blocks(html, blocks)
@@ -237,6 +265,9 @@ def replace_blocks(html, blocks, indent_content=True):
 
 def offline_assets():
     paths = ['manifest.webmanifest', 'docs/map-data.txt', 'data/map.json.gz',
+             'data/buses.json', 'data/buses.en.json', 'data/bus-transit.md',
+             'data/music.json', 'data/music.en.json',
+             'data/games.json', 'data/games.en.json',
              'data/history.json', 'data/history-maps.json', 'data/glossary.json', 'data/modern_history.json',
              'img/history/LICENSE.txt', 'img/history/sources.zip',
              'img/city-map.svg', 'img/historical_site.webp', 'img/logo.webp', 'img/corner.webp']

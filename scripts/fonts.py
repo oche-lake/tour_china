@@ -13,6 +13,7 @@ source = Path(sys.argv[1])
 output = ROOT / 'fonts'
 output.mkdir(exist_ok=True)
 paths = ['*.html', 'html/*.html', 'js/*.js', 'css/*.css', 'data/cities.json',
+         'data/music.json', 'data/games.json',
          'data/history.json', 'data/history-maps.json', 'data/glossary.json', 'data/modern_history.json']
 text = ''.join(file.read_text(encoding='utf-8') for pattern in paths for file in ROOT.glob(pattern))
 han = set(re.findall(r'[\u3000-\u303f\u3400-\u9fff\uff01-\uff60]', text))

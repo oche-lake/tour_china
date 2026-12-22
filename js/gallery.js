@@ -7,11 +7,12 @@ if (typeof viewer.showModal === 'function') {
             event.preventDefault();
             const caption = zoom.nextElementSibling;
             const link = caption.querySelector('a');
+            const preview = zoom.querySelector('img');
             viewer.querySelector('img').src = zoom.href;
-            viewer.querySelector('h3').textContent = caption.querySelector('h3').textContent;
-            viewer.querySelector('p').textContent = zoom.querySelector('img').alt;
+            viewer.querySelector('h3').replaceChildren(...caption.querySelector('h3').cloneNode(true).childNodes);
+            viewer.querySelector('p').replaceChildren(RR.pair(preview.dataset.altEn, preview.dataset.altZh));
             viewer.querySelector('a').href = link.href;
-            viewer.querySelector('a').textContent = link.textContent;
+            viewer.querySelector('a').replaceChildren(...link.cloneNode(true).childNodes);
             viewer.showModal();
         });
     }

@@ -118,7 +118,113 @@
             "modern.closeProfile": "Close profile",
             "modern.relationships": "Relationships",
             "modern.living": "Living",
-            "modern.source": "Based on the mainstream Chinese textbook narrative."
+            "modern.source": "Based on the mainstream Chinese textbook narrative.",
+            "home.start": "Start exploring →",
+            "culture.unesco": "Read the UNESCO entry ↗",
+            "gallery.openGuilin": "Enlarge Guilin",
+            "gallery.openSoupDumplings": "Enlarge Soup dumplings",
+            "gallery.openPalaceRooftops": "Enlarge Palace rooftops",
+            "gallery.openBronzeVessel": "Enlarge Bronze vessel",
+            "gallery.openShanghai": "Enlarge Shanghai",
+            "gallery.openLanzhouNoodles": "Enlarge Lanzhou noodles",
+            "gallery.openWaterTown": "Enlarge Water town",
+            "gallery.openTerracottaArmy": "Enlarge Terracotta Army",
+            "gallery.openTempleOfHeaven": "Enlarge Temple of Heaven",
+            "gallery.close": "Close ×",
+            "apps.toc": "On this page",
+            "apps.progress": "Departure progress",
+            "apps.complete": "{count} of {total} complete",
+            "apps.storage": "Progress stays in this browser.",
+            "apps.temporary": "Storage is unavailable. Checks only last on this page.",
+            "travel.showBeijing": "Show Beijing on the map →",
+            "travel.showGuilin": "Show Guilin on the map →",
+            "travel.showShanghai": "Show Shanghai on the map →",
+            "travel.showChengdu": "Show Chengdu on the map →",
+            "travel.showXian": "Show Xi’an on the map →",
+            "travel.more": "Read more",
+            "travel.less": "Show less",
+            "travel.guides": "City guides ↓",
+            "travel.map": "Explore the map",
+            "travel.mapShort": "Map",
+            "travel.trip": "My trip",
+            "travel.open": "Open interactive map",
+            "travel.none": "No matches. Try another name.",
+            "travel.browse": "Browse city guides ↓",
+            "travel.editDay": "Edit day →",
+            "travel.explore": "Explore",
+            "travel.locate": "Show on map",
+            "travel.best": "Best time",
+            "travel.price": "Daily estimate",
+            "travel.transit": "Getting around",
+            "travel.walk": "A day out",
+            "travel.eat": "Local food",
+            "travel.budget": "Budget tips",
+            "travel.rednote": "Search RedNote ↗",
+            "travel.douyin": "Search Douyin ↗",
+            "travel.planning": "Planning",
+            "travel.newDay": "Add day",
+            "travel.showRoute": "Map this day",
+            "travel.findMore": "Find more stops ↑",
+            "travel.removeDay": "Remove empty day",
+            "travel.close": "Close ×",
+            "travel.pick": "Editor’s pick ↗",
+            "travel.amap": "Amap ↗",
+            "travel.source": "Place source ↗",
+            "travel.driver": "Show driver",
+            "travel.ideas": "Find local ideas",
+            "travel.provinces": "Provinces",
+            "travel.reset": "Reset",
+            "travel.resetAria": "Reset map to all regions",
+            "travel.regions": "Provinces and regions",
+            "travel.search": "Find a province, city or attraction in English or Chinese",
+            "travel.interactive": "Interactive travel map",
+            "travel.pins": "City pins",
+            "travel.zoomIn": "Zoom in",
+            "travel.zoomOut": "Zoom out",
+            "travel.driverAria": "Address to show a driver",
+            "travel.placeholder": "Region, city or place",
+            "travel.keys": "Use arrow keys to pan, plus and minus to zoom, and Home to reset. Use the Provinces button to choose any region.",
+            "home.show": "Show {name}",
+            "home.pause": "Pause slideshow",
+            "home.play": "Play slideshow",
+            "travel.choose": "Choose a city",
+            "travel.see": "See {name} ↓",
+            "travel.cityGuide": "{name} city guide",
+            "travel.exploreCity": "Explore {name} ↓",
+            "travel.stops": "See {count} stops in {region} ↓",
+            "travel.all": "All regions",
+            "travel.loading": "Loading map…",
+            "travel.error": "Couldn’t load the map. Try again with a connection or use the city guides below.",
+            "travel.order": "Stop order",
+            "travel.overview": "Trip overview",
+            "travel.minutes": "About {count} min",
+            "travel.copy": "Copy",
+            "travel.copied": "Copied",
+            "travel.manual": "Copy manually",
+            "travel.day": "Day {day}",
+            "travel.saved": "Saved to day {day}",
+            "travel.save": "Save to day {day}",
+            "travel.notice": "Saved in this browser. Clearing site data removes your trip.",
+            "travel.warning": "Storage is unavailable. Your plan only lasts on this page.",
+            "travel.savedStatus": "{name} saved to day {day}.",
+            "travel.earlier": "Earlier",
+            "travel.later": "Later",
+            "travel.reorder": "{name} moved to stop {index}.",
+            "travel.move": "Move {name} to day",
+            "travel.moved": "{name} moved to day {day}.",
+            "travel.remove": "Remove",
+            "travel.removed": "{name} removed.",
+            "travel.dayRemoved": "Empty day removed.",
+            "travel.dayAdded": "Day {day} added. Save stops from the city guides.",
+            "category.Art": "Art",
+            "category.Gardens": "Gardens",
+            "category.Heritage": "Heritage",
+            "category.Museums": "Museums",
+            "category.Nature": "Nature",
+            "category.Neighborhoods": "Neighborhoods",
+            "category.Sacred sites": "Sacred sites",
+            "category.Views": "Views",
+            "category.Wildlife": "Wildlife"
         },
         "zh": {
             "language": "语言",
@@ -221,17 +327,140 @@
             "modern.closeProfile": "关闭人物详情",
             "modern.relationships": "人物关系",
             "modern.living": "健在",
-            "modern.source": "内容依据中国主流教材叙事。"
+            "modern.source": "内容依据中国主流教材叙事。",
+            "home.start": "开始探索 →",
+            "culture.unesco": "阅读联合国教科文组织的介绍 ↗",
+            "gallery.openGuilin": "放大查看桂林",
+            "gallery.openSoupDumplings": "放大查看小笼包",
+            "gallery.openPalaceRooftops": "放大查看宫殿",
+            "gallery.openBronzeVessel": "放大查看青铜器",
+            "gallery.openShanghai": "放大查看上海",
+            "gallery.openLanzhouNoodles": "放大查看兰州牛肉面",
+            "gallery.openWaterTown": "放大查看水乡",
+            "gallery.openTerracottaArmy": "放大查看兵马俑",
+            "gallery.openTempleOfHeaven": "放大查看天坛",
+            "gallery.close": "关闭 ×",
+            "apps.toc": "本页目录",
+            "apps.progress": "出发清单完成进度",
+            "apps.complete": "已完成 {count} 项，共 {total} 项",
+            "apps.storage": "进度保存在此浏览器中。",
+            "apps.temporary": "无法保存进度，勾选记录仅在本页有效。",
+            "travel.showBeijing": "在地图上查看北京 →",
+            "travel.showGuilin": "在地图上查看桂林 →",
+            "travel.showShanghai": "在地图上查看上海 →",
+            "travel.showChengdu": "在地图上查看成都 →",
+            "travel.showXian": "在地图上查看西安 →",
+            "travel.more": "展开",
+            "travel.less": "收起",
+            "travel.guides": "城市指南 ↓",
+            "travel.map": "探索地图",
+            "travel.mapShort": "地图",
+            "travel.trip": "我的行程",
+            "travel.open": "打开互动地图",
+            "travel.none": "没有找到匹配的结果，请换个名称试试。",
+            "travel.browse": "浏览城市指南 ↓",
+            "travel.editDay": "编辑当天行程 →",
+            "travel.explore": "选择城市",
+            "travel.locate": "在地图上查看",
+            "travel.best": "最佳时节",
+            "travel.price": "每日预算",
+            "travel.transit": "交通建议",
+            "travel.walk": "一日游",
+            "travel.eat": "当地美食",
+            "travel.budget": "省钱攻略",
+            "travel.rednote": "搜索小红书 ↗",
+            "travel.douyin": "搜索抖音 ↗",
+            "travel.planning": "安排行程",
+            "travel.newDay": "增加一天",
+            "travel.showRoute": "查看当天路线",
+            "travel.findMore": "查找更多景点 ↑",
+            "travel.removeDay": "删除空白行程日",
+            "travel.close": "关闭 ×",
+            "travel.pick": "编辑推荐 ↗",
+            "travel.amap": "高德地图 ↗",
+            "travel.source": "景点来源 ↗",
+            "travel.driver": "出示给司机",
+            "travel.ideas": "寻找本地灵感",
+            "travel.provinces": "省份",
+            "travel.reset": "重置",
+            "travel.resetAria": "重置地图，显示所有地区",
+            "travel.regions": "省份和地区",
+            "travel.search": "用中文或英文搜索省份、城市或景点",
+            "travel.interactive": "互动旅行地图",
+            "travel.pins": "城市标记",
+            "travel.zoomIn": "放大",
+            "travel.zoomOut": "缩小",
+            "travel.driverAria": "出示给司机的地址",
+            "travel.placeholder": "地区、城市或景点",
+            "travel.keys": "用方向键移动，加减键缩放，按 Home 键重置。选择“省份”按钮即可查找各个地区。",
+            "home.show": "查看{name}",
+            "home.pause": "暂停轮播",
+            "home.play": "播放轮播",
+            "travel.choose": "选择城市",
+            "travel.see": "查看{name} ↓",
+            "travel.cityGuide": "{name}城市指南",
+            "travel.exploreCity": "探索{name} ↓",
+            "travel.stops": "查看{region}的{count}处景点 ↓",
+            "travel.all": "全部地区",
+            "travel.loading": "正在加载地图…",
+            "travel.error": "地图加载失败。请联网后重试，或查看下方的城市指南。",
+            "travel.order": "游览顺序",
+            "travel.overview": "行程概览",
+            "travel.minutes": "约{count}分钟",
+            "travel.copy": "复制",
+            "travel.copied": "已复制",
+            "travel.manual": "请手动复制",
+            "travel.day": "第{day}天",
+            "travel.saved": "已收藏至第{day}天",
+            "travel.save": "收藏至第{day}天",
+            "travel.notice": "行程保存在当前浏览器中。清除网站数据会删除行程。",
+            "travel.warning": "无法使用浏览器存储，行程仅在当前页面有效。",
+            "travel.savedStatus": "已将{name}收藏至第{day}天。",
+            "travel.earlier": "上移",
+            "travel.later": "下移",
+            "travel.reorder": "已将{name}移至第{index}站。",
+            "travel.move": "将{name}移到其他日期",
+            "travel.moved": "已将{name}移至第{day}天。",
+            "travel.remove": "移除",
+            "travel.removed": "已移除{name}。",
+            "travel.dayRemoved": "已删除空白行程日。",
+            "travel.dayAdded": "已添加第{day}天。可从城市指南收藏景点。",
+            "category.Art": "艺术",
+            "category.Gardens": "园林",
+            "category.Heritage": "历史遗迹",
+            "category.Museums": "博物馆",
+            "category.Nature": "自然风光",
+            "category.Neighborhoods": "街区",
+            "category.Sacred sites": "宗教场所",
+            "category.Views": "观景",
+            "category.Wildlife": "野生动物"
         }
     };
 
     const listeners = new Set();
     const uiLanguage = () => lang === 'zh' ? 'zh' : 'en';
 
-    function t(key, values = {}) {
-        const label = STRINGS[uiLanguage()][key];
+    function t(key, values = {}, language = uiLanguage()) {
+        const label = STRINGS[language][key];
         if (typeof label !== 'string') return key;
         return label.replace(/\{(\w+)\}/g, (token, name) => values[name] ?? token);
+    }
+
+    // Options, SVG titles and other plain-text controls cannot contain spans.
+    function pick(en, zh) {
+        return lang === 'both' ? en + ' · ' + zh : lang === 'zh' ? zh : en;
+    }
+
+    function pair(en, zh) {
+        const fragment = document.createDocumentFragment();
+        for (const [language, value] of [['en', en], ['zh', zh]]) {
+            const span = document.createElement('span');
+            span.className = 'tr';
+            span.lang = language;
+            span.textContent = value;
+            fragment.append(span);
+        }
+        return fragment;
     }
 
     // Only replace the label. Counts, links and form controls can follow it.
@@ -253,6 +482,11 @@
             node.placeholder = t(node.dataset.i18nPlaceholder);
             node.lang = uiLanguage();
         }
+        for (const img of scope.querySelectorAll('img[data-alt-zh]')) {
+            img.dataset.altEn ??= img.alt;
+            img.alt = lang === 'zh' ? img.dataset.altZh : img.dataset.altEn;
+            img.lang = uiLanguage();
+        }
     }
 
     function onChange(callback) {
@@ -260,7 +494,7 @@
         return () => listeners.delete(callback);
     }
 
-    window.RR = { get lang() { return lang; }, t, onChange, apply };
+    window.RR = { get lang() { return lang; }, t, onChange, apply, pick, pair };
 
     function setLanguage(next) {
         if (next === lang) return;

@@ -11,7 +11,6 @@ let paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const dots = Array.from(slides, (slide, index) => {
     const dot = document.createElement("button");
     dot.className = "slide-dot";
-    dot.setAttribute("aria-label", "Show " + slide.alt);
     dot.addEventListener("click", () => {
         show(index);
         schedule();
@@ -38,15 +37,25 @@ function show(index) {
     });
 }
 
+function updateLabels() {
+    dots.forEach((dot, i) => {
+        dot.setAttribute("aria-label", RR.t("home.show", {name: slides[i].alt}));
+    });
+    controls.lang = RR.lang === 'zh' ? 'zh' : 'en';
+    toggle.textContent = paused ? "▶" : "❚❚";
+    toggle.setAttribute("aria-label", RR.t(paused ? "home.play" : "home.pause"));
+}
+
 function schedule() {
     clearInterval(timer);
-    toggle.textContent = paused ? "▶" : "❚❚";
-    toggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+    updateLabels();
     if (!paused && !document.hidden) {
         timer = setInterval(() => show((current + 1) % slides.length), 6000);
     }
 }
 
 document.addEventListener("visibilitychange", schedule);
+RR.apply(slideshow);
+RR.onChange(updateLabels);
 show(0);
 schedule();

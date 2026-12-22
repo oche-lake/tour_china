@@ -1,11 +1,13 @@
 """Read-only checks for the published pages, data, and offline inventory."""
 import gzip
+from html import unescape
 from html.parser import HTMLParser
 import json
 import re
 from urllib.parse import urlsplit
 
-from build import ROOT, boundaries, history_page, load_json, modern_history_page, offline_assets, travel_page
+from build import (CATEGORIES, ROOT, boundaries, history_page, load_json, modern_history_page,
+                   offline_assets, travel_page, ui_strings)
 
 
 LABEL_ATTRIBUTES = ('data-i18n', 'data-i18n-aria', 'data-i18n-placeholder')
@@ -56,9 +58,9 @@ class Page(HTMLParser):
 
 def check_i18n(pages):
     script = ROOT / 'js/i18n.js'
-    source = script.read_text(encoding='utf-8')
-    strings, _ = json.JSONDecoder().raw_decode(source.split('const STRINGS =', 1)[1].lstrip())
+    strings = ui_strings()
     en, zh = strings['en'], strings['zh']
+    assert {'category.' + name for name in CATEGORIES} <= en.keys(), 'Missing attraction category'
     assert en.keys() == zh.keys(), f'Missing translations for {sorted(en.keys() ^ zh.keys())}'
     for key in en:
         assert en[key].strip() and zh[key].strip(), f'Empty translation for {key}'
@@ -78,7 +80,7 @@ def check_i18n(pages):
     lookup = re.compile(r"""(?:\bdata-i18n(?:-aria|-placeholder)?\s*=|\bdataset\.i18n(?:Aria|Placeholder)?\s*=
                            |setAttribute\(\s*["']data-i18n(?:-aria|-placeholder)?["']\s*,|\bRR\.t\()
                            \s*["'`]([^"'`]*)["'`]""", re.X)
-    helper_key = re.compile(r"""["'`]((?:history|modern|offline)\.[\w.-]+)["'`]""")
+    helper_key = re.compile(r"""["'`]((?:history|modern|offline|travel|gallery|home|culture|apps)\.[\w.-]+)["'`]""")
     for path in ROOT.rglob('*.js'):
         code = path.read_text(encoding='utf-8')
         keys = set(lookup.findall(code)) | set(helper_key.findall(code))
@@ -228,9 +230,129 @@ def check_history(city_ids):
           f"{len(modern['figures'])} figures and {len(modern['scientists'])} scientists.")
 
 
+def check_collection(name, groups):
+    """Verify translation coverage without imposing a build step on the site."""
+    source, en = load_json(name + '.json'), load_json(name + '.en.json')
+    assert source['meta']['updatedAt'] == en['meta']['updatedAt']
+    assert en['meta']['note'] and isinstance(en['meta'].get('reviewed'), bool)
+    for group, key, fields in groups:
+        ids = [row[key] for row in source[group]]
+        assert len(ids) == len(set(ids)) and set(ids) == set(en[group]), (name, group)
+        for row in source[group]:
+            translation = en[group][row[key]]
+            assert isinstance(translation.get('reviewed'), bool), row[key]
+            for field in fields:
+                value = translation[field]
+                if isinstance(row[field], list):
+                    assert isinstance(value, list) and len(value) == len(row[field]), (row[key], field)
+                for part in value if isinstance(value, list) else [value]:
+                    assert part.strip() and not CJK.search(part), (row[key], field, part)
+    return source, en
+
+
+def check_music():
+    music, en = check_collection('music', [
+        ('categories', 'id', ['description']),
+        ('songs', 'id', ['title', 'artist']),
+        ('singers', 'id', ['tags', 'representativeSongs']),
+    ])
+    assert all(song['category'] in en['categories'] for song in music['songs'])
+    assert all(s['nameEn'] and len(s['representativeSongs']) == 3 for s in music['singers'])
+    print(f"Checked {len(music['songs'])} song titles and {len(music['singers'])} singer profiles.")
+
+
+def check_games():
+    games, en = check_collection('games', [
+        ('genres', 'id', ['representative', 'note']),
+        ('companies', 'name', ['headquarters', 'type', 'representative', 'note']),
+        ('games', 'name', ['developer', 'genre', 'significance']),
+    ])
+    devices = {platform for game in games['games'] for platform in game['platform']}
+    assert devices == set(en['platforms'])
+    assert all(p['name'] and isinstance(p.get('reviewed'), bool) for p in en['platforms'].values())
+    labels = {}
+    for game in games['games']:
+        label = en['games'][game['name']]['genre']
+        assert labels.setdefault(game['genre'], label) == label, game['genre']
+        assert game['year'] is None or isinstance(game['year'], int)
+    assert len(en['history']) == len(games['history'])
+    for era, entry in zip(games['history'], en['history']):
+        assert entry['description'] and entry['era'] and isinstance(entry.get('reviewed'), bool)
+        assert len(era['milestones']) == len(entry['milestones'])
+    for key in ('milestones', 'leagues'):
+        assert len(games['esports'][key]) == len(en['esports'][key])
+    assert len(en['culturalTraits']) == len(games['culturalTraits'])
+    for topic in ('gameApproval', 'antiAddiction'):
+        assert en['regulation'][topic]['name'] and en['regulation'][topic]['note']
+    print(f"Checked {len(games['games'])} games, {len(labels)} genre labels and {len(devices)} platforms.")
+
+
+def check_buses(html):
+    """Keep the no-JS guide, payment options and English review file in sync."""
+    source, en = load_json('buses.json'), load_json('buses.en.json')
+    section = html.split('id="buses"', 1)[1].split('</section>', 1)[0]
+    text = unescape(re.sub(r'<[^>]+>', '', section))
+    assert source['meta']['updatedAt'] == en['meta']['updatedAt']
+    assert en['meta']['updatedAt'] in text
+    assert all(isinstance(en[key].get('reviewed'), bool) for key in ('meta', 'guide'))
+    for group, key in [('fareModes', 'id'), ('paymentMethods', 'id'), ('cityExamples', 'en')]:
+        assert set(en[group]) == {row[key] for row in source[group]}, f'Check bus translations for {group}'
+        for row in source[group]:
+            if key == 'id':
+                assert row['nameEn'] in text and row['name'] in text
+            assert isinstance(en[group][row[key]].get('reviewed'), bool)
+    assert re.findall(r'data-payment="([^"]+)"', section) == [m['id'] for m in source['paymentMethods']]
+    for method in en['paymentMethods'].values():
+        assert method['summary'] in text and method['instructions'] in text
+    rows = re.findall(r'<tr>(.*?)</tr>', section.split('<tbody>')[1], re.S)
+    assert len(rows) == len(source['cityExamples'])
+    for city, row in zip(source['cityExamples'], rows):
+        assert city['en'] in row and city['city'] in row
+        symbols = re.findall(r'aria-hidden="true">([✓–])', row)
+        assert symbols == ['✓' if city[app] else '–' for app in ('alipay', 'wechat')], city['en']
+        note = en['cityExamples'][city['en']]
+        assert note.get('guideNote', note['note']) in unescape(row)
+    assert len(en['tips']) == len(source['tips']) == section.count('<li>')
+    assert all(tip['text'] in text and isinstance(tip.get('reviewed'), bool) for tip in en['tips'])
+
+
+def check_guide_languages(pages, cities, subdivisions):
+    for page in pages:
+        if page.name == 'modern-history.html':
+            continue
+        html = page.read_text(encoding='utf-8')
+        if page.name == 'apps.html':
+            check_buses(html)
+        intro = html.split('class="intro"', 1)[1].split('</p>', 1)[0]
+        for language in ('en', 'zh'):
+            marker = f'class="tr" lang="{language}"'
+            assert all(marker in part for part in intro.split('</h1>')), f'{page.name} introduction needs {language}'
+            if page.name in ('food.html', 'travel.html'):
+                captions = re.findall(r'<span class="caption">(.*?)</summary>', html, re.S)
+                assert captions and all(marker in c for c in captions), f'{page.name} captions need {language}'
+            if page.name == 'apps.html':
+                checklist = html.split('id="checklist"', 1)[1].split('</section>', 1)[0]
+                labels = re.findall(r'<label>(.*?)</label>', checklist, re.S)
+                assert labels and all(marker in label for label in labels), f'Checklist needs {language}'
+                summaries = re.findall(r'<summary>(.*?)</summary>', html.split('<main>', 1)[1], re.S)
+                assert summaries and all(marker in s for s in summaries), f'Apps summaries need {language}'
+    for city in cities:
+        for obj in [city, *city['places']]:
+            for key, value in obj.items():
+                if key in ('zh', 'address') or key.endswith('Zh'):
+                    assert CJK.search(value), f'{obj["id"]} needs Chinese in {key}'
+                if key in ('name', 'locality', 'addressEn', 'tip', 'whyVisit', 'outing', 'season', 'transit'):
+                    assert value.strip() and not CJK.search(value), f'{obj["id"]} needs English in {key}'
+    for region, detail in subdivisions.items():
+        for place in detail['places']:
+            assert len(place) == 4 and place[2].strip() and CJK.search(place[3]), f'{region} map label: {place}'
+
+
 def check():
     pages = {p: Page(p) for p in [*ROOT.glob('*.html'), *ROOT.glob('html/*.html')]}
     check_i18n(pages)
+    check_music()
+    check_games()
     cities = load_json('cities.json')
     check_history({city['id'] for city in cities})
     regions = boundaries('regions')
@@ -243,9 +365,11 @@ def check():
     static = travel.split('<!-- static-guides:start -->')[1].split('<!-- static-guides:end -->')[0]
     assert static.count('Place source ↗') == len(places) and static.count('Editor’s pick ↗') == picks
     assert travel.count(f'{len(places)} attractions across {len(regions)} regions') == 3
+    assert f'探索{len(regions)}个地区的{len(places)}处景点' in travel
     assert all(p.cities <= {c['name'] for c in cities} for p in pages.values())
     geometry = json.loads(gzip.decompress((ROOT / 'data/map.json.gz').read_bytes()))
     assert geometry == {'regions': regions, 'subdivisions': boundaries('subdivisions')}, 'Rebuild map data'
+    check_guide_languages(pages, cities, geometry['subdivisions'])
     inventory = (ROOT / 'offline-assets.js').read_text(encoding='utf-8')
     assert inventory == offline_assets(), 'Rebuild the offline asset list and version'
     offline = {ROOT / path for path in json.loads(inventory.split('const files = ')[1].strip().rstrip(';'))}

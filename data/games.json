@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "中国电子游戏文化数据集",
+    "description": "面向海外读者的中国电子游戏文化概览：发展史、主要类型、代表厂商与作品、电竞、监管政策，帮助读者理解中国的游戏生态。",
+    "updatedAt": "2026-12",
+    "note": "市场数据来自《2025年中国游戏产业报告》；销量/评分来自公开报道，标注截至时间。厂商与作品为公开资料整理。"
+  },
+  "overview": {
+    "summary": "中国是全球最大的游戏市场之一。2025 年国内游戏市场实际销售收入 3507.89 亿元（同比增长 7.68%），游戏用户规模 6.83 亿（同比增长 1.35%），双双创历史新高。其中移动游戏占绝对主导。",
+    "market": {
+      "year": 2025,
+      "revenueCNY": "3507.89亿元",
+      "revenueGrowth": "7.68%",
+      "users": "6.83亿",
+      "usersGrowth": "1.35%",
+      "mobileRevenueCNY": "2570.76亿元",
+      "mobileShare": "73.29%",
+      "mobileGrowth": "7.92%"
+    }
+  },
+  "history": [
+    {
+      "era": "萌芽期",
+      "years": "1980s–1994",
+      "description": "改革开放后，街机游戏厅、任天堂红白机、电脑相继进入中国，本土游戏开始萌芽。",
+      "milestones": ["街机厅在城市兴起", "红白机等家用机流行", "1994 年常被称为「中国游戏元年」"]
+    },
+    {
+      "era": "单机时代",
+      "years": "1995–2000s",
+      "description": "以武侠、仙侠题材为主的国产单机崛起，形成「国产三剑」（仙剑奇侠传、轩辕剑、古剑奇谭）等经典。",
+      "milestones": ["1995《仙剑奇侠传》成国产单机里程碑", "《轩辕剑》系列", "《金庸群侠传》《大富翁》等"]
+    },
+    {
+      "era": "网络游戏时代",
+      "years": "2000–2010",
+      "description": "网吧与宽带普及，MMORPG 爆发，《传奇》《梦幻西游》等现象级网游出现，海外大作相继引进。",
+      "milestones": ["2000《万王之王》拉开国产网游序幕", "2001 盛大代理韩国《传奇》", "2002/2003 网易《大话西游》《梦幻西游》", "引进《魔兽世界》《穿越火线》《地下城与勇士》《英雄联盟》"]
+    },
+    {
+      "era": "移动游戏崛起",
+      "years": "2010–2020",
+      "description": "智能手机普及让手游成为绝对主流，国民级手游诞生，商业模式以「免费+内购」为主。",
+      "milestones": ["2013《开心消消乐》", "2015《王者荣耀》成国民手游", "2016《阴阳师》", "2019《和平精英》", "2020《原神》全球爆红"]
+    },
+    {
+      "era": "全球化与国产3A",
+      "years": "2020s–至今",
+      "description": "国产游戏加速出海，单机大作崛起，「中国故事」走向全球。",
+      "milestones": ["《原神》《鸣潮》在海外获得高热度", "2024《黑神话：悟空》成全球现象级国产3A", "2026《影之刃零》获国产游戏最高媒体评分（Metacritic 88）"]
+    }
+  ],
+  "genres": [
+    { "id": "moba", "name": "MOBA 多人在线战术竞技", "nameEn": "MOBA", "representative": ["王者荣耀", "英雄联盟"], "note": "中国最受欢迎的类型之一，也是电竞主力。" },
+    { "id": "battle-royale", "name": "战术竞技 / 大逃杀", "nameEn": "Battle royale", "representative": ["和平精英", "永劫无间"], "note": "移动端与武侠题材大逃杀都有代表作品。" },
+    { "id": "mmorpg", "name": "大型多人在线角色扮演", "nameEn": "MMORPG", "representative": ["梦幻西游", "剑网3", "逆水寒"], "note": "中国网游黄金时代的主力类型，仍具长青生命力。" },
+    { "id": "anime-gacha", "name": "二次元 / 抽卡养成", "nameEn": "Anime / gacha", "representative": ["原神", "崩坏：星穹铁道", "明日方舟", "绝区零", "鸣潮"], "note": "以精良美术与角色养成为核心，是中国手游出海的王牌品类。" },
+    { "id": "board-card", "name": "棋牌", "nameEn": "Board & card", "representative": ["欢乐斗地主", "天天象棋"], "note": "斗地主、麻将等国民级休闲棋牌，用户基数极大。" },
+    { "id": "wuxia-rpg", "name": "单机 RPG / 动作（武侠·仙侠）", "nameEn": "Single-player RPG / action", "representative": ["仙剑奇侠传", "轩辕剑", "古剑奇谭", "黑神话：悟空", "影之刃零"], "note": "承载中国文化叙事的核心类型，近年凭国产3A重焕活力。" },
+    { "id": "casual", "name": "休闲 / 消除 / 派对", "nameEn": "Casual", "representative": ["开心消消乐", "蛋仔派对"], "note": "月活最高的品类之一，覆盖全年龄玩家。" },
+    { "id": "slg", "name": "策略 SLG", "nameEn": "Strategy", "representative": ["万国觉醒", "剑与远征", "率土之滨"], "note": "以城建、征战为核心，是出海收入的重要来源。" },
+    { "id": "female-oriented", "name": "女性向", "nameEn": "Female-oriented", "representative": ["恋与制作人", "闪耀暖暖", "恋与深空"], "note": "以恋爱、换装等题材为核心，叠纸是这一赛道的代表厂商。" },
+    { "id": "indie", "name": "独立游戏", "nameEn": "Indie", "representative": ["太吾绘卷", "鬼谷八荒", "戴森球计划", "中国式家长"], "note": "小团队精品，题材多元，近年佳作频出。" }
+  ],
+  "companies": [
+    { "name": "腾讯", "nameEn": "Tencent", "founded": 1998, "headquarters": "深圳", "type": "综合 / 社交平台", "representative": ["王者荣耀", "和平精英", "金铲铲之战", "无畏契约：源能行动"], "note": "中国及全球收入最高的游戏公司之一，运营《英雄联盟》并自研多款国民级手游。" },
+    { "name": "网易", "nameEn": "NetEase", "founded": 1997, "headquarters": "杭州 / 广州", "type": "综合 / 自研", "representative": ["梦幻西游", "大话西游", "阴阳师", "蛋仔派对", "永劫无间", "燕云十六声"], "note": "中国自研实力最强的厂商之一，MMORPG 与「长青IP」运营见长。" },
+    { "name": "米哈游", "nameEn": "HoYoverse / miHoYo", "founded": 2011, "headquarters": "上海", "type": "二次元 / 自研", "representative": ["原神", "崩坏3", "崩坏：星穹铁道", "绝区零"], "note": "凭借《原神》成为全球现象级厂商，以原创IP与自研技术路线著称。" },
+    { "name": "游戏科学", "nameEn": "Game Science", "founded": 2014, "headquarters": "深圳 / 杭州", "type": "单机 / 自研", "representative": ["黑神话：悟空"], "note": "《黑神话：悟空》让国产3A单机走向全球，销量已超3000万份。" },
+    { "name": "库洛游戏", "nameEn": "Kuro Games", "founded": 2014, "headquarters": "广州", "type": "二次元 / 自研", "representative": ["战双帕弥什", "鸣潮"], "note": "开放世界动作游戏《鸣潮》在海外获得广泛关注。" },
+    { "name": "鹰角网络", "nameEn": "Hypergryph", "founded": 2017, "headquarters": "上海", "type": "二次元 / 自研", "representative": ["明日方舟"], "note": "二次元细分领域代表，以美术与世界观设计著称。" },
+    { "name": "叠纸游戏", "nameEn": "Papergames", "founded": 2013, "headquarters": "上海", "type": "女性向 / 自研", "representative": ["恋与制作人", "闪耀暖暖", "恋与深空"], "note": "女性向赛道标杆，技术美术表现突出。" },
+    { "name": "莉莉丝", "nameEn": "Lilith Games", "founded": 2013, "headquarters": "上海", "type": "策略 / 出海", "representative": ["剑与远征", "万国觉醒", "剑与家园"], "note": "SLG 与放置类出海代表厂商。" },
+    { "name": "完美世界", "nameEn": "Perfect World", "founded": 2004, "headquarters": "北京", "type": "综合 / 自研", "representative": ["完美世界", "诛仙", "幻塔"], "note": "老牌游戏公司，从端游MMO到开放世界手游均有布局。" },
+    { "name": "西山居", "nameEn": "Seasun", "founded": 1995, "headquarters": "珠海", "type": "武侠 / 自研", "representative": ["剑网3", "剑侠情缘"], "note": "《剑网3》运营十余年仍具生命力，是武侠MMO的代表。" },
+    { "name": "灵游坊", "nameEn": "S-Game", "founded": 2014, "headquarters": "北京", "type": "单机 / 动作", "representative": ["影之刃", "影之刃零"], "note": "《影之刃零》(2026) 获 Metacritic 88 分，为国产游戏最高评分之一。" },
+    { "name": "铃空游戏", "nameEn": "NEKCOM", "founded": 2011, "headquarters": "武汉", "type": "单机 / 自研", "representative": ["昭和米国物语"], "note": "以另类题材与复古美学受到关注的国产单机团队。" }
+  ],
+  "games": [
+    { "name": "仙剑奇侠传", "nameEn": "The Legend of Sword and Fairy", "developer": "大宇资讯（软星）", "year": 1995, "platform": ["PC"], "genre": "角色扮演", "significance": "国产单机里程碑，武侠仙侠叙事的起点。" },
+    { "name": "轩辕剑", "nameEn": "Xuan-Yuan Sword", "developer": "大宇资讯（DOMO小组）", "year": 1990, "platform": ["PC"], "genre": "角色扮演", "significance": "以历史与神话融合见长的经典系列。" },
+    { "name": "古剑奇谭", "nameEn": "GuJian", "developer": "上海烛龙", "year": 2010, "platform": ["PC"], "genre": "角色扮演", "significance": "与仙剑、轩辕剑并称「国产三剑」的新晋代表。" },
+    { "name": "金庸群侠传", "nameEn": "Heroes of Jin Yong", "developer": "智冠科技", "year": 1996, "platform": ["PC"], "genre": "角色扮演", "significance": "武侠开放世界雏形，影响深远。" },
+    { "name": "大富翁", "nameEn": "Richman", "developer": "大宇资讯", "year": 1989, "platform": ["PC"], "genre": "益智", "significance": "国产休闲经典，陪伴一代人成长。" },
+    { "name": "传奇", "nameEn": "The Legend of Mir 2", "developer": "盛趣游戏（代理）", "year": 2001, "platform": ["PC"], "genre": "MMORPG", "significance": "中国网游爆发的标志性产品，网吧时代的记忆。" },
+    { "name": "大话西游", "nameEn": "A Chinese Odyssey", "developer": "网易", "year": 2002, "platform": ["PC"], "genre": "MMORPG", "significance": "网易自研网游的开端之一。" },
+    { "name": "梦幻西游", "nameEn": "Fantasy Westward Journey", "developer": "网易", "year": 2003, "platform": ["PC"], "genre": "MMORPG", "significance": "中国网游长青IP代表，经济系统与社区文化独特。" },
+    { "name": "剑网3", "nameEn": "JX3 Online", "developer": "西山居", "year": 2009, "platform": ["PC"], "genre": "MMORPG", "significance": "武侠MMO常青树，运营超十年。" },
+    { "name": "英雄联盟", "nameEn": "League of Legends", "developer": "腾讯运营（Riot Games）", "year": 2011, "platform": ["PC"], "genre": "MOBA", "significance": "中国电竞的核心项目，催生LPL职业联赛。" },
+    { "name": "穿越火线", "nameEn": "CrossFire", "developer": "腾讯运营", "year": 2008, "platform": ["PC"], "genre": "射击", "significance": "风靡一时的FPS网游。" },
+    { "name": "地下城与勇士", "nameEn": "Dungeon & Fighter", "developer": "腾讯运营", "year": 2008, "platform": ["PC"], "genre": "横版动作", "significance": "横版动作网游的国民级产品。" },
+    { "name": "开心消消乐", "nameEn": "Happy Elements", "developer": "乐元素", "year": 2013, "platform": ["移动"], "genre": "消除", "significance": "月活长期位居前列的国民休闲手游。" },
+    { "name": "王者荣耀", "nameEn": "Honor of Kings", "developer": "腾讯（天美工作室群）", "year": 2015, "platform": ["移动"], "genre": "MOBA", "significance": "中国最受欢迎的国民手游与移动电竞代表，衍生多款IP产品。" },
+    { "name": "阴阳师", "nameEn": "Onmyoji", "developer": "网易", "year": 2016, "platform": ["移动"], "genre": "回合制角色扮演", "significance": "和风题材爆款，带动抽卡养成手游热潮。" },
+    { "name": "和平精英", "nameEn": "Game for Peace", "developer": "腾讯（光子工作室群）", "year": 2019, "platform": ["移动"], "genre": "战术竞技", "significance": "国内战术竞技手游代表，月活长期前列。" },
+    { "name": "原神", "nameEn": "Genshin Impact", "developer": "米哈游（HoYoverse）", "year": 2020, "platform": ["移动", "PC", "PS4", "PS5"], "genre": "开放世界角色扮演", "significance": "全球现象级国产游戏，推动中国游戏出海与文化输出。" },
+    { "name": "崩坏：星穹铁道", "nameEn": "Honkai: Star Rail", "developer": "米哈游（HoYoverse）", "year": 2023, "platform": ["移动", "PC", "PS5"], "genre": "回合制角色扮演", "significance": "米哈游又一全球热销作品。" },
+    { "name": "绝区零", "nameEn": "Zenless Zone Zero", "developer": "米哈游（HoYoverse）", "year": 2024, "platform": ["移动", "PC", "PS5"], "genre": "动作", "significance": "都市题材动作游戏，延续米哈游的全球影响力。" },
+    { "name": "明日方舟", "nameEn": "Arknights", "developer": "鹰角网络", "year": 2019, "platform": ["移动"], "genre": "塔防", "significance": "二次元塔防代表作，全球累计用户超一亿。" },
+    { "name": "恋与制作人", "nameEn": "Love and Producer", "developer": "叠纸游戏", "year": 2017, "platform": ["移动"], "genre": "女性向", "significance": "女性向恋爱手游的开创者。" },
+    { "name": "闪耀暖暖", "nameEn": "Shining Nikki", "developer": "叠纸游戏", "year": 2019, "platform": ["移动"], "genre": "换装", "significance": "以技术与美术著称的3D换装手游。" },
+    { "name": "恋与深空", "nameEn": "Love and Deepspace", "developer": "叠纸游戏", "year": 2024, "platform": ["移动"], "genre": "女性向3D", "significance": "叠纸在3D女性向赛道的新作。" },
+    { "name": "鸣潮", "nameEn": "Wuthering Waves", "developer": "库洛游戏", "year": 2024, "platform": ["移动", "PC", "PS5"], "genre": "开放世界动作", "significance": "国产开放世界动作游戏，海外热度高。" },
+    { "name": "战双帕弥什", "nameEn": "Punishing: Gray Raven", "developer": "库洛游戏", "year": 2019, "platform": ["移动"], "genre": "动作", "significance": "库洛的成名作，动作表现力强。" },
+    { "name": "剑与远征", "nameEn": "AFK Arena", "developer": "莉莉丝", "year": 2020, "platform": ["移动"], "genre": "放置", "significance": "放置类出海代表作。" },
+    { "name": "万国觉醒", "nameEn": "Rise of Kingdoms", "developer": "莉莉丝", "year": 2018, "platform": ["移动"], "genre": "策略SLG", "significance": "全球畅销的策略手游。" },
+    { "name": "幻塔", "nameEn": "Tower of Fantasy", "developer": "完美世界", "year": 2021, "platform": ["移动", "PC"], "genre": "开放世界", "significance": "国内开放世界MMO手游尝试。" },
+    { "name": "永劫无间", "nameEn": "Naraka: Bladepoint", "developer": "网易（24工作室）", "year": 2021, "platform": ["PC", "移动"], "genre": "武侠战术竞技", "significance": "武侠题材大逃杀的全球成功之作。" },
+    { "name": "逆水寒", "nameEn": "Justice Online", "developer": "网易", "year": 2018, "platform": ["PC", "移动"], "genre": "MMORPG", "significance": "网易旗舰武侠MMO，端手双平台运营。" },
+    { "name": "燕云十六声", "nameEn": "Where Winds Meet", "developer": "网易（Everstone工作室）", "year": 2024, "platform": ["PC", "移动"], "genre": "开放世界武侠", "significance": "单机+网游结合的开放世界武侠新尝试。" },
+    { "name": "蛋仔派对", "nameEn": "Eggy Party", "developer": "网易", "year": 2022, "platform": ["移动"], "genre": "派对休闲", "significance": "派对休闲爆款，月活长期位居前列。" },
+    { "name": "金铲铲之战", "nameEn": "Teamfight Tactics Mobile", "developer": "腾讯", "year": 2021, "platform": ["移动"], "genre": "自走棋", "significance": "自走棋品类代表手游。" },
+    { "name": "无畏契约：源能行动", "nameEn": "Valorant Mobile", "developer": "腾讯 / 拳头", "year": 2025, "platform": ["移动"], "genre": "射击", "significance": "热门FPS的移动端版本，月活快速攀升。" },
+    { "name": "黑神话：悟空", "nameEn": "Black Myth: Wukong", "developer": "游戏科学", "year": 2024, "platform": ["PC", "PS5"], "genre": "动作角色扮演", "significance": "全球现象级国产3A单机，销量超3000万份（截至2026年6月），海外占比过半，获TGA 2024「最佳动作游戏」「玩家之声」。" },
+    { "name": "影之刃零", "nameEn": "Phantom Blade Zero", "developer": "灵游坊（S-Game）", "year": 2026, "platform": ["PC", "PS5"], "genre": "暗黑武侠动作", "significance": "2026年10月发售，Metacritic 88分，为国产游戏最高媒体评分之一。" },
+    { "name": "昭和米国物语", "nameEn": "Showa American Story", "developer": "铃空游戏", "year": null, "platform": ["PC", "PS5"], "genre": "角色扮演", "significance": "以「昭和美国」另类世界观受瞩目的国产单机。" },
+    { "name": "太吾绘卷", "nameEn": "The Scroll of Taiwu", "developer": "螺舟工作室", "year": 2018, "platform": ["PC"], "genre": "沙盒角色扮演", "significance": "现象级国产独立游戏。" },
+    { "name": "鬼谷八荒", "nameEn": "Tale of Immortal", "developer": "鬼谷工作室", "year": 2021, "platform": ["PC"], "genre": "修仙角色扮演", "significance": "修仙题材独立游戏爆款。" },
+    { "name": "戴森球计划", "nameEn": "Dyson Sphere Program", "developer": "柚子猫工作室", "year": 2021, "platform": ["PC"], "genre": "模拟建造", "significance": "国产科幻模拟建造佳作，海外好评。" },
+    { "name": "中国式家长", "nameEn": "Chinese Parents", "developer": "墨鱼玩游戏", "year": 2018, "platform": ["PC", "移动"], "genre": "模拟", "significance": "以中式家庭教育为题材的独立游戏。" },
+    { "name": "波西亚时光", "nameEn": "My Time at Portia", "developer": "帕斯亚科技", "year": 2019, "platform": ["PC", "移动"], "genre": "模拟经营", "significance": "国产模拟经营出海的代表。" },
+    { "name": "暖雪", "nameEn": "Warm Snow", "developer": "烂泥游戏", "year": 2022, "platform": ["PC", "移动"], "genre": "Roguelike动作", "significance": "国风Roguelike动作独立游戏佳作。" },
+    { "name": "了不起的修仙模拟器", "nameEn": "Amazing Cultivation Simulator", "developer": "吉艾斯球", "year": 2020, "platform": ["PC"], "genre": "模拟", "significance": "修仙题材沙盒模拟代表。" }
+  ],
+  "esports": {
+    "summary": "电子竞技在中国已高度职业化、产业化，并成为正式体育竞赛项目。",
+    "leagues": [
+      { "name": "LPL 英雄联盟职业联赛", "game": "英雄联盟", "since": 2013, "host": "腾讯", "note": "中国大陆最高级别英雄联盟赛事，全球影响力大。" },
+      { "name": "KPL 王者荣耀职业联赛", "game": "王者荣耀", "since": 2016, "host": "腾讯", "note": "最高规格移动电竞赛事之一。" },
+      { "name": "PEL 和平精英职业联赛", "game": "和平精英", "host": "腾讯", "note": "移动战术竞技电竞代表。" },
+      { "name": "CFPL 穿越火线职业联赛", "game": "穿越火线", "host": "腾讯", "note": "老牌FPS电竞联赛。" }
+    ],
+    "milestones": ["2023 杭州亚运会：电子竞技首次成为正式比赛项目，中国队斩获多枚金牌（含《王者荣耀》亚运版、《和平精英》亚运版等）。"]
+  },
+  "regulation": {
+    "summary": "中国对网络游戏实行版号审批与未成年人防沉迷双重监管。",
+    "gameApproval": {
+      "name": "版号审批",
+      "note": "游戏须取得国家新闻出版署颁发的版号方可发行运营，是游戏上架的硬性合规要求。"
+    },
+    "antiAddiction": {
+      "name": "未成年人防沉迷",
+      "note": "游戏需接入国家防沉迷实名验证系统，对未成年人实行实名认证、游玩时长与充值金额限制（具体标准以现行规定为准）。"
+    }
+  },
+  "culturalTraits": [
+    "武侠与仙侠题材是国产游戏最独特的文化基因",
+    "「国风」美术与文化输出成为近年国产游戏出海的重要标签",
+    "移动优先：手游占据约七成以上市场",
+    "社交与组队体验突出，游戏兼具社交属性",
+    "以「免费下载+内购」为主要商业模式（单机买断制近年复兴）",
+    "版号与防沉迷构成独特的行业合规生态"
+  ]
+}

@@ -6,9 +6,9 @@ A cultural discovery and trip planning website for Chinese Americans, families e
 
 ![China travel map with a searchable list of provinces and city pins](docs/map-overview.jpg)
 
-On screens at least 1100px wide, the map and guide appear side by side above the destination cards. Select a pin to change the guide without moving the page. The Apps sidebar highlights the section you’re reading. Use the moon button in the desktop header to switch themes. The browser remembers the choice.
+On screens at least 1100px wide, the map and guide appear side by side above the destination cards. Select a pin to change the guide without moving the page. Use the moon or sun button in the header to switch themes. On mobile, it sits beside the language switch above the navigation bar. The browser remembers the choice.
 
-[Desktop home](docs/desktop-preview.jpg) · [Apps sidebar](docs/apps-desktop-preview.jpg) · [Dark theme](docs/night-preview.jpg)
+[Desktop home](docs/desktop-preview.jpg) · [Dark theme](docs/night-preview.jpg)
 
 ## Explore a period
 
@@ -23,7 +23,9 @@ Choose **EN**, **中文** or **EN+中** to read in English, Chinese or both. Sea
 1. Open **Travel → City guides**. Explore 200 attractions across all 34 mapped regions. Each region has five core stops. Another 30 editor’s picks include the reasons for choosing them and links to the research. Use **Provinces** to search by region, city or attraction in English or Chinese.
 2. Save a few stops to a day. In **My trip**, reorder stops, move them to another day, or choose **Map this day**. The numbered lines show visit order. Use the Amap links for directions.
 3. Tap **Show driver** for the Chinese destination and address, pinyin and English. The card also works from the saved itinerary.
-4. Use **Apps** to check off preparations and listen to 12 Mandarin phrases for transit, meals and emergencies.
+4. In **Apps**, open a category to find official downloads, or close the entire list to go straight to the [departure checklist](html/apps.html#checklist) and [Mandarin phrasebook](html/apps.html#phrases). The checklist keeps your progress when you switch between English, Chinese and bilingual mode. On desktop, the sidebar highlights the section you’re reading.
+
+[Apps on desktop](docs/apps-desktop-preview.jpg) · [Mobile navigation](docs/apps-mobile-preview.jpg) · [Chinese checklist](docs/checklist-mobile-zh.jpg)
 
 <img src="docs/map-mobile-preview.jpg" width="31%" alt="Sichuan with local boundaries and Chengdu selected"> <img src="docs/day-route.jpg" width="31%" alt="A day in Suzhou with three numbered stops"> <img src="docs/driver-card.jpg" width="31%" alt="Full-screen address card for People’s Park in Chengdu">
 

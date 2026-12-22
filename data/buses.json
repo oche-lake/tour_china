@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "中国城市公交 · 乘车与支付方式数据",
+    "updatedAt": "2026-12",
+    "note": "各地政策与支付覆盖会随时间变化，出行前请以当地站牌/车体标识与官方App为准。完整文字说明见 bus-transit.md。"
+  },
+  "fareModes": [
+    {
+      "id": "flat",
+      "name": "一票制",
+      "nameEn": "Flat fare",
+      "rule": "上车扫一次即可，下车直接走",
+      "typicalPrice": "多数 1–2 元"
+    },
+    {
+      "id": "segmented",
+      "name": "分段计价",
+      "nameEn": "Distance / segmented fare",
+      "rule": "上车扫一次（记录起点），下车再扫一次（扣费）；忘记下车扫码会按全程/最高票价扣费",
+      "typicalPrice": "按里程，常见 2 元起步"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "alipay",
+      "name": "支付宝「出行」乘车码",
+      "nameEn": "Alipay Transit QR",
+      "coverage": "大城市基本全覆盖；官方覆盖 50+ 城市并持续增加",
+      "note": "境外用户可绑定 Visa / Mastercard / 银联卡使用"
+    },
+    {
+      "id": "wechat",
+      "name": "微信「乘车码」",
+      "nameEn": "WeChat Ride Code",
+      "coverage": "大多数主要城市可用；部分小城市仅支持微信",
+      "note": "微信内搜索「乘车码」小程序开通"
+    },
+    {
+      "id": "cash",
+      "name": "现金投币",
+      "nameEn": "Cash",
+      "coverage": "多数线路仍可用，但多为无人售票、不找零",
+      "note": "自备 1 元 / 2 元零钱"
+    },
+    {
+      "id": "transportCard",
+      "name": "实体交通卡",
+      "nameEn": "Physical transport card",
+      "coverage": "各地「一卡通」；「交通联合」卡可在全国 300+ 城市通用",
+      "note": ""
+    },
+    {
+      "id": "nfc",
+      "name": "手机 NFC 交通卡",
+      "nameEn": "Phone NFC card",
+      "coverage": "Apple Pay / 华为钱包等可开通「交通联合」电子卡",
+      "note": "需手机支持 NFC"
+    },
+    {
+      "id": "unionpay",
+      "name": "银联 / 银行卡闪付",
+      "nameEn": "UnionPay / bank card",
+      "coverage": "部分城市公交支持银联闪付或 Apple Pay",
+      "note": "覆盖因城市而异"
+    }
+  ],
+  "cityExamples": [
+    { "city": "北京", "en": "Beijing", "alipay": true, "wechat": true, "note": "长线路/快速公交多为分段计价（上下车都扫）；短线路一票制" },
+    { "city": "上海", "en": "Shanghai", "alipay": true, "wechat": true, "note": "市内公交多为一票制 2 元，无人售票" },
+    { "city": "广州", "en": "Guangzhou", "alipay": true, "wechat": true, "note": "乘车码可用，多数一票制" },
+    { "city": "深圳", "en": "Shenzhen", "alipay": true, "wechat": true, "note": "乘车码可用" },
+    { "city": "杭州", "en": "Hangzhou", "alipay": true, "wechat": true, "note": "乘车码可用" },
+    { "city": "成都", "en": "Chengdu", "alipay": true, "wechat": true, "note": "乘车码可用，多数一票制" },
+    { "city": "重庆", "en": "Chongqing", "alipay": true, "wechat": true, "note": "乘车码可用" },
+    { "city": "西安", "en": "Xi'an", "alipay": true, "wechat": true, "note": "乘车码可用" }
+  ],
+  "tips": [
+    "分段计价线路下车一定要再扫一次，否则按全程/最高票价扣费",
+    "每个城市通常要单独开通一次乘车码，部分城市需先实名认证",
+    "不确定下车是否要扫时，上车问司机「下车要扫吗？」",
+    "用高德地图/百度地图可查线路、票价与实时到站",
+    "长途/城际客车与市区公交不同，需在客运站或App按座位购票"
+  ]
+}

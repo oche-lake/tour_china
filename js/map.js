@@ -47,18 +47,15 @@ function createMap({regions, subdivisions}) {
         path.setAttribute('d', d);
         path.setAttribute('data-region', name);
         const title = document.createElementNS(path.namespaceURI, 'title');
-        title.textContent = name + ' · ' + zh;
+        title.textContent = RR.pick(name, zh);
         path.append(title);
         boundaries.append(path);
 
         const label = document.createElement('span');
-        label.textContent = name;
+        setLabel(label, RR.pick(name, zh));
         get('region-labels').append(label);
-        const row = button(get('region-list'), name, () => selectArea(area));
-        const translation = document.createElement('span');
-        translation.lang = 'zh';
-        translation.textContent = zh;
-        row.append(translation);
+        const row = button(get('region-list'), '', () => selectArea(area));
+        row.append(RR.pair(name, zh));
         const terms = [name, zh].map(normalize);
         if (name === 'Macau') terms.push('macao');
         const index = [
@@ -68,7 +65,7 @@ function createMap({regions, subdivisions}) {
                 guide, place, terms: [place.name, place.zh, place.locality, place.localityZh].map(normalize)
             })))
         ];
-        const area = { ...region, path, row, label, city, guides, index, box: path.getBBox() };
+        const area = { ...region, path, title, row, label, city, guides, index, box: path.getBBox() };
         path.addEventListener('click', () => selectArea(area));
         return area;
     });
@@ -77,9 +74,7 @@ function createMap({regions, subdivisions}) {
         const area = areas.find(item => item.name === city.region);
         const pin = button(document.querySelector('.city-map'), '', () => selectArea(area, city));
         const label = document.createElement('span');
-        label.textContent = city.name;
         pin.append(label);
-        pin.setAttribute('aria-label', city.name + ' city guide');
         return { ...projectCity(city), pin, label, city };
     });
     const extent = boundaries.getBBox();
@@ -199,7 +194,7 @@ function createMap({regions, subdivisions}) {
         };
         const dx = width / 2 - view.x * scale, dy = height / 2 - view.y * scale;
         get('map-world').setAttribute('transform', 'translate(' + dx + ' ' + dy + ') scale(' + scale + ')');
-        get('zoom-level').textContent = route && view.zoom > 50 ? 'Stop order' : Number(view.zoom.toFixed(1)) + '×';
+        get('zoom-level').textContent = route && view.zoom > 50 ? RR.t('travel.order') : Number(view.zoom.toFixed(1)) + '×';
         get('zoom-in').disabled = view.zoom >= maxZoom();
         get('zoom-out').disabled = view.zoom <= 1;
         drawLabels(scale);
@@ -271,15 +266,55 @@ function createMap({regions, subdivisions}) {
         for (const place of localNames) place.label.remove();
         localNames = [];
         if (!detail) return;
-        for (const [x, y, name] of detail.places) {
+        for (const [x, y, name, zh] of detail.places) {
             if (area.guides.some(guide => guide.name === name)) continue;
             const label = document.createElement('span');
             label.className = 'local-name';
-            label.textContent = name;
+            setLabel(label, RR.pick(name, zh));
             get('region-labels').append(label);
-            localNames.push({ x, y, label });
+            localNames.push({ x, y, name, zh, label });
         }
         for (const place of localNames) place.labelWidth = place.label.offsetWidth + 5;
+    }
+
+    function guideLabels(city, match) {
+        const link = match ? RR.t('travel.see', {name: travelName(match)}) :
+            active ? RR.t('travel.exploreCity', {name: travelName(city)}) : RR.t('travel.browse');
+        setLabel(get('read-guide'), link);
+        setLabel(get('region-name'), active ? travelName(active) : RR.t('travel.all'));
+    }
+
+    function routeLabels() {
+        const {day, stops, points, singleCity} = route;
+        const heading = RR.t('travel.day', {day}) + ' · ';
+        const city = stops[0].city;
+        setLabel(get('region-name'), heading + (singleCity ? RR.pick(city.region, city.regionZh) : RR.t('travel.overview')));
+        setLabel(get('route-key').querySelector('strong'), heading +
+            stops.map((place, i) => (i + 1) + '. ' + travelName(place)).join(' → '));
+        points.forEach((point, i) => {
+            point.marker.title = travelName(stops[i]);
+            setLabel(point.label, point.marker.title);
+            point.marker.hidden = point.label.hidden = false;
+        });
+        for (const point of points) point.labelWidth = point.label.offsetWidth;
+    }
+
+    // Re-measure captions in place so switching languages keeps the current view,
+    // filter result, selected stop and any route the visitor is exploring.
+    function mapLanguage() {
+        for (const area of areas) {
+            area.title.textContent = travelName(area);
+            setLabel(area.label, travelName(area));
+        }
+        for (const item of destinations) {
+            const name = travelName(item.city);
+            setLabel(item.label, name);
+            item.pin.setAttribute('aria-label', RR.t('travel.cityGuide', {name}));
+        }
+        for (const item of localNames) setLabel(item.label, travelName(item));
+        if (route) routeLabels();
+        else guideLabels(selected, selectedStop);
+        resize();
     }
 
     function focusRegion(area, city = area ? area.city : cities[0], match) {
@@ -290,10 +325,8 @@ function createMap({regions, subdivisions}) {
             item.row.setAttribute('aria-pressed', String(item === area));
         }
         if (area && !panel.hidden) revealRow(area);
-        get('read-guide').textContent = match ? 'See ' + match.name + ' ↓' :
-            area ? 'Explore ' + city.name + ' ↓' : 'Browse city guides ↓';
         get('read-guide').href = match ? '#stops' : '#guides';
-        get('region-name').textContent = area ? area.name + ' · ' + area.zh : 'All regions';
+        guideLabels(city, match);
         for (const item of destinations) {
             item.pin.setAttribute('aria-pressed', String(item.city === city));
         }
@@ -319,13 +352,11 @@ function createMap({regions, subdivisions}) {
             const marker = document.createElement('span');
             marker.className = 'route-number';
             marker.textContent = index + 1;
-            marker.title = place.name;
             marker.setAttribute('aria-hidden', 'true');
             const label = document.createElement('span');
-            label.textContent = place.name;
             marker.append(label);
             surface.append(marker);
-            return { ...projectCity(place), marker, label, labelWidth: label.offsetWidth };
+            return { ...projectCity(place), marker, label };
         });
         const line = document.createElementNS(boundaries.namespaceURI, 'polyline');
         line.id = 'route-line';
@@ -338,13 +369,11 @@ function createMap({regions, subdivisions}) {
         box.y -= padding;
         box.width += 2 * padding;
         box.height += 2 * padding;
-        route = { points, line, box };
+        route = { points, line, box, stops, day, singleCity };
         surface.classList.add('routing');
         get('read-guide').parentElement.hidden = true;
-        get('region-name').textContent = 'Day ' + day + (singleCity ? ' · ' + city.region : ' · Trip overview');
         get('route-key').hidden = false;
-        get('route-key').querySelector('strong').textContent = 'Day ' + day + ' · ' +
-            stops.map((place, index) => (index + 1) + '. ' + place.name).join(' → ');
+        routeLabels();
         flyTo(fit(route));
     }
     document.addEventListener('tripchange', () => {
@@ -367,7 +396,11 @@ function createMap({regions, subdivisions}) {
         if (event.key !== 'Enter' || event.isComposing) return;
         // An exact query like “Mount Hua” should win over “Mount Huangshan”.
         const match = areas.find(item => item.exact) || areas.find(item => !item.row.hidden);
-        if (match) selectArea(match);
+        if (match) {
+            // Closing the mobile panel returns focus to its toggle. Don't also click it.
+            event.preventDefault();
+            selectArea(match);
+        }
     });
     get('map').addEventListener('keydown', event => {
         if (event.key === 'Escape' && !panel.hidden) {
@@ -458,7 +491,8 @@ function createMap({regions, subdivisions}) {
     }, true);
 
     setPanel(!compact.matches);
-    resize();
+    mapLanguage();
+    RR.onChange(mapLanguage);
     new ResizeObserver(resize).observe(surface);
     return { showRoute, locate: city => selectArea(areas.find(area => area.name === city?.region) || null, city) };
 }
@@ -526,14 +560,17 @@ async function loadGeometry() {
         observer?.disconnect();
         if (jump) get('map').scrollIntoView();
         get('open-map').disabled = true;
-        get('map-message').textContent = 'Loading map…';
+        const message = get('map-message');
+        message.dataset.i18n = 'travel.loading';
+        setLabel(message, RR.t('travel.loading'));
         try {
             if (!loading) loading = loadGeometry().then(createMap);
             map = await loading;
         } catch (error) {
             console.warn(error);
             loading = null;
-            get('map-message').textContent = 'Couldn’t load the map. Try again with a connection or use the city guides below.';
+            message.dataset.i18n = 'travel.error';
+            setLabel(message, RR.t('travel.error'));
             get('open-map').disabled = false;
             return;
         }

@@ -8,13 +8,16 @@
     "lon": 116.41,
     "lat": 39.9,
     "outing": "Explore the Temple of Heaven, then look for a nearby noodle shop. Compare the names of the gates when you plan your walk.",
+    "outingZh": "游过天坛，再到附近找家面馆。规划步行路线时，记得分清各座门的名字。",
     "season": "April–May or September–October",
+    "seasonZh": "4月至5月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 120,
       "max": 280
     },
     "transit": "Start at Tiantandongmen station for the park’s east gate. Use a bus or taxi between the temple and Jingshan.",
+    "transitZh": "从天坛东门站出站，走东门入园。天坛和景山之间可乘公交车或打车。",
     "walk": [
       "北京 天坛 半日游",
       "Half a day at the Temple of Heaven"
@@ -38,6 +41,7 @@
         "lon": 116.4129,
         "lat": 39.8822,
         "tip": "Follow the covered walkway to the Hall of Prayer for Good Harvests. Look up at the painted beams under the round roof.",
+        "tipZh": "沿长廊走到祈年殿，抬头看圆形屋顶下彩绘的梁枋。",
         "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
         "category": "Heritage",
         "visitMinutes": 150,
@@ -55,6 +59,7 @@
         "lon": 116.3907,
         "lat": 39.925,
         "tip": "Climb to the central pavilion and trace the north–south axis through the palace courtyards below.",
+        "tipZh": "登上山顶正中的亭子，俯瞰宫殿庭院，找出贯穿南北的中轴线。",
         "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
         "category": "Views",
         "visitMinutes": 60,
@@ -72,6 +77,7 @@
         "lon": 116.3839,
         "lat": 39.9257,
         "tip": "Cross the bridge to Jade Flower Island. Walk the shore for a view back toward the White Dagoba.",
+        "tipZh": "过桥上琼华岛，再沿湖岸走一段，回望白塔。",
         "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1",
         "category": "Gardens",
         "visitMinutes": 90,
@@ -94,6 +100,7 @@
         "visitMinutes": 240,
         "selection": "core",
         "tip": "Approach the Meridian Gate on foot and walk north through the courtyards. Check the museum’s reservation and pedestrian access instructions before leaving.",
+        "tipZh": "步行到午门，进宫后沿庭院向北走。出发前先查看故宫的预约和步行入院指引。",
         "source": "https://www.bjdch.gov.cn/zwgk/sjgk/sjxz/cydc/202302/t20230224_3028782.html"
       },
       {
@@ -111,6 +118,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Walk beside Kunming Lake under the Long Corridor. Look up for painted scenes from folk tales between the beams.",
+        "tipZh": "沿昆明湖畔的长廊漫步，抬头看看梁间彩绘里的民间故事。",
         "source": "https://yllhj.beijing.gov.cn/zwgk/sjfb/mlxx/202503/P020250303546122361951.pdf#page=1"
       },
       {
@@ -128,8 +136,10 @@
         "visitMinutes": 240,
         "selection": "editorPick",
         "tip": "Pick two watchtowers as your turnaround points and check where your return lift departs.",
+        "tipZh": "选两座敌楼作为折返点，提前确认回程缆车的乘坐地点。",
         "source": "https://www.bjhr.gov.cn/zt/yjhrgmqm/dwjs/202402/t20240226_3570562.html",
         "whyVisit": "Here you can follow the wall from tower to tower and see how it takes advantage of the wooded ridgeline.",
+        "whyVisitZh": "从一座敌楼走到下一座，可以看清长城如何顺着林木覆盖的山脊延伸。",
         "selectionSource": "https://whc.unesco.org/en/list/438/"
       }
     ]
@@ -143,13 +153,16 @@
     "lon": 108.94,
     "lat": 34.26,
     "outing": "Start near the South Gate of the city wall and walk toward the Bell Tower. Look for a bowl of wide noodles with hot chili oil.",
+    "outingZh": "从城墙南门附近出发，步行去钟楼，沿途找一碗热油泼辣子的宽面。",
     "season": "April–May or September–October",
+    "seasonZh": "4月至5月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 220
     },
     "transit": "Ride to Yongningmen and walk north toward the Bell Tower. Use the underpass at the roundabout.",
+    "transitZh": "坐车到永宁门，向北步行至钟楼，在环岛处走地下通道。",
     "walk": [
       "西安 城墙 钟楼 步行路线",
       "A walk from the city wall to the Bell Tower"
@@ -173,6 +186,7 @@
         "lon": 108.9422,
         "lat": 34.2528,
         "tip": "Walk a short stretch of the wall and compare the streets inside the gate with those outside.",
+        "tipZh": "沿城墙走一小段，看看城门内外的街道有什么不同。",
         "source": "https://you.ctrip.com/sight/xian7/1475031.html",
         "category": "Heritage",
         "visitMinutes": 90,
@@ -190,6 +204,7 @@
         "lon": 108.9423,
         "lat": 34.261,
         "tip": "Find a view across the roundabout as the tower lights come on. Try a toasted flatbread stuffed with meat nearby.",
+        "tipZh": "傍晚在环岛对面找个好位置，看钟楼亮灯，再到附近尝个肉夹馍。",
         "source": "https://you.ctrip.com/sight/xian7/52702.html",
         "category": "Heritage",
         "visitMinutes": 45,
@@ -207,6 +222,7 @@
         "lon": 108.9475,
         "lat": 34.254,
         "tip": "Pick one character you recognize and compare its brush strokes across different stone inscriptions.",
+        "tipZh": "选一个你认识的字，看看不同碑刻上的笔画有何差别。",
         "source": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html",
         "category": "Museums",
         "visitMinutes": 120,
@@ -229,6 +245,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Look along the rows in Pit 1, then compare the hairstyles, armor and posture of the figures shown up close.",
+        "tipZh": "先看一号坑里排列整齐的兵俑，再近看展出的陶俑，比较发式、铠甲和姿态。",
         "source": "https://www.amap.com/place/B0FFKLMRSY"
       },
       {
@@ -246,6 +263,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Look for the story of Xuanzang’s travels and the Buddhist texts he brought back. Step out onto the square to see the tower’s tapering sides.",
+        "tipZh": "了解玄奘西行和带回佛经的故事，再到广场上看看塔身如何逐层收窄。",
         "source": "https://www.amap.com/place/B001D023F0"
       },
       {
@@ -263,8 +281,10 @@
         "visitMinutes": 360,
         "selection": "editorPick",
         "tip": "Choose your ascent and descent routes at the visitor center. Check cable car return times and leave room for queues.",
+        "tipZh": "在游客中心选好上下山路线，查清回程索道的运营时间，预留排队时间。",
         "source": "https://www.amap.com/place/B0FFFN5933",
         "whyVisit": "A series of granite peaks offers changing views along some of the steepest stairways on a Chinese sacred mountain.",
+        "whyVisitZh": "华山的花岗岩群峰间石阶格外陡峭，沿途景色随脚步变换。",
         "selectionSource": "https://visitcn.com.cn/en/attractions/huashan-mountain"
       }
     ]
@@ -278,13 +298,16 @@
     "lon": 121.47,
     "lat": 31.23,
     "outing": "Walk along the Bund just before sunset. Compare the old waterfront buildings with the towers across the river in Pudong.",
+    "outingZh": "日落前到外滩散步，隔江对比沿岸的老建筑和浦东的高楼。",
     "season": "April–May or October–November",
+    "seasonZh": "4月至5月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 150,
       "max": 340
     },
     "transit": "Walk east from East Nanjing Road station to the river. Take the metro to People’s Square for the museum.",
+    "transitZh": "从南京东路站向东走到江边。去上海博物馆可乘地铁到人民广场站。",
     "walk": [
       "上海 外滩 夜景 散步路线",
       "An evening walk along the Bund"
@@ -308,6 +331,7 @@
         "lon": 121.4902,
         "lat": 31.2381,
         "tip": "Reach the promenade before sunset. Watch the skyline change across the river and turn around to see the old bank buildings.",
+        "tipZh": "日落前走上滨江步道，看对岸天际线变换色彩，再回身看看昔日的银行大楼。",
         "source": "https://www.meet-in-shanghai.net/cn/attraction/bund-305667/",
         "category": "Neighborhoods",
         "visitMinutes": 90,
@@ -325,6 +349,7 @@
         "lon": 121.487,
         "lat": 31.2272,
         "tip": "Look through the patterned garden windows, then share a basket of soup dumplings in the surrounding lanes.",
+        "tipZh": "透过花窗赏园景，再到附近巷子里和同伴分一笼小笼包。",
         "source": "https://www.yugarden.com.cn/page/ArticleView/message.html",
         "category": "Gardens",
         "visitMinutes": 90,
@@ -342,6 +367,7 @@
         "lon": 121.4705,
         "lat": 31.2283,
         "tip": "Check which exhibitions are at the square before booking. Leave time to walk through the plaza outside.",
+        "tipZh": "预约前先确认哪些展览在人民广场馆展出，也留些时间到馆外的广场走走。",
         "source": "https://www.shanghaimuseum.cn/mu/frontend/pg/infomation/about",
         "category": "Museums",
         "visitMinutes": 150,
@@ -364,6 +390,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look back across the water at the buildings of the Bund. Trace the curve of the Huangpu as it passes the old city.",
+        "tipZh": "隔江回望外滩建筑群，顺着黄浦江的弧线看看河道如何绕过老城。",
         "source": "https://whlyj.sh.gov.cn/5ajjq/20191008/0022-29706.html"
       },
       {
@@ -381,6 +408,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "View the wedge-shaped apartment building from the opposite pavement. Follow Wukang Road past the shaded residential façades.",
+        "tipZh": "在人行道对面欣赏这座楔形公寓楼，再沿武康路走走，看看树荫下的住宅外墙。",
         "source": "https://www.amap.com/place/B00155ITJ1"
       },
       {
@@ -398,8 +426,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Pick up a walking map at the visitor center and loop back along the opposite bank after crossing Fangsheng Bridge.",
+        "tipZh": "在游客中心拿一张步行地图，过放生桥后沿对岸绕回来。",
         "source": "https://www.zhujiajiao.com/cn/contact/",
         "whyVisit": "Stone bridges connect canalside lanes in a trading town that grew around the waterways of the Yangtze delta.",
+        "whyVisitZh": "这座商贸古镇依长江三角洲的水网而兴，石桥串起了河畔的小巷。",
         "selectionSource": "https://english.shanghai.gov.cn/en-CityTour/20240823/073fc55cc65043deaf99220090afac0f.html"
       }
     ]
@@ -413,13 +443,16 @@
     "lon": 104.07,
     "lat": 30.57,
     "outing": "Spend an afternoon at a teahouse in People’s Park. Look at nearby restaurants before choosing a dinner spot for hot pot.",
+    "outingZh": "在人民公园的茶馆里坐一下午，顺道看看附近的餐馆，挑一家晚上吃火锅。",
     "season": "March–May or September–November",
+    "seasonZh": "3月至5月或9月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 240
     },
     "transit": "Use People’s Park station for tea. The cottage and Wuhou Shrine are west and southwest of the center, so allow time for a bus ride.",
+    "transitZh": "喝茶可坐到人民公园站。杜甫草堂和武侯祠分别在市中心的西面和西南面，要留出乘公交车的时间。",
     "walk": [
       "成都 人民公园 喝茶 攻略",
       "Tea at People’s Park"
@@ -443,6 +476,7 @@
         "lon": 104.057,
         "lat": 30.6581,
         "tip": "Order jasmine tea in a covered cup at a lakeside teahouse. Notice how the fragrance changes with each refill.",
+        "tipZh": "在湖边茶馆点一碗盖碗茉莉花茶，细品每次续水后茶香的变化。",
         "source": "https://mainlandportal.com/zh/chengdu/venues/people-s-park-b2a37b",
         "category": "Gardens",
         "visitMinutes": 90,
@@ -460,6 +494,7 @@
         "lon": 104.043,
         "lat": 30.646,
         "tip": "Follow the red walls through the bamboo. Walk over to Jinli afterward to look for sweet rice dumplings.",
+        "tipZh": "沿竹林中的红墙慢慢走，逛完去锦里找碗甜汤圆。",
         "source": "https://daolan.wuhouci.net.cn/intro.html",
         "category": "Heritage",
         "visitMinutes": 120,
@@ -477,6 +512,7 @@
         "lon": 104.0239,
         "lat": 30.6606,
         "tip": "Bring a translation of one of Du Fu’s poems. Read it beside the stream and compare the setting with his words.",
+        "tipZh": "带上一首杜甫诗的译文，在溪边读一读，对照眼前的景色与诗中的描写。",
         "source": "https://www.cddfct.cn/",
         "category": "Museums",
         "visitMinutes": 120,
@@ -499,6 +535,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Choose an early entry slot, check the enclosure board and leave time for the red panda trails as well as the giant pandas.",
+        "tipZh": "选较早的入园时段，先看场馆指示牌。看完大熊猫，也留点时间逛小熊猫步道。",
         "source": "https://www.panda.org.cn/cn/about/introduction/"
       },
       {
@@ -516,6 +553,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Follow the water from the Fish Mouth divider toward the channel cut through the rock. Use the site diagrams to trace how the flow splits.",
+        "tipZh": "从鱼嘴分水堤顺水望向凿山而成的水道，对照景区示意图看看江水如何分流。",
         "source": "https://ditu.amap.com/place/B0L0J5GQND"
       },
       {
@@ -533,8 +571,10 @@
         "visitMinutes": 420,
         "selection": "editorPick",
         "tip": "Stay near the valley to get an early start. Combine shuttle rides with boardwalk sections between the lakes.",
+        "tipZh": "住在沟口附近，方便清早入园。可搭乘观光车，再沿栈道步行游览各个湖泊。",
         "source": "https://ditu.amap.com/place/B03450MPT7",
         "whyVisit": "Mineral deposits form natural dams that divide the valley into a staircase of clear lakes and waterfalls.",
+        "whyVisitZh": "矿物沉积形成天然堤坝，让清澈的湖泊和瀑布在山谷中层层相连。",
         "selectionSource": "https://whc.unesco.org/en/list/637"
       }
     ]
@@ -548,13 +588,16 @@
     "lon": 110.29,
     "lat": 25.27,
     "outing": "Spend the morning by Elephant Trunk Hill on the Li River. Walk north for rice noodles in the old lanes, then cross the river for Seven Star Park.",
+    "outingZh": "上午在漓江边看象鼻山，向北到老巷里吃碗米粉，再过江逛七星公园。",
     "season": "April–May or September–October",
+    "seasonZh": "4月至5月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 230
     },
     "transit": "Stay on the west bank for the hill and lanes. Cross Liberation Bridge on foot or by bus for Seven Star Park.",
+    "transitZh": "象鼻山和老巷都在西岸。可步行或乘公交车过解放桥去七星公园。",
     "walk": [
       "桂林 阳朔 漓江 一日游",
       "A day trip from Guilin to Yangshuo on the Li River"
@@ -578,6 +621,7 @@
         "lon": 110.2929,
         "lat": 25.267,
         "tip": "Look for the gap between the elephant’s trunk and the riverbank. Move along the bank to see its reflection form a circle.",
+        "tipZh": "找找象鼻与江岸之间的空隙，沿岸换个角度，看看它如何与倒影合成一个圆。",
         "source": "https://travelchinakit.com/zh/places/elephant-trunk-hill",
         "category": "Nature",
         "visitMinutes": 75,
@@ -595,6 +639,7 @@
         "lon": 110.2934,
         "lat": 25.2809,
         "tip": "Start with a bowl of Guilin rice noodles. Mix the seasoning through the noodles before adding broth.",
+        "tipZh": "先来碗桂林米粉，把调料拌匀再加汤。",
         "source": "https://www.amap.com/place/B0FFJO1PRH",
         "category": "Neighborhoods",
         "visitMinutes": 90,
@@ -612,6 +657,7 @@
         "lon": 110.3109,
         "lat": 25.2747,
         "tip": "Cross Flower Bridge and see if you can pick out the camel shape in the limestone at Camel Hill.",
+        "tipZh": "走过花桥，到骆驼山看看能不能从石灰岩中认出骆驼的轮廓。",
         "source": "https://zouzou.app/zh/cities/guilin/seven-star-park",
         "category": "Nature",
         "visitMinutes": 150,
@@ -634,6 +680,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Watch how the limestone columns appear to continue below the surface of the underground pools.",
+        "tipZh": "留意地下水池中的倒影，石柱仿佛一直延伸到水面之下。",
         "source": "https://ditu.amap.com/place/B03050663D"
       },
       {
@@ -651,6 +698,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Use the wharf as a starting point for a riverside walk or bamboo raft ride. Check the landing point before arranging a pickup.",
+        "tipZh": "从码头出发沿河散步或乘竹筏，安排接车前先确认上岸地点。",
         "source": "https://you.ctrip.com/sight/yangshuo702/145127038.html"
       },
       {
@@ -668,8 +716,10 @@
         "visitMinutes": 240,
         "selection": "editorPick",
         "tip": "Choose the Ping’an entrance and follow the marked paths between lookouts. Leave the narrow field banks to farmers.",
+        "tipZh": "从平安寨入口进，沿标记好的步道往返各观景台，把狭窄的田埂留给农户通行。",
         "source": "https://www.weather.com.cn/guangxi/guilin/ls/sjly/jqjt/01/1774763.shtml",
         "whyVisit": "The stepped paddies make an entire hillside into a working irrigation system, with water passing from field to field.",
+        "whyVisitZh": "稻田沿山坡层层铺开，水从一块田流向下一块，整面山坡就是一套灌溉系统。",
         "selectionSource": "https://www.fao.org/fileadmin/templates/giahs_assets/GIAHS_test/02_GIAHS_around_the_world/01_Designated_sites/02_Asia_and_the_Pacific/02_China/15_Rice_Terraces/01_Proposal/Rice_Terraces_System_in_Southern_Mountainous_and_Hilly_Areas_of_China-20180201.pdf#page=2"
       }
     ]
@@ -683,13 +733,16 @@
     "lon": 120.15,
     "lat": 30.26,
     "outing": "Walk the north shore of West Lake from Broken Bridge to Gushan. Save the quieter hours of the morning for the causeway.",
+    "outingZh": "沿西湖北岸从断桥走到孤山，趁清晨人少时漫步白堤。",
     "season": "March–April or October",
+    "seasonZh": "3月至4月或10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 110,
       "max": 260
     },
     "transit": "Take the metro to Fengqi Road and walk west to the lake. Follow the causeway on foot to Gushan.",
+    "transitZh": "乘地铁到凤起路站，向西走到湖边，再沿白堤步行去孤山。",
     "walk": [
       "杭州 西湖 白堤 徒步",
       "A lakeside walk on Bai Causeway"
@@ -713,6 +766,7 @@
         "lon": 120.1476,
         "lat": 30.261,
         "tip": "Start at the east end of Bai Causeway. Look back toward Baoshu Pagoda from the middle of the bridge.",
+        "tipZh": "从白堤东端出发，走到桥中央时回望保俶塔。",
         "source": "https://you.ctrip.com/sight/hangzhou14/2031.html",
         "category": "Views",
         "visitMinutes": 60,
@@ -730,6 +784,7 @@
         "lon": 120.125,
         "lat": 30.253,
         "tip": "Visit the memorial halls devoted to the Song general Yue Fei and compare the inscriptions in the courtyard.",
+        "tipZh": "参观纪念宋代名将岳飞的殿堂，比较庭院中的碑刻题字。",
         "source": "https://you.ctrip.com/sight/hangzhou14/140707.html",
         "category": "Heritage",
         "visitMinutes": 75,
@@ -747,6 +802,7 @@
         "lon": 120.1354,
         "lat": 30.253,
         "tip": "Check the Gushan exhibition list, then walk along the lake and order a cup of local Longjing green tea.",
+        "tipZh": "先查看孤山馆区的展览安排，逛完沿湖走走，喝一杯当地的龙井茶。",
         "source": "https://www.amap.com/place/B023B06XVX",
         "category": "Museums",
         "visitMinutes": 90,
@@ -769,6 +825,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Look for carvings across the stream on Feilai Peak. Confirm the temple and scenic area admission arrangements before visiting.",
+        "tipZh": "隔溪找找飞来峰上的石刻。出发前分别确认寺院和景区的入场安排。",
         "source": "https://www.lingyinsi.org/"
       },
       {
@@ -786,6 +843,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Compare tea-processing tools and the different leaf shapes in the galleries. Walk out toward the tea fields afterward.",
+        "tipZh": "在展厅里对比制茶工具和不同茶叶的形状，参观后再去茶田边走走。",
         "source": "https://www.teamuseum.cn/mobile/basicIntroduction.htm"
       },
       {
@@ -803,8 +861,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Start with a map of the ancient walls and waterways. Allow separate travel time for the Liangzhu Museum.",
+        "tipZh": "先看古城墙和水系分布图。若还要去良渚博物院，记得另留路程时间。",
         "source": "https://gs.ctrip.com/html5/you/sight/hangzhou14/65183916.html",
         "whyVisit": "The earthworks reveal how a society of rice growers built a city and managed water around five thousand years ago.",
+        "whyVisitZh": "这里的土筑遗迹展示了大约五千年前种稻的先民如何筑城治水。",
         "selectionSource": "https://whc.unesco.org/en/list/1592"
       }
     ]
@@ -818,13 +878,16 @@
     "lon": 120.62,
     "lat": 31.32,
     "outing": "Spend a morning comparing the rock gardens and framed views of two classical gardens with the modern museum courtyard.",
+    "outingZh": "用一个上午逛两座古典园林，比较园中的假山、框景和现代博物馆的庭院设计。",
     "season": "April–May or September–November",
+    "seasonZh": "4月至5月或9月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 120,
       "max": 260
     },
     "transit": "Walk between the museum, the Humble Administrator’s Garden and Lion Grove. Plan separate rides to Tiger Hill and Nanjing.",
+    "transitZh": "苏州博物馆、拙政园和狮子林之间可以步行。去虎丘和南京则需分别安排交通。",
     "walk": [
       "苏州 苏州园林 步行路线",
       "A walking route between gardens"
@@ -848,6 +911,7 @@
         "lon": 120.6247,
         "lat": 31.3242,
         "tip": "Follow the pond’s edge. Notice how a pavilion disappears behind a wall and then reappears through a framed opening.",
+        "tipZh": "沿池边慢慢走，看看亭子怎样隐入墙后，又从景窗中显现。",
         "source": "https://visitsz.wglj.suzhou.com.cn/scenic-spot-detail.aspx?id=58",
         "category": "Gardens",
         "visitMinutes": 120,
@@ -865,6 +929,7 @@
         "lon": 120.6225,
         "lat": 31.3229,
         "tip": "Look at the jagged stones against the courtyard wall. Compare their silhouette with a landscape painting.",
+        "tipZh": "看看庭院白墙前高低错落的石片，把它们的轮廓与山水画对照一下。",
         "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/8dee494a6a564f64bfaef77cc1f84f17.shtml",
         "category": "Museums",
         "visitMinutes": 120,
@@ -882,6 +947,7 @@
         "lon": 120.6258,
         "lat": 31.3215,
         "tip": "Trace a winding path through the rock garden. Look for lion shapes from the pavilions across the pond.",
+        "tipZh": "沿着弯曲的小路穿过假山，再从池对面的亭子里找找形似狮子的石头。",
         "source": "https://ylj.suzhou.gov.cn/szsylj/sjyc/201905/767dcf47765b40549969f1a6989c689c.shtml",
         "category": "Gardens",
         "visitMinutes": 75,
@@ -904,6 +970,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Walk beside the canal and turn onto a stone bridge. Listen for a live storytelling performance in the tea shops.",
+        "tipZh": "沿河走上一座石桥，听听茶馆里有没有现场说书。",
         "source": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202612/e531580d364f4cff87a9abb1207e7634.shtml"
       },
       {
@@ -921,6 +988,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Find the leaning pagoda through the trees. Follow the paths down to Sword Pond and look for carved characters in the rock.",
+        "tipZh": "从树丛间找出倾斜的古塔，再沿小路下到剑池，看看岩壁上的刻字。",
         "source": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yeying/202609/b0dd60242a1e4db4a9e86f8c31eaf5f4.shtml"
       },
       {
@@ -938,8 +1006,10 @@
         "visitMinutes": 150,
         "selection": "editorPick",
         "tip": "Walk the Sacred Way slowly and look for both standing and kneeling animals before continuing to the tomb.",
+        "tipZh": "沿神道慢慢走，看看哪些石兽站着、哪些跪卧着，再继续前往陵寝。",
         "source": "https://zschina.nanjing.gov.cn/fjms/fwzn/wcsp/202508/t20250806_5623033.html",
         "whyVisit": "The approach to the first Ming emperor’s tomb bends through wooded foothills lined with monumental stone animals.",
+        "whyVisitZh": "通往明朝开国皇帝陵寝的神道蜿蜒穿过山麓树林，两旁排列着巨大的石兽。",
         "selectionSource": "https://whc.unesco.org/en/list/1004/"
       }
     ]
@@ -953,13 +1023,16 @@
     "lon": 113.26,
     "lat": 23.13,
     "outing": "Start with morning tea and shrimp dumplings in Liwan. Walk under the arcades before heading to the river for the skyline.",
+    "outingZh": "在荔湾喝早茶、吃虾饺，沿骑楼走走，再到江边看城市天际线。",
     "season": "October–December",
+    "seasonZh": "10月至12月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 110,
       "max": 260
     },
     "transit": "Take the metro to Chen Clan Academy for the old city. Allow a separate ride east to Zhujiang New Town.",
+    "transitZh": "去老城区可乘地铁到陈家祠站。往东去珠江新城要另外安排一段车程。",
     "walk": [
       "广州 荔湾 骑楼 徒步",
       "Covered sidewalks in Liwan"
@@ -983,6 +1056,7 @@
         "lon": 113.2397,
         "lat": 23.1257,
         "tip": "Look for tiny figures on the roof ridges. Compare the ceramic scenes with the carved wooden panels inside.",
+        "tipZh": "找找屋脊上的小人像，把陶塑场景与室内的木雕屏板对照着看。",
         "source": "https://gz.bendibao.com/jingdian/chenjiaci/",
         "category": "Heritage",
         "visitMinutes": 100,
@@ -1000,6 +1074,7 @@
         "lon": 113.321,
         "lat": 23.115,
         "tip": "Look for objects linked to maritime trade. Walk south across the plaza for a view of Canton Tower.",
+        "tipZh": "找找与海上贸易有关的展品。出馆后向南穿过广场，远眺广州塔。",
         "source": "https://www.gdmuseum.org.cn/col666/",
         "category": "Museums",
         "visitMinutes": 120,
@@ -1017,6 +1092,7 @@
         "lon": 113.2361,
         "lat": 23.112,
         "tip": "Walk beneath the arcades on Enning Road and look for a dessert shop serving double-skin milk pudding.",
+        "tipZh": "沿恩宁路的骑楼散步，找家甜品店尝尝双皮奶。",
         "source": "https://www.amap.com/place/B0FFHK3TWH",
         "category": "Neighborhoods",
         "visitMinutes": 90,
@@ -1039,6 +1115,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Compare the tower’s twisted lattice from the riverside and the plaza. If going up, pick a clear evening to see both banks.",
+        "tipZh": "从江边和广场两个角度看塔身扭转的网格结构。想登塔看两岸风景，可以选个晴朗的傍晚。",
         "source": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/csmp/content/post_9190964.html"
       },
       {
@@ -1056,6 +1133,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Find the Five Rams sculpture and read the city’s founding legend. Follow the shaded path toward the old city wall.",
+        "tipZh": "找到五羊石像，读读广州建城的传说，再沿林荫小径走向古城墙。",
         "source": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664487.html?eqid=99bbec7b000693980000000664812d9b"
       },
       {
@@ -1073,8 +1151,10 @@
         "visitMinutes": 120,
         "selection": "editorPick",
         "tip": "Look up at the balconies and rooflines of several towers, then step into one of the houses open to visitors.",
+        "tipZh": "抬头比较几座碉楼的阳台和屋顶轮廓，再走进一座对外开放的民居。",
         "source": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/dl/content/post_3545728.html",
         "whyVisit": "Overseas Chinese families brought architectural ideas home to Kaiping. You can spot those influences in the village’s defensive towers.",
+        "whyVisitZh": "华侨把海外的建筑风格带回开平，村里用于防御的碉楼就保留着这些印记。",
         "selectionSource": "https://whc.unesco.org/en/list/1112"
       }
     ]
@@ -1088,13 +1168,16 @@
     "lon": 106.55,
     "lat": 29.56,
     "outing": "Visit the museum in daylight and finish beside the river as the lights come on at Hongya Cave.",
+    "outingZh": "白天逛博物馆，傍晚到江边，等洪崖洞的灯光亮起来。",
     "season": "March–April or October–November",
+    "seasonZh": "3月至4月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 240
     },
     "transit": "Check the level as well as the street. At Hongya Cave, the river road and the upper street are several floors apart.",
+    "transitZh": "除了街名，也要看清楼层。洪崖洞的滨江路与上层街道相隔好几层楼。",
     "walk": [
       "重庆 洪崖洞 夜景 机位",
       "Where to photograph Hongya Cave at night"
@@ -1118,6 +1201,7 @@
         "lon": 106.5787,
         "lat": 29.5649,
         "tip": "See the stacked riverside buildings from the lower promenade at dusk. Look for sour and spicy sweet potato noodles.",
+        "tipZh": "傍晚从下层滨江步道看沿江层叠的楼群，再找一碗红薯粉做的酸辣粉。",
         "source": "https://whlyw.cq.gov.cn/zjwl/yzq/jqjd_1/202203/t20220304_10463056.html",
         "category": "Neighborhoods",
         "visitMinutes": 90,
@@ -1135,6 +1219,7 @@
         "lon": 106.5477,
         "lat": 29.5641,
         "tip": "Look for old photographs of riverside towns and compare the waterline with contemporary views.",
+        "tipZh": "找找江边城镇的老照片，与今天的景色对照，看看水位线的变化。",
         "source": "https://whlyw.cq.gov.cn/hdjl_221/xzzq/202601/t20260115_15320860.html",
         "category": "Museums",
         "visitMinutes": 150,
@@ -1152,6 +1237,7 @@
         "lon": 106.5841,
         "lat": 29.5558,
         "tip": "Study the carved stages and courtyards where merchants and migrants gathered far from home.",
+        "tipZh": "细看戏台上的雕刻，走进当年异乡商人和移民聚会的庭院。",
         "source": "https://dfz.cq.gov.cn/zqlswh/fjms_417821/202311/t20231102_12510896.html",
         "category": "Heritage",
         "visitMinutes": 75,
@@ -1174,6 +1260,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Study the carved scenes of family life around the Great Buddha Bend. Allow a separate day for the journey west from central Chongqing.",
+        "tipZh": "在大佛湾一带细看描绘家庭生活的石刻。从重庆市区往西去大足，建议单独留出一天。",
         "source": "https://www.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729064.html"
       },
       {
@@ -1191,6 +1278,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Follow a steep side lane down toward the Jialing River and try a small bag of twisted fried dough.",
+        "tipZh": "沿陡峭的小巷走向嘉陵江，买一小袋麻花尝尝。",
         "source": "https://www.amap.com/place/B00170IFE4"
       },
       {
@@ -1208,8 +1296,10 @@
         "visitMinutes": 210,
         "selection": "editorPick",
         "tip": "Start at the transfer center on Yinxing Avenue. Leave time for the shuttle and the descent into the gorge.",
+        "tipZh": "从银杏大道的换乘中心出发，留足乘坐接驳车和下到峡谷的时间。",
         "source": "https://www.haoliday.com/zh/explore/chongqing/p/wulong-visitor-center",
         "whyVisit": "The path passes beneath three enormous limestone arches, giving you a sense of their scale from the canyon floor.",
+        "whyVisitZh": "步道从三座巨大的石灰岩拱桥下穿过，站在谷底更能体会它们的宏伟。",
         "selectionSource": "https://whc.unesco.org/en/list/1248/"
       }
     ]
@@ -1223,13 +1313,16 @@
     "lon": 118.09,
     "lat": 24.45,
     "outing": "Walk the botanical garden in the cool of the morning, then visit South Putuo Temple and the harbor lanes at Shapowei.",
+    "outingZh": "趁清晨凉爽逛植物园，再去南普陀寺和沙坡尾渔港边的小巷。",
     "season": "March–April or October–November",
+    "seasonZh": "3月至4月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 120,
       "max": 280
     },
     "transit": "Use the west gate for the botanical garden. A short bus or taxi ride south brings you to the temple and waterfront.",
+    "transitZh": "从西门进植物园。向南乘一小段公交车或出租车，就能到寺院和海边。",
     "walk": [
       "厦门 沙坡尾 老街 散步",
       "A stroll through Shapowei"
@@ -1253,6 +1346,7 @@
         "lon": 118.0965,
         "lat": 24.445,
         "tip": "Pause by the lotus ponds before entering the halls. Look for a box of the temple’s vegetarian pastries.",
+        "tipZh": "进殿前在莲池边停一停，也可以找一盒寺里的素饼。",
         "source": "https://you.ctrip.com/sight/xiamen21/2344.html",
         "category": "Sacred sites",
         "visitMinutes": 75,
@@ -1270,6 +1364,7 @@
         "lon": 118.092,
         "lat": 24.4537,
         "tip": "Choose a short route to the rainforest or the succulent garden. The paths climb quickly beyond the lake.",
+        "tipZh": "选条短路线去雨林区或多肉植物区，过了湖，步道的坡度很快就会变陡。",
         "source": "https://www.xiamenbg.cn/Dp/time",
         "category": "Gardens",
         "visitMinutes": 150,
@@ -1287,6 +1382,7 @@
         "lon": 118.0836,
         "lat": 24.4409,
         "tip": "Explore the studios near the old fishing harbor. Try a bowl of satay noodles with your choice of toppings.",
+        "tipZh": "逛逛老渔港附近的工作室，点碗沙茶面，配上自己喜欢的食材。",
         "source": "https://www.xiamenbg.cn/Dp/Detail?actionName=shopping&noticeId=1644",
         "category": "Neighborhoods",
         "visitMinutes": 90,
@@ -1309,6 +1405,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Take a ferry to the island and walk to the rock. From the top, pick out red roofs against the shipping channel.",
+        "tipZh": "乘渡轮上岛，再步行去日光岩。登顶后，看看航道旁错落的红屋顶。",
         "source": "https://you.ctrip.com/sight/xiamen21/2345.html"
       },
       {
@@ -1326,6 +1423,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Read the granite reliefs along the approach to the memorial and learn about educator Tan Kah Kee’s ties to Southeast Asia.",
+        "tipZh": "沿通往纪念碑的路细看花岗岩浮雕，了解教育家陈嘉庚与东南亚的渊源。",
         "source": "https://ditu.amap.com/place/B02500442P"
       },
       {
@@ -1343,8 +1441,10 @@
         "visitMinutes": 150,
         "selection": "editorPick",
         "tip": "Start at the upper lookout, then walk down to the courtyards. Ask before photographing living spaces.",
+        "tipZh": "从上方观景台开始，再步行下到院落里。拍摄住户的生活空间前，请先征得同意。",
         "source": "https://www.amap.com/place/B02540QDDR",
         "whyVisit": "Four round earthen homes surround a square one. From above, you can see how entire households shared a fortified compound.",
+        "whyVisitZh": "四座圆楼围着一座方楼，从高处可以看清多户人家如何共居在有防御功能的院落里。",
         "selectionSource": "https://whc.unesco.org/en/list/1113"
       }
     ]
@@ -1358,13 +1458,16 @@
     "lon": 114.31,
     "lat": 30.58,
     "outing": "Try a local noodle breakfast before climbing to Yellow Crane Tower. Spend the afternoon with the bronze bells at the museum.",
+    "outingZh": "早餐尝一碗当地的面，再登黄鹤楼。下午去博物馆看青铜编钟。",
     "season": "March–April or October–November",
+    "seasonZh": "3月至4月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 220
     },
     "transit": "Group the tower and museum on the Wuchang side. Allow time to cross the Yangtze to Hanyang for the terrace.",
+    "transitZh": "黄鹤楼和博物馆都在武昌，可以安排在一起。去汉阳的古琴台要留出过长江的时间。",
     "walk": [
       "武汉 黄鹤楼 长江大桥 徒步",
       "A walk from the tower toward the bridge"
@@ -1388,6 +1491,7 @@
         "lon": 114.298,
         "lat": 30.5445,
         "tip": "Look out over the Yangtze and spot the double-deck bridge. Start the morning with hot dry noodles dressed in sesame paste.",
+        "tipZh": "登楼远眺长江，找找那座双层大桥。早上可以先吃碗拌着芝麻酱的热干面。",
         "source": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml",
         "category": "Views",
         "visitMinutes": 90,
@@ -1405,6 +1509,7 @@
         "lon": 114.3593,
         "lat": 30.5617,
         "tip": "Find the bronze bells from the tomb of Marquis Yi. Compare their shapes and imagine the space needed to play them.",
+        "tipZh": "找到曾侯乙墓出土的青铜编钟，比较钟的形状，想象演奏时需要多大的空间。",
         "source": "https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200805_2740545.shtml",
         "category": "Museums",
         "visitMinutes": 150,
@@ -1422,6 +1527,7 @@
         "lon": 114.2621,
         "lat": 30.5518,
         "tip": "Read the story of musician Boya and his listener Ziqi, then take a quiet walk along Moon Lake.",
+        "tipZh": "读读伯牙弹琴、子期听琴的故事，再沿月湖静静地走一段。",
         "source": "https://hbwh.wenming.cn/zt2025/wcnrxwhdcs/whys/202509/t20250924_9034602.html",
         "category": "Heritage",
         "visitMinutes": 60,
@@ -1444,6 +1550,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Follow the lake paths toward the pavilion dedicated to the poet Qu Yuan. Pair this walk with the nearby provincial museum.",
+        "tipZh": "沿湖边小路走向纪念诗人屈原的亭阁，也可以顺路参观附近的省博物馆。",
         "source": "https://www.whdonghu.gov.cn/ztzl_6323/wlzl/202601/t20260122_2716447.shtml"
       },
       {
@@ -1461,6 +1568,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Start near the waterfront and look above the shop signs for stone balconies and the clock tower.",
+        "tipZh": "从江边出发，视线越过店铺招牌，找找石砌阳台和钟楼。",
         "source": "https://3g.wuhan.gov.cn/zwgk/xxgk/zfgz_new/202504/t20250429_2575273.shtml"
       },
       {
@@ -1478,8 +1586,10 @@
         "visitMinutes": 360,
         "selection": "editorPick",
         "tip": "Plan the shuttle legs at the visitor center. Allow a separate stretch of time for the stone stairways.",
+        "tipZh": "在游客中心规划好各段接驳车路线，再为步行攀登石阶单独留出时间。",
         "source": "https://ditu.amap.com/place/B02CF0136W",
         "whyVisit": "Taoist halls and palaces fit into steep slopes and cliff ledges, making the landscape part of the architecture.",
+        "whyVisitZh": "道教宫观依陡坡和崖壁而建，山势也成为建筑的一部分。",
         "selectionSource": "https://whc.unesco.org/en/list/705"
       }
     ]
@@ -1493,13 +1603,16 @@
     "lon": 102.7,
     "lat": 25.05,
     "outing": "Pair a lakeside walk with a visit to the old military academy. Look for a bowl of rice noodles near the park.",
+    "outingZh": "沿湖散步后去参观讲武堂旧址，再到公园附近找一碗米线。",
     "season": "March–May or November–February",
+    "seasonZh": "3月至5月或11月至次年2月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 80,
       "max": 200
     },
     "transit": "Walk between Green Lake and the old academy. Set aside a separate half day to reach the provincial museum in Guandu.",
+    "transitZh": "翠湖与讲武堂旧址之间步行即可。去官渡的省博物馆可另留半天。",
     "walk": [
       "昆明 翠湖 散步 路线",
       "A walk around Green Lake"
@@ -1523,6 +1636,7 @@
         "lon": 102.7004,
         "lat": 25.0499,
         "tip": "Walk the causeways between the ponds. In winter, listen for black-headed gulls above the water.",
+        "tipZh": "沿着池塘之间的堤道散步。冬天留意水面上传来的红嘴鸥叫声。",
         "source": "https://ditu.amap.com/place/B0367065BF",
         "category": "Gardens",
         "visitMinutes": 75,
@@ -1540,6 +1654,7 @@
         "lon": 102.756,
         "lat": 24.95,
         "tip": "Find the bronze vessels from the ancient Dian culture and look closely for animals and people on the lids.",
+        "tipZh": "找到古滇文化的青铜器，仔细找找器盖上的动物和人物。",
         "source": "https://m.km.bendibao.com/tour/75999.shtm?src=amap",
         "category": "Museums",
         "visitMinutes": 150,
@@ -1557,6 +1672,7 @@
         "lon": 102.6961,
         "lat": 25.0499,
         "tip": "Walk around the yellow courtyard building and look at the archival photographs of early 20th-century Kunming.",
+        "tipZh": "绕着黄色的院落建筑走一圈，看看记录二十世纪初昆明面貌的老照片。",
         "source": "https://www.yunnanmilitaryacademymuseum.com/",
         "category": "Museums",
         "visitMinutes": 90,
@@ -1579,6 +1695,7 @@
         "visitMinutes": 240,
         "selection": "core",
         "tip": "Walk between the limestone blades and then climb to a lookout to see the same formations spread across the valley.",
+        "tipZh": "穿行在刀锋般的石灰岩之间，再登上观景台，看看这些岩石如何铺满山谷。",
         "source": "https://www.amap.com/place/B0FFG298BZ"
       },
       {
@@ -1596,6 +1713,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Start at the foot of the hills and follow the visitor route toward Dragon Gate for views across Dianchi Lake.",
+        "tipZh": "从山脚出发，沿游览路线往龙门走，俯瞰滇池。",
         "source": "https://www.amap.com/place/B0FFGCQEOY"
       },
       {
@@ -1613,8 +1731,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Meet at the waterwheels in Yuhe Square and follow a canal into the smaller lanes. Mark your return point on a map.",
+        "tipZh": "在玉河广场的大水车旁会合，沿水渠走进小巷，记得在地图上标好返回的地点。",
         "source": "https://ditu.amap.com/place/B03780IGKV",
         "whyVisit": "An intricate network of channels carries water past bridges, shopfronts and Naxi courtyard houses.",
+        "whyVisitZh": "纵横交错的水渠把水引过小桥、店铺和纳西族民居的庭院。",
         "selectionSource": "https://whc.unesco.org/en/list/811"
       }
     ]
@@ -1628,13 +1748,16 @@
     "lon": 120.33,
     "lat": 36.07,
     "outing": "Start at Zhanqiao Pier, follow the old seafront and head inland to see the historic brewery.",
+    "outingZh": "从栈桥出发，沿老城区海岸线走一段，再转向内陆参观老啤酒厂。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 110,
       "max": 260
     },
     "transit": "Start near Qingdao Railway Station for the pier. Follow the coast east, then head inland to Dengzhou Road.",
+    "transitZh": "从青岛火车站附近前往栈桥，沿海岸向东走，再转向市内的登州路。",
     "walk": [
       "青岛 栈桥 海滨 步行",
       "A waterfront walk from Zhanqiao"
@@ -1658,6 +1781,7 @@
         "lon": 120.3421,
         "lat": 36.0774,
         "tip": "Compare vintage labels and bottling equipment in the old brewery buildings. Look for the pier pavilion on the label.",
+        "tipZh": "在老厂房里对比历年的酒标和装瓶设备，找找酒标上的栈桥回澜阁。",
         "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518467.shtml",
         "category": "Museums",
         "visitMinutes": 100,
@@ -1675,6 +1799,7 @@
         "lon": 120.3128,
         "lat": 36.0612,
         "tip": "Walk toward the octagonal pavilion when the pier is open. Turn back for a view of the old waterfront.",
+        "tipZh": "栈桥开放时，朝八角亭走去，再回头看看老城区的海滨风光。",
         "source": "https://www.inqingdao.com/zh/explore/attractions/zhanqiao-pier",
         "category": "Views",
         "visitMinutes": 45,
@@ -1692,6 +1817,7 @@
         "lon": 120.3243,
         "lat": 36.0525,
         "tip": "Follow the coastal path between pine trees and red rocks. Try clam dumplings at a nearby restaurant.",
+        "tipZh": "沿松树和红色礁石之间的海滨步道走走，到附近餐馆尝尝蛤蜊饺子。",
         "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520363.shtml",
         "category": "Gardens",
         "visitMinutes": 60,
@@ -1714,6 +1840,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Start at the stone villa beside the sea and wander the tree-lined streets. Compare roof shapes and window details on neighboring houses.",
+        "tipZh": "从海边的石砌别墅出发，漫步林荫街道，比较周围房屋的屋顶造型和窗户细节。",
         "source": "https://ditu.amap.com/place/B0214024B3"
       },
       {
@@ -1731,6 +1858,7 @@
         "visitMinutes": 300,
         "selection": "core",
         "tip": "Ask about the coastal route toward Taiqing Palace. Look for the stretch where the granite slopes meet the sea.",
+        "tipZh": "咨询前往太清宫的沿海路线，找找花岗岩山坡与大海相接的那段海岸。",
         "source": "https://www.inqingdao.com/zh/explore/attractions/laoshan-dahedong-visitor-service-center"
       },
       {
@@ -1748,8 +1876,10 @@
         "visitMinutes": 420,
         "selection": "editorPick",
         "tip": "Begin at the Red Gate and set aside a full day for the traditional stair route. Stop to read the cliff inscriptions.",
+        "tipZh": "从红门起步，留出一整天走传统的登山石阶，途中停下来读读摩崖石刻。",
         "source": "https://tsgw.taian.gov.cn/art/2026/7/7/art_335172_10324145.html",
         "whyVisit": "The ascent follows a ceremonial path associated with imperial rituals and centuries of pilgrimage.",
+        "whyVisitZh": "这条登山古道见证了帝王祭祀和数百年来的朝山活动。",
         "selectionSource": "https://whc.unesco.org/en/list/437/"
       }
     ]
@@ -1763,13 +1893,16 @@
     "lon": 126.62,
     "lat": 45.77,
     "outing": "Walk from Saint Sophia Cathedral to Central Street. Pick up fresh bread on the way to the Songhua River.",
+    "outingZh": "从圣索菲亚教堂步行到中央大街，去松花江的路上买些新鲜面包。",
     "season": "January for ice sculptures or June for long walks",
+    "seasonZh": "1月看冰雕或6月适合长距离步行",
     "dailyBudget": {
       "currency": "CNY",
       "min": 120,
       "max": 300
     },
     "transit": "Follow Central Street toward the river on foot. In winter plan short outdoor sections with warm breaks in between.",
+    "transitZh": "沿中央大街步行去江边。冬天把户外行程分成几段，中途到室内暖一暖。",
     "walk": [
       "哈尔滨 中央大街 建筑 漫步",
       "Architecture along Central Street"
@@ -1793,6 +1926,7 @@
         "lon": 126.626,
         "lat": 45.768,
         "tip": "Step back into the square to see the green domes against the brickwork. Look for a bakery selling round rye bread.",
+        "tipZh": "往广场上退几步，看看绿色穹顶和砖墙的映衬，再找一家卖圆形黑麦面包的面包店。",
         "source": "https://visitharbin.ru/zh/places/saint-sophia-cathedral",
         "category": "Heritage",
         "visitMinutes": 60,
@@ -1810,6 +1944,7 @@
         "lon": 126.6157,
         "lat": 45.7797,
         "tip": "Stand beside the monument at the river end of Central Street, then follow the bank of the Songhua west.",
+        "tipZh": "在中央大街尽头靠江的纪念塔旁站一会儿，再沿松花江向西走。",
         "source": "https://www.amap.com/place/B01C30I9EP",
         "category": "Heritage",
         "visitMinutes": 40,
@@ -1827,6 +1962,7 @@
         "lon": 126.6246,
         "lat": 45.7756,
         "tip": "Walk the paths around the pond. In winter, check the park’s ice lantern schedule before planning an evening visit.",
+        "tipZh": "沿池边小路散步。冬天若想晚上来看冰灯，先查公园的展出时间。",
         "source": "https://www.amap.com/place/B01C302ABE",
         "category": "Gardens",
         "visitMinutes": 75,
@@ -1849,6 +1985,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Follow the paths between ponds and birches. In winter check whether the snow sculpture exhibition is running.",
+        "tipZh": "沿池塘和白桦林间的小路散步。冬天出发前先看看雪雕展是否开放。",
         "source": "https://visitharbin.ru/zh/places/sun-island"
       },
       {
@@ -1866,6 +2003,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Use the park’s viewing route to observe coat patterns and compare individual tigers’ stripes.",
+        "tipZh": "沿园区观赏路线观察虎皮花纹，比较每只老虎身上的条纹。",
         "source": "https://visitharbin.ru/zh/places/siberian-tiger-park"
       },
       {
@@ -1883,8 +2021,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Check the outdoor park’s winter opening dates. Arrive before dusk to see the ice by daylight and under colored lights.",
+        "tipZh": "先查室外园区冬季开放日期，傍晚前抵达，就能看到日光和彩灯下的两种冰景。",
         "source": "https://heb.bendibao.com/tour/202012/53114.shtm",
         "whyVisit": "Builders turn blocks cut from the frozen Songhua River into a temporary city of illuminated ice.",
+        "whyVisitZh": "工匠从冰封的松花江采来冰块，建起一座只在冬季亮起灯光的冰城。",
         "selectionSource": "https://english.news.cn/20261211/eebc2fa86b974f3fb8cecfe1af2b49f9/c.html"
       }
     ]
@@ -1898,13 +2038,16 @@
     "lon": 103.82,
     "lat": 36.06,
     "outing": "Start your day with hand-pulled beef noodles. Follow the Yellow River from the iron bridge toward the waterwheels.",
+    "outingZh": "早上先吃一碗手拉牛肉面，再从铁桥沿黄河走向水车。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 80,
       "max": 190
     },
     "transit": "Start near Xizhanshizi station for the museum. Take a bus east to the south bank, then follow the river path.",
+    "transitZh": "去博物馆可从西站什字站附近出发，再乘公交车向东到黄河南岸，沿河边步道走。",
     "walk": [
       "兰州 黄河 中山桥 散步",
       "A river walk from Zhongshan Bridge"
@@ -1928,6 +2071,7 @@
         "lon": 103.7742,
         "lat": 36.0707,
         "tip": "Compare painted pottery patterns and look for the bronze galloping horse in the Silk Road collection.",
+        "tipZh": "对比彩陶上的纹饰，再到丝绸之路展品中找找铜奔马。",
         "source": "https://ditu.amap.com/place/B03A30AKRC",
         "category": "Museums",
         "visitMinutes": 150,
@@ -1945,6 +2089,7 @@
         "lon": 103.8145,
         "lat": 36.0665,
         "tip": "Order beef noodles for breakfast and choose your noodle width. Walk to the bridge to watch the Yellow River below.",
+        "tipZh": "早餐点一碗牛肉面，选好喜欢的面条粗细。吃完走到桥上，看黄河从脚下流过。",
         "source": "https://www.amap.com/place/B03A30WY2W",
         "category": "Views",
         "visitMinutes": 45,
@@ -1962,6 +2107,7 @@
         "lon": 103.8396,
         "lat": 36.0654,
         "tip": "Trace the path of a bucket around a large wooden wheel to see how river water can reach a raised channel.",
+        "tipZh": "盯着大木轮上的一只水斗转一圈，看看河水怎样被送进高处的水槽。",
         "source": "https://www.amap.com/place/B03A30AQJT",
         "category": "Heritage",
         "visitMinutes": 60,
@@ -1984,6 +2130,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Cross the iron bridge and climb above the north bank. Look back along the bends in the Yellow River.",
+        "tipZh": "走过铁桥，登上北岸的山坡，回望蜿蜒的黄河。",
         "source": "https://www.amap.com/place/B03A3093D2"
       },
       {
@@ -2001,6 +2148,7 @@
         "visitMinutes": 30,
         "selection": "core",
         "tip": "Walk around the stone figures to see how the sculptor set the child against the curve of the riverbank.",
+        "tipZh": "绕着石雕走一圈，看看雕塑家怎样借河岸的曲线衬托孩子的形象。",
         "source": "https://zouzou.app/en/cities/lanzhou/yellow-river-mother"
       },
       {
@@ -2018,8 +2166,10 @@
         "visitMinutes": 240,
         "selection": "editorPick",
         "tip": "Plan a separate stay in Dunhuang. Check your ticket time and start at the digital exhibition center for the transfer to the caves.",
+        "tipZh": "单独安排在敦煌停留的时间。核对票面时段，先到数字展示中心，再换乘车辆去洞窟。",
         "source": "https://dhafund.cn/cms/whhy/352.html",
         "whyVisit": "The painted caves tell stories of Buddhist worship and travel along the Silk Roads across a thousand years.",
+        "whyVisitZh": "洞窟壁画讲述了千年间人们礼佛和往来于丝绸之路的故事。",
         "selectionSource": "https://whc.unesco.org/en/list/440"
       }
     ]
@@ -2033,13 +2183,16 @@
     "lon": 118.32,
     "lat": 29.71,
     "outing": "Begin at the foot of Huangshan. After a mountain day, slow down in the whitewashed villages of Huizhou and follow the water channels past family halls.",
+    "outingZh": "从黄山脚下出发。登山一天后，到徽州白墙村落里放慢脚步，沿水渠走过一座座祠堂。",
     "season": "April–May or October–November",
+    "seasonZh": "4月至5月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 150,
       "max": 350
     },
     "transit": "Use Tunxi for the old street, Tangkou for the mountain shuttles and Yi County for the villages. Allow separate days.",
+    "transitZh": "逛老街去屯溪，乘登山接驳车去汤口，游古村落去黟县。建议分几天安排。",
     "walk": [
       "黄山 汤口 登山路线",
       "Mountain walks from Tangkou"
@@ -2068,6 +2221,7 @@
         "visitMinutes": 420,
         "selection": "core",
         "tip": "Take a park bus toward the cableways. On the ridge, look for pines rooted in narrow cracks between granite slabs.",
+        "tipZh": "乘景区大巴前往索道站。到了山脊，找找扎根在花岗岩窄缝里的松树。",
         "source": "https://www.xuancheng.gov.cn/Content/show/1219213.html"
       },
       {
@@ -2085,6 +2239,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Start at South Lake and follow the narrow water channels toward Moon Pond. Notice how the walls frame each reflection.",
+        "tipZh": "从南湖出发，沿细窄的水渠走向月沼，看看白墙怎样框住水中的倒影。",
         "source": "https://you.ctrip.com/sight/yicounty528/140895.html"
       },
       {
@@ -2102,6 +2257,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Walk from the stone arch into the alleys. Compare the elaborate door lintels with the plain white exterior walls.",
+        "tipZh": "从石牌坊走进小巷，对比精雕细刻的门楣与素白的外墙。",
         "source": "https://you.ctrip.com/sight/yicounty528/18052.html"
       },
       {
@@ -2119,6 +2275,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Browse brushes, ink sticks and tea shops. Try a small flaky Huangshan sesame pastry while it is warm.",
+        "tipZh": "逛逛卖毛笔、墨锭和茶叶的店铺，趁热尝一个酥得掉渣的黄山烧饼。",
         "source": "https://www.amap.com/place/B0FFFTTA22"
       },
       {
@@ -2136,6 +2293,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Follow the stream beneath the covered walkway and look for mirrored rooflines in the garden ponds.",
+        "tipZh": "沿廊下的溪流走，找找园中池塘倒映的屋脊。",
         "source": "https://www.amap.com/place/B022F0073T"
       }
     ]
@@ -2149,13 +2307,16 @@
     "lon": 106.71,
     "lat": 26.58,
     "outing": "Start beside the Nanming River, then compare the timber pavilion with the stone houses in Qingyan. Try a bowl of sour soup on the way back.",
+    "outingZh": "从南明江边出发，看看木构楼阁与青岩石屋的差别，回程尝一碗酸汤。",
     "season": "April–June or September–October",
+    "seasonZh": "4月至6月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 80,
       "max": 210
     },
     "transit": "Keep Jiaxiu Pavilion and the downtown lanes together. Plan a separate trip south for Qingyan and Flower Stream Park.",
+    "transitZh": "甲秀楼和市区小巷可以一起逛。青岩古镇和花溪公园在南边，适合另安排一趟。",
     "walk": [
       "贵阳 甲秀楼 南明河 夜景",
       "An evening walk along the Nanming River"
@@ -2184,6 +2345,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Walk across Fuyu Bridge and look back at the pavilion from the opposite bank as the lights come on.",
+        "tipZh": "走过浮玉桥，等灯光亮起时从对岸回望甲秀楼。",
         "source": "https://www.amap.com/place/B035301NFU"
       },
       {
@@ -2201,6 +2363,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Walk uphill toward Hongfu Temple, then follow the lakeside path for a quieter finish.",
+        "tipZh": "沿山路往弘福寺走，再沿湖边小路散步，享受片刻清静。",
         "source": "https://www.amap.com/place/B03530P3K2"
       },
       {
@@ -2218,6 +2381,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Look for the worn paving stones of Back Street and share a portion of the town’s braised pork trotters.",
+        "tipZh": "找找背街被磨得光滑的石板路，和同伴分一份古镇的卤猪脚。",
         "source": "https://ditu.amap.com/place/B035300ESE"
       },
       {
@@ -2235,6 +2399,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Compare the patterns on embroidered jackets with the shapes of silver ornaments. Check the labels for the communities that made them.",
+        "tipZh": "对比绣衣上的图案和银饰的造型，看看展签上介绍的制作者来自哪些族群。",
         "source": "https://gzmuseum.com/zxyg/202502/965.html"
       },
       {
@@ -2252,6 +2417,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Trace the water channels between small islands and look for reflections from the low bridges.",
+        "tipZh": "沿小岛间的水道慢慢走，站在低矮的桥上看水中倒影。",
         "source": "https://www.amap.com/place/B035300A51"
       },
       {
@@ -2269,8 +2435,10 @@
         "visitMinutes": 360,
         "selection": "editorPick",
         "tip": "Book for the Jiangkou side if you plan to start here. Check whether summit access is open before climbing.",
+        "tipZh": "打算从这里出发，就预约江口方向的入口。登山前确认山顶区域是否开放。",
         "source": "https://www.amap.com/place/B0FFKFH5Y2",
         "whyVisit": "Mountain forests shelter species found nowhere else, including the Guizhou snub-nosed monkey.",
+        "whyVisitZh": "山林里栖息着多种当地特有的动物，其中就有黔金丝猴。",
         "selectionSource": "https://whc.unesco.org/en/list/1559"
       }
     ]
@@ -2284,13 +2452,16 @@
     "lon": 109.51,
     "lat": 18.25,
     "outing": "Look across the harbor from Luhuitou before picking a stretch of coast. Leave a full day for the island crossing or the trails above Yalong Bay.",
+    "outingZh": "先从鹿回头眺望港湾，再挑一段海岸游览。乘船上岛或走亚龙湾上方的山林步道，可以各留一整天。",
     "season": "November–March",
+    "seasonZh": "11月至次年3月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 170,
       "max": 410
     },
     "transit": "Group Nanshan and Tianya Haijiao on the western coast. Yalong and Haitang bays lie east of downtown.",
+    "transitZh": "西海岸的南山和天涯海角可以一起游览。亚龙湾和海棠湾都在市区以东。",
     "walk": [
       "三亚 亚龙湾 雨林 徒步",
       "Rainforest trails above Yalong Bay"
@@ -2319,6 +2490,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Follow the shaded forest paths and pause where the tree canopy opens onto the arc of Yalong Bay.",
+        "tipZh": "沿林荫步道前行，走到树冠间视野开阔的地方，停下来看看弧形的亚龙湾。",
         "source": "https://www.visitsanya.com/zh/destination/%E4%BA%9A%E9%BE%99%E6%B9%BE%E7%83%AD%E5%B8%A6%E5%A4%A9%E5%A0%82%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD"
       },
       {
@@ -2336,6 +2508,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Walk the approach to the offshore Guanyin statue, then leave time for the quieter temple courtyards.",
+        "tipZh": "沿步道走向海上观音像，再留些时间逛逛清静的寺院庭院。",
         "source": "https://ditu.amap.com/place/B03830047D"
       },
       {
@@ -2353,6 +2526,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Read the deer legend at the hilltop statue. Pick out the fishing boats and both sides of the harbor below.",
+        "tipZh": "在山顶雕像旁读读鹿回头的传说，再找找山下的渔船和港湾两岸。",
         "source": "https://www.visitsanya.com/zh/destination/%E9%B9%BF%E5%9B%9E%E5%A4%B4%E9%A3%8E%E6%99%AF%E5%8C%BA?language=chinese_simplified"
       },
       {
@@ -2370,6 +2544,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for calligraphy cut into the coastal boulders. Ask a friend how they would translate the phrase meaning the ends of the earth.",
+        "tipZh": "找找海边巨石上的书法题刻，问问朋友会怎么翻译“天涯海角”。",
         "source": "https://www.visitsanya.com/zh/destination/%E5%A4%A9%E6%B6%AF%E6%B5%B7%E8%A7%92"
       },
       {
@@ -2387,6 +2562,7 @@
         "visitMinutes": 300,
         "selection": "core",
         "tip": "Start at the mainland pier and walk the island coast after the crossing. Check the return sailing time at the terminal.",
+        "tipZh": "从陆地一侧的码头乘船，上岛后沿海岸步行。在码头确认好返航时间。",
         "source": "https://www.amap.com/place/B03830NBOA"
       }
     ]
@@ -2400,13 +2576,16 @@
     "lon": 117.94,
     "lat": 40.98,
     "outing": "Walk from palace halls to grassy open spaces at the Mountain Resort. Compare the temple roofs on the hillside with the museum’s models.",
+    "outingZh": "在避暑山庄从宫殿走到开阔的草地，再把山坡上的寺庙屋顶与博物馆的模型对照起来。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 260
     },
     "transit": "The resort covers a large area. Start at Lizheng Gate and give the temples north of the grounds their own half day.",
+    "transitZh": "山庄很大，可从丽正门开始游览。山庄以北的寺庙另留半天。",
     "walk": [
       "承德 避暑山庄 步行 路线",
       "Walking through the Mountain Resort"
@@ -2435,6 +2614,7 @@
         "visitMinutes": 240,
         "selection": "core",
         "tip": "Walk from the timber halls to the lake islands to see how the Qing court combined northern grassland and southern garden scenery.",
+        "tipZh": "从木构殿堂走向湖中小岛，看看清代宫廷如何将北方草原和江南园林的景致融在一起。",
         "source": "https://ditu.amap.com/place/B013A007VK"
       },
       {
@@ -2452,6 +2632,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Look up at the large wooden Guanyin figure and then compare the front halls with the terraces behind them.",
+        "tipZh": "抬头仰望巨大的木雕观音像，再比较前部的殿堂和后方的层层台地。",
         "source": "https://ditu.amap.com/place/B013A009N7"
       },
       {
@@ -2469,6 +2650,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Follow the terraces toward the red central building and compare the shapes of the windows at each level.",
+        "tipZh": "沿台地走向中央的红色建筑，留意各层窗户的形状有何不同。",
         "source": "https://s.visitbeijing.com.cn/attraction/119743"
       },
       {
@@ -2486,6 +2668,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Use the exhibits on the summer residence to match the names of the outlying temples with their locations.",
+        "tipZh": "借助避暑山庄的展品，把周边寺庙的名字和位置一一对应起来。",
         "source": "https://www.chengde.gov.cn/art/2019/11/13/art_362_154518.html"
       },
       {
@@ -2503,6 +2686,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Compare the balancing rock’s silhouette from the foothills and from higher on the trail.",
+        "tipZh": "分别从山脚和步道高处看那块顶端宽大的巨石，比较它的轮廓。",
         "source": "https://www.amap.com/place/B013A017GU"
       },
       {
@@ -2520,8 +2704,10 @@
         "visitMinutes": 240,
         "selection": "editorPick",
         "tip": "Use the visitor center map to pick a procession route and one tomb complex before boarding a shuttle.",
+        "tipZh": "上接驳车前，先用游客中心的地图选好一条神道和一处陵寝。",
         "source": "https://www.amap.com/place/B0FFG1BU3M",
         "whyVisit": "Avenues of stone figures lead toward imperial burial grounds set against the mountains, a lesson in how Qing rulers planned ceremonial landscapes.",
+        "whyVisitZh": "排列着石像的神道通往背靠群山的皇陵，展现了清代统治者如何布局祭祀空间。",
         "selectionSource": "https://whc.unesco.org/en/list/1004/"
       }
     ]
@@ -2535,13 +2721,16 @@
     "lon": 112.45,
     "lat": 34.62,
     "outing": "Trace the folds of carved robes at Longmen, then look for the same shapes in glazed figures at the museum. Leave the old town for dusk.",
+    "outingZh": "先看龙门石窟雕像的衣褶，再去博物馆的釉陶俑上找相似的线条，傍晚留给老城。",
     "season": "April for peonies or October",
+    "seasonZh": "4月赏牡丹或10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 250
     },
     "transit": "The grottoes are south of the city and White Horse Temple is to the east. Group the old town and Yingtian Gate together.",
+    "transitZh": "石窟在城南，白马寺在城东。老城和应天门可以安排在一起。",
     "walk": [
       "洛阳 龙门石窟 游览路线",
       "Walking the two banks at Longmen"
@@ -2570,6 +2759,7 @@
         "visitMinutes": 210,
         "selection": "core",
         "tip": "Follow the west bank to Fengxian Temple. Look back across the Yi River for the scale of the carvings against the cliffs.",
+        "tipZh": "沿西岸走到奉先寺，再从伊河对岸回望，感受崖壁上造像的规模。",
         "source": "https://you.ctrip.com/sight/luoyang198/8865.html"
       },
       {
@@ -2587,6 +2777,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Compare the roof profiles of the Chinese, Indian and Southeast Asian temple buildings within the grounds.",
+        "tipZh": "比较寺内中国、印度和东南亚风格建筑的屋顶轮廓。",
         "source": "https://www.amap.com/place/B017B00LMC"
       },
       {
@@ -2604,6 +2795,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for glazed Tang horses and camels. Notice where amber and green glazes run together.",
+        "tipZh": "找找唐代釉陶马和骆驼，留意琥珀色与绿色的釉彩在哪里交融。",
         "source": "https://ditu.amap.com/place/B017B0PPZT"
       },
       {
@@ -2621,6 +2813,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Compare the excavated foundations with the reconstructed gate. Cross the plaza to see the entire roofline.",
+        "tipZh": "把出土的地基和复建的城门对照起来，再穿过广场看完整的屋顶轮廓。",
         "source": "https://you.ctrip.com/sight/luoyang198/5253398.html"
       },
       {
@@ -2638,6 +2831,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Start by Wenfeng Pagoda and follow the water around the illuminated courtyards in the evening.",
+        "tipZh": "傍晚从文峰塔旁出发，沿水岸绕过灯光映照的庭院。",
         "source": "https://you.ctrip.com/sight/luoyang198/2509137.html"
       },
       {
@@ -2655,8 +2849,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Continue beyond the temple courtyards to the Pagoda Forest and compare the different silhouettes.",
+        "tipZh": "穿过寺院继续走到塔林，比较一座座塔的轮廓。",
         "source": "https://www.zhengzhou.gov.cn/view42204/6498142.jhtml",
         "whyVisit": "Generations of monks are commemorated here in brick and stone, adding a quieter chapter to Shaolin’s martial arts history.",
+        "whyVisitZh": "砖石砌成的塔纪念着历代僧人，也让人看到少林武术历史中宁静的一面。",
         "selectionSource": "https://whc.unesco.org/en/list/1305/"
       }
     ]
@@ -2670,13 +2866,16 @@
     "lon": 114.169,
     "lat": 22.32,
     "outing": "Ride up to the Peak for the shape of the harbor. Cross by ferry to compare that view with paintings and photographs in the art museum.",
+    "outingZh": "上太平山顶看港湾的轮廓，再乘渡轮过海，把眼前的景色与艺术馆里的画作和照片对照起来。",
     "season": "October–December",
+    "seasonZh": "10月至12月",
     "dailyBudget": {
       "currency": "HKD",
       "min": 250,
       "max": 650
     },
     "transit": "Take the MTR to Diamond Hill for the garden. Use the Star Ferry to pair the Kowloon waterfront with Central.",
+    "transitZh": "去南莲园池可乘港铁到钻石山站，游览九龙海滨和中环可搭乘天星小轮往返。",
     "walk": [
       "香港 中環 上環 步行",
       "Explore Central and Sheung Wan on foot"
@@ -2705,6 +2904,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Ride the steep line to the Peak and follow Lugard Road for changing views of Victoria Harbour.",
+        "tipZh": "乘缆车沿陡坡上山，再沿卢吉道步行，从不同角度欣赏维多利亚港。",
         "source": "https://www.thepeak.com.hk/sites/peak/files/inline-files/Guide%20map%20to%20peak%20tram%20lower%20terminus_ENG_1.pdf#page=1"
       },
       {
@@ -2722,6 +2922,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for paintings of the old harbor. Compare the coastline in the pictures with the skyline from the waterfront windows.",
+        "tipZh": "找找描绘昔日海港的画作，对照画中的海岸线和临海窗外的城市天际线。",
         "source": "https://www.museums.gov.hk/en/web/portal/plan-your-visit.html?museum=SpM"
       },
       {
@@ -2739,6 +2940,7 @@
         "visitMinutes": 45,
         "selection": "core",
         "tip": "Look up at the hanging incense coils. Find the figures associated with literature and martial arts.",
+        "tipZh": "抬头看看悬挂的盘香，找找分别掌管文事和武事的神像。",
         "source": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-man-mo-temple.html"
       },
       {
@@ -2756,6 +2958,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Follow the courtyards toward the Good Wish Garden, paying attention to the colored tiles and animal carvings.",
+        "tipZh": "穿过庭院往从心苑走，留意彩瓦和动物雕刻。",
         "source": "https://www.ctc.org.hk/en/temple/%E5%97%87%E8%89%B2%E5%9C%92%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0/"
       },
       {
@@ -2773,6 +2976,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Follow the one-way garden path around the golden pavilion. Look for the way rocks frame the water and distant high-rises.",
+        "tipZh": "沿单向游园路线绕过金阁，看看山石如何把水面与远处的高楼框在一起。",
         "source": "https://www.lcsd.gov.hk/en/parks/nlg/index.html"
       },
       {
@@ -2790,8 +2994,10 @@
         "visitMinutes": 150,
         "selection": "editorPick",
         "tip": "From the bus terminus follow the market streets to the pedestrian bridge for a view of the houses on stilts.",
+        "tipZh": "从巴士总站沿集市街道走到行人桥，在桥上看水上的棚屋。",
         "source": "https://www.discoverhongkong.com/eng/outdoors/a-unique-day-out-on-outlying-islands.html",
         "whyVisit": "Dried seafood stalls and shrimp paste shops offer a taste of Lantau’s fishing traditions.",
+        "whyVisitZh": "海味摊和虾酱店让人尝到大屿山渔村的传统风味。",
         "selectionSource": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-tai-o-local-specialty-market.html"
       }
     ]
@@ -2805,13 +3011,16 @@
     "lon": 110.48,
     "lat": 29.12,
     "outing": "Look down between sandstone pillars at Wulingyuan, then go underground at Yellow Dragon Cave. Give Tianmen Mountain a separate day.",
+    "outingZh": "在武陵源俯瞰砂岩峰林，再深入黄龙洞探访地下景观。天门山另留一天。",
     "season": "April–May or September–October",
+    "seasonZh": "4月至5月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 170,
       "max": 420
     },
     "transit": "Tianmen Mountain starts downtown. Stay in Wulingyuan for the forest park, lake and caves, and check the exact gate on each ticket.",
+    "transitZh": "去天门山从市区出发。游森林公园、湖泊和溶洞可住在武陵源，记得核对每张票的具体入口。",
     "walk": [
       "张家界 武陵源 徒步 线路",
       "Footpaths among the sandstone pillars"
@@ -2840,6 +3049,7 @@
         "visitMinutes": 420,
         "selection": "core",
         "tip": "Use the east entrance for the park shuttle network. Choose one high viewpoint area and leave time to see the pillars from the valley.",
+        "tipZh": "从东门进园搭乘景区接驳车。选一处高地观景，也留些时间从谷底仰望石峰。",
         "source": "https://www.haoliday.com/zh/explore/zhangjiajie/p/wulingyuan-east-gate"
       },
       {
@@ -2857,6 +3067,7 @@
         "visitMinutes": 300,
         "selection": "core",
         "tip": "Look for the winding road below the cable car and the huge natural arch. Confirm which direction your ticket uses the cableway.",
+        "tipZh": "找找缆车下方曲折的盘山路和巨大的天然石拱。确认票上安排的是上山还是下山乘索道。",
         "source": "https://www.amap.com/place/B0FFFPP8SU"
       },
       {
@@ -2874,6 +3085,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Compare the underground river with the high dry chambers above it. Check whether the boat segment is operating.",
+        "tipZh": "比较地下河与上方高处干燥的洞厅，先确认乘船游览的路段是否开放。",
         "source": "https://you.ctrip.com/sight/zhangjiajie23/2439.html"
       },
       {
@@ -2891,6 +3103,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Take the lake cruise for a water-level view of the surrounding peaks. Pause by the waterfall on the return walk.",
+        "tipZh": "乘游船从水面欣赏周围的山峰，步行返回时在瀑布旁停一停。",
         "source": "https://you.ctrip.com/sight/zhangjiajie23/2440.html"
       },
       {
@@ -2908,6 +3121,7 @@
         "visitMinutes": 210,
         "selection": "core",
         "tip": "Compare the glass bridge view with the canyon floor. Check which trails and bridge sections are included in your ticket.",
+        "tipZh": "对比玻璃桥上和峡谷底部的视野，核对门票包含哪些步道和桥段。",
         "source": "https://www.chinaglassbridge.com/tickets?lang=zh-CN"
       },
       {
@@ -2925,8 +3139,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Start at Hong Bridge and walk both banks of the Tuo River. Return in the morning for a quieter look.",
+        "tipZh": "从虹桥出发，沿沱江两岸走走。想看清静些的古城，可以清晨再来。",
         "source": "https://ditu.amap.com/place/B02E700E5J",
         "whyVisit": "The riverbank gives a close view of the timber supports that hold traditional riverside homes above the water.",
+        "whyVisitZh": "站在江岸边，可以近看传统吊脚楼下支撑房屋的木柱。",
         "selectionSource": "https://whc.unesco.org/en/tentativelists/5337"
       }
     ]
@@ -2940,13 +3156,16 @@
     "lon": 111.67,
     "lat": 40.82,
     "outing": "Compare a silver Buddha, tiny carved figures and artifacts from the steppe. Order a pot of salty milk tea and share a steamer of lamb dumplings.",
+    "outingZh": "对比银佛、小巧的雕像和草原文物，再点一壶咸奶茶，和同伴分一笼羊肉烧麦。",
     "season": "June–September",
+    "seasonZh": "6月至9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 240
     },
     "transit": "Walk between Dazhao and Five Pagoda Temple. Check the museum location before leaving the old town and reserve time for the ride south to Zhaojun.",
+    "transitZh": "大召寺和五塔寺之间可以步行。离开老城前确认博物院的位置，并留出南下去昭君博物院的车程。",
     "walk": [
       "呼和浩特 大召 老街 步行",
       "An old-town walk around Dazhao"
@@ -2975,6 +3194,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Look for dragons wrapped around the pillars near the silver Buddha. Browse the old streets outside after your visit.",
+        "tipZh": "找找银佛附近盘绕在柱子上的龙，参观后再去逛逛寺外的老街。",
         "source": "https://you.ctrip.com/sight/hohhot156/8950.html"
       },
       {
@@ -2992,6 +3212,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Choose a gallery on the grasslands and trace how saddles, harnesses and ornaments changed with their owners’ journeys.",
+        "tipZh": "选一个草原主题展厅，看看马鞍、马具和饰物怎样随着主人的迁徙而变化。",
         "source": "https://inews.nmgnews.com.cn/system/2025/05/30/030161408.shtml"
       },
       {
@@ -3009,6 +3230,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Look for the carved astronomical chart and see how many different scripts you can recognize on the monuments.",
+        "tipZh": "找找石刻天文图，再看看碑刻上有几种你认得的文字。",
         "source": "https://www.amap.com/place/B0FFGMDTBH"
       },
       {
@@ -3026,6 +3248,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Follow the life of Wang Zhaojun through the galleries, then compare the historic account with the legends told around the burial mound.",
+        "tipZh": "沿着展厅了解王昭君的一生，再把史料记载与昭君墓一带流传的故事作比较。",
         "source": "https://ditu.amap.com/place/B01D701IUD"
       },
       {
@@ -3043,6 +3266,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Walk through the sequence of official courtyards and look at how the buildings separated public business from private life.",
+        "tipZh": "依次穿过衙署的院落，看看建筑布局如何分隔办公与起居空间。",
         "source": "https://hu.bendibao.com/tour/202585/65621.shtm"
       },
       {
@@ -3060,8 +3284,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Study the city plan in the museum first. Arrange onward transport to the ruins about five kilometers north.",
+        "tipZh": "先在博物馆看城址平面图，再安排交通前往北面约五公里处的遗址。",
         "source": "https://wtlygdj.xlgl.gov.cn/wtlygdj/ywgz/wwbh/69eee708273b4a2e877fb32f68a09f8a/index.html",
         "whyVisit": "The outlines of Kublai Khan’s summer capital show how a walled city and a nomadic court shared the grasslands.",
+        "whyVisitZh": "忽必烈夏都的城址轮廓，展现了有城墙的都城与游牧宫廷如何共处于草原上。",
         "selectionSource": "https://whc.unesco.org/en/list/1389/"
       }
     ]
@@ -3075,13 +3301,16 @@
     "lon": 115.89,
     "lat": 28.68,
     "outing": "Read a few lines from Wang Bo’s preface to the pavilion. Cross the river to see the skyline from Qiushui Square as evening falls.",
+    "outingZh": "读几句王勃的《滕王阁序》，傍晚过江到秋水广场看城市天际线。",
     "season": "March–May or October–November",
+    "seasonZh": "3月至5月或10月至11月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 80,
       "max": 210
     },
     "transit": "Use the metro to cross the Gan River. Keep the pavilion and the uprising museum together on the east bank.",
+    "transitZh": "可乘地铁过赣江。江东岸的滕王阁和起义纪念馆可以一起参观。",
     "walk": [
       "南昌 滕王阁 赣江 散步",
       "A river walk near Tengwang Pavilion"
@@ -3110,6 +3339,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Carry a translation of Wang Bo’s preface to the upper galleries and compare the river view with his description of autumn.",
+        "tipZh": "带着《滕王阁序》的译文登上高层回廊，把眼前的江景与王勃笔下的秋色对照起来。",
         "source": "https://you.ctrip.com/sight/nanchang175/9075.html"
       },
       {
@@ -3127,6 +3357,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Trace the development of Jiangxi ceramics through the shapes of bowls and the changing colors of their glazes.",
+        "tipZh": "从碗的造型和釉色的变化，了解江西陶瓷的发展。",
         "source": "https://tt.jxnews.com.cn/news/2638556?app=nctt"
       },
       {
@@ -3144,6 +3375,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Compare the period rooms of the former hotel with street photographs of Nanchang in 1927.",
+        "tipZh": "把旧旅馆里按当年样貌陈设的房间与1927年的南昌街景照片对照着看。",
         "source": "https://www.minge.gov.cn/n1/2026/0416/c415172-40702909.html"
       },
       {
@@ -3161,6 +3393,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Notice how the painter used empty space around a single bird or fish. Walk the garden to look for similar compositions.",
+        "tipZh": "留意画家如何在一只鸟或一条鱼的周围留白，再到园中找找类似的构图。",
         "source": "https://wgxj.nc.gov.cn/wgxlj/whcg/202204/c10e54cf79f44cd694469c865d13d7c5.shtml"
       },
       {
@@ -3178,6 +3411,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Look across the river for Tengwang Pavilion. If the fountain is on your list, check the day’s schedule before heading over.",
+        "tipZh": "隔江找找滕王阁。若想看喷泉，出发前先查当天的开放时间。",
         "source": "https://hgt.nc.gov.cn/hgtqrmzf/hgtfm/202604/85e25dfb797d41b983f074d55fcdf92f.shtml"
       },
       {
@@ -3195,8 +3429,10 @@
         "visitMinutes": 360,
         "selection": "editorPick",
         "tip": "Start at the south transfer center. Check the last return bus before setting out for the ridge paths.",
+        "tipZh": "从南门换乘中心出发，走上山脊步道前先确认末班返程车的时间。",
         "source": "https://www.lushan.gov.cn/zwgk_194695/zfxxgkzl_194696/fdzdgknr_194705/zdlyxx/shgysy/ggwhly/202403/t20240320_6458511.html",
         "whyVisit": "For centuries these misty ridges and waterfalls have shaped how Chinese poets and painters imagined a mountain retreat.",
+        "whyVisitZh": "几个世纪以来，云雾中的山岭和瀑布一直影响着中国诗人和画家对山居隐逸生活的想象。",
         "selectionSource": "https://whc.unesco.org/en/list/778"
       }
     ]
@@ -3210,13 +3446,16 @@
     "lon": 125.32,
     "lat": 43.89,
     "outing": "Start with the city’s 20th-century history, then compare the open-air sculptures with the silhouettes of trees beside South Lake.",
+    "outingZh": "先了解长春二十世纪的历史，再对比户外雕塑与南湖岸边树木的轮廓。",
     "season": "June–September or January for snow",
+    "seasonZh": "6月至9月或1月赏雪",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 230
     },
     "transit": "The palace is north of downtown. Pair Jingyuetan with a southeastern museum visit and leave time for the return ride.",
+    "transitZh": "伪满皇宫在市中心以北。可把净月潭和东南部的博物院安排在一起，留出返程时间。",
     "walk": [
       "长春 净月潭 森林 步道",
       "Forest trails at Jingyuetan"
@@ -3245,6 +3484,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Use the maps and photographs to understand the Japanese occupation of Manchuria and Puyi’s role in the puppet state.",
+        "tipZh": "通过地图和照片了解日本占领中国东北的历史，以及溥仪在伪满洲国扮演的角色。",
         "source": "https://you.ctrip.com/sight/changchun216/10531.html"
       },
       {
@@ -3262,6 +3502,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Pick one section of the reservoir shore and follow the path into the forest. The full circuit is much longer than it looks.",
+        "tipZh": "选一段水库岸线，沿小路走进森林。环潭一周的路比看起来长得多。",
         "source": "https://www.amap.com/place/B01AF085RR"
       },
       {
@@ -3279,6 +3520,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for maps of early settlements in the Northeast and compare them with modern provincial boundaries.",
+        "tipZh": "找找东北早期聚落的分布图，与今天的省界对照一下。",
         "source": "https://whhlyt.jl.gov.cn/ggfw/whcg/bwg/201602/t20160225_3107944.html"
       },
       {
@@ -3296,6 +3538,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Pick a theme such as movement and find three sculptors who approached it in different materials.",
+        "tipZh": "选一个主题，比如动感，找三位用不同材料表现这个主题的雕塑家。",
         "source": "https://www.amap.com/place/B01AF09Z8B"
       },
       {
@@ -3313,6 +3556,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Walk along the tree-lined shore and look for the connected pavilions reflected in the water.",
+        "tipZh": "沿林荫湖岸漫步，找找水中相连的亭阁倒影。",
         "source": "https://ditu.amap.com/place/B01AF07OT6"
       },
       {
@@ -3330,8 +3574,10 @@
         "visitMinutes": 360,
         "selection": "editorPick",
         "tip": "Confirm your north route departure point and check summit visibility. Keep the waterfall walk as an option on cloudy days.",
+        "tipZh": "确认北坡路线的出发点，查看山顶能见度。多云时也可以选择步行去看瀑布。",
         "source": "https://cbs.cnjiwang.com/jlsjz_22865/jlsjnzgx/202107/3419508.html",
         "whyVisit": "A deep lake fills the summit crater of a volcano, while hot springs reveal the heat still beneath the landscape.",
+        "whyVisitZh": "山顶火山口里是一座深湖，温泉则让人感受到地下依然蕴藏的热量。",
         "selectionSource": "https://www.unesco.org/en/iggp/mount-changbaishan-unesco-global-geopark"
       }
     ]
@@ -3345,13 +3591,16 @@
     "lon": 123.43,
     "lat": 41.8,
     "outing": "Compare the courtyards of the early Qing palace with the buildings of the Zhang residence. Leave a morning for the tree-lined approach to Zhaoling.",
+    "outingZh": "比较清初皇宫的庭院和张氏旧居的建筑，再留一个上午走走通往昭陵的林荫道。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 240
     },
     "transit": "Walk between the palace and the Zhang residence. The provincial museum is farther south, while Beiling Park lies north of the center.",
+    "transitZh": "故宫与张氏旧居之间可以步行。省博物馆在更南边，北陵公园则在市中心以北。",
     "walk": [
       "沈阳 故宫 中街 徒步",
       "Walk from the palace to Middle Street"
@@ -3380,6 +3629,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Find the octagonal hall and the two rows of pavilions. Compare their layout with the central courtyard buildings.",
+        "tipZh": "找找八角形的大殿和两列亭子，比较它们与中路庭院建筑的布局。",
         "source": "https://www.sypm.org.cn/contact.html"
       },
       {
@@ -3397,6 +3647,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Follow the stone animals on the approach to the tomb and look for dragon patterns on the sculpture and tiles.",
+        "tipZh": "沿陵前的石兽往里走，找找雕刻和瓦片上的龙纹。",
         "source": "https://www.amap.com/place/B00180J99V"
       },
       {
@@ -3414,6 +3665,7 @@
         "visitMinutes": 100,
         "selection": "core",
         "tip": "Compare the brick mansions and traditional courtyards to see how the family expanded its home over time.",
+        "tipZh": "对比砖砌洋楼与传统院落，看看张家如何逐步扩建宅院。",
         "source": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026031713582531639/index.shtml"
       },
       {
@@ -3431,6 +3683,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Check the current calligraphy and painting displays. Follow the seals and handwritten notes added to a scroll by later owners.",
+        "tipZh": "先查当前展出的书画作品，沿着长卷找找后来的收藏者留下的印章和题跋。",
         "source": "https://art.idai.ly/museums/lqb7q09"
       },
       {
@@ -3448,6 +3701,7 @@
         "visitMinutes": 100,
         "selection": "core",
         "tip": "Start at the monument shaped like a calendar page. Use the exhibit timeline to follow events after September 18, 1931.",
+        "tipZh": "从形似一页日历的纪念碑开始，沿展览时间线了解1931年9月18日之后发生的事。",
         "source": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026032314000396035/index.shtml"
       },
       {
@@ -3465,8 +3719,10 @@
         "visitMinutes": 120,
         "selection": "editorPick",
         "tip": "Look for a model of the hilltop defenses before deciding whether to add the climb to the archaeological site.",
+        "tipZh": "先看山顶防御设施的模型，再决定要不要登山参观遗址。",
         "source": "https://wlgdj.benxi.gov.cn/publicity/ywgz/zwgg/135589",
         "whyVisit": "The museum helps you trace the early Koguryo capital whose builders used the mountain’s cliffs as fortifications.",
+        "whyVisitZh": "从馆内展览可以了解高句丽早期都城的布局，以及建城者如何利用山崖构筑防线。",
         "selectionSource": "https://whc.unesco.org/en/list/1135/"
       }
     ]
@@ -3480,13 +3736,16 @@
     "lon": 113.541,
     "lat": 22.194,
     "outing": "Follow the patterned paving to the ruins of St. Paul’s and look for Chinese motifs carved into the façade. Compare the city from the fortress above.",
+    "outingZh": "沿花纹石路走到大三巴，找找立面上的中式纹样，再登上炮台换个角度看城区。",
     "season": "October–December",
+    "seasonZh": "10月至12月",
     "dailyBudget": {
       "currency": "MOP",
       "min": 180,
       "max": 450
     },
     "transit": "The historic center is compact. Walk between Senado Square and the ruins, then use a bus or taxi to the A-Ma Temple end of the peninsula.",
+    "transitZh": "历史城区不大，议事亭前地和大三巴之间可以步行。去半岛另一端的妈阁庙可坐公交车或打车。",
     "walk": [
       "澳門 歷史城區 散步",
       "Walk the historic center"
@@ -3515,6 +3774,7 @@
         "visitMinutes": 45,
         "selection": "core",
         "tip": "Climb the stone staircase and look for Chinese inscriptions among the carved religious figures on the surviving façade.",
+        "tipZh": "登上石阶，在留存的建筑立面上，找找宗教人物雕像间的中文题字。",
         "source": "https://content.macaotourism.gov.mo/uploads/mgto_brouchures/13630ce2713055a8003b4666ef9a4b705d679958.pdf#page=6"
       },
       {
@@ -3532,6 +3792,7 @@
         "visitMinutes": 45,
         "selection": "core",
         "tip": "Follow the wave pattern in the paving toward the pastel façades. Look back down the square from the church end.",
+        "tipZh": "沿地面的波浪纹走向彩色建筑，在教堂一端回望广场。",
         "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=7"
       },
       {
@@ -3549,6 +3810,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Walk uphill through the temple’s separate shrines and find the inscriptions carved into exposed boulders.",
+        "tipZh": "沿山坡逐一参观各座殿堂，找找裸露巨石上的题刻。",
         "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=3"
       },
       {
@@ -3566,6 +3828,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Look at the window shutters and small courtyards to see how the house draws air and light into its rooms.",
+        "tipZh": "留意百叶窗和小天井，看看这座宅院怎样让空气和光线进入室内。",
         "source": "https://www.gov.mo/zh-hant/apm-entity-page/gov-department-institutions-of-the-msar/apm-550/apm-644/instalacoes-culturais/apm-4813/"
       },
       {
@@ -3583,6 +3846,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Follow the ramparts above the old city. Look west for the ruins and east for the dense pattern of apartment blocks.",
+        "tipZh": "沿老城上方的炮台城墙走走，向西看大三巴，向东看密集的住宅楼。",
         "source": "https://content.macaotourism.gov.mo/uploads/mgto_brochures/e6a1ca15ea6f9438b60449a0badc75c512c3081d.pdf#page=11"
       }
     ]
@@ -3596,13 +3860,16 @@
     "lon": 106.23,
     "lat": 38.49,
     "outing": "Use the museum to learn the shapes of Western Xia writing. Look for them again near the royal tombs below the Helan Mountains.",
+    "outingZh": "先在博物馆认一认西夏文字的形状，再到贺兰山下的王陵附近找找这些字。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 110,
       "max": 290
     },
     "transit": "The tombs, rock art and film sets lie west of the city. Check return transport before leaving downtown and avoid trying all three in one morning.",
+    "transitZh": "王陵、岩画和影视城都在城西。离开市区前确认返程交通，别把三处都挤在一个上午。",
     "walk": [
       "银川 西夏陵 游览路线",
       "Visiting the Western Xia tombs"
@@ -3631,6 +3898,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Visit the museum before walking among the earthen remains. Use the reconstruction models to imagine the towers that once stood here.",
+        "tipZh": "先参观博物馆，再走进夯土遗迹之间，借助复原模型想象当年的塔楼。",
         "source": "https://whhlyt.nx.gov.cn/zwgk/fdzdgknr/tzgg/202405/P020250609549636060930.pdf#page=11"
       },
       {
@@ -3648,6 +3916,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Look for carved faces and animals along the ravine. Compare the shallow marks on the rock with the reproductions in the museum.",
+        "tipZh": "沿山沟寻找刻在岩石上的人面和动物，把浅浅的刻痕与博物馆里的复制品对照起来。",
         "source": "https://yc.bendibao.com/jingdian/helanshanbihua/"
       },
       {
@@ -3665,6 +3934,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Walk through the earthen gates and compare the film stills with the streets where scenes were shot.",
+        "tipZh": "穿过土筑的城门，对照电影剧照找找拍摄时的街景。",
         "source": "https://www.amap.com/place/B0FFJP12VE"
       },
       {
@@ -3682,6 +3952,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for Western Xia inscriptions and compare their dense square forms with familiar Chinese characters.",
+        "tipZh": "找到西夏文题刻，比较这些笔画密集的方块字与熟悉的汉字。",
         "source": "https://www.ihg.com.cn/evenhotels/hotels/cn/zh/yinchuan/incyh/hoteldetail/local-area-guide"
       },
       {
@@ -3699,6 +3970,7 @@
         "visitMinutes": 45,
         "selection": "core",
         "tip": "View the tower from the adjoining shopping lanes. Compare the openings in the brick base with the timber levels above.",
+        "tipZh": "从旁边的商业街巷看鼓楼，比较砖砌基座上的门洞与上方的木构楼层。",
         "source": "https://www.amap.com/place/B03B701435"
       },
       {
@@ -3716,8 +3988,10 @@
         "visitMinutes": 210,
         "selection": "editorPick",
         "tip": "Begin on the river side and check the transfer route to the desert section before buying activity tickets.",
+        "tipZh": "从黄河一侧开始游览，买项目票前先确认前往沙漠区的换乘路线。",
         "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35116",
         "whyVisit": "From the dunes you can see the Yellow River turn along the southern edge of the Tengger Desert.",
+        "whyVisitZh": "站在沙丘上，能看见黄河沿腾格里沙漠南缘转弯。",
         "selectionSource": "https://english.www.gov.cn/news/202411/26/content_WS67452b32c6d0868f4e8ed6c6.html"
       }
     ]
@@ -3731,13 +4005,16 @@
     "lon": 101.78,
     "lat": 36.62,
     "outing": "Begin with the painted pottery at the provincial museum. At Kumbum, look for fabric appliqué and painted details around the courtyards.",
+    "outingZh": "先看省博物馆的彩陶，再到塔尔寺的庭院里寻找堆绣和彩绘细节。",
     "season": "June–September",
+    "seasonZh": "6月至9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 90,
       "max": 240
     },
     "transit": "Visit the provincial museum and People’s Park on the west side. Allow a separate return journey to Kumbum Monastery in Huangzhong.",
+    "transitZh": "省博物馆和人民公园都在城西。去湟中的塔尔寺要单独安排往返交通。",
     "walk": [
       "西宁 塔尔寺 参观 路线",
       "Visiting Kumbum Monastery"
@@ -3766,6 +4043,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Look for the contrast between painted murals, embroidered appliqué and sculpted butter decorations. Follow posted rules for photography.",
+        "tipZh": "看看壁画、堆绣和酥油花的表现手法有什么不同，拍照时遵守现场规定。",
         "source": "https://visitcn.com.cn/zh/attractions/xining-taersi"
       },
       {
@@ -3783,6 +4061,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Choose a painted pottery vessel and trace its repeating geometric pattern around the neck and body.",
+        "tipZh": "挑一件彩陶器，顺着器颈和器身看几何纹样如何反复出现。",
         "source": "https://ditu.amap.com/place/B03CB040C9"
       },
       {
@@ -3800,6 +4079,7 @@
         "visitMinutes": 45,
         "selection": "core",
         "tip": "Look at the rooflines and entrance from the street. Check visitor access before entering and leave the prayer areas to worshippers.",
+        "tipZh": "从街边欣赏屋顶轮廓和入口。入内前确认参观范围，把礼拜区域留给信众。",
         "source": "https://www.amap.com/place/B03CB0SKT6"
       },
       {
@@ -3817,6 +4097,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Check which building hosts the long painted scroll. Pick one small scene and study the clothing and landscape around it.",
+        "tipZh": "先确认长卷在哪栋楼展出，再选一处小场景，细看人物服饰和周围的山水。",
         "source": "https://www.museumschina.cn/museums/details?id=202208231356330308"
       },
       {
@@ -3834,6 +4115,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Walk around the lake and through the flower beds for a quiet break after the museums.",
+        "tipZh": "逛完博物馆，沿湖走走，穿过花坛间的小路，安静地歇一会儿。",
         "source": "https://www.amap.com/place/B03CB03D01"
       },
       {
@@ -3851,8 +4133,10 @@
         "visitMinutes": 150,
         "selection": "editorPick",
         "tip": "Use the designated lakeside paths at Erlangjian. Bring binoculars to watch the waterbirds from a distance.",
+        "tipZh": "在二郎剑沿指定的湖边步道行走，带上望远镜，从远处观察水鸟。",
         "source": "https://www.amap.com/place/B03CE0000D",
         "whyVisit": "This vast salt lake on the plateau is an important resting place for migratory birds.",
+        "whyVisitZh": "这片辽阔的高原咸水湖是候鸟迁徙途中重要的停歇地。",
         "selectionSource": "https://whc.unesco.org/en/tentativelists/6186"
       }
     ]
@@ -3866,13 +4150,16 @@
     "lon": 113.3,
     "lat": 40.09,
     "outing": "Start with the carved figures at Yungang, then compare how artists worked in clay, glazed tile and wood inside the city walls.",
+    "outingZh": "先看云冈的石雕造像，再进城比较匠人运用泥塑、琉璃和木材的不同手法。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 260
     },
     "transit": "Group the temples and screen wall inside the old city. Plan a separate journey west to Yungang and east for the city museum.",
+    "transitZh": "老城内的寺院和九龙壁可以一起逛。西边的云冈石窟和东边的市博物馆分别安排交通。",
     "walk": [
       "大同 古城 寺庙 徒步",
       "A temple walk in the walled city"
@@ -3901,6 +4188,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Compare the large seated Buddha in Cave 20 with the densely carved walls of the smaller chambers. Check which caves are open on arrival.",
+        "tipZh": "对比第二十窟的大坐佛和小洞窟中布满雕刻的石壁，入园时先确认哪些洞窟开放。",
         "source": "https://ditu.amap.com/place/B01600MGBM"
       },
       {
@@ -3918,6 +4206,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look between the great timber columns for painted panels, then compare the figures and roof brackets in the lower complex.",
+        "tipZh": "在粗大的木柱间寻找彩绘，再到下寺比较造像和屋檐下的斗拱。",
         "source": "https://www.sxwlw.com/home/index/wendet/id/24.html"
       },
       {
@@ -3935,6 +4224,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Study how the wooden brackets spread out above each column to support the eaves. Stand back in the courtyard to see the full roof.",
+        "tipZh": "观察木斗拱如何从柱头向外层层伸展，托住屋檐。退到院中看看屋顶全貌。",
         "source": "https://pingcheng.gov.cn/pcqrmzfz/wmdt/202009/914428d5ff3544d5b089166caa96ffd7.shtml"
       },
       {
@@ -3952,6 +4242,7 @@
         "visitMinutes": 40,
         "selection": "core",
         "tip": "Count the nine dragons on the glazed screen and look at how the waves and clouds separate one figure from the next.",
+        "tipZh": "数一数琉璃照壁上的九条龙，看看波浪和云纹如何将它们一一分隔。",
         "source": "https://www.pingcheng.gov.cn/pcqrmzfz/sqglcyjj/202007/8ead98266a404295ad1541e523d1a2d1.shtml"
       },
       {
@@ -3969,6 +4260,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for Northern Wei objects and compare their clothing and faces with the sculptures at Yungang.",
+        "tipZh": "找找北魏文物，比较其中人物的服饰、面容与云冈造像的异同。",
         "source": "https://www.dt.gov.cn/dtszf/bumdtku/202608/79a41d18c80c41f8ab978eddfc4b443d.shtml"
       },
       {
@@ -3986,8 +4278,10 @@
         "visitMinutes": 240,
         "selection": "editorPick",
         "tip": "Enter from the north and walk toward West Street. Look for the counters and courtyards of a former draft bank.",
+        "tipZh": "从北门入城，走向西大街，找找昔日票号的柜台和院落。",
         "source": "https://www.amap.com/place/B01620MXWA",
         "whyVisit": "Inside the city walls, surviving merchant houses and banking offices show how trade shaped the street plan.",
+        "whyVisitZh": "城墙内保存下来的商宅和票号，让人看出商贸往来如何影响街巷布局。",
         "selectionSource": "https://whc.unesco.org/en/list/812"
       }
     ]
@@ -4001,13 +4295,16 @@
     "lon": 121.53,
     "lat": 25.045,
     "outing": "Compare carved stone and painted ceilings in Wanhua with the small treasures in the palace museum. Browse tea and dried goods in Dadaocheng.",
+    "outingZh": "把万华的石雕和彩绘天花与故宫博物院里的小件珍宝对照着看，再到大稻埕逛茶行和干货店。",
     "season": "March–April or October–December",
+    "seasonZh": "3月至4月或10月至12月",
     "dailyBudget": {
       "currency": "TWD",
       "min": 700,
       "max": 1800
     },
     "transit": "Take the MRT between Longshan Temple and the memorial hall. For the palace museum, allow time for a bus or taxi from the station.",
+    "transitZh": "龙山寺与中正纪念堂之间可搭捷运。去故宫博物院还要留出从车站转乘公交车或出租车的时间。",
     "walk": [
       "台北 大稻埕 迪化街 散步",
       "A walk along Dihua Street"
@@ -4036,6 +4333,7 @@
         "visitMinutes": 180,
         "selection": "core",
         "tip": "Choose one gallery of ceramics or carved jade and look closely at the tools and techniques described on the labels.",
+        "tipZh": "选一个陶瓷或玉雕展厅，细读展签上介绍的工具和工艺。",
         "source": "https://travel.taipei/ja/attraction/details/737"
       },
       {
@@ -4053,6 +4351,7 @@
         "visitMinutes": 60,
         "selection": "core",
         "tip": "Look for dragons twisting up the columns and the colorful ceramic figures on the roof ridges. Keep the central worship space clear.",
+        "tipZh": "找找盘绕柱身的龙和屋脊上的彩陶人物，留出中央的礼拜空间。",
         "source": "https://www.lungshan.org.tw/zh-Hant/visit"
       },
       {
@@ -4070,6 +4369,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Choose a clear day for the observation decks. Look for the enormous suspended damper that helps steady the building.",
+        "tipZh": "挑个晴天登上观景台，找找帮助大楼保持稳定的巨型悬挂式阻尼器。",
         "source": "https://www.travel.taipei/zh-tw/attraction/details/217"
       },
       {
@@ -4087,6 +4387,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Cross Liberty Square between the concert hall and theater. Visit the exhibits for different perspectives on Taiwan’s recent history.",
+        "tipZh": "从音乐厅和剧院之间穿过自由广场，再通过展览从不同角度了解台湾近现代史。",
         "source": "https://www.travel.taipei/ja/attraction/details/741"
       },
       {
@@ -4104,6 +4405,7 @@
         "visitMinutes": 100,
         "selection": "core",
         "tip": "Browse the fabric stalls upstairs and walk north along Dihua Street for tea, dried mushrooms and traditional shopfronts.",
+        "tipZh": "先逛楼上的布摊，再沿迪化街向北走，找找茶叶、干香菇和传统店面。",
         "source": "https://www.travel.taipei/zh-tw/pictorial/article/46646"
       },
       {
@@ -4121,8 +4423,10 @@
         "visitMinutes": 180,
         "selection": "editorPick",
         "tip": "Start at Xiangshan and follow the lakeside path toward Shuishe on foot or by bicycle. Check the return route before leaving.",
+        "tipZh": "从向山出发，沿湖边步道步行或骑车前往水社。出发前先确认返程路线。",
         "source": "https://www.sunmoonlake.gov.tw/zh-TW/Explore/Articles?a=61",
         "whyVisit": "The shoreline path crosses the water in places, giving cyclists a wide view of the mountains framing the lake.",
+        "whyVisitZh": "环湖步道有几段从水面上经过，骑车时能望见环抱湖泊的群山。",
         "selectionSource": "https://eng.taiwan.net.tw/m1.aspx?id=A12-00292&sno=0002016"
       }
     ]
@@ -4136,13 +4440,16 @@
     "lon": 117.2,
     "lat": 39.13,
     "outing": "Look for boat motifs and clay figurines in the old shopping lanes. Compare the different façades along the Five Great Avenues on foot.",
+    "outingZh": "在老商街上找找船形图案和泥人，再步行逛五大道，比较沿街建筑的不同立面。",
     "season": "April–May or September–October",
+    "seasonZh": "4月至5月或9月至10月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 250
     },
     "transit": "Follow the river between the old trading streets and the Italian Quarter. Use the metro for the Five Great Avenues and museum district.",
+    "transitZh": "沿河可以从老商街走到意式风情区。去五大道和博物馆一带可乘地铁。",
     "walk": [
       "天津 五大道 建筑 步行",
       "A self-guided architecture walk"
@@ -4171,6 +4478,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Look for painted clay figurines and Yangliuqing New Year prints. Pick a print and ask the seller what its symbols mean.",
+        "tipZh": "找找彩塑泥人和杨柳青年画，挑一幅画问问店主，画里的图案有什么寓意。",
         "source": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467997.html"
       },
       {
@@ -4188,6 +4496,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Begin beneath the colonnade, then walk the surrounding avenues to compare brick villas and elaborate garden walls.",
+        "tipZh": "从柱廊下出发，漫步周围的街道，比较砖砌别墅和装饰精巧的花园围墙。",
         "source": "https://you.ctrip.com/sight/tianjin154/1513563.html"
       },
       {
@@ -4205,6 +4514,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Walk along the river for a view of the wheel straddling the bridge. Check operations before planning a ride.",
+        "tipZh": "沿河走走，看看摩天轮如何跨坐在桥上。想乘坐的话，先确认运营情况。",
         "source": "https://www.tj.gov.cn/sq/yztj/jgtp/202005/t20200520_2468039.html"
       },
       {
@@ -4222,6 +4532,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Look for maps and objects from Tianjin’s trading past. Compare the old docks with the riverfront you can walk today.",
+        "tipZh": "找找记录天津商贸历史的地图和实物，对比昔日的码头与今天可以步行游览的河岸。",
         "source": "https://www.amap.com/place/B0016160NE"
       },
       {
@@ -4239,6 +4550,7 @@
         "visitMinutes": 75,
         "selection": "core",
         "tip": "Start by the fountain and follow the radiating streets. Look for balconies and arched windows on the former concession buildings.",
+        "tipZh": "从喷泉旁出发，沿着向四周延伸的街道走，留意旧租界建筑的阳台和拱形窗。",
         "source": "https://ditu.amap.com/place/B00160E50Q"
       }
     ]
@@ -4252,13 +4564,16 @@
     "lon": 91.13,
     "lat": 29.65,
     "outing": "Leave time to observe the streets around the Jokhang. Compare the palace on the hill with the summer gardens and textile collections farther west.",
+    "outingZh": "留出时间看看大昭寺周围的街巷，再把山上的宫殿与西边的夏宫园林和纺织品馆藏对照起来。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 130,
       "max": 320
     },
     "transit": "Group visits around Barkhor on foot. Confirm your itinerary, access requirements and return transport with your travel provider before booking.",
+    "transitZh": "八廓街一带适合步行串联游览。预订前与旅行服务方确认行程、入内要求和返程交通。",
     "walk": [
       "拉萨 八廓街 徒步",
       "Walking around Barkhor"
@@ -4287,6 +4602,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Compare the White and Red Palaces from the square. Confirm your admission slot and entrance before approaching the hill.",
+        "tipZh": "从广场上比较白宫和红宫。走近山脚前，先确认入场时段和入口。",
         "source": "https://you.ctrip.com/sight/lhasa36/3117.html"
       },
       {
@@ -4304,6 +4620,7 @@
         "visitMinutes": 100,
         "selection": "core",
         "tip": "Notice how the surrounding lanes form a circuit around the temple. Give pilgrims space and follow local instructions inside.",
+        "tipZh": "看看周围的小巷怎样绕寺连成一圈。为朝圣者留出通道，进寺后遵守现场指引。",
         "source": "https://ditu.amap.com/place/B037B00F2D"
       },
       {
@@ -4321,6 +4638,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Walk between the summer residences and shaded garden paths. Compare their scale with the palace on the hill.",
+        "tipZh": "穿行于夏宫建筑和林荫园路之间，比较这里与山上宫殿的规模。",
         "source": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202111/t20211111_269582.html"
       },
       {
@@ -4338,6 +4656,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Choose a textile or painted work and look at the materials used to make its colors and patterns.",
+        "tipZh": "挑一件纺织品或绘画，看看制作者用哪些材料呈现色彩和纹样。",
         "source": "https://www.lasa.gov.cn/lasa/jdjs/202609/c0bbd0a3788e41b49ace859d6d933b61.shtml"
       },
       {
@@ -4355,6 +4674,7 @@
         "visitMinutes": 100,
         "selection": "core",
         "tip": "Walk the courtyards and ask whether visitors may observe a debate that day. Watch how gestures mark a question and response.",
+        "tipZh": "走进庭院，先问问当天游客能否旁观辩经，留意问答时的手势。",
         "source": "https://ditu.amap.com/place/B037B00980"
       },
       {
@@ -4372,8 +4692,10 @@
         "visitMinutes": 150,
         "selection": "editorPick",
         "tip": "Leave time for the main assembly hall and the Maitreya chapel. Follow the posted rules for photographs.",
+        "tipZh": "给大经堂和弥勒佛殿留出参观时间，拍照时遵守现场规定。",
         "source": "https://you.ctrip.com/sight/shigatse100/4271.html",
         "whyVisit": "A monumental figure of the future Buddha rises through several stories of the monastery’s hillside complex.",
+        "whyVisitZh": "在这片依山而建的寺院中，巨大的弥勒佛像贯穿数层殿堂。",
         "selectionSource": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35087"
       }
     ]
@@ -4387,13 +4709,16 @@
     "lon": 87.62,
     "lat": 43.82,
     "outing": "Compare the textiles and instruments in the museum with the stalls at the bazaar. Look south from Red Hill toward the mountains.",
+    "outingZh": "把博物馆里的纺织品和乐器与大巴扎摊位上的货品对照起来，再从红山向南眺望群山。",
     "season": "May–June or September",
+    "seasonZh": "5月至6月或9月",
     "dailyBudget": {
       "currency": "CNY",
       "min": 100,
       "max": 260
     },
     "transit": "Keep the bazaar and city parks on an urban day. Arrange a round trip for the southern pastures and confirm the meeting time with your driver.",
+    "transitZh": "大巴扎和市内公园可以安排在同一天。去南山牧场要安排往返交通，并与司机确认会合时间。",
     "walk": [
       "乌鲁木齐 红山公园 城市 景观",
       "City views from Red Hill"
@@ -4422,6 +4747,7 @@
         "visitMinutes": 150,
         "selection": "core",
         "tip": "Compare woven patterns from different oasis towns. Use the route maps to follow the objects across the region.",
+        "tipZh": "比较不同绿洲城镇的纺织纹样，对照路线图了解这些物品在各地的流传。",
         "source": "https://wlt.xinjiang.gov.cn/wlt/jgzn/202412/5dde59aa445a4fc0937af923da432b5b.shtml"
       },
       {
@@ -4439,6 +4765,7 @@
         "visitMinutes": 120,
         "selection": "core",
         "tip": "Compare the shapes of traditional string instruments and sample freshly baked flatbread from a bakery nearby.",
+        "tipZh": "比较传统弦乐器的形状，再到附近的馕店尝尝刚出炉的馕。",
         "source": "https://you.ctrip.com/sight/urumqi117/133968.html"
       },
       {
@@ -4456,6 +4783,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Climb to the pagoda and look for the mountains beyond the city. Follow the lower garden paths on the way down.",
+        "tipZh": "登上塔旁高处，远望城外的群山，下山时沿低处的园路走走。",
         "source": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml"
       },
       {
@@ -4473,6 +4801,7 @@
         "visitMinutes": 90,
         "selection": "core",
         "tip": "Follow the stream across the footbridges, looking for the springs and shaded banks beyond the main paths.",
+        "tipZh": "沿溪流走过小桥，在主路以外找找泉眼和树荫下的溪岸。",
         "source": "https://www.xinjiangnet.com.cn/yclm/202511/t20251107_31447720.html"
       },
       {
@@ -4490,6 +4819,7 @@
         "visitMinutes": 270,
         "selection": "core",
         "tip": "Follow the valley trail through spruce and open pasture toward the waterfall. Agree on the return pickup before leaving the city.",
+        "tipZh": "沿山谷步道穿过云杉林和开阔的牧场，走向瀑布。出城前先约好回程接车的时间和地点。",
         "source": "https://you.ctrip.com/sight/urumqicounty2489/4435.html"
       },
       {
@@ -4507,8 +4837,10 @@
         "visitMinutes": 120,
         "selection": "editorPick",
         "tip": "Take the main path early in the day and look down into the rooms cut below street level. There is little shade.",
+        "tipZh": "趁早沿主路游览，低头看看开凿在街面以下的房间。这里遮阴处很少。",
         "source": "https://ditu.amap.com/place/B03E3001NS",
         "whyVisit": "Much of this Silk Roads city was carved directly into an earthen plateau between two river channels.",
+        "whyVisitZh": "这座丝绸之路上的古城，大部分建筑直接开凿在两条河道之间的土台上。",
         "selectionSource": "https://whc.unesco.org/en/list/1442"
       }
     ]

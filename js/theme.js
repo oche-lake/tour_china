@@ -1,4 +1,4 @@
-// Apply the desktop preference before first paint. Keep the default palette on a new visit.
+// Apply the saved preference before first paint at every screen size.
 (() => {
     const key = 'roots.theme';
     const root = document.documentElement;
@@ -26,6 +26,23 @@
         });
         update();
         RR.onChange(update);
-        document.querySelector('.main-nav').append(toggle);
+
+        // Keep keyboard order in sync with the mobile header and the desktop menu.
+        const nav = document.querySelector('.main-nav');
+        const languages = document.querySelector('.lang-switch');
+        const mobile = window.matchMedia('(max-width: 850px)');
+        const item = document.createElement('li');
+        function placeToggle() {
+            if (mobile.matches) {
+                nav.before(toggle, languages);
+                item.remove();
+            } else {
+                item.append(toggle);
+                nav.querySelector('ul').append(item);
+                nav.after(languages);
+            }
+        }
+        placeToggle();
+        mobile.addEventListener('change', placeToggle);
     });
 })();

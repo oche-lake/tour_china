@@ -18,7 +18,7 @@ html[data-lang="both"] .modern-history :is(p, .bio-note, .quotation, .terms) .tr
     font-size: .92em;
     line-height: 1.65;
 }
-.modern-history :is(button, input, select) { font: inherit; color: inherit; }
+.modern-history :where(main, dialog) :is(button, input, select) { font: inherit; color: inherit; }
 .modern-history button { cursor: pointer; }
 .modern-history :is(main, dialog) button { border: 0; background: none; padding: 0; }
 .modern-history main summary:focus-visible { outline: 3px solid var(--focus); box-shadow: none; outline-offset: 3px; }
@@ -495,8 +495,6 @@ body:has(#profile[open]) { overflow: hidden; }
         flex-direction: column;
         justify-content: flex-start;
         gap: .3rem;
-        background: var(--control);
-        box-shadow: var(--shadow);
         padding: .65rem .25rem;
     }
     #period-tabs .period-tab::before, #period-tabs .period-tab::after { display: none; }

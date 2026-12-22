@@ -1,0 +1,88 @@
+/* The checklist and phrasebook stay accessible when the directory is closed. */
+.app-chapters { min-width: 0; }
+.app-chapters .guide + .guide { margin-top: var(--section-pad); }
+.app-chapters .guide:not(:first-child) { padding-top: 0; }
+.app-chapters .guide:not(:last-child) { padding-bottom: 0; }
+.app-chapters .jump-links { margin-bottom: 1.25rem; }
+.network-note {
+    background: var(--control);
+    border-inline-start: 4px solid var(--rule);
+    border-radius: 0 .7rem .7rem 0;
+    padding: var(--space);
+}
+.network-note h3 { font-size: 1.35rem; }
+.network-note + .app-group { margin-top: var(--space); }
+
+#downloads > summary, .app-category > summary {
+    display: flex;
+    align-items: center;
+    color: var(--accent);
+    text-decoration: none;
+    padding-block: 1rem;
+    gap: .75rem;
+}
+#downloads > summary {
+    border-block: 1px solid var(--rule);
+    font-size: .95rem;
+    font-weight: 600;
+}
+#downloads > summary h2 {
+    flex: 1;
+    margin: 0;
+    font-size: var(--title-size);
+    font-weight: 500;
+    letter-spacing: -.025em;
+}
+#downloads > summary::after, .app-category > summary::after {
+    margin-inline: .15rem .55rem;
+    flex: none;
+    width: .55rem;
+    height: .55rem;
+}
+#downloads[open] > summary .expand-label,
+#downloads:not([open]) > summary .collapse-label { display: none; }
+#downloads > summary:hover > span { text-decoration: underline; text-underline-offset: .2rem; }
+#downloads .lead { margin-block: var(--space); text-align: start; }
+.app-category { border-bottom: 1px solid #bc874a70; }
+.app-category:first-of-type { border-top: 1px solid #bc874a70; }
+.app-category > summary { border-radius: .45rem; padding-inline: .7rem; }
+.app-category > summary:hover, .app-category[open] > summary { background: var(--tint); }
+.app-category h3 {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    font-size: clamp(1.18rem, 2vw, 1.55rem);
+    gap: .5rem;
+}
+.app-preview { display: flex; flex: none; gap: .45rem; }
+.app-preview img {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 23%;
+    box-shadow: var(--shadow);
+}
+.app-category .app-group { margin-block: 1rem 1.5rem; }
+.app-category .app-group > p:last-of-type { margin-bottom: 1rem; }
+.app-stores strong .tr { color: inherit; font-weight: inherit; }
+.setup-guide ul { margin-bottom: 0; padding-inline-start: 1.35rem; }
+.check-meter {
+    margin: 0 0 .35rem;
+    display: flex;
+    gap: .85rem;
+    align-items: center;
+    font-weight: 600;
+    color: var(--accent);
+}
+@media (min-width: 851px) {
+    .section-nav a { padding-block: .55rem; }
+    .section-nav .category-link { padding-left: 1.5rem; }
+}
+@media (max-width: 560px) {
+    .app-chapters .jump-links { gap: .4rem; }
+    .app-chapters .jump-links a { padding-inline: .65rem; }
+    .app-category > summary { padding-inline: .25rem; gap: .4rem; }
+    .app-preview { gap: .2rem; }
+    .app-preview img { width: clamp(1.15rem, 5.8vw, 1.65rem); height: auto; }
+    .app-category .app-group summary { overflow-wrap: anywhere; }
+}

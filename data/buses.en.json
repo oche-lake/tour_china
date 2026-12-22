@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Riding and paying for city buses in China",
+    "updatedAt": "2026-12",
+    "note": "Fares and payment options can change. Always follow signs at the stop and on the bus, and check the local operator’s official app. See bus-transit.md for the full guide in Chinese.",
+    "reviewed": false
+  },
+  "fareModes": {
+    "flat": {
+      "rule": "Scan once when you board. You can get off without scanning again.",
+      "typicalPrice": "Usually ¥1–2",
+      "reviewed": false
+    },
+    "segmented": {
+      "rule": "Scan when you board to record your starting stop. Scan again when you get off so the reader can calculate your fare. If you miss the second scan, you may pay the full or highest fare.",
+      "typicalPrice": "Often from ¥2, depending on distance",
+      "reviewed": false,
+      "guideRule": "Scan when you board to record your starting stop. Use the same app or card at the exit.",
+      "warning": "On distance-based routes, scan again when you get off. If you skip the exit scan, you may be charged the full or highest fare."
+    }
+  },
+  "paymentMethods": {
+    "alipay": {
+      "coverage": "Available in most major cities. The source lists more than 50 cities and says coverage is growing.",
+      "note": "Visitors can link an eligible Visa, Mastercard or UnionPay card.",
+      "summary": "Open Transport and choose Bus",
+      "instructions": "In Alipay, tap Transport (出行), select your city and activate Bus (公交). Show the bus QR code to the reader near the driver. Visitors can link an eligible Visa, Mastercard or UnionPay card. Check that the bus code accepts your payment method.",
+      "reviewed": false
+    },
+    "wechat": {
+      "coverage": "Available in most major cities. Some smaller cities accept only WeChat for QR payments.",
+      "note": "Search WeChat for the Ride Code mini program and activate it.",
+      "summary": "Find your city’s bus code",
+      "instructions": "Search WeChat for 乘车码 (chéng chē mǎ). Open the local mini program, choose your city and activate the bus code. Hold the code up to the reader.",
+      "reviewed": false
+    },
+    "cash": {
+      "coverage": "Most routes still accept cash. Many buses have a fare box and give no change.",
+      "note": "Have exact change ready for a ¥1 or ¥2 fare.",
+      "summary": "Bring exact change",
+      "instructions": "Most routes still accept cash. Many buses have a fare box and give no change. Check the posted fare and have ¥1 coins or notes ready before boarding.",
+      "reviewed": false
+    },
+    "transportCard": {
+      "coverage": "Cities issue their own transit cards. China T-Union cards work on participating services in more than 300 cities.",
+      "note": "",
+      "summary": "Look for the China T-Union logo",
+      "instructions": "Cities issue their own transit cards. China T-Union cards work on participating services in more than 300 cities. Look for 交通联合 on the card and reader. Check the balance before you travel.",
+      "reviewed": false
+    },
+    "nfc": {
+      "coverage": "Supported wallets such as Apple Pay and Huawei Wallet can issue digital China T-Union cards.",
+      "note": "Your phone needs NFC.",
+      "summary": "Tap your phone on the reader",
+      "instructions": "On a compatible NFC phone, check Apple Wallet or Huawei Wallet for a supported transit card. Set it up and add funds before you board. Some cards require a local bank card.",
+      "reviewed": false
+    },
+    "unionpay": {
+      "coverage": "Some city buses accept UnionPay QuickPass or Apple Pay.",
+      "note": "Acceptance varies by city.",
+      "summary": "Check for the QuickPass symbol",
+      "instructions": "If the reader displays 银联闪付 (UnionPay QuickPass), tap a supported card or phone. Acceptance varies by route. A card linked to a payment app may still be declined if you tap it directly.",
+      "reviewed": false
+    }
+  },
+  "cityExamples": {
+    "Beijing": {
+      "note": "Longer routes and bus rapid transit often charge by distance. Scan on and off. The source describes shorter routes as flat fare.",
+      "guideNote": "On regular buses, scan on and off even for a short ride.",
+      "reviewed": false
+    },
+    "Shanghai": {
+      "note": "Many city buses charge a flat ¥2 fare and have no conductor.",
+      "reviewed": false
+    },
+    "Guangzhou": {
+      "note": "Bus QR codes are accepted. Most routes charge a flat fare.",
+      "reviewed": false
+    },
+    "Shenzhen": {
+      "note": "Bus QR codes are accepted.",
+      "reviewed": false
+    },
+    "Hangzhou": {
+      "note": "Bus QR codes are accepted.",
+      "reviewed": false
+    },
+    "Chengdu": {
+      "note": "Bus QR codes are accepted. Most routes charge a flat fare.",
+      "reviewed": false
+    },
+    "Chongqing": {
+      "note": "Bus QR codes are accepted.",
+      "reviewed": false
+    },
+    "Xi'an": {
+      "note": "Bus QR codes are accepted.",
+      "reviewed": false
+    }
+  },
+  "tips": [
+    {
+      "text": "On distance-based routes, scan again when you get off or you may pay the highest fare.",
+      "reviewed": false
+    },
+    {
+      "text": "Activate the bus code separately in each city. Some cities require identity verification first.",
+      "reviewed": false
+    },
+    {
+      "text": "If you’re unsure whether to scan on exit, ask the driver when you board.",
+      "reviewed": false
+    },
+    {
+      "text": "Check Amap or Baidu Maps for routes, fares and live arrivals where available.",
+      "reviewed": false
+    },
+    {
+      "text": "For long-distance or intercity coaches, buy a ticket for a seat at the coach station or in the app.",
+      "reviewed": false
+    }
+  ],
+  "guide": {
+    "title": "City buses & transit",
+    "updated": "Updated 2026-12 · English draft for review",
+    "intro": "Check the sign by the door before you board. The fare type tells you how many times to show your bus QR code or tap your card.",
+    "askDriver": "Ask the driver",
+    "question": "Do I scan when I get off?",
+    "howToPay": "How to pay",
+    "cities": "Bus codes in eight cities",
+    "cityKey": "A check mark means the city accepts that app’s bus code. Check your route in the app before you travel.",
+    "scrollHint": "Scroll sideways for riding tips →",
+    "columns": [
+      "City",
+      "Alipay",
+      "WeChat",
+      "Riding tips"
+    ],
+    "supported": "Supported",
+    "tipsHeading": "Before you ride",
+    "localAdvice": "Fares and payment options can change. Always follow signs at the stop and on the bus, and check the local operator’s official app.",
+    "download": "Download the original guide in Chinese (Markdown) ↓",
+    "reviewed": false
+  }
+}
