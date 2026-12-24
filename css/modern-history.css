@@ -79,7 +79,8 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
     font-size: .94rem;
     font-weight: 650;
 }
-#people-shortcuts a:hover, .directory-links a:hover, .event-jump:hover { text-decoration: underline; text-underline-offset: .25rem; }
+#people-shortcuts a:is(:hover, :focus-visible), .directory-links a:is(:hover, :focus-visible),
+.event-jump:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25rem; }
 .page-links { flex-wrap: wrap; justify-content: space-between; padding-top: 1rem; }
 #people-shortcuts a { white-space: nowrap; }
 .modern-history #history-title, .modern-history main .modern-static h1 {
@@ -120,7 +121,11 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
     border-radius: .7rem;
     color: var(--muted);
 }
-#period-tabs .period-tab:hover { background: var(--panel); }
+#period-tabs .period-tab:is(:hover, :focus-visible) { background: var(--panel); }
+#period-tabs .period-tab[aria-selected="true"]:focus-visible {
+    outline-color: var(--gold);
+    outline-offset: -4px;
+}
 #period-tabs .period-tab[aria-selected="true"] {
     background: linear-gradient(120deg, #68191b, #963326);
     color: #fff9e7;
@@ -161,7 +166,6 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
     text-wrap: balance;
 }
 .period-intro p { max-width: 67rem; }
-.period-intro h2:focus { outline: none; }
 .modern-static .takeaway { scroll-margin-top: 5rem; }
 .period-pager {
     display: grid;
@@ -184,7 +188,7 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
     font-weight: 650;
 }
 .period-pager #period-next, .period-pager a[rel="next"] { grid-column: 3; justify-self: end; }
-.modern-history .period-pager :is(a, button:enabled):hover { background: var(--tint); }
+.modern-history .period-pager :is(a, button:enabled):is(:hover, :focus-visible) { background: var(--tint); }
 .modern-history .period-pager button:disabled { opacity: .5; cursor: default; }
 .event-jump { display: none; }
 .period-columns {
@@ -216,7 +220,8 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
     background: var(--control);
     border-radius: 2rem;
 }
-.topic-tabs .topic-tab:hover, :is(#category-filters, #theme-filters) button:hover { background: var(--tint); }
+.topic-tabs .topic-tab:is(:hover, :focus-visible),
+:is(#category-filters, #theme-filters) button:is(:hover, :focus-visible) { background: var(--tint); }
 .topic-tabs .topic-tab[aria-selected="true"], :is(#category-filters, #theme-filters) button[aria-pressed="true"] {
     color: #fff9eb;
     border-color: var(--red);
@@ -313,6 +318,7 @@ html:not([data-lang]) .modern-static:has(input[type="checkbox"]:checked) .tr[lan
 #name-search { padding-left: 2.7rem; width: 100%; }
 #name-search::placeholder { color: var(--muted); opacity: 1; }
 #figures, #scientists { scroll-margin-top: calc(var(--bar) + .65rem); padding: 1.6rem 0 var(--space); }
+:is(#figures, #scientists) :focus-visible { scroll-margin-top: calc(var(--bar) + .65rem); }
 #people h2 { margin-bottom: 1.15rem; font-size: var(--title-size); }
 .theme-row, #theme-filters, .profile-themes { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .theme-row {
@@ -425,7 +431,7 @@ body:has(#profile[open]) { overflow: hidden; }
 #profile .profile-bar button { color: var(--accent); font-weight: 650; padding: .55rem .45rem; }
 #profile-content { padding: clamp(1.2rem, 3vw, 2rem); overflow-wrap: anywhere; }
 #profile-name { margin: 0; font-size: 2rem; }
-#profile-name:focus { outline: none; }
+#profile-content :focus-visible { scroll-margin-top: 4rem; }
 #profile .person-head { grid-template-columns: 8.3rem minmax(0, 1fr); padding: 0; gap: 1.5rem; }
 #profile .portrait { font-size: 3.25rem; }
 #profile .portrait img { object-fit: contain; object-position: center; background: var(--tint); }
@@ -440,7 +446,8 @@ body:has(#profile[open]) { overflow: hidden; }
     text-underline-offset: .25em;
     padding-block: .25rem;
 }
-#profile .figure-link:hover, .record-heading .figure-link:hover { text-decoration-color: currentColor; }
+#profile .figure-link:is(:hover, :focus-visible),
+.record-heading .figure-link:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 #data-notes { border-top: 1px solid var(--line); margin-top: 1rem; }
 .source-note { font-size: .9rem; color: var(--muted); text-align: center; margin: 0; padding: 1.1rem 0 2rem; }
 

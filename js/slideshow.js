@@ -43,7 +43,9 @@ function updateLabels() {
     });
     controls.lang = RR.lang === 'zh' ? 'zh' : 'en';
     toggle.textContent = paused ? "▶" : "❚❚";
-    toggle.setAttribute("aria-label", RR.t(paused ? "home.play" : "home.pause"));
+    // The toggle keeps its name as its pressed state changes.
+    toggle.setAttribute("aria-label", RR.t("home.play"));
+    toggle.setAttribute("aria-pressed", String(!paused));
 }
 
 function schedule() {

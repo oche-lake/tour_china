@@ -325,7 +325,9 @@ footer .brand-logo { width: 2.5rem; height: 2.5rem; }
     background: var(--rule);
     transform: rotate(45deg);
 }
-.section-nav a:hover { color: var(--accent); background: var(--tint); }
+.section-nav a:is(:hover, :focus-visible) { color: var(--accent); background: var(--tint); }
+.section-nav a:focus-visible { outline-offset: -3px; }
+.section-nav a[aria-current]:focus-visible { outline-color: var(--gold); }
 .section-nav a[aria-current] { background: var(--red); color: white; text-decoration: none; }
 .section-nav a[aria-current]::before { background: var(--gold); }
 .app-chapters .guide { margin: 0; width: 100%; max-width: none; padding: 0; }

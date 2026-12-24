@@ -56,6 +56,10 @@ function createMap({regions, subdivisions}) {
         get('region-labels').append(label);
         const row = button(get('region-list'), '', () => selectArea(area));
         row.append(RR.pair(name, zh));
+        row.setAttribute('aria-pressed', 'false');
+        // The same action is available on the native button, even for tiny or offscreen shapes.
+        row.addEventListener('focus', () => path.classList.toggle('key-focus', row.matches(':focus-visible')));
+        row.addEventListener('blur', () => path.classList.remove('key-focus'));
         const terms = [name, zh].map(normalize);
         if (name === 'Macau') terms.push('macao');
         const index = [
@@ -73,6 +77,7 @@ function createMap({regions, subdivisions}) {
     const destinations = cities.map(city => {
         const area = areas.find(item => item.name === city.region);
         const pin = button(document.querySelector('.city-map'), '', () => selectArea(area, city));
+        pin.setAttribute('aria-pressed', 'false');
         const label = document.createElement('span');
         pin.append(label);
         return { ...projectCity(city), pin, label, city };
@@ -195,9 +200,13 @@ function createMap({regions, subdivisions}) {
         const dx = width / 2 - view.x * scale, dy = height / 2 - view.y * scale;
         get('map-world').setAttribute('transform', 'translate(' + dx + ' ' + dy + ') scale(' + scale + ')');
         get('zoom-level').textContent = route && view.zoom > 50 ? RR.t('travel.order') : Number(view.zoom.toFixed(1)) + '×';
+        const focused = document.activeElement;
+        const keyboard = focused.matches('.map-frame button:focus-visible');
         get('zoom-in').disabled = view.zoom >= maxZoom();
         get('zoom-out').disabled = view.zoom <= 1;
         drawLabels(scale);
+        // Zoom can disable its own button or move the focused pin outside the map.
+        if (keyboard && (focused.hidden || focused.disabled)) surface.focus();
     }
 
     function resize() {
@@ -234,7 +243,9 @@ function createMap({regions, subdivisions}) {
     }
 
     function setPanel(open) {
-        if (!open && panel.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+        if (!open && panel.contains(document.activeElement)) {
+            toggle.focus({ preventScroll: !document.activeElement.matches(':focus-visible') });
+        }
         panel.hidden = !open;
         toggle.setAttribute('aria-expanded', String(open));
         document.querySelector('.map-frame').inert = compact.matches && open;
@@ -405,7 +416,7 @@ function createMap({regions, subdivisions}) {
     get('map').addEventListener('keydown', event => {
         if (event.key === 'Escape' && !panel.hidden) {
             setPanel(false);
-            toggle.focus({ preventScroll: true });
+            toggle.focus();
         }
     });
     compact.addEventListener('change', () => setPanel(!compact.matches));
@@ -534,9 +545,15 @@ async function loadGeometry() {
 
     // Keep reading and keyboard order aligned with the visible order at each width.
     function layout() {
+        const focused = explorer.querySelector(':focus-visible');
         if (wide.matches) destinations.before(explorer);
         else destinations.after(explorer);
         ideas.open = !wide.matches;
+        if (focused) {
+            if (!ideas.open && ideas.contains(focused)) ideas.querySelector('summary').focus();
+            else if (focused.getClientRects().length) focused.focus();
+            else get('choose-city').focus();
+        }
         if (wide.matches && !loading) observer?.observe(get('map'));
         else observer?.disconnect();
     }
@@ -551,13 +568,26 @@ async function loadGeometry() {
     ideas.addEventListener('toggle', () => {
         if (!wide.matches) return;
         const panel = get('guide-view');
-        panel.scrollTop = ideas.open ? panel.scrollHeight : 0;
+        const summary = ideas.querySelector('summary');
+        if (summary.matches(':focus-visible')) {
+            const bar = panel.querySelector('.guide-actions');
+            panel.scrollTop += summary.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - 8;
+            summary.scrollIntoView({block:'nearest'});
+        } else panel.scrollTop = ideas.open ? panel.scrollHeight : 0;
     });
     wide.addEventListener('change', layout);
     layout();
 
     async function openMap(city, plan = false, jump = true) {
         observer?.disconnect();
+        const trigger = document.activeElement;
+        const keyboard = (jump || trigger === get('open-map')) && trigger.matches(':focus-visible');
+        function focusAfterJump(control) {
+            // Wait for any native fragment jump, and don't steal focus if the user tabbed on.
+            if (keyboard) requestAnimationFrame(() => {
+                if (document.activeElement === trigger || document.activeElement === document.body) control.focus();
+            });
+        }
         if (jump) get('map').scrollIntoView();
         get('open-map').disabled = true;
         const message = get('map-message');
@@ -572,11 +602,13 @@ async function loadGeometry() {
             message.dataset.i18n = 'travel.error';
             setLabel(message, RR.t('travel.error'));
             get('open-map').disabled = false;
+            focusAfterJump(get('open-map'));
             return;
         }
         if (plan) map.showRoute(trip.route());
         else if (jump || city) map.locate(city);
         if (jump) get('map').scrollIntoView();
+        focusAfterJump(plan ? document.querySelector('.map-surface') : get('toggle-regions'));
     }
 
     cityPicker.onchange = () => {

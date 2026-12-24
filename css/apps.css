@@ -41,12 +41,12 @@
 }
 #downloads[open] > summary .expand-label,
 #downloads:not([open]) > summary .collapse-label { display: none; }
-#downloads > summary:hover > span { text-decoration: underline; text-underline-offset: .2rem; }
+#downloads > summary:is(:hover, :focus-visible) > span { text-decoration: underline; text-underline-offset: .2rem; }
 #downloads .lead { margin-block: var(--space); text-align: start; }
 .app-category { border-bottom: 1px solid #bc874a70; }
 .app-category:first-of-type { border-top: 1px solid #bc874a70; }
 .app-category > summary { border-radius: .45rem; padding-inline: .7rem; }
-.app-category > summary:hover, .app-category[open] > summary { background: var(--tint); }
+.app-category > summary:is(:hover, :focus-visible), .app-category[open] > summary { background: var(--tint); }
 .app-category h3 {
     display: flex;
     flex: 1;

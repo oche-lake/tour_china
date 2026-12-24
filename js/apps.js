@@ -35,9 +35,34 @@
     });
 
     const clips = document.querySelectorAll('#phrases audio');
-    clips.forEach(clip => clip.addEventListener('play', () => {
-        clips.forEach(other => { if (other !== clip) other.pause(); });
-    }));
+    // WebKit can focus the player without providing a playback shortcut.
+    // Leave the browser's inner controls (seek, mute, menu) to the browser.
+    function playbackKey(event) {
+        const clip = event.currentTarget;
+        if ((event.key !== ' ' && event.key !== 'Enter') || !clip.matches(':focus-visible') ||
+            event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        // Intercept both phases so native Space keyup cannot toggle playback twice.
+        event.preventDefault();
+        event.stopPropagation();
+        if (event.repeat || event.type === 'keyup') return;
+        if (clip.paused) clip.play().catch(error => console.warn('Unable to play phrase', error));
+        else clip.pause();
+    }
+    for (const clip of clips) {
+        const en = clip.getAttribute('aria-label');
+        const zh = '听普通话 · ' + clip.previousElementSibling.querySelector('[lang="zh"]').textContent;
+        function labelClip() {
+            clip.setAttribute('aria-label', RR.pick(en, zh));
+            clip.lang = RR.lang === 'zh' ? 'zh' : 'en';
+        }
+        labelClip();
+        RR.onChange(labelClip);
+        clip.addEventListener('keydown', playbackKey, true);
+        clip.addEventListener('keyup', playbackKey, true);
+        clip.addEventListener('play', () => {
+            clips.forEach(other => { if (other !== clip) other.pause(); });
+        });
+    }
 })();
 
 (() => {
@@ -140,7 +165,8 @@
         current?.link.removeAttribute('aria-current');
         next.link.setAttribute('aria-current', 'location');
         current = next;
-        // Keep the active link visible inside the sidebar on shorter screens.
+        // Let keyboard users scroll the sidebar independently of the active section.
+        if (nav.querySelector('a:focus-visible')) return;
         const item = next.link.getBoundingClientRect();
         const bounds = nav.getBoundingClientRect();
         if (item.bottom > bounds.bottom) nav.scrollTop += item.bottom - bounds.bottom;

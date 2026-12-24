@@ -34,7 +34,12 @@ function amapLink(place) {
 
 function stopCard(place) {
     const card = get('stop-card').content.firstElementChild.cloneNode(true);
-    card.querySelector('h3').append(RR.pair(place.name, place.zh));
+    const heading = card.querySelector('h3');
+    heading.id = 'stop-' + place.id;
+    heading.append(RR.pair(place.name, place.zh));
+    for (const control of card.querySelectorAll('button, a')) {
+        control.setAttribute('aria-describedby', heading.id);
+    }
     const category = 'category.' + place.category;
     function info(locality, lang) {
         const duration = RR.t('travel.minutes', {count: place.visitMinutes}, lang);
@@ -51,7 +56,9 @@ function stopCard(place) {
     card.querySelector('address').append(RR.pair(place.addressEn, place.address));
     card.querySelector('.amap').href = amapLink(place);
     card.querySelector('.source').href = place.source;
-    card.querySelector('.driver').onclick = () => showDriver(place);
+    const driver = card.querySelector('.driver');
+    driver.setAttribute('aria-haspopup', 'dialog');
+    driver.onclick = () => showDriver(place);
     const save = card.querySelector('.save');
     save.dataset.place = place.id;
     save.onclick = () => trip.save(place.id);

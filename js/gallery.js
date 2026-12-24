@@ -2,6 +2,8 @@ const viewer = document.querySelector('#viewer');
 
 if (typeof viewer.showModal === 'function') {
     for (const zoom of document.querySelectorAll('.zoom')) {
+        zoom.setAttribute('aria-haspopup', 'dialog');
+        zoom.setAttribute('aria-controls', viewer.id);
         zoom.addEventListener('click', event => {
             if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
             event.preventDefault();

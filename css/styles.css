@@ -56,6 +56,7 @@ h3 { font-size: clamp(1.32rem, 2.4vw, 1.75rem); }
 p { margin: .5rem 0 0; }
 a { color: inherit; text-decoration: none; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+:where(main, dialog) :focus-visible { outline-color: var(--ink); }
 img { display: block; width: 100%; object-fit: cover; }
 .slide-track figure { margin: 0; }
 .slide-track figcaption { display: none; }
@@ -122,7 +123,7 @@ h1 { font-size: clamp(2.5rem, 5vw, 4.6rem); max-width: 16ch; text-wrap: balance;
     border-radius: 50%;
 }
 .slide-dot.is-active::before { width: 1.6rem; border-radius: 1rem; }
-.slide-dot.is-active::before, .slide-dot:hover::before { background: var(--gold); }
+.slide-dot.is-active::before, .slide-dot:is(:hover, :focus-visible)::before { background: var(--gold); }
 
 .sr { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 
@@ -170,9 +171,16 @@ nav a, .main-nav summary, .button, .more summary {
 .site-header :focus-visible, footer :focus-visible, .hero :focus-visible {
     outline-color: #fff4bf;
 }
-article a:focus-visible, summary:focus-visible {
+/* Pair the light outline with a dark edge even over a changing photograph. */
+.hero :focus-visible { box-shadow: 0 0 0 6px var(--red); }
+.cards article summary:focus-visible, .more.illustrated summary:focus-visible {
     outline: 3px solid white;
+    outline-offset: -4px;
     box-shadow: inset 0 0 0 6px #582020;
+}
+.cards article summary:focus-visible::before, .more.illustrated summary:focus-visible::before {
+    box-shadow: inherit;
+    border-radius: inherit;
 }
 nav a:hover, nav a[aria-current], .history-menu summary:hover, footer a:hover {
     color: var(--gold);
@@ -275,6 +283,9 @@ html[data-lang="both"] .tr[lang="zh"] {
     line-height: 1.45;
     opacity: .82;
 }
+/* Avoid blending the second label into a tinted or photographic background. */
+html[data-lang="both"] :is(a, button, summary, label):is(:hover, :focus-visible) .tr[lang="zh"],
+html[data-lang="both"] label:has(:focus-visible) .tr[lang="zh"] { opacity: 1; }
 :where(.tr, .localized, [data-i18n], .offline-save)[lang="zh"] { font-family: var(--zh-body); }
 .site-header .logo-name .tr[lang="zh"] { letter-spacing: .15em; }
 .site-header .logo-name small:has(.tr)::before,
@@ -436,13 +447,15 @@ article p { margin-top: .4rem; }
     text-underline-offset: .22em;
     text-decoration-color: var(--rule);
 }
-.event-map-link:hover { text-decoration-color: currentColor; }
+.event-map-link:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 @media (max-width: 520px) {
     .history-handoff, .takeaway { padding: .7rem .85rem; }
     .history-handoff small { font-size: .82rem; }
 }
 .home article a { display: block; height: 100%; }
 .home article a:hover { background-color: var(--tint); }
+/* The card clips the link's outer outline. Repeat it on the unclipped edge. */
+.home article:has(> a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
 .home article div, article details p, .more div { padding: 1rem; }
 .home h3::after { content: " ›"; }
 .picture { display: block; background: center / cover no-repeat; }
@@ -454,7 +467,6 @@ article p { margin-top: .4rem; }
 article summary .picture { height: 100%; }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
-summary:focus-visible, article a:focus-visible { outline-offset: -4px; }
 article summary, .illustrated summary {
     overflow: hidden;
     position: relative;
@@ -682,7 +694,7 @@ footer small::before {
     text-underline-offset: .25em;
 }
 .text-link { display: inline-block; margin-top: 1rem; }
-.text-link:hover, .guide a:hover, .note a:hover { text-decoration-color: currentColor; }
+.text-link:is(:hover, :focus-visible), .guide a:is(:hover, :focus-visible), .note a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .guide { max-width: 52rem; margin-inline: auto; width: calc(100% - 2 * var(--gutter)); }
 .about .guide h2:not(:first-child) { margin-top: 2rem; text-align: left; }
 .about .guide h3 { font-size: 1.4rem; }
@@ -774,7 +786,7 @@ html[data-lang="both"] .catalog .same-label > .tr[lang="zh"] { display: none; }
     color: var(--accent);
 }
 .catalog-panel > summary::after { flex: none; margin-right: .4rem; }
-.catalog-panel > summary:hover { text-decoration: none; background: var(--tint); }
+.catalog-panel > summary:is(:hover, :focus-visible) { text-decoration: none; background: var(--tint); }
 .catalog-panel[open] { padding-bottom: 1.35rem; }
 .catalog-panel > summary :lang(zh), .catalog h4 :lang(zh) { font-family: var(--zh-heading); }
 .catalog-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
@@ -834,7 +846,7 @@ html[data-lang="both"] .catalog .same-label > .tr[lang="zh"] { display: none; }
     border: 1px solid var(--rule);
 }
 .era-button strong { display: block; color: var(--accent); font: bold 1.1rem/1.3 var(--serif); margin-bottom: .35rem; }
-.era-button:is(:hover, [aria-expanded="true"]) { background: var(--tint); border-radius: .6rem; }
+.era-button:is(:hover, :focus-visible, [aria-expanded="true"]) { background: var(--tint); border-radius: .6rem; }
 .era-button[aria-expanded="true"]::after { background: var(--accent); box-shadow: 0 0 0 3px var(--gold); }
 .era-story { background: var(--panel); border-left: 1px solid var(--rule); margin-left: .6rem; padding: var(--space); }
 .era-story > p, #game-esports > p, #game-regulation > p { margin-top: 0; }
@@ -915,7 +927,7 @@ html[data-lang="both"] .catalog .same-label > .tr[lang="zh"] { display: none; }
     stroke-linecap: round;
     stroke-width: 1.6;
 }
-.app-group summary:hover, .app-group details[open] > summary { background: var(--tint); text-decoration: none; }
+.app-group summary:is(:hover, :focus-visible), .app-group details[open] > summary { background: var(--tint); text-decoration: none; }
 .app-group details[open] > summary { border-radius: .75rem .75rem 0 0; }
 .app-group summary b { font: bold 1.28rem var(--serif); color: var(--accent); }
 .app-group summary::after { position: absolute; right: 1.5rem; top: calc(50% - .35rem); color: var(--accent); }
@@ -945,7 +957,7 @@ html[data-lang="both"] .catalog .same-label > .tr[lang="zh"] { display: none; }
     text-decoration: none;
 }
 .app-stores strong { text-decoration: underline var(--rule); text-underline-offset: .25em; }
-.app-stores a:hover strong { text-decoration-color: currentColor; }
+.app-stores a:is(:hover, :focus-visible) strong { text-decoration-color: currentColor; }
 .app-stores span { font-weight: 400; color: var(--ink); overflow-wrap: anywhere; }
 
 /* City buses share the directory's disclosure and payment row styles. */
@@ -1043,7 +1055,7 @@ html[data-lang="both"] .catalog .same-label > .tr[lang="zh"] { display: none; }
 .gallery-grid figure { margin: 0; }
 .zoom { display: block; border-radius: .7rem; overflow: hidden; cursor: zoom-in; }
 .zoom img { height: auto; }
-.zoom:hover img { filter: brightness(1.08); }
+.zoom:is(:hover, :focus-visible) img { filter: brightness(1.08); }
 .gallery-grid h3 { text-wrap: balance; margin-top: .7rem; font-size: clamp(1.15rem, 2vw, 1.55rem); }
 .gallery-grid a.text-link { margin-top: .35rem; font-size: .92rem; }
 #viewer {
@@ -1128,7 +1140,7 @@ footer .offline-save {
     border: none;
     cursor: pointer;
 }
-footer .offline-save:enabled:hover { text-decoration: underline; }
+footer .offline-save:enabled:is(:hover, :focus-visible) { text-decoration: underline; }
 .preflight, .phrase-list details {
     border: 1px solid #bc874a80;
     box-shadow: var(--shadow);
@@ -1158,6 +1170,8 @@ footer .offline-save:enabled:hover { text-decoration: underline; }
 .phrase p { margin: 0; }
 .phrase b { color: var(--accent); display: block; font-size: 1.35rem; }
 .phrase audio { max-width: 100%; }
+/* A browser's native media buttons can take focus inside the audio element. */
+html.keyboard .phrase audio:focus-within { outline: 3px solid var(--ink); outline-offset: 3px; }
 @media (max-width: 720px) {
     .phrase { align-items: start; flex-direction: column; gap: .6rem; }
 }

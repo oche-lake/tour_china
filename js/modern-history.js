@@ -365,6 +365,17 @@
         let category = '';
         let theme = '';
 
+        // Native focus scrolling can leave the top of a tall card behind the sticky search.
+        byId('people').addEventListener('focusin', ({target}) => {
+            if (!target.matches('.person-card:focus-visible')) return;
+            requestAnimationFrame(() => {
+                if (document.activeElement !== target) return;
+                const top = byId('directory-bar').getBoundingClientRect().bottom + 6;
+                const card = target.getBoundingClientRect();
+                if (card.top < top) window.scrollBy(0, card.top - top);
+            });
+        });
+
         function update() {
             const query = normalize(search.value);
             function apply(entries, matches) {
@@ -403,8 +414,10 @@
             update();
             if (narrow.matches) {
                 picker.open = false;
-                picker.querySelector('summary').focus({preventScroll: true});
+                const summary = picker.querySelector('summary');
+                summary.focus({preventScroll: true});
                 byId('figures').scrollIntoView();
+                if (summary.matches(':focus-visible')) summary.scrollIntoView({block: 'nearest'});
             }
         });
         // Native options accept plain text. Keep the original field as the stable value.
@@ -469,24 +482,10 @@
         followSectionLink();
     }
 
-    async function start() {
-        byId('loading').hidden = false;
-        try {
-            if (location.protocol === 'file:') {
-                render(JSON.parse(byId('modern-data').textContent));
-                byId('loading').hidden = true;
-                return;
-            }
-            const response = await fetch('data/modern_history.json');
-            if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            const data = await response.json();
-            byId('loading').hidden = true;
-            render(data);
-        } catch (error) {
-            byId('loading').hidden = true;
-            byId('load-error').hidden = false;
-            console.error('Unable to display modern_history.json', error);
-        }
+    try {
+        render(JSON.parse(byId('modern-data').textContent));
+    } catch (error) {
+        byId('load-error').hidden = false;
+        console.error('Unable to display the embedded modern history data', error);
     }
-    start();
 })();

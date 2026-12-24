@@ -63,6 +63,7 @@
     background-color: var(--panel);
     min-width: 0;
 }
+#region-search:is(:hover, :focus)::placeholder { color: var(--muted); opacity: 1; }
 #region-list { overflow-y: auto; overscroll-behavior: contain; scrollbar-color: #c69961 transparent; }
 #region-list button {
     display: flex;
@@ -113,6 +114,8 @@ html[data-lang="both"] #region-list span[lang="zh"] { color: var(--subheading); 
     #boundaries path:hover, .has-detail #boundaries path:not(.selected):hover { fill: #ebc78a; }
 }
 #boundaries path.selected { fill: #f2bb75; stroke: #82341c; stroke-width: 1.8; }
+#boundaries path.key-focus,
+.has-detail #boundaries path.key-focus:not(.selected) { stroke: var(--ink); stroke-width: 4; }
 #local-borders {
     fill: none;
     stroke: #935b32;
@@ -162,7 +165,7 @@ html[data-lang="both"] #region-list span[lang="zh"] { color: var(--subheading); 
     box-shadow: -1px 2px 5px #5c331673;
     transform: rotate(-45deg);
 }
-.city-map button[aria-pressed="true"]::before, .city-map button:hover::before {
+.city-map button[aria-pressed="true"]::before, .city-map button:is(:hover, :focus-visible)::before {
     background: radial-gradient(circle, #761e1d 0 28%, #facc68 31%);
     border-color: #761e1d;
 }
@@ -175,7 +178,7 @@ html[data-lang="both"] #region-list span[lang="zh"] { color: var(--subheading); 
     white-space: nowrap;
     box-shadow: 0 1px 3px #5c331626;
 }
-.city-map button:hover span, .city-map [aria-pressed="true"] span { color: white; background: var(--red); }
+.city-map button:is(:hover, :focus-visible) span, .city-map [aria-pressed="true"] span { color: white; background: var(--red); }
 .map-zoom, #zoom-level {
     position: absolute;
     right: .85rem;
@@ -248,7 +251,7 @@ html[data-lang="both"] #region-list span[lang="zh"] { color: var(--subheading); 
 }
 #route-key { padding: 1rem; }
 .travel .hero .button + .button { color: white; border-color: #fff9; background: #381a1196; }
-.travel .hero .button + .button:hover { background: var(--red); }
+.travel .hero .button + .button:is(:hover, :focus-visible) { background: var(--red); }
 #guide-view, .day-plan, .stop {
     border-radius: var(--radius);
     background: var(--panel);
@@ -358,7 +361,7 @@ body:has(#driver[open]) { overflow: hidden; }
 }
 
 .small-pins .city-map button::before { transform: translateY(6px) rotate(-45deg) scale(.7); }
-.city-map button:focus-visible { z-index: 1; }
+.city-map button:focus-visible { z-index: 1; outline-offset: -3px; }
 @media (max-width: 490px) {
     .travel .hero .button { padding-inline: .7rem; margin-right: .16rem; }
 }

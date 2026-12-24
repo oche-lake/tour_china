@@ -109,9 +109,13 @@ html[data-lang="both"] .dynasties .tr[lang="zh"] { text-align: right; font-size:
 }
 .dynasties a::before { left: 1.1rem; top: .95rem; z-index: 1; }
 .dynasties a::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(1.35rem + 1.5px); width: 1px; background: var(--rule); }
-.dynasties a:hover, .pager a:hover { background: var(--tint); color: var(--accent); }
+.dynasties a:is(:hover, :focus-visible), .pager a:is(:hover, :focus-visible) { background: var(--tint); color: var(--accent); }
 .dynasties a[aria-current] { color: white; background: var(--red); }
 .dynasties a[aria-current]::before { border-color: var(--red); }
+.dynasty-menu > summary:focus-visible, .dynasties a[aria-current]:focus-visible {
+    outline-color: var(--gold);
+    outline-offset: -4px;
+}
 .periods { min-width: 0; }
 .period { padding: clamp(1.15rem,2.4vw,2.2rem); scroll-margin-top: 1rem; overflow-wrap: anywhere; }
 .period + .period { margin-top: var(--space); }
@@ -122,7 +126,6 @@ html[data-lang="both"] .dynasties .tr[lang="zh"] { text-align: right; font-size:
     font: 650 clamp(1.85rem, 2.6vw, 2.5rem)/1.3 var(--serif);
     text-wrap: balance;
 }
-.period h3:focus { outline: none; }
 .period .dynasty-date {
     color: var(--subheading);
     font-weight: 650;
@@ -167,7 +170,7 @@ html[data-lang="both"] .dynasties .tr[lang="zh"] { text-align: right; font-size:
     cursor: zoom-in;
 }
 .territory-map .map-open:focus-visible { outline-offset: 3px; }
-.map-open:hover .map-caption > span { text-decoration: underline; }
+.map-open:is(:hover, :focus-visible) .map-caption > span { text-decoration: underline; }
 .map-open img { height: auto; aspect-ratio: 38 / 25; }
 .map-caption {
     display: flex;
@@ -276,6 +279,12 @@ body:has(#atlas-viewer[open]) { overflow: hidden; }
     outline-offset: -3px;
 }
 .atlas-viewport img { margin: auto; height: auto; flex: none; max-width: none; align-self: flex-start; }
+/* The image can fill the viewport. Keep the contrasting outer edge off the image. */
+.atlas-viewport:focus-visible {
+    outline-color: var(--red);
+    box-shadow: 0 -3px var(--gold);
+}
+#atlas-viewer:has(.atlas-viewport:focus-visible) { outline: 3px solid var(--gold); }
 #atlas-viewer:has([data-zoom="reset"]:enabled) .atlas-viewport { cursor: grab; }
 #atlas-viewer:has([data-zoom="reset"]:enabled) .atlas-viewport:active { cursor: grabbing; }
 @media (max-width: 600px) {

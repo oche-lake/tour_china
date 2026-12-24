@@ -33,6 +33,8 @@
         const mobile = window.matchMedia('(max-width: 850px)');
         const item = document.createElement('li');
         function placeToggle() {
+            // Moving a focused button between header rows clears the browser's focus.
+            const focused = document.querySelector('.theme-toggle:focus-visible, .lang-switch button:focus-visible');
             if (mobile.matches) {
                 nav.before(toggle, languages);
                 item.remove();
@@ -41,6 +43,7 @@
                 nav.querySelector('ul').append(item);
                 nav.after(languages);
             }
+            focused?.focus();
         }
         placeToggle();
         mobile.addEventListener('change', placeToggle);

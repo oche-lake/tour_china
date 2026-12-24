@@ -1,0 +1,72 @@
+name: Check and publish site
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      # Check the submitted files before the build can refresh stale pages.
+      - name: Check pages, data, and offline assets
+        run: python3 scripts/check.py
+
+      - name: Verify generated files match the committed versions
+        run: |
+          python3 scripts/build.py
+          git diff --exit-code --stat
+
+      - name: Stage static site
+        run: |
+          mkdir -p _site/docs
+          cp -R *.html manifest.webmanifest offline-assets.js sw.js audio css data fonts html img js _site/
+          cp docs/map-data.txt _site/docs/
+
+      - name: Install Playwright and Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps --only-shell chromium
+
+      - name: Test the staged site in Chromium
+        env:
+          SITE_ROOT: _site
+        run: npm test
+
+      - name: Upload Pages artifact
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

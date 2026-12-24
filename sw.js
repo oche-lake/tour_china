@@ -4,31 +4,61 @@ const scope = self.registration.scope;
 const prefix = 'roots-routes:' + scope + ':';
 const name = prefix + version;
 const absolute = path => new URL(path, scope).href;
-const assets = new Set(files.map(absolute));
+const assets = new Map(files.map((file, index) => [absolute(file), integrity[index]]));
 const marker = absolute('offline-ready');
 const supportsGzip = 'DecompressionStream' in self;
 const offlineFiles = files.filter(file => supportsGzip
     ? !['js/regions.js', 'js/subdivisions.js'].includes(file)
     : file !== 'data/map.json.gz');
+const core = files.filter(file => /\.(html|css|js|webmanifest)$/.test(file) &&
+    !['js/regions.js', 'js/subdivisions.js'].includes(file));
 
-async function saveAll() {
-    const cache = await caches.open(name);
-    // addAll commits as a batch. Never claim success for a partial download.
-    await cache.addAll(offlineFiles.map(file => new Request(absolute(file), {cache:'reload'})));
-    await cache.put(marker, new Response(version));
+// Check actual cached bytes, including saves made before we published per-file hashes.
+async function matches(response, expected) {
+    if (!response || response.status !== 200) return false;
+    const bytes = await response.clone().arrayBuffer();
+    const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+    const value = 'sha256-' + btoa(String.fromCharCode(...hash));
+    return expected.split(' ').includes(value);
+}
+
+async function populate(cache, source, full) {
+    const missing = [];
+    for (const file of full ? offlineFiles : core) {
+        const url = absolute(file);
+        const expected = assets.get(url);
+        const hit = await source?.match(url);
+        if (await matches(hit, expected)) {
+            if (source !== cache) await cache.put(url, hit);
+        } else {
+            missing.push(new Request(url, {cache:'reload', integrity:expected}));
+        }
+    }
+    // addAll verifies the requested hashes and commits the downloads as one batch.
+    if (missing.length) await cache.addAll(missing);
+    if (full) await cache.put(marker, new Response(version));
 }
 
 self.addEventListener('install', event => {
     event.waitUntil((async () => {
         const keys = await caches.keys();
-        const old = keys.filter(key => key.startsWith(prefix) && key !== name);
-        const previous = await Promise.all(old.map(key => caches.match(marker, {cacheName:key})));
-        if (previous.some(Boolean)) await saveAll();
-        else {
-            const cache = await caches.open(name);
-            const core = files.filter(file => /\.(html|css|js|webmanifest)$/.test(file) &&
-                !['js/regions.js', 'js/subdivisions.js'].includes(file));
-            await cache.addAll(core.map(file => new Request(absolute(file), {cache:'reload'})));
+        let previous, saved = false;
+        for (const key of keys.reverse()) {
+            if (!key.startsWith(prefix) || key === name) continue;
+            const candidate = await caches.open(key);
+            previous ??= candidate;
+            if (await candidate.match(marker)) {
+                previous = candidate;
+                saved = true;
+                break;
+            }
+        }
+        try {
+            await populate(await caches.open(name), previous, saved);
+        } catch (error) {
+            // Leave the installed worker and its saved copy in place for a retry.
+            if (!keys.includes(name)) await caches.delete(name);
+            throw error;
         }
         await self.skipWaiting();
     })());
@@ -40,13 +70,19 @@ self.addEventListener('activate', event => {
         await self.clients.claim();
     })());
 });
+// Tabs that request the same package at once can share the download.
+let saving;
 self.addEventListener('message', event => {
     const port = event.ports[0];
     if (!port || !['save', 'status'].includes(event.data)) return;
     event.waitUntil((async () => {
         try {
-            if (event.data === 'save') await saveAll();
-            const saved = await caches.match(marker, {cacheName:name});
+            const cache = await caches.open(name);
+            if (event.data === 'save') {
+                saving ??= populate(cache, cache, true).finally(() => { saving = null; });
+                await saving;
+            }
+            const saved = await cache.match(marker);
             port.postMessage(saved ? 'ready' : 'available');
         } catch { port.postMessage('error'); }
     })());

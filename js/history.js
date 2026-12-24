@@ -1,4 +1,4 @@
-// The browser and the static offline page use the same renderer.
+// The build renders the timeline. The browser enhances that same markup.
 (() => {
     // Keep existing links working. These slugs are for navigation only.
     const anchors = new Map(Object.entries({
@@ -326,6 +326,7 @@ ${panels.join('\n')}
         const reset = viewer.querySelector('[data-zoom="reset"]');
         let zoom;
         function resize(next) {
+            const focused = viewer.querySelector('[data-zoom]:focus-visible');
             const cx = (viewport.scrollLeft + viewport.clientWidth / 2) / viewport.scrollWidth;
             const cy = (viewport.scrollTop + viewport.clientHeight / 2) / viewport.scrollHeight;
             zoom = Math.min(4, Math.max(1, next));
@@ -333,6 +334,8 @@ ${panels.join('\n')}
             image.style.width = Math.floor(fit * zoom) + 'px';
             zoomIn.disabled = zoom === 4;
             zoomOut.disabled = reset.disabled = zoom === 1;
+            // Keep keyboard focus in the dialog when a zoom limit disables a button.
+            if (focused?.disabled) (zoom === 4 ? viewport : zoomIn).focus({preventScroll: true});
             viewport.scrollLeft = cx * viewport.scrollWidth - viewport.clientWidth / 2;
             viewport.scrollTop = cy * viewport.scrollHeight - viewport.clientHeight / 2;
         }
@@ -366,29 +369,7 @@ ${panels.join('\n')}
         });
     }
 
-    async function loadJSON(url) {
-        const response = await fetch(url);
-        if (!response.ok) throw new Error(`History request failed (${response.status})`);
-        return response.json();
-    }
-
-    async function start() {
-        // Local files and offline readers can use the pre-rendered timeline directly.
-        if (location.protocol !== 'file:') {
-            try {
-                const [data, atlas] = await Promise.all([
-                    loadJSON('../data/history.json'),
-                    loadJSON('../data/history-maps.json')
-                ]);
-                document.getElementById('timeline').innerHTML = renderHistory(data, atlas);
-            } catch (error) {
-                console.warn('Using the bundled history timeline.', error);
-                document.getElementById('history-status').hidden = false;
-            }
-        }
-        RR.apply(document.getElementById('timeline'));
-        activateTimeline();
-        activateMaps();
-    }
-    start();
+    RR.apply(document.getElementById('timeline'));
+    activateTimeline();
+    activateMaps();
 })();
