@@ -1,5 +1,5 @@
 // The SVG and pins share map coordinates. Keep controls and labels in screen pixels.
-function createMap({regions, subdivisions}) {
+function createMap({regions, subdivisions}, syncFilters) {
     const surface = document.querySelector('.map-surface');
     const panel = get('region-panel');
     const toggle = get('toggle-regions');
@@ -8,6 +8,9 @@ function createMap({regions, subdivisions}) {
     const phone = matchMedia('(max-width: 560px)');
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const boundaries = get('boundaries');
+    const pin = get('attraction-pin');
+    const pinLabel = pin.querySelector('span');
+    let attraction = null;
     const maxZoom = () => route ? 10000 : 400; // Small areas such as Macau need a much closer view.
     const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
     const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'\s-]/g, '');
@@ -95,7 +98,10 @@ function createMap({regions, subdivisions}) {
         if (!area) return overview;
         const b = area.box;
         const scale = Math.min((width - 68) / b.width, (height - 76) / b.height);
-        return { x: b.x + b.width / 2, y: b.y + b.height / 2, zoom: clamp(scale / baseScale, 1, maxZoom()) };
+        const zoom = clamp(scale / baseScale, 1, maxZoom());
+        // Center on the actual stop, including excursions far from the guide city.
+        if (attraction && area === active) return { x: attraction.x, y: attraction.y, zoom: Math.max(zoom, 10) };
+        return { x: b.x + b.width / 2, y: b.y + b.height / 2, zoom };
     }
 
     function position(element, x, y) {
@@ -113,6 +119,24 @@ function createMap({regions, subdivisions}) {
         function fits(x, y, w, h) {
             return x > 3 && x + w < width - 3 && y > 3 && y + h < height - 3 &&
                 !taken.some(r => x < r.right && x + w > r.x && y < r.bottom && y + h > r.y);
+        }
+        // Reserve the exact location before the nearby city pins can be staggered.
+        pin.hidden = !attraction;
+        if (attraction) {
+            const x = toX(attraction), y = toY(attraction);
+            pin.hidden = x < 0 || y < 0 || x > width || y > height;
+            if (!pin.hidden) {
+                position(pin, x, y);
+                taken.push({ x:x-16, y:y-32, right:x+16, bottom:y+4 });
+                const w = attraction.width, h = attraction.height;
+                const left = clamp(x - w / 2, 5, width - w - 5);
+                const top = [y + 6, y - 36 - h].find(t => fits(left, t, w, h));
+                pinLabel.hidden = top === undefined;
+                if (!pinLabel.hidden) {
+                    position(pinLabel, left - x + 16, top - y + 27);
+                    taken.push({ x:left, y:top, right:left+w, bottom:top+h });
+                }
+            }
         }
         // Stop numbers stay readable even when the day spans several cities.
         if (route) {
@@ -148,7 +172,12 @@ function createMap({regions, subdivisions}) {
             // Stagger tightly grouped pins only enough to keep their hit targets separate.
             const offsets = [[0,0], [-14,0], [14,0], [0,14], [0,-14], [17,11], [-17,-11],
                 [0,24], [0,-24], [24,0], [-24,0], [21,-18], [-21,18]];
-            const [dx,dy] = offsets.find(([a,b]) => fits(x+a-radius,y+b-radius*2,radius*2,radius*2)) || offsets[0];
+            const offset = offsets.find(([a,b]) => fits(x+a-radius,y+b-radius*2,radius*2,radius*2));
+            if (!offset && attraction) {
+                item.pin.hidden = true;
+                continue;
+            }
+            const [dx,dy] = offset || offsets[0];
             item.screen = {x: x+dx, y: y+dy};
             position(item.pin, x+dx, y+dy);
             taken.push({ x:x+dx-radius, y:y+dy-radius*2, right:x+dx+radius, bottom:y+dy });
@@ -201,7 +230,7 @@ function createMap({regions, subdivisions}) {
         get('map-world').setAttribute('transform', 'translate(' + dx + ' ' + dy + ') scale(' + scale + ')');
         get('zoom-level').textContent = route && view.zoom > 50 ? RR.t('travel.order') : Number(view.zoom.toFixed(1)) + '×';
         const focused = document.activeElement;
-        const keyboard = focused.matches('.map-frame button:focus-visible');
+        const keyboard = focused.matches('.map-frame :is(button, a):focus-visible');
         get('zoom-in').disabled = view.zoom >= maxZoom();
         get('zoom-out').disabled = view.zoom <= 1;
         drawLabels(scale);
@@ -220,6 +249,7 @@ function createMap({regions, subdivisions}) {
             item.label.hidden = false;
         }
         for (const item of items) item.labelWidth = item.label.offsetWidth + 3;
+        measurePin();
         render(autoFit ? fit(route || active) : view);
     }
 
@@ -288,11 +318,24 @@ function createMap({regions, subdivisions}) {
         for (const place of localNames) place.labelWidth = place.label.offsetWidth + 5;
     }
 
+    function measurePin() {
+        if (!attraction) return;
+        pin.hidden = pinLabel.hidden = false;
+        pinLabel.style.maxWidth = Math.min(280, width - 18) + 'px';
+        attraction.width = pinLabel.offsetWidth;
+        attraction.height = pinLabel.offsetHeight;
+    }
+
     function guideLabels(city, match) {
         const link = match ? RR.t('travel.see', {name: travelName(match)}) :
             active ? RR.t('travel.exploreCity', {name: travelName(city)}) : RR.t('travel.browse');
         setLabel(get('read-guide'), link);
         setLabel(get('region-name'), active ? travelName(active) : RR.t('travel.all'));
+        if (match) {
+            setLabel(pinLabel, travelName(match));
+            pin.setAttribute('aria-label', link);
+            measurePin();
+        }
     }
 
     function routeLabels() {
@@ -330,6 +373,9 @@ function createMap({regions, subdivisions}) {
 
     function focusRegion(area, city = area ? area.city : cities[0], match) {
         active = area;
+        attraction = match ? projectCity(match) : null;
+        pin.hidden = !match;
+        syncFilters(area?.name, match);
         setDivisions(area);
         for (const item of areas) {
             item.path.classList.toggle('selected', item === area);
@@ -339,7 +385,7 @@ function createMap({regions, subdivisions}) {
         get('read-guide').href = match ? '#stops' : '#guides';
         guideLabels(city, match);
         for (const item of destinations) {
-            item.pin.setAttribute('aria-pressed', String(item.city === city));
+            item.pin.setAttribute('aria-pressed', String(!match && item.city === city));
         }
         showGuide(city, match);
     }
@@ -390,7 +436,7 @@ function createMap({regions, subdivisions}) {
     document.addEventListener('tripchange', () => {
         if (route) selectArea(active);
     });
-    function selectArea(area, city) {
+    function selectArea(area, city, place) {
         clearRoute();
         const match = !city && search.value ? area?.match : null;
         if (compact.matches) setPanel(false);
@@ -398,7 +444,7 @@ function createMap({regions, subdivisions}) {
             search.value = '';
             filter();
         }
-        focusRegion(area, city || match?.guide, match?.place);
+        focusRegion(area, city || match?.guide, place || match?.place);
         flyTo(fit(area));
     }
     toggle.addEventListener('click', () => setPanel(panel.hidden));
@@ -505,7 +551,8 @@ function createMap({regions, subdivisions}) {
     mapLanguage();
     RR.onChange(mapLanguage);
     new ResizeObserver(resize).observe(surface);
-    return { showRoute, locate: city => selectArea(areas.find(area => area.name === city?.region) || null, city) };
+    return { showRoute, locate: (city, place) =>
+        selectArea(areas.find(area => area.name === city?.region) || null, city, place) };
 }
 
 // Keep the geometry off the critical path. File previews can use the original scripts.
@@ -535,19 +582,65 @@ async function loadGeometry() {
     let map, loading;
     const requested = new URLSearchParams(location.search).get('city');
     const initial = cities.find(city => city.id === requested);
+    const province = get('filter-province');
+    const attraction = get('filter-attraction');
+    const guides = [...cities].sort((a, b) => a.region.localeCompare(b.region, 'en'));
+    const stops = new Map(guides.flatMap(city => city.places.map(place => [place.id, {city, place}])));
+
+    // The lists use the embedded guide data, even while the map is closed or unavailable.
+    function syncFilters(region = '', place) {
+        province.value = region;
+        attraction.replaceChildren(new Option(RR.t('travel.chooseAttraction'), ''));
+        for (const city of guides) {
+            if (region && region !== city.region) continue;
+            const group = document.createElement('optgroup');
+            group.label = RR.pick(city.region, city.regionZh);
+            for (const stop of city.places) group.append(new Option(travelName(stop), stop.id));
+            attraction.append(group);
+        }
+        attraction.value = place?.id || '';
+    }
+    function filterLanguage() {
+        const region = province.value;
+        province.replaceChildren(new Option(RR.t('travel.all'), ''),
+            ...guides.map(city => new Option(RR.pick(city.region, city.regionZh), city.region)));
+        syncFilters(region, stops.get(attraction.value)?.place);
+        if (!map) setLabel(get('read-guide'), RR.t('travel.browse'));
+    }
+    filterLanguage();
+    if (initial) syncFilters(initial.region);
+    RR.onChange(filterLanguage);
+    function chooseDestination(city, place) {
+        if (map) map.locate(city, place);
+        else {
+            syncFilters(city?.region, place);
+            showGuide(city || cities[0], place);
+            if (place || wide.matches) return openMap({jump: false});
+        }
+    }
+    province.onchange = () => chooseDestination(guides.find(city => city.region === province.value));
+    attraction.onchange = async () => {
+        const stop = stops.get(attraction.value);
+        await chooseDestination(stop?.city || selected, stop?.place);
+        if (!map || !selectedStop) return;
+        // Opening a closed map pushes the controls down. Keep both the centered pin
+        // and the picker in view without moving keyboard focus.
+        const frame = document.querySelector('.map-frame').getBoundingClientRect();
+        const header = document.querySelector('.site-header').getBoundingClientRect();
+        if (frame.top + frame.height / 2 - 32 < header.bottom || attraction.getBoundingClientRect().bottom > innerHeight) {
+            attraction.scrollIntoView({block: 'end'});
+        }
+    };
     showGuide(initial || cities[0]);
     get('map-content').hidden = get('map-link').hidden = false;
 
     const wide = matchMedia('(min-width: 1100px)');
     const explorer = document.querySelector('.explorer');
-    const destinations = get('destinations');
     const ideas = document.querySelector('.local-ideas');
 
-    // Keep reading and keyboard order aligned with the visible order at each width.
+    // Keep focus visible when the local ideas panel changes at the desktop breakpoint.
     function layout() {
         const focused = explorer.querySelector(':focus-visible');
-        if (wide.matches) destinations.before(explorer);
-        else destinations.after(explorer);
         ideas.open = !wide.matches;
         if (focused) {
             if (!ideas.open && ideas.contains(focused)) ideas.querySelector('summary').focus();
@@ -562,7 +655,7 @@ async function loadGeometry() {
     // but arriving at the map while reading should leave the viewport alone.
     const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
         if (wide.matches && !loading && entries.some(entry => entry.intersectionRatio >= .4)) {
-            openMap(initial, false, false);
+            openMap({jump: false});
         }
     }, {threshold: .4}) : null;
     ideas.addEventListener('toggle', () => {
@@ -578,7 +671,7 @@ async function loadGeometry() {
     wide.addEventListener('change', layout);
     layout();
 
-    async function openMap(city, plan = false, jump = true) {
+    async function openMap({city, plan = false, jump = true} = {}) {
         observer?.disconnect();
         const trigger = document.activeElement;
         const keyboard = (jump || trigger === get('open-map')) && trigger.matches(':focus-visible');
@@ -594,7 +687,7 @@ async function loadGeometry() {
         message.dataset.i18n = 'travel.loading';
         setLabel(message, RR.t('travel.loading'));
         try {
-            if (!loading) loading = loadGeometry().then(createMap);
+            if (!loading) loading = loadGeometry().then(data => createMap(data, syncFilters));
             map = await loading;
         } catch (error) {
             console.warn(error);
@@ -605,26 +698,18 @@ async function loadGeometry() {
             focusAfterJump(get('open-map'));
             return;
         }
+        // While the geometry was loading the visitor may have changed the filters.
         if (plan) map.showRoute(trip.route());
-        else if (jump || city) map.locate(city);
+        else if (city) map.locate(city);
+        else if (province.value) map.locate(selected, selectedStop);
+        else if (jump) map.locate(null);
         if (jump) get('map').scrollIntoView();
         focusAfterJump(plan ? document.querySelector('.map-surface') : get('toggle-regions'));
     }
 
-    cityPicker.onchange = () => {
-        const city = cities.find(item => item.id === cityPicker.value);
-        if (map) map.locate(city);
-        else {
-            showGuide(city);
-            if (wide.matches) openMap(city, false, false);
-        }
-    };
+    cityPicker.onchange = () => chooseDestination(cities.find(city => city.id === cityPicker.value));
     get('map-link').onclick = get('open-map').onclick = () => openMap();
-    get('show-route').onclick = () => openMap(null, true);
-    get('locate-city').onclick = () => openMap(selected);
-    document.querySelectorAll('[data-map-city]').forEach(link => {
-        link.hidden = false;
-        link.onclick = () => openMap(cities.find(city => city.name === link.dataset.mapCity));
-    });
-    if (location.hash === '#map') openMap(initial);
+    get('show-route').onclick = () => openMap({plan: true});
+    get('locate-city').onclick = () => openMap({city: selected});
+    if (location.hash === '#map') openMap();
 })();

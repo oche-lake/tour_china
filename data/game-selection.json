@@ -1,0 +1,27 @@
+{
+  "games": [
+    "王者荣耀",
+    "和平精英",
+    "开心消消乐",
+    "蛋仔派对",
+    "金铲铲之战",
+    "原神",
+    "无畏契约：源能行动",
+    "英雄联盟",
+    "穿越火线"
+  ],
+  "sources": [
+    {
+      "source": "AppInChina Mobile Game Index, November 2026 update",
+      "url": "https://appinchina.co/market/games/",
+      "selection": "All seven games in the catalog that appear in the top 20 by monthly active users on iOS and Android in China. The index lists Valorant Mobile as 无畏条约：源能行动.",
+      "ranks": [1, 2, 3, 4, 9, 16, 19]
+    },
+    {
+      "source": "Shunwang internet café game chart, October 2026, via TapTap",
+      "url": "https://www.taptap.cn/moment/883504016108031230?group_id=323017",
+      "selection": "The first two PC titles in the chart that are in the catalog. The PC chart is separate from the mobile ranking.",
+      "ranks": [1, 4]
+    }
+  ]
+}

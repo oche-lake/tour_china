@@ -1,6 +1,6 @@
 # Adding local recommendations to Roots & Routes
 
-Start with one outing that a visitor can follow using only English and a few Chinese names. A good first test is afternoon tea at People’s Park in Chengdu. A reader can learn about [tea traditions](../html/culture.html#tea), use the [city map](../html/travel.html#map) to find the park, and follow the [app guide](../html/apps.html#reviews) to compare nearby restaurants.
+Start with one outing that a visitor can follow using only English and a few Chinese names. A good first test is afternoon tea at People’s Park in Chengdu. A reader can learn about [tea traditions](../html/traditions.html#tea), use the [city map](../html/travel.html#map) to find the park, and follow the [app guide](../html/apps.html#reviews) to compare nearby restaurants.
 
 ## Edit the city directory
 

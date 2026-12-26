@@ -174,7 +174,6 @@ article, .more div, .more.illustrated summary { border-radius: var(--radius); }
     font: 1.2rem system-ui, sans-serif;
 }
 .home a:is(:hover, :focus-visible) h3::after { background: var(--red); color: white; }
-.travel article .picture { left: auto; width: 100%; }
 article summary { min-height: clamp(18rem, 24vw, 22rem); }
 article summary::after, .illustrated summary::after {
     width: .6rem;
@@ -205,18 +204,13 @@ summary:hover { text-decoration: none; }
 }
 .more div { padding: 1.65rem 2.2rem; }
 .more p { max-width: 70ch; margin-top: 0; }
-.travel .more div {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-auto-flow: column;
-    grid-template-rows: auto 1fr;
-    gap: .6rem 2.5rem;
-}
-.travel .more p + h3 { margin: 0; }
 
-@media (max-width: 1050px) {
+@media (max-width: 1199px) {
     .site-header .logo-name { font-size: 1.4rem; }
     .main-nav :is(li > a, summary) { font-size: .92rem; }
+}
+
+@media (max-width: 1050px) {
     .food .cards { grid-template-columns: 1fr 1fr; }
     .food article summary { min-height: 16rem; }
     .food .caption > span:last-child { font-size: 1.45rem; }
@@ -278,7 +272,7 @@ footer .brand-logo { width: 2.5rem; height: 2.5rem; }
     }
 }
 
-/* The contents list shares the full height of the Apps chapters. */
+/* The contents list shares the full height of the Travel Advisory chapters. */
 .app-layout {
     display: grid;
     grid-template-columns: clamp(13.5rem, 19vw, 17.5rem) minmax(0, 1fr);
@@ -352,31 +346,3 @@ footer .brand-logo { width: 2.5rem; height: 2.5rem; }
     .head { gap: .65rem; }
     .app-chapters .app-group summary b { font-size: 1.1rem; }
 }
-
-/* Clear, reversible affordance on the destination photographs */
-.travel article summary .read-toggle {
-    display: flex;
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    align-items: center;
-    gap: .7rem;
-    background: #231610bf;
-    border: 1px solid #fff6;
-    border-radius: 2rem;
-    padding: .45rem .8rem;
-    font: 600 .85rem/1.3 system-ui, sans-serif;
-}
-.travel article summary::after,
-.travel article details[open] .read-toggle span:first-child,
-.travel article details:not([open]) .read-toggle span:last-child { display: none; }
-.read-toggle::after {
-    content: "";
-    width: .42rem;
-    height: .42rem;
-    border: solid currentColor;
-    border-width: 0 2px 2px 0;
-    transform: translateY(-2px) rotate(45deg);
-}
-details[open] .read-toggle::after { transform: translateY(2px) rotate(225deg); }
-.travel article summary:is(:hover,:focus-visible) .read-toggle { background: #641315; }

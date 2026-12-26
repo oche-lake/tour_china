@@ -1,5 +1,5 @@
 (() => {
-    const {element, load} = CultureGuide;
+    const {element, artwork, catalog} = CultureGuide;
 
     function list(en, zh) {
         const items = element('ul');
@@ -106,7 +106,7 @@
         });
     }
 
-    function browser(content, source, en) {
+    function browser(content, source, en, icons) {
         const genre = content.querySelector('#game-genre');
         const platform = content.querySelector('#game-platform');
         const order = content.querySelector('#game-year');
@@ -133,7 +133,11 @@
             options(genre, [['', 'All genres', '全部类型'], ...choices]);
             const devices = [...platforms].map(p => [p, en.platforms[p].name, p]);
             options(platform, [['', 'All platforms', '全部平台'], ...devices]);
-            options(order, [['desc', 'Newest first', '从新到旧'], ['asc', 'Oldest first', '从旧到新']]);
+            options(order, [
+                ['popular', 'Popular picks', '热门精选'],
+                ['desc', 'Newest first', '从新到旧'],
+                ['asc', 'Oldest first', '从旧到新']
+            ]);
         }
 
         function gameCard(game) {
@@ -141,16 +145,28 @@
             const card = element('article', 'catalog-card game-card');
             const devices = game.platform.map(p => en.platforms[p].name);
             const year = game.year;
-            card.append(element('span', 'catalog-tag',
-                (year ?? 'Year unknown') + ' · ' + tr.genre, (year ?? '年份未定') + ' · ' + game.genre),
-                element('h4', '', tr.title || game.nameEn, game.name),
-                element('p', 'game-studio', tr.developer, game.developer),
-                element('p', 'game-platforms', devices.join(' · '), game.platform.join(' · ')));
+            const icon = icons[game.name];
+            const identity = element('div', 'game-identity');
+            const title = element('h2', 'game-title');
+            const label = element(icon?.source ? 'a' : 'span', '', tr.title || game.nameEn, game.name);
+            if (icon?.source) {
+                label.href = icon.source;
+                label.target = '_blank';
+                label.rel = 'noopener noreferrer';
+            }
+            title.append(label);
+            const details = element('div');
+            details.append(title, element('p', 'game-studio', tr.developer, game.developer));
+            identity.append(artwork('games', icon, game.name), details);
+            const platforms = element('div', 'game-platforms');
+            game.platform.forEach((p, i) => platforms.append(element('span', '', devices[i], p)));
+            card.append(identity, element('p', 'catalog-tag',
+                (year ?? 'Year unknown') + ' · ' + tr.genre, (year ?? '年份未定') + ' · ' + game.genre));
             // The publisher reports franchise downloads, not a unique player count.
             const note = game.name === '明日方舟'
                 ? '二次元塔防代表作，系列游戏在全球的累计下载量已超过一亿次。'
                 : game.significance;
-            card.append(element('p', '', tr.significance, note));
+            card.append(element('p', '', tr.significance, note), platforms);
             return card;
         }
 
@@ -158,10 +174,13 @@
             const matches = source.games.filter(game =>
                 (!genre.value || game.genre === genre.value) &&
                 (!platform.value || game.platform.includes(platform.value)));
-            matches.sort((a, b) => {
-                if (a.year == null || b.year == null) return Number(a.year == null) - Number(b.year == null);
-                return order.value === 'asc' ? a.year - b.year : b.year - a.year;
-            });
+            // The build embeds games in the order listed in game-selection.json.
+            if (order.value !== 'popular') {
+                matches.sort((a, b) => {
+                    if (a.year == null || b.year == null) return Number(a.year == null) - Number(b.year == null);
+                    return order.value === 'asc' ? a.year - b.year : b.year - a.year;
+                });
+            }
             results.replaceChildren(...matches.map(gameCard));
             const count = matches.length;
             content.querySelector('#game-count').replaceChildren(RR.pair(
@@ -174,19 +193,22 @@
         for (const select of [genre, platform, order]) select.addEventListener('change', filter);
         content.querySelector('#game-reset').addEventListener('click', () => {
             genre.value = platform.value = '';
-            order.value = 'desc';
+            order.value = 'popular';
             filter();
             genre.focus();
         });
         filter();
     }
 
-    load('games', (content, source, en) => {
+    catalog((content, {source, en, icons}) => {
         market(content, source, en);
+        content.querySelector('.catalog-source').append(element('p', '',
+            'Game titles link to the sources for the icons and covers. Artwork belongs to the respective rights holders.',
+            '点击游戏名称即可查看图标或封面的来源，图片版权归各权利人所有。'));
         timeline(content.querySelector('#game-timeline'), source.history, en.history);
         guideCards(content.querySelector('#game-genres'), source.genres, en.genres, 'id');
         guideCards(content.querySelector('#game-companies'), source.companies, en.companies, 'name');
         topics(content, source, en);
-        browser(content, source, en);
+        browser(content, source, en, icons);
     });
 })();

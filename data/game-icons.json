@@ -1,0 +1,178 @@
+{
+  "仙剑奇侠传": {
+    "file": "sword-and-fairy.png",
+    "source": "https://store.steampowered.com/app/1546570/"
+  },
+  "轩辕剑": {
+    "file": "xuan-yuan-sword.jpg",
+    "source": "https://fwxy.swdwiki.com/product/swd/product1.htm"
+  },
+  "古剑奇谭": {
+    "file": "gujian.jpg",
+    "source": "https://store.steampowered.com/app/570780/"
+  },
+  "金庸群侠传": {
+    "file": "heroes-of-jin-yong.jpg",
+    "source": "https://acg.gamer.com.tw/acgDetail.php?s=10915"
+  },
+  "大富翁": {
+    "file": "richman.ico",
+    "source": "https://store.steampowered.com/app/2027920/"
+  },
+  "传奇": {
+    "file": "mir-2.ico",
+    "source": "https://mir2.sdo.com/"
+  },
+  "大话西游": {
+    "file": "chinese-odyssey.ico",
+    "source": "https://xy2.163.com/"
+  },
+  "梦幻西游": {
+    "file": "fantasy-westward-journey.ico",
+    "source": "https://xyq.163.com/"
+  },
+  "剑网3": {
+    "file": "jx3.png",
+    "source": "https://jx3.xoyo.com/"
+  },
+  "英雄联盟": {
+    "file": "league-of-legends.png",
+    "source": "https://www.leagueoflegends.com/en-us/"
+  },
+  "穿越火线": {
+    "file": "crossfire.ico",
+    "source": "https://cf.qq.com/"
+  },
+  "地下城与勇士": {
+    "file": "dungeon-fighter.png",
+    "source": "https://store.steampowered.com/app/495910/"
+  },
+  "开心消消乐": {
+    "file": "happy-elements.jpg",
+    "source": "https://apps.apple.com/cn/app/id791532221"
+  },
+  "王者荣耀": {
+    "file": "honor-of-kings.jpg",
+    "source": "https://apps.apple.com/cn/app/id989673964"
+  },
+  "阴阳师": {
+    "file": "onmyoji.jpg",
+    "source": "https://apps.apple.com/cn/app/id895670960"
+  },
+  "和平精英": {
+    "file": "game-for-peace.jpg",
+    "source": "https://apps.apple.com/cn/app/id1321803705"
+  },
+  "原神": {
+    "file": "genshin-impact.jpg",
+    "source": "https://apps.apple.com/cn/app/id1467190251"
+  },
+  "崩坏：星穹铁道": {
+    "file": "honkai-star-rail.jpg",
+    "source": "https://apps.apple.com/cn/app/id1523037824"
+  },
+  "绝区零": {
+    "file": "zenless-zone-zero.jpg",
+    "source": "https://apps.apple.com/cn/app/id1606359076"
+  },
+  "明日方舟": {
+    "file": "arknights.jpg",
+    "source": "https://apps.apple.com/cn/app/id1454663939"
+  },
+  "恋与制作人": {
+    "file": "love-and-producer.jpg",
+    "source": "https://apps.apple.com/cn/app/id1258524226"
+  },
+  "闪耀暖暖": {
+    "file": "shining-nikki.jpg",
+    "source": "https://apps.apple.com/cn/app/id1455833480"
+  },
+  "恋与深空": {
+    "file": "love-and-deepspace.jpg",
+    "source": "https://apps.apple.com/cn/app/id1618911882"
+  },
+  "鸣潮": {
+    "file": "wuthering-waves.jpg",
+    "source": "https://apps.apple.com/cn/app/id6450693428"
+  },
+  "战双帕弥什": {
+    "file": "punishing-gray-raven.jpg",
+    "source": "https://apps.apple.com/cn/app/id1461695441"
+  },
+  "剑与远征": {
+    "file": "afk-arena.jpg",
+    "source": "https://apps.apple.com/cn/app/id1481453488"
+  },
+  "万国觉醒": {
+    "file": "rise-of-kingdoms.jpg",
+    "source": "https://apps.apple.com/cn/app/id1519945981"
+  },
+  "幻塔": {
+    "file": "tower-of-fantasy.jpg",
+    "source": "https://apps.apple.com/cn/app/id1522617722"
+  },
+  "永劫无间": {
+    "file": "naraka-bladepoint.jpg",
+    "source": "https://apps.apple.com/cn/app/id1580500427"
+  },
+  "逆水寒": {
+    "file": "justice-online.jpg",
+    "source": "https://apps.apple.com/cn/app/id1541570980"
+  },
+  "燕云十六声": {
+    "file": "where-winds-meet.jpg",
+    "source": "https://apps.apple.com/cn/app/id6475668638"
+  },
+  "蛋仔派对": {
+    "file": "eggy-party.jpg",
+    "source": "https://apps.apple.com/cn/app/id1544884479"
+  },
+  "金铲铲之战": {
+    "file": "teamfight-tactics.jpg",
+    "source": "https://apps.apple.com/cn/app/id1478101301"
+  },
+  "无畏契约：源能行动": {
+    "file": "valorant-mobile.jpg",
+    "source": "https://apps.apple.com/cn/app/id6535673811"
+  },
+  "黑神话：悟空": {
+    "file": "black-myth-wukong.ico",
+    "source": "https://store.steampowered.com/app/2358720/"
+  },
+  "影之刃零": {
+    "file": "phantom-blade-zero.png",
+    "source": "https://store.steampowered.com/app/4115450/"
+  },
+  "昭和米国物语": {
+    "file": "showa-american-story.jpg",
+    "source": "https://store.steampowered.com/app/1687540/"
+  },
+  "太吾绘卷": {
+    "file": "scroll-of-taiwu.png",
+    "source": "https://store.steampowered.com/app/838350/"
+  },
+  "鬼谷八荒": {
+    "file": "tale-of-immortal.jpg",
+    "source": "https://apps.apple.com/cn/app/id6737795387"
+  },
+  "戴森球计划": {
+    "file": "dyson-sphere-program.ico",
+    "source": "https://store.steampowered.com/app/1366540/"
+  },
+  "中国式家长": {
+    "file": "chinese-parents.jpg",
+    "source": "https://apps.apple.com/tw/app/id1471107490"
+  },
+  "波西亚时光": {
+    "file": "my-time-at-portia.jpg",
+    "source": "https://apps.apple.com/cn/app/id1542017327"
+  },
+  "暖雪": {
+    "file": "warm-snow.jpg",
+    "source": "https://apps.apple.com/cn/app/id1635315427"
+  },
+  "了不起的修仙模拟器": {
+    "file": "amazing-cultivation-simulator.jpg",
+    "source": "https://apps.apple.com/cn/app/id6462659651"
+  }
+}

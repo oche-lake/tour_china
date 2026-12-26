@@ -6,7 +6,7 @@ import json
 import re
 from urllib.parse import urlsplit
 
-from build import (CATEGORIES, ROOT, boundaries, history_page, load_json, modern_history_page,
+from build import (CATEGORIES, ROOT, boundaries, catalog_pages, history_page, load_json, modern_history_page,
                    offline_assets, travel_page, ui_strings)
 
 
@@ -19,7 +19,6 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.meta = {}
-        self.cities = set()
         self.rel = set()
         self.in_head = False
         self.i18n_scripts = []
@@ -47,13 +46,14 @@ class Page(HTMLParser):
             self.meta[attrs.get('property', attrs.get('name'))] = attrs.get('content')
         if tag == 'link':
             self.rel.add(attrs.get('rel'))
+        if tag == 'a' and urlsplit(attrs.get('href', '')).netloc:
+            assert attrs.get('target') == '_blank' and 'noopener' in attrs.get('rel', '').split(), \
+                f'External link should open in a new tab: {attrs["href"]}'
         for name in ('href', 'src', 'data-src'):
             if name in attrs:
                 self.links.append(attrs[name])
         if 'srcset' in attrs:
             self.links.extend(item.split()[0] for item in attrs['srcset'].split(','))
-        if 'data-map-city' in attrs:
-            self.cities.add(attrs['data-map-city'])
 
 
 def check_i18n(pages):
@@ -250,6 +250,14 @@ def check_collection(name, groups):
     return source, en
 
 
+def check_artwork(index, keys):
+    images = load_json(index)
+    assert images.keys() == set(keys), f'Check artwork coverage in {index}'
+    for key, image in images.items():
+        source = urlsplit(image['source'])
+        assert source.scheme == 'https' and source.netloc, f'Missing image source for {key}'
+
+
 def check_music():
     music, en = check_collection('music', [
         ('categories', 'id', ['description']),
@@ -258,6 +266,54 @@ def check_music():
     ])
     assert all(song['category'] in en['categories'] for song in music['songs'])
     assert all(s['nameEn'] and len(s['representativeSongs']) == 3 for s in music['singers'])
+    check_artwork('artist-images.json', (s['id'] for s in music['singers']))
+    featured = {name for s in music['singers'] for name in (s['name'], s['name'].split('（')[0])}
+    credits = {name for song in music['songs'] for name in song['artist'].split('、')}
+    check_artwork('performer-images.json', credits - featured - {'传统民歌'})
+    qishui = load_json('qishui.json')
+    names = {s['name'].split('（')[0] for s in music['singers']}
+    assert names <= qishui['artists'].keys() <= names | credits, 'Check Qishui artist links'
+    assert qishui['tracks'].keys() <= en['songs'].keys(), 'Unknown Qishui track'
+    assert qishui['playlists'].keys() <= en['songs'].keys() - qishui['tracks'].keys(), 'Check Qishui playlists'
+    highlights = {s['id']: s['representativeSongs'] for s in music['singers']}
+    for singer, tracks in qishui['highlights'].items():
+        assert tracks.keys() <= set(highlights[singer]), f'Check Qishui highlights for {singer}'
+    for group in (qishui['artists'], qishui['tracks'], qishui['playlists'], *qishui['highlights'].values()):
+        for key, value in group.items():
+            assert isinstance(value, str) and re.fullmatch(r'[0-9]{19}', value), f'Invalid Qishui ID for {key}'
+    popularity = load_json('song-popularity.json')
+    assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', popularity['asOf'])
+    tracks, artists = popularity['tracks'], popularity['artists']
+    platforms = [('neteaseComments', 'neteaseUrl', 'https://music.163.com/song?id='),
+                 ('qqComments', 'qqUrl', 'https://y.qq.com/n/ryqq/songDetail/'),
+                 ('kugouOwners', 'kugouUrl', 'https://www.kugou.com/song/#hash=')]
+    for stats, catalog in [(tracks, en['songs']), (artists, en['singers'])]:
+        assert stats.keys() == catalog.keys(), 'Popularity data must cover the entire catalog'
+        previous = 100
+        for rank, record in enumerate(sorted(stats.values(), key=lambda s: s['rank']), 1):
+            assert type(record['rank']) is int and record['rank'] == rank, 'Missing or duplicate rank'
+            assert type(record['score']) in (int, float) and 0 <= record['score'] <= previous, rank
+            previous = record['score']
+    for key, record in tracks.items():
+        for metric, link, prefix in platforms:
+            count = record[metric]
+            if count is None:
+                assert record[link] is None, key
+            else:
+                assert type(count) is int and count >= 0 and record[link].startswith(prefix), key
+        # The supplied coverage counts positive metrics. Keep an explicit zero in the export.
+        available = sum(bool(record[metric]) for metric, _, _ in platforms)
+        assert record['coverage'] == f'{available}/3' and available, key
+        assert bool(record.get('note')) == bool(record.get('noteEn')), key
+        assert type(record.get('live', False)) is bool, key
+    for singer in music['singers']:
+        name = singer['name'].split('（')[0]
+        songs = [tracks[s['id']] for s in music['songs']
+                 if name in {credit.split('（')[0] for credit in s['artist'].split('、')}]
+        record = artists[singer['id']]
+        assert len(songs) == record['trackCount'], name
+        for metric, _, _ in platforms:
+            assert record[metric] == sum(s[metric] or 0 for s in songs), (name, metric)
     print(f"Checked {len(music['songs'])} song titles and {len(music['singers'])} singer profiles.")
 
 
@@ -267,6 +323,12 @@ def check_games():
         ('companies', 'name', ['headquarters', 'type', 'representative', 'note']),
         ('games', 'name', ['developer', 'genre', 'significance']),
     ])
+    check_artwork('game-icons.json', (g['name'] for g in games['games']))
+    selection = load_json('game-selection.json')
+    assert set(selection['games']) <= set(en['games']), 'Unknown game in gallery'
+    assert sum(len(s['ranks']) for s in selection['sources']) == len(selection['games'])
+    for source in selection['sources']:
+        assert source['url'].startswith('https://') and source['ranks'] == sorted(set(source['ranks']))
     devices = {platform for game in games['games'] for platform in game['platform']}
     assert devices == set(en['platforms'])
     assert all(p['name'] and isinstance(p.get('reviewed'), bool) for p in en['platforms'].values())
@@ -284,7 +346,8 @@ def check_games():
     assert len(en['culturalTraits']) == len(games['culturalTraits'])
     for topic in ('gameApproval', 'antiAddiction'):
         assert en['regulation'][topic]['name'] and en['regulation'][topic]['note']
-    print(f"Checked {len(games['games'])} games, {len(labels)} genre labels and {len(devices)} platforms.")
+    print(f"Checked {len(selection['games'])} gallery games from {len(games['games'])} catalog entries, "
+          f"{len(labels)} genre labels and {len(devices)} platforms.")
 
 
 def check_buses(html):
@@ -327,7 +390,7 @@ def check_guide_languages(pages, cities, subdivisions):
         for language in ('en', 'zh'):
             marker = f'class="tr" lang="{language}"'
             assert all(marker in part for part in intro.split('</h1>')), f'{page.name} introduction needs {language}'
-            if page.name in ('food.html', 'travel.html'):
+            if page.name == 'food.html':
                 captions = re.findall(r'<span class="caption">(.*?)</summary>', html, re.S)
                 assert captions and all(marker in c for c in captions), f'{page.name} captions need {language}'
             if page.name == 'apps.html':
@@ -353,6 +416,8 @@ def check():
     check_i18n(pages)
     check_music()
     check_games()
+    for name, expected in catalog_pages():
+        assert (ROOT / name).read_text(encoding='utf-8') == expected, f'Rebuild {name}'
     cities = load_json('cities.json')
     check_history({city['id'] for city in cities})
     regions = boundaries('regions')
@@ -366,7 +431,6 @@ def check():
     assert static.count('Place source ↗') == len(places) and static.count('Editor’s pick ↗') == picks
     assert travel.count(f'{len(places)} attractions across {len(regions)} regions') == 3
     assert f'探索{len(regions)}个地区的{len(places)}处景点' in travel
-    assert all(p.cities <= {c['name'] for c in cities} for p in pages.values())
     geometry = json.loads(gzip.decompress((ROOT / 'data/map.json.gz').read_bytes()))
     assert geometry == {'regions': regions, 'subdivisions': boundaries('subdivisions')}, 'Rebuild map data'
     check_guide_languages(pages, cities, geometry['subdivisions'])

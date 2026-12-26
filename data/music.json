@@ -3,7 +3,7 @@
     "title": "中国音乐文化数据集",
     "description": "面向海外华人及外国读者的中国音乐分类歌单与知名歌手资料，覆盖经典金曲、古风、流行、民谣、摇滚、嘻哈、民族、网络热歌、影视原声九大类。",
     "updatedAt": "2026-12",
-    "note": "歌曲与歌手为公开榜单、流媒体平台（QQ音乐/网易云音乐/酷狗等）及主流媒体常见整理，排名不分先后；代表作品为各歌手最具知名度/传唱度的三首。",
+    "note": "歌曲与歌手的选择参考了公开榜单、音乐平台（QQ 音乐、网易云音乐、酷狗等）和媒体报道。每位歌手的曲目中包含三首代表作。",
     "totalSongsLimit": 500
   },
   "categories": [
@@ -128,6 +128,7 @@
     { "id": "g37", "title": "琵琶行", "artist": "奇然", "category": "guofeng" },
     { "id": "g38", "title": "化身孤岛的鲸", "artist": "不才", "category": "guofeng" },
     { "id": "g39", "title": "卷珠帘", "artist": "霍尊", "category": "guofeng" },
+    { "id": "g40", "title": "壁上观", "artist": "鞠婧祎", "category": "guofeng" },
 
     { "id": "p01", "title": "晴天", "artist": "周杰伦", "category": "pop" },
     { "id": "p02", "title": "七里香", "artist": "周杰伦", "category": "pop" },
@@ -221,6 +222,10 @@
     { "id": "p90", "title": "天下", "artist": "张杰", "category": "pop" },
     { "id": "p91", "title": "这就是爱", "artist": "张杰", "category": "pop" },
     { "id": "p92", "title": "逆战", "artist": "张杰", "category": "pop" },
+    { "id": "p93", "title": "青春修炼手册", "artist": "TFBOYS", "category": "pop" },
+    { "id": "p94", "title": "剩下的盛夏", "artist": "TFBOYS、嘻游记", "category": "pop" },
+    { "id": "p95", "title": "宠爱", "artist": "TFBOYS", "category": "pop" },
+    { "id": "p96", "title": "恋爱告急", "artist": "鞠婧祎", "category": "pop" },
 
     { "id": "f01", "title": "同桌的你", "artist": "老狼", "category": "folk" },
     { "id": "f02", "title": "睡在我上铺的兄弟", "artist": "老狼", "category": "folk" },
@@ -407,7 +412,8 @@
     { "id": "o27", "title": "星月神话", "artist": "金莎", "category": "ost" },
     { "id": "o28", "title": "美丽的神话", "artist": "孙楠、韩红", "category": "ost" },
     { "id": "o29", "title": "缘分一道桥", "artist": "王力宏、谭维维", "category": "ost" },
-    { "id": "o30", "title": "无羁", "artist": "肖战、王一博", "category": "ost" }
+    { "id": "o30", "title": "无羁", "artist": "肖战、王一博", "category": "ost" },
+    { "id": "o31", "title": "叹云兮", "artist": "鞠婧祎", "category": "ost" }
   ],
   "singers": [
     { "id": "s01", "name": "邓丽君", "nameEn": "Teresa Teng", "tags": ["经典"], "representativeSongs": ["月亮代表我的心", "甜蜜蜜", "我只在乎你"] },
@@ -502,6 +508,8 @@
     { "id": "s84", "name": "双笙", "nameEn": "Shuang Sheng", "tags": ["古风"], "representativeSongs": ["葬花吟", "故梦", "我的一个道姑朋友"] },
     { "id": "s85", "name": "许嵩", "nameEn": "Vae", "tags": ["古风", "流行"], "representativeSongs": ["庐州月", "清明雨上", "半城烟沙"] },
     { "id": "s86", "name": "李玉刚", "nameEn": "Li Yugang", "tags": ["古风"], "representativeSongs": ["新贵妃醉酒", "刚好遇见你", "万疆"] },
-    { "id": "s87", "name": "洛天依（虚拟歌手）", "nameEn": "Luo Tianyi (virtual singer)", "tags": ["古风"], "representativeSongs": ["权御天下", "达拉崩吧", "普通disco"] }
+    { "id": "s87", "name": "洛天依（虚拟歌手）", "nameEn": "Luo Tianyi (virtual singer)", "tags": ["古风"], "representativeSongs": ["权御天下", "达拉崩吧", "普通disco"] },
+    { "id": "s88", "name": "TFBOYS", "nameEn": "TFBOYS", "tags": ["流行"], "representativeSongs": ["青春修炼手册", "剩下的盛夏", "宠爱"] },
+    { "id": "s89", "name": "鞠婧祎", "nameEn": "Ju Jingyi", "tags": ["流行", "古风", "影视原声"], "representativeSongs": ["叹云兮", "壁上观", "恋爱告急"] }
   ]
 }

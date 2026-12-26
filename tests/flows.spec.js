@@ -2,6 +2,47 @@ const { test, expect } = require('@playwright/test');
 
 const beijing = '/html/travel.html?city=beijing';
 
+test('Travel Advisory lists the largest app categories first in both languages', async ({ page }) => {
+    await page.goto('/');
+    await page.locator('.main-nav').getByRole('link', { name: 'Travel Advisory' }).click();
+    await expect(page).toHaveURL(/\/html\/apps\.html$/);
+    const counts = await page.locator('#downloads .app-category[id]').evaluateAll(groups =>
+        groups.map(group => group.querySelectorAll('.app-stores').length));
+    expect(counts).toEqual([5, 4, 3, 3, 3, 2, 1, 1]);
+    await page.getByRole('button', { name: '中文', exact: true }).click();
+    await expect(page.locator('.main-nav [aria-current="page"]')).toHaveText('旅行须知');
+});
+
+test('a province and attraction can open the map from a phone without using the map controls', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/html/travel.html');
+    const province = page.getByRole('combobox', { name: 'Province or region' });
+    const attraction = page.locator('#filter-attraction');
+    const pin = page.locator('#attraction-pin');
+    await expect(page.locator('.map-layout')).toBeHidden();
+    await province.selectOption('Shaanxi');
+    await expect(attraction.locator('option')).toHaveCount(7);
+    await attraction.selectOption('huashan');
+    await expect(pin).toBeVisible();
+    await expect(pin).toContainText('Mount Hua');
+    await expect(page.locator('#stops h3').first()).toHaveId('stop-huashan');
+    await page.getByRole('button', { name: '中文', exact: true }).click();
+    await expect(attraction).toHaveValue('huashan');
+    await expect(pin).toContainText('华山');
+    await pin.press('Enter');
+    await expect(page).toHaveURL(/#stops$/);
+    await page.locator('#filter-province').selectOption('Macau');
+    await expect(pin).toBeHidden();
+    await expect(attraction).toHaveValue('');
+    await attraction.selectOption('st-pauls');
+    await expect(pin).toContainText('大三巴');
+    await page.locator('#reset-map').click();
+    await expect(pin).toBeHidden();
+    await expect(page.locator('#filter-province')).toHaveValue('');
+    await expect(attraction.locator('option')).toHaveCount(201);
+});
+
 test('saving and removing a trip place survive reloads', async ({ page }) => {
     await page.goto(beijing);
     const save = page.locator('#stops button[data-place="heaven"]');
@@ -87,4 +128,8 @@ test('the saved guide opens an unvisited phrasebook and its audio offline', asyn
         return [clip.status, await clip.text()];
     });
     expect(header).toEqual([206, 'RIFF']);
+    await page.goto('/html/travel.html');
+    await page.locator('#filter-attraction').selectOption('heaven');
+    await expect(page.locator('#attraction-pin')).toBeVisible();
+    await expect(page.locator('#filter-province')).toHaveValue('Beijing');
 });

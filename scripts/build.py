@@ -1,4 +1,4 @@
-"""Generate the history timeline, static travel guides, compressed boundaries and offline file list."""
+"""Build the Culture galleries, history readers, travel guides, map and offline file list."""
 from base64 import b64encode
 import gzip
 import hashlib
@@ -182,11 +182,13 @@ def static_guide(city, strings):
         meta = pair(info(place, 'en', place['locality']), info(place, 'zh', place['localityZh']))
         pick = ''
         if place['selection'] == 'editorPick':
-            pick = (f'<a class="text-link" href="{escape(place["selectionSource"])}">{label("travel.pick")}</a> '
+            pick = (f'<a class="text-link" href="{escape(place["selectionSource"])}" '
+                    f'target="_blank" rel="noopener noreferrer">{label("travel.pick")}</a> '
                     f'{pair(place["whyVisit"], place["whyVisitZh"])}<br>')
         guide.append(f'<p><strong>{pair(place["name"], place["zh"])}</strong><br>{meta}<br>'
                      f'{pick}{pair(place["tip"], place["tipZh"])}<br>{pair(place["addressEn"], place["address"])} '
-                     f'<a class="text-link" href="{escape(place["source"])}">{label("travel.source")}</a></p>')
+                     f'<a class="text-link" href="{escape(place["source"])}" '
+                     f'target="_blank" rel="noopener noreferrer">{label("travel.source")}</a></p>')
     return '\n                    '.join(guide) + '\n                </details>'
 
 
@@ -264,6 +266,39 @@ def replace_blocks(html, blocks, indent_content=True):
     return html
 
 
+def featured_games():
+    names = load_json('game-selection.json')['games']
+    if len(names) != 9 or len(set(names)) != 9:
+        raise ValueError('Select nine distinct games for the gallery')
+    return names
+
+
+def catalog_pages():
+    """Keep each gallery self-contained, including previews opened with file://."""
+    collections = {
+        'html/culture.html': dict(source='music', en='music.en', photos='artist-images',
+                                  performers='performer-images', popularity='song-popularity', qishui='qishui'),
+        'html/games.html': dict(source='games', en='games.en', icons='game-icons'),
+    }
+    for page, files in collections.items():
+        data = {key: load_json(name + '.json') for key, name in files.items()}
+        if 'icons' in data:
+            # Keep the research catalog intact, but publish just the selected cards in chart order.
+            names = featured_games()
+            games = {game['name']: game for game in data['source']['games']}
+            data['source']['games'] = [games[name] for name in names]
+            data['en']['games'] = {name: data['en']['games'][name] for name in names}
+            data['icons'] = {name: data['icons'][name] for name in names}
+        # Portrait sources document the images, not the artists' listening links.
+        for key in ('photos', 'performers'):
+            for image in data.get(key, {}).values():
+                del image['source']
+        payload = compact(data).replace('<', r'\u003c')
+        script = f'<script type="application/json" id="catalog-data">{payload}</script>'
+        html = (ROOT / page).read_text(encoding='utf-8')
+        yield page, replace_blocks(html, {'catalog-data': script})
+
+
 def integrity_hash(content):
     return 'sha256-' + b64encode(hashlib.sha256(content).digest()).decode('ascii')
 
@@ -275,9 +310,18 @@ def offline_assets():
              'data/games.json', 'data/games.en.json',
              'data/history.json', 'data/history-maps.json', 'data/glossary.json', 'data/modern_history.json',
              'img/history/LICENSE.txt', 'img/history/sources.zip',
-             'img/city-map.svg', 'img/historical_site.webp', 'img/logo.webp', 'img/corner.webp']
+             'img/city-map.svg', 'img/logo.webp', 'img/corner.webp']
     paths.extend('img/history/' + entry['map']['image']
                  for entry in load_json('history-maps.json')['dynasties'])
+    for directory, index in [('artists', 'artist-images.json'), ('performers', 'performer-images.json'),
+                             ('games', 'game-icons.json')]:
+        entries = load_json(index)
+        names = featured_games() if directory == 'games' else entries
+        for name in names:
+            entry = entries[name]
+            if not re.fullmatch(r'[a-z0-9-]+\.(jpg|webp|png|ico)', entry['file']):
+                raise ValueError(f"Invalid image in {index}: {entry['file']}")
+            paths.append(f"img/{directory}/{entry['file']}")
     for pattern in ('*.html', 'html/*.html', 'css/*.css', 'fonts/*.woff2', 'fonts/*-OFL.txt', 'js/*.js', 'img/desktop/*.svg',
                     'img/desktop/*.webp', 'img/apps/*.jpg', 'img/icon-*.png', 'audio/*.wav'):
         paths.extend(p.relative_to(ROOT).as_posix() for p in ROOT.glob(pattern))
@@ -321,4 +365,6 @@ if __name__ == '__main__':
     write_if_changed('html/travel.html', travel.encode())
     write_if_changed('html/history.html', history.encode())
     write_if_changed('modern-history.html', modern.encode())
+    for page, html in catalog_pages():
+        write_if_changed(page, html.encode())
     write_if_changed('offline-assets.js', offline_assets().encode())

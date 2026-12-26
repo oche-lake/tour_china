@@ -2,7 +2,7 @@
   "meta": {
     "title": "A Guide to Chinese Music",
     "description": "Playlists and artist profiles for the Chinese diaspora and listeners around the world. Explore nine categories, from classics, guofeng and pop to folk, rock, hip-hop, traditional music, viral hits and soundtracks.",
-    "note": "Selections draw on public charts, streaming services such as QQ Music, NetEase Cloud Music and Kugou, and media coverage. The list is unranked. Each artist profile highlights three well-known songs.",
+    "note": "Selections draw on public charts, streaming services such as QQ Music, NetEase Cloud Music and Kugou, and media coverage. Each artist profile includes three signature songs.",
     "updatedAt": "2026-12",
     "reviewed": false
   },
@@ -127,6 +127,7 @@
     "g37": {"title": "Song of the Pipa", "artist": "Qi Ran", "reviewed": false},
     "g38": {"title": "The Whale That Became an Island", "artist": "Bu Cai", "reviewed": false},
     "g39": {"title": "Rolling Up the Beaded Curtain", "artist": "Henry Huo", "reviewed": false},
+    "g40": {"title": "Onlooker", "artist": "Ju Jingyi", "reviewed": false},
     "p01": {"title": "Sunny Day", "artist": "Jay Chou", "reviewed": false},
     "p02": {"title": "Common Jasmine Orange", "artist": "Jay Chou", "reviewed": false},
     "p03": {"title": "Rice Field", "artist": "Jay Chou", "reviewed": false},
@@ -219,6 +220,10 @@
     "p90": {"title": "All Under Heaven", "artist": "Jason Zhang", "reviewed": false},
     "p91": {"title": "This Is Love", "artist": "Jason Zhang", "reviewed": false},
     "p92": {"title": "Fight Back", "artist": "Jason Zhang", "reviewed": false},
+    "p93": {"title": "Practise Book for Youth", "artist": "TFBOYS", "reviewed": false},
+    "p94": {"title": "The Rest of Our Summer", "artist": "TFBOYS & CUG", "reviewed": false},
+    "p95": {"title": "Pamper", "artist": "TFBOYS", "reviewed": false},
+    "p96": {"title": "Love Is Urgent", "artist": "Ju Jingyi", "reviewed": false},
     "f01": {"title": "The Girl Who Shared My Desk", "artist": "Lao Lang", "reviewed": false},
     "f02": {"title": "My Friend in the Top Bunk", "artist": "Lao Lang", "reviewed": false},
     "f03": {"title": "Dust in the Wind", "artist": "Lao Lang", "reviewed": false},
@@ -399,7 +404,8 @@
     "o27": {"title": "Legend of the Stars and Moon", "artist": "Jin Sha", "reviewed": false},
     "o28": {"title": "Endless Love", "artist": "Sun Nan & Han Hong", "reviewed": false},
     "o29": {"title": "A Bridge of Fate", "artist": "Wang Leehom & Tan Weiwei", "reviewed": false},
-    "o30": {"title": "The Untamed", "artist": "Xiao Zhan & Wang Yibo", "reviewed": false}
+    "o30": {"title": "The Untamed", "artist": "Xiao Zhan & Wang Yibo", "reviewed": false},
+    "o31": {"title": "Sigh of Yunxi", "artist": "Ju Jingyi", "reviewed": false}
   },
   "singers": {
     "s01": {"tags": ["Classic"], "representativeSongs": ["The Moon Represents My Heart", "Sweet as Honey", "I Only Care About You"], "reviewed": false},
@@ -488,6 +494,8 @@
     "s84": {"tags": ["Guofeng"], "representativeSongs": ["Lament for the Buried Flowers", "An Old Dream", "My Friend the Taoist Nun"], "reviewed": false},
     "s85": {"tags": ["Guofeng", "Pop"], "representativeSongs": ["Moon over Luzhou", "Rain on Qingming", "Half a City in Smoke and Sand"], "reviewed": false},
     "s86": {"tags": ["Guofeng"], "representativeSongs": ["The Drunken Concubine Reimagined", "Just in Time to Meet You", "Our Vast Land"], "reviewed": false},
-    "s87": {"tags": ["Guofeng"], "representativeSongs": ["Ruling All Under Heaven", "Dalabengba", "Ordinary Disco"], "reviewed": false}
+    "s87": {"tags": ["Guofeng"], "representativeSongs": ["Ruling All Under Heaven", "Dalabengba", "Ordinary Disco"], "reviewed": false},
+    "s88": {"tags": ["Pop"], "representativeSongs": ["Practise Book for Youth", "The Rest of Our Summer", "Pamper"], "reviewed": false},
+    "s89": {"tags": ["Pop", "Guofeng", "Soundtrack"], "representativeSongs": ["Sigh of Yunxi", "Onlooker", "Love Is Urgent"], "reviewed": false}
   }
 }

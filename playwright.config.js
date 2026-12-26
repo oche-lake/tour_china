@@ -7,8 +7,7 @@ module.exports = defineConfig({
     forbidOnly: !!process.env.CI,
     use: { baseURL, browserName: 'chromium' },
     webServer: {
-        command: 'python3 -m http.server 4173 --bind 127.0.0.1',
-        cwd: process.env.SITE_ROOT || '.',
+        command: 'python3 tests/serve.py',
         url: baseURL,
         stderr: 'ignore', // The offline download logs a request for every asset.
     },

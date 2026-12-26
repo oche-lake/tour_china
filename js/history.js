@@ -42,7 +42,7 @@
             ? '<span class="map-key" data-i18n="map.stripes">Stripes distinguish outlying jurisdictions from the core territory.</span>'
             : '';
         const credit = map.year
-            ? '<span data-i18n="map.approx">Approximate boundaries</span> · <a href="https://github.com/DeanChensj/jiangshan-map"><span data-i18n="map.atlas">Jiangshan Atlas</span></a>'
+            ? '<span data-i18n="map.approx">Approximate boundaries</span> · <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener noreferrer"><span data-i18n="map.atlas">Jiangshan Atlas</span></a>'
             : '<span data-i18n="map.early">Early sites and regional centers are approximate.</span>';
         return `<figure class="territory-map">
     <a class="map-open" href="${src}">

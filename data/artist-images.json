@@ -1,0 +1,358 @@
+{
+  "s01": {
+    "file": "s01.webp",
+    "source": "https://music.163.com/artist?id=7570"
+  },
+  "s02": {
+    "file": "s02.webp",
+    "source": "https://music.163.com/artist?id=3686"
+  },
+  "s03": {
+    "file": "s03.webp",
+    "source": "https://music.163.com/artist?id=3683"
+  },
+  "s04": {
+    "file": "s04.webp",
+    "source": "https://music.163.com/artist?id=2747"
+  },
+  "s05": {
+    "file": "s05.webp",
+    "source": "https://music.163.com/artist?id=7220"
+  },
+  "s06": {
+    "file": "s06.webp",
+    "source": "https://music.163.com/artist?id=6460"
+  },
+  "s07": {
+    "file": "s07.webp",
+    "source": "https://music.163.com/artist?id=3691"
+  },
+  "s08": {
+    "file": "s08.webp",
+    "source": "https://music.163.com/artist?id=6457"
+  },
+  "s09": {
+    "file": "s09.webp",
+    "source": "https://music.163.com/artist?id=8918"
+  },
+  "s10": {
+    "file": "s10.webp",
+    "source": "https://music.163.com/artist?id=9621"
+  },
+  "s11": {
+    "file": "s11.webp",
+    "source": "https://music.163.com/artist?id=4813"
+  },
+  "s12": {
+    "file": "s12.webp",
+    "source": "https://music.163.com/artist?id=6456"
+  },
+  "s13": {
+    "file": "s13.webp",
+    "source": "https://music.163.com/artist?id=5205"
+  },
+  "s14": {
+    "file": "s14.webp",
+    "source": "https://music.163.com/artist?id=6459"
+  },
+  "s15": {
+    "file": "s15.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/002u0TJy47WWOj"
+  },
+  "s16": {
+    "file": "s16.webp",
+    "source": "https://music.163.com/artist?id=8326"
+  },
+  "s17": {
+    "file": "s17.webp",
+    "source": "https://music.163.com/artist?id=6454"
+  },
+  "s18": {
+    "file": "s18.webp",
+    "source": "https://music.163.com/artist?id=4895"
+  },
+  "s19": {
+    "file": "s19.webp",
+    "source": "https://music.163.com/artist?id=5354"
+  },
+  "s20": {
+    "file": "s20.webp",
+    "source": "https://music.163.com/artist?id=7225"
+  },
+  "s21": {
+    "file": "s21.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/0025NhlN2yWrP4"
+  },
+  "s22": {
+    "file": "s22.webp",
+    "source": "https://music.163.com/artist?id=3684"
+  },
+  "s23": {
+    "file": "s23.webp",
+    "source": "https://music.163.com/artist?id=7763"
+  },
+  "s24": {
+    "file": "s24.webp",
+    "source": "https://music.163.com/artist?id=2116"
+  },
+  "s25": {
+    "file": "s25.webp",
+    "source": "https://music.163.com/artist?id=5781"
+  },
+  "s26": {
+    "file": "s26.webp",
+    "source": "https://music.163.com/artist?id=4292"
+  },
+  "s27": {
+    "file": "s27.webp",
+    "source": "https://music.163.com/artist?id=5346"
+  },
+  "s28": {
+    "file": "s28.webp",
+    "source": "https://music.163.com/artist?id=7219"
+  },
+  "s29": {
+    "file": "s29.webp",
+    "source": "https://music.163.com/artist?id=10559"
+  },
+  "s30": {
+    "file": "s30.webp",
+    "source": "https://music.163.com/artist?id=13193"
+  },
+  "s31": {
+    "file": "s31.webp",
+    "source": "https://music.163.com/artist?id=9272"
+  },
+  "s32": {
+    "file": "s32.webp",
+    "source": "https://music.163.com/artist?id=8325"
+  },
+  "s33": {
+    "file": "s33.webp",
+    "source": "https://music.163.com/artist?id=5768"
+  },
+  "s34": {
+    "file": "s34.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/002Vcz8F2hpBQj"
+  },
+  "s35": {
+    "file": "s35.webp",
+    "source": "https://music.163.com/artist?id=12138269"
+  },
+  "s36": {
+    "file": "s36.webp",
+    "source": "https://music.163.com/artist?id=5538"
+  },
+  "s37": {
+    "file": "s37.webp",
+    "source": "https://music.163.com/artist?id=10562"
+  },
+  "s38": {
+    "file": "s38.webp",
+    "source": "https://music.163.com/artist?id=3685"
+  },
+  "s39": {
+    "file": "s39.webp",
+    "source": "https://music.163.com/artist?id=9548"
+  },
+  "s40": {
+    "file": "s40.webp",
+    "source": "https://music.163.com/artist?id=12707"
+  },
+  "s41": {
+    "file": "s41.webp",
+    "source": "https://music.163.com/artist?id=6066"
+  },
+  "s42": {
+    "file": "s42.webp",
+    "source": "https://music.163.com/artist?id=9940"
+  },
+  "s43": {
+    "file": "s43.webp",
+    "source": "https://music.163.com/artist?id=9606"
+  },
+  "s44": {
+    "file": "s44.webp",
+    "source": "https://music.163.com/artist?id=8926"
+  },
+  "s45": {
+    "file": "s45.webp",
+    "source": "https://music.163.com/artist?id=9061"
+  },
+  "s46": {
+    "file": "s46.webp",
+    "source": "https://music.163.com/artist?id=6472"
+  },
+  "s47": {
+    "file": "s47.webp",
+    "source": "https://music.163.com/artist?id=1030001"
+  },
+  "s48": {
+    "file": "s48.webp",
+    "source": "https://music.163.com/artist?id=3682"
+  },
+  "s49": {
+    "file": "s49.webp",
+    "source": "https://music.163.com/artist?id=4721"
+  },
+  "s50": {
+    "file": "s50.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/001Lr98T0yEWAk"
+  },
+  "s51": {
+    "file": "s51.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/004KKLWZ4320g1"
+  },
+  "s52": {
+    "file": "s52.webp",
+    "source": "https://music.163.com/artist?id=3695"
+  },
+  "s53": {
+    "file": "s53.webp",
+    "source": "https://music.163.com/artist?id=1007170"
+  },
+  "s54": {
+    "file": "s54.webp",
+    "source": "https://music.163.com/artist?id=4592"
+  },
+  "s55": {
+    "file": "s55.webp",
+    "source": "https://music.163.com/artist?id=2111"
+  },
+  "s56": {
+    "file": "s56.webp",
+    "source": "https://music.163.com/artist?id=11759"
+  },
+  "s57": {
+    "file": "s57.webp",
+    "source": "https://music.163.com/artist?id=12972"
+  },
+  "s58": {
+    "file": "s58.webp",
+    "source": "https://music.163.com/artist?id=5347"
+  },
+  "s59": {
+    "file": "s59.webp",
+    "source": "https://music.163.com/artist?id=5770"
+  },
+  "s60": {
+    "file": "s60.webp",
+    "source": "https://music.163.com/artist?id=6458"
+  },
+  "s61": {
+    "file": "s61.webp",
+    "source": "https://music.163.com/artist?id=2515"
+  },
+  "s62": {
+    "file": "s62.webp",
+    "source": "https://music.163.com/artist?id=13282"
+  },
+  "s63": {
+    "file": "s63.webp",
+    "source": "https://music.163.com/artist?id=13223"
+  },
+  "s64": {
+    "file": "s64.webp",
+    "source": "https://music.163.com/artist?id=1211046"
+  },
+  "s65": {
+    "file": "s65.webp",
+    "source": "https://music.163.com/artist?id=1132392"
+  },
+  "s66": {
+    "file": "s66.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/002iHA5S4LdDjr"
+  },
+  "s67": {
+    "file": "s67.webp",
+    "source": "https://music.163.com/artist?id=1203045"
+  },
+  "s68": {
+    "file": "s68.webp",
+    "source": "https://music.163.com/artist?id=12001060"
+  },
+  "s69": {
+    "file": "s69.webp",
+    "source": "https://music.163.com/artist?id=1124151"
+  },
+  "s70": {
+    "file": "s70.webp",
+    "source": "https://music.163.com/artist?id=7891"
+  },
+  "s71": {
+    "file": "s71.webp",
+    "source": "https://music.163.com/artist?id=5198"
+  },
+  "s72": {
+    "file": "s72.webp",
+    "source": "https://music.163.com/artist?id=11564"
+  },
+  "s73": {
+    "file": "s73.webp",
+    "source": "https://music.163.com/artist?id=8349"
+  },
+  "s74": {
+    "file": "s74.webp",
+    "source": "https://music.163.com/artist?id=7269"
+  },
+  "s75": {
+    "file": "s75.webp",
+    "source": "https://music.163.com/artist?id=3072"
+  },
+  "s76": {
+    "file": "s76.webp",
+    "source": "https://music.163.com/artist?id=3688"
+  },
+  "s77": {
+    "file": "s77.webp",
+    "source": "https://music.163.com/artist?id=3452"
+  },
+  "s78": {
+    "file": "s78.webp",
+    "source": "https://music.163.com/artist?id=8355"
+  },
+  "s79": {
+    "file": "s79.webp",
+    "source": "https://music.163.com/artist?id=9270"
+  },
+  "s80": {
+    "file": "s80.webp",
+    "source": "https://music.163.com/artist?id=3249"
+  },
+  "s81": {
+    "file": "s81.jpg",
+    "source": "https://y.qq.com/n/ryqq/singer/001O2cJY0fnmg5"
+  },
+  "s82": {
+    "file": "s82.webp",
+    "source": "https://music.163.com/artist?id=7898"
+  },
+  "s83": {
+    "file": "s83.webp",
+    "source": "https://music.163.com/artist?id=188565"
+  },
+  "s84": {
+    "file": "s84.webp",
+    "source": "https://music.163.com/artist?id=12025552"
+  },
+  "s85": {
+    "file": "s85.webp",
+    "source": "https://music.163.com/artist?id=5771"
+  },
+  "s86": {
+    "file": "s86.webp",
+    "source": "https://music.163.com/artist?id=4130"
+  },
+  "s87": {
+    "file": "s87.webp",
+    "source": "https://music.163.com/artist?id=906118"
+  },
+  "s88": {
+    "file": "s88.webp",
+    "source": "https://music.163.com/artist?id=827728"
+  },
+  "s89": {
+    "file": "s89.webp",
+    "source": "https://music.163.com/artist?id=1032298"
+  }
+}

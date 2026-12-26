@@ -14,18 +14,21 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open the [home page](http://127.0.0.1:8000/) or go straight to the [Beijing guide](http://127.0.0.1:8000/html/travel.html?city=beijing#guides).
 
+For live editing, VS Code’s **Go Live** previews the current files without offline caching. Use the Python server above to test **Save offline**.
+
 ### Try planning a day in Beijing
 
 1. Save **Temple of Heaven** and **Jingshan Park** to day 1. Open **My trip**, change their order, and choose **Map this day**. The numbered stops show the visit order. For directions, follow a place’s Amap link.
 2. Return to **My trip** and choose **Show driver** on a saved stop. The card shows the destination and address in Chinese and English, with pinyin for the address.
-3. Select **Save offline** in the footer. Once it says **Saved offline ✓**, disconnect and open **Apps → Mandarin phrasebook → Getting around** to play a phrase. External links still need a connection.
+3. Select **Save offline** in the footer. Once it says **Saved offline ✓**, disconnect and open **Travel Advisory → Mandarin phrasebook → Getting around** to play a phrase. External links still need a connection.
 
 ## How it works
 
 The site uses plain HTML, responsive CSS, and JavaScript. A [Python build script](scripts/build.py) turns [JSON data](data/) into static content that GitHub Pages can serve. The browser handles search, trip planning, and offline storage.
 
 - **Bilingual search.** The build runs the [Ancient History renderer](js/history.js) with Node.js. The timeline stays readable without JavaScript. In the browser, search indexes both languages in the rendered HTML, so a reader using English can search for `郑和` without downloading the history data again.
-- **Map loading.** Readers can browse city guides before the [SVG map](js/map.js) loads its boundaries. The map requests them when opened or when it comes into view on wide screens. Browsers with `DecompressionStream` load a gzip file. Other browsers load local JavaScript files.
+- **Map loading.** Readers can filter attractions by province before the [SVG map](js/map.js) loads its boundaries. Choosing an attraction opens the map, places a pin at the coordinates in the guide and moves the matching stop to the top of the list. The map also loads when opened manually or when it comes into view on wide screens.
+- **Culture galleries.** The build takes nine games in the order recorded in [the game selection](data/game-selection.json), which includes the source charts and ranks. The [Music page](html/culture.html) uses [artist and song rankings](data/song-popularity.json) based on NetEase and QQ Music comments and KuGou owner counts. Each playlist preserves the supplied ranking, including ties in the displayed scores. Open **How we rank music · Download data** to export the scores, platform counts, source links and recording notes as CSV files.
 - **Trip edits across tabs.** The [planner](js/trip.js) stores place IDs by day in `localStorage`, so saved stops use the latest guide details. It rereads the trip before edits, uses Web Locks where available to serialize writes, and refreshes other tabs on `storage` events. Trips stay in the current browser profile.
 - **Offline updates.** The [service worker](sw.js) checks cached files against hashes from the build. It copies unchanged files into a new cache and downloads missing or changed files. If installation fails, the previous saved guide remains available.
 
@@ -46,7 +49,7 @@ npx playwright install --only-shell chromium
 npm test
 ```
 
-Playwright starts its own server on port 4173. The Chromium tests cover trip edits across reloads and tabs, language and theme preferences, and offline access to the phrasebook and its audio files.
+Playwright starts its own server on port 4173. The Chromium tests cover trip edits across reloads and tabs, language and theme preferences, map filters, app category order, [culture galleries and downloads](tests/culture.spec.js), and offline access to the guides, artwork and phrasebook audio.
 
 On pushes and pull requests, the workflow checks for stale generated files and tests the staged site. It deploys to GitHub Pages only after all checks pass on a push to `main`.
 

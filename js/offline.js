@@ -1,5 +1,10 @@
 (() => {
     if (!('serviceWorker' in navigator) || !window.isSecureContext || location.protocol === 'file:') return;
+    // VS Code Live Server injects a reload script, changing the bytes the offline
+    // manifest verifies. Let that preview read edits straight from the server.
+    if (Array.from(document.body.childNodes).some(node =>
+        node.nodeType === Node.COMMENT_NODE && node.data.trim() === 'Code injected by live-server')) return;
+
     const url = new URL('../sw.js', document.currentScript.src);
     const buttons = document.querySelectorAll('.offline-save');
     const status = document.createElement('span');

@@ -98,6 +98,8 @@ const trip = (() => {
             title.className = 'text-link';
             title.append(RR.pair(place.name + ' · ' + place.locality + ' ↗', place.zh + ' · ' + place.localityZh + ' ↗'));
             title.href = amapLink(place);
+            title.target = '_blank';
+            title.rel = 'noopener noreferrer';
             row.append(title);
             const controls = document.createElement('div');
             row.append(controls);
